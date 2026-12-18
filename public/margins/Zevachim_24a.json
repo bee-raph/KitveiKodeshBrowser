@@ -1,0 +1,205 @@
+{
+ "ref": "Zevachim 24a",
+ "scan": {
+  "width": 630.2,
+  "height": 857.2,
+  "left": {
+   "x": 32.8,
+   "end": 99.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.9,
+      42.1,
+      56.0,
+      63.0,
+      69.9,
+      76.7,
+      83.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.0,
+   "end": 574.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.6,
+      56.4,
+      63.0,
+      69.7,
+      76.4,
+      83.0,
+      89.7,
+      96.3,
+      103.0,
+      109.7,
+      116.3,
+      123.0,
+      129.6,
+      136.3,
+      143.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      169.0,
+      179.7,
+      186.5,
+      193.3,
+      200.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 5:18",
+   "anchors": [
+    "Zevachim 24a:5"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ה:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 5:19",
+   "anchors": [
+    "Zevachim 24a:6"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ה:יט"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 1:10",
+   "anchors": [
+    "Zevachim 24a:7"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה א:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Zevachim 1:5",
+   "anchors": [
+    "Zevachim 24a:5"
+   ],
+   "label": "תוספתא זבחים א:ה"
+  },
+  {
+   "ref": "Tosefta Menachot 1:4",
+   "anchors": [
+    "Zevachim 24a:5"
+   ],
+   "label": "תוספתא מנחות א:ד"
+  },
+  {
+   "ref": "Shabbat 93b:1-2",
+   "anchors": [
+    "Zevachim 24a:5-6"
+   ],
+   "label": "שבת צג:"
+  },
+  {
+   "ref": "Menachot 19a:2-3",
+   "anchors": [
+    "Zevachim 24a:10-11"
+   ],
+   "label": "מנחות יט."
+  },
+  {
+   "ref": "Menachot 10a:18",
+   "anchors": [
+    "Zevachim 24a:14"
+   ],
+   "label": "מנחות י."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 4:25",
+   "anchors": [
+    "Zevachim 24a:10"
+   ],
+   "text": "ולקח הכהן מדם החטאת באצבעו ונתן על קרנת מזבח העלה ואת דמו ישפך אל יסוד מזבח העלה",
+   "label": "ויקרא ד:כה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 16,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "ref": "Yevamot 8a",
+ "scan": {
+  "width": 630.6,
+  "height": 850.7,
+  "left": {
+   "x": 41.8,
+   "end": 102.6,
+   "regions": []
+  },
+  "right": {
+   "x": 524.8,
+   "end": 585.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.8,
+      50.8,
+      58.3,
+      65.9,
+      73.4,
+      81.0,
+      88.5,
+      96.1,
+      103.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      131.8,
+      141.7,
+      149.0,
+      156.4,
+      164.3,
+      171.8,
+      179.2,
+      186.5,
+      193.9,
+      201.8,
+      209.5,
+      216.9,
+      224.3,
+      231.6,
+      239.0,
+      246.3,
+      254.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Yevamot 13b:11",
+   "anchors": [
+    "Yevamot 8a:2"
+   ],
+   "label": "יבמות יג:"
+  },
+  {
+   "ref": "Yevamot 54b:3",
+   "anchors": [
+    "Yevamot 8a:6"
+   ],
+   "label": "יבמות נד:"
+  },
+  {
+   "ref": "Keritot 2b:26",
+   "anchors": [
+    "Yevamot 8a:6"
+   ],
+   "label": "כריתות ב:"
+  },
+  {
+   "ref": "Kiddushin 67b:16",
+   "anchors": [
+    "Yevamot 8a:6"
+   ],
+   "label": "קידושין סז:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 18:29",
+   "anchors": [
+    "Yevamot 8a:6"
+   ],
+   "text": "כי כל אשר יעשה מכל התועבות האלה ונכרתו הנפשות העשת מקרב עמם",
+   "label": "ויקרא יח:כט"
+  },
+  {
+   "ref": "Deuteronomy 25:5",
+   "anchors": [
+    "Yevamot 8a:13"
+   ],
+   "text": "כי ישבו אחים יחדו ומת אחד מהם ובן אין לו לא תהיה אשת המת החוצה לאיש זר יבמה יבא עליה ולקחה לו לאשה ויבמה",
+   "label": "דברים כה:ה"
+  },
+  {
+   "ref": "Leviticus 18:18",
+   "anchors": [
+    "Yevamot 8a:18"
+   ],
+   "text": "ואשה אל אחתה לא תקח לצרר לגלות ערותה עליה בחייה",
+   "label": "ויקרא יח:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 18,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

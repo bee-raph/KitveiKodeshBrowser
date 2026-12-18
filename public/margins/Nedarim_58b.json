@@ -1,0 +1,62 @@
+{
+ "ref": "Nedarim 58b",
+ "scan": {
+  "width": 624.4,
+  "height": 849.1,
+  "left": {
+   "x": 42.3,
+   "end": 110.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.0,
+      52.0,
+      59.4,
+      66.8,
+      74.1,
+      81.5,
+      88.9,
+      96.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.2,
+   "end": 581.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.5,
+      39.5,
+      51.8,
+      59.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 6:4",
+   "anchors": [
+    "Nedarim 58b:5"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ו:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

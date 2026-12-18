@@ -1,0 +1,129 @@
+{
+ "ref": "Chullin 126a",
+ "scan": {
+  "width": 627.3,
+  "height": 848.2,
+  "left": {
+   "x": 46.8,
+   "end": 104.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      39.9,
+      52.5,
+      60.2,
+      87.6,
+      97.9,
+      105.5,
+      134.4,
+      144.7,
+      152.3,
+      159.8,
+      167.4,
+      174.9,
+      182.5,
+      190.1,
+      197.6,
+      205.2,
+      212.7,
+      220.3,
+      227.9,
+      235.4,
+      243.0,
+      250.5,
+      258.1,
+      265.7,
+      273.2,
+      280.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.0,
+   "end": 586.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.9,
+      52.3,
+      60.6,
+      68.2,
+      75.7,
+      83.3,
+      90.8,
+      98.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Oholot 15:10",
+   "anchors": [
+    "Chullin 126a:4"
+   ],
+   "label": "משנה אהלות טו:י"
+  },
+  {
+   "ref": "Mishnah Oholot 11:7",
+   "anchors": [
+    "Chullin 126a:4-7"
+   ],
+   "label": "משנה אהלות יא:ז"
+  },
+  {
+   "ref": "Tosefta Oholot 4:1",
+   "anchors": [
+    "Chullin 126a:13-126b:1"
+   ],
+   "label": "תוספתא אהלות ד:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 25:7",
+   "anchors": [
+    "Chullin 126a:5"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת כה:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

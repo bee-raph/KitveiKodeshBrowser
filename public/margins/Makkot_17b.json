@@ -1,0 +1,150 @@
+{
+ "ref": "Makkot 17b",
+ "scan": {
+  "width": 623.0,
+  "height": 847.1,
+  "left": {
+   "x": 29.7,
+   "end": 85.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.1,
+      64.6,
+      71.8,
+      79.0,
+      86.7,
+      93.9,
+      101.1,
+      108.3,
+      115.5,
+      122.7,
+      130.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.5,
+   "end": 568.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      41.6,
+      52.2,
+      65.1,
+      72.3,
+      79.5,
+      87.1,
+      94.3,
+      101.8,
+      109.0,
+      116.2,
+      123.8,
+      131.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 11:1",
+   "anchors": [
+    "Makkot 17b:1"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יא:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 321",
+   "anchors": [
+    "Makkot 17b:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין שכא"
+  },
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 3:1",
+   "anchors": [
+    "Makkot 17b:3"
+   ],
+   "label": "משנה תורה, הלכות ביכורים ושאר מתנות כהונה שבגבולין ג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 3:5",
+   "anchors": [
+    "Makkot 17b:3"
+   ],
+   "label": "משנה תורה, הלכות מעשר שני ונטע רבעי ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 264",
+   "anchors": [
+    "Makkot 17b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רסד"
+  },
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:9",
+   "anchors": [
+    "Makkot 17b:4"
+   ],
+   "label": "משנה תורה, הלכות מעשר שני ונטע רבעי ד:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 106b:17",
+   "anchors": [
+    "Makkot 17b:10"
+   ],
+   "label": "זבחים קו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

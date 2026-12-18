@@ -1,0 +1,261 @@
+{
+ "ref": "Meilah 13b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 39.0,
+   "end": 85.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      79.3,
+      115.4,
+      122.6,
+      137.1,
+      144.3,
+      151.5,
+      158.7,
+      165.9,
+      187.7,
+      209.4,
+      231.0,
+      238.2,
+      245.4,
+      252.7,
+      259.9,
+      274.3,
+      281.5,
+      288.8,
+      332.1,
+      346.5,
+      361.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 543.0,
+   "end": 578.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      260.5,
+      274.9,
+      311.0,
+      347.1,
+      426.4,
+      441.0,
+      448.2,
+      462.6,
+      513.2,
+      520.4,
+      534.8,
+      549.3,
+      578.1,
+      585.4,
+      607.0,
+      614.2,
+      672.1,
+      686.5,
+      693.7,
+      715.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Batra 26b:3",
+   "anchors": [
+    "Meilah 13b:1"
+   ],
+   "label": "בבא בתרא כו:"
+  },
+  {
+   "ref": "Zevachim 110b:4",
+   "anchors": [
+    "Meilah 13b:7-9"
+   ],
+   "label": "זבחים קי:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 5:6",
+   "anchors": [
+    "Meilah 13b:1",
+    "Meilah 13b:3"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 2:9",
+   "anchors": [
+    "Meilah 13b:2",
+    "Meilah 13b:4"
+   ],
+   "label": "משנה תורה, הלכות מעילה ב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 19:3",
+   "anchors": [
+    "Meilah 13b:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 10:7",
+   "anchors": [
+    "Meilah 13b:9"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין י:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 5:7",
+   "anchors": [
+    "Meilah 13b:10"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 7:12",
+   "anchors": [
+    "Meilah 13b:10"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ז:יב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 142",
+   "anchors": [
+    "Meilah 13b:10"
+   ],
+   "label": "טור, יורה דעה קמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 142:8",
+   "anchors": [
+    "Meilah 13b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה קמב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 5:8",
+   "anchors": [
+    "Meilah 13b:10"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:ח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 29:31",
+   "anchors": [
+    "Meilah 13b:8"
+   ],
+   "text": "ושעיר חטאת אחד מלבד עלת התמיד מנחתה ונסכיה",
+   "label": "במדבר כט:לא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

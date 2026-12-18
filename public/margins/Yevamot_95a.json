@@ -1,0 +1,162 @@
+{
+ "ref": "Yevamot 95a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": null,
+  "right": {
+   "x": 552.6,
+   "end": 607.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      59.0,
+      66.8,
+      74.5,
+      228.9,
+      244.3,
+      267.4,
+      399.2,
+      407.0,
+      461.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 2:10",
+   "anchors": [
+    "Yevamot 95a:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ב:י"
+  },
+  {
+   "ref": "Tur, Even HaEzer 15",
+   "anchors": [
+    "Yevamot 95a:3"
+   ],
+   "label": "טור, אבן העזר טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 15:27",
+   "anchors": [
+    "Yevamot 95a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר טו:כז"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 2:12",
+   "anchors": [
+    "Yevamot 95a:16"
+   ],
+   "label": "משנה תורה, הלכות סוטה ב:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Yevamot 95a:16"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 11",
+   "anchors": [
+    "Yevamot 95a:16"
+   ],
+   "label": "טור, אבן העזר יא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 11:1",
+   "anchors": [
+    "Yevamot 95a:16"
+   ],
+   "label": "שולחן ערוך, אבן העזר יא:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Beitzah 20a:11",
+   "anchors": [
+    "Yevamot 95a:3"
+   ],
+   "label": "ביצה כ."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:13",
+   "anchors": [
+    "Yevamot 95a:1"
+   ],
+   "text": "ושכב איש אתה שכבת זרע ונעלם מעיני אישה ונסתרה והיא נטמאה ועד אין בה והוא לא נתפשה",
+   "label": "במדבר ה:יג"
+  },
+  {
+   "ref": "Leviticus 20:14",
+   "anchors": [
+    "Yevamot 95a:7"
+   ],
+   "text": "ואיש אשר יקח את אשה ואת אמה זמה הוא באש ישרפו אתו ואתהן ולא תהיה זמה בתוככם",
+   "label": "ויקרא כ:יד"
+  },
+  {
+   "ref": "Deuteronomy 24:4",
+   "anchors": [
+    "Yevamot 95a:11"
+   ],
+   "text": "לא יוכל בעלה הראשון אשר שלחה לשוב לקחתה להיות לו לאשה אחרי אשר הטמאה כי תועבה הוא לפני יהוה ולא תחטיא את הארץ אשר יהוה אלהיך נתן לך נחלה",
+   "label": "דברים כד:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 11,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "ref": "Bava Batra 66a",
+ "scan": {
+  "width": 620.1,
+  "height": 850.3,
+  "left": {
+   "x": 54.2,
+   "end": 111.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.6,
+      45.3,
+      57.4,
+      64.2,
+      71.1,
+      77.9,
+      84.9,
+      91.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.3,
+   "end": 594.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.5,
+      57.0,
+      63.9,
+      70.5,
+      77.2,
+      83.9,
+      90.5,
+      97.2,
+      104.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      135.8,
+      146.0,
+      152.8,
+      159.6,
+      166.5,
+      173.3,
+      180.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbath 21:6",
+   "anchors": [
+    "Bava Batra 66a:1"
+   ],
+   "label": "משנה תורה, הלכות שבת כא:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 65",
+   "anchors": [
+    "Bava Batra 66a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין סה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 321",
+   "anchors": [
+    "Bava Batra 66a:1"
+   ],
+   "label": "טור, אורח חיים שכא"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 321:13",
+   "anchors": [
+    "Bava Batra 66a:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים שכא:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 11:24",
+   "anchors": [
+    "Bava Batra 66a:5"
+   ],
+   "label": "משנה תורה, הלכות כלים יא:כד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Sheviit 8:10",
+   "anchors": [
+    "Bava Batra 66a:2"
+   ],
+   "label": "תוספתא שביעית ח:י"
+  },
+  {
+   "ref": "Shabbat 95a:4",
+   "anchors": [
+    "Bava Batra 66a:3-4"
+   ],
+   "label": "שבת צה."
+  },
+  {
+   "ref": "Shabbat 81b:2",
+   "anchors": [
+    "Bava Batra 66a:4-5"
+   ],
+   "label": "שבת פא:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "I Samuel 14:27",
+   "anchors": [
+    "Bava Batra 66a:3"
+   ],
+   "text": "ויונתן לא שמע בהשביע אביו את העם וישלח את קצה המטה אשר בידו ויטבל אותה ביערת הדבש וישב ידו אל פיו ותראנה [ותארנה] עיניו",
+   "label": "שמואל א יד:כז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

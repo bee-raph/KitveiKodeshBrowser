@@ -1,0 +1,398 @@
+{
+ "ref": "Arakhin 32b",
+ "scan": {
+  "width": 631.6,
+  "height": 854.3,
+  "left": {
+   "x": 33.7,
+   "end": 101.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.5,
+      62.5,
+      69.4,
+      76.2,
+      83.0,
+      89.7,
+      96.4,
+      103.0,
+      109.7,
+      116.3,
+      123.0,
+      129.7,
+      136.3,
+      143.0,
+      149.6,
+      157.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.4,
+   "end": 591.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.9,
+      49.0,
+      62.2,
+      68.8,
+      76.0,
+      82.7,
+      89.3,
+      96.0,
+      102.7,
+      109.9,
+      116.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      139.9,
+      150.0,
+      156.7,
+      163.3,
+      170.0,
+      176.6,
+      183.3,
+      190.0,
+      196.6,
+      203.3,
+      209.9,
+      217.9,
+      224.5,
+      231.2,
+      237.8,
+      244.9,
+      251.5,
+      258.2,
+      264.8,
+      271.9,
+      278.5,
+      285.2,
+      291.8,
+      298.5,
+      305.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Behar, Section 4 1",
+   "anchors": [
+    "Arakhin 32b:5"
+   ],
+   "label": "ספרא א"
+  },
+  {
+   "ref": "Zevachim 60b:7",
+   "anchors": [
+    "Arakhin 32b:5"
+   ],
+   "label": "זבחים ס:"
+  },
+  {
+   "ref": "Shevuot 16a:11",
+   "anchors": [
+    "Arakhin 32b:5"
+   ],
+   "label": "שבועות טז."
+  },
+  {
+   "ref": "Megillah 10a:9",
+   "anchors": [
+    "Arakhin 32b:5"
+   ],
+   "label": "מגילה י."
+  },
+  {
+   "ref": "Megillah 10a:7",
+   "anchors": [
+    "Arakhin 32b:5"
+   ],
+   "label": "מגילה י."
+  },
+  {
+   "ref": "Megillah 10b:1-3",
+   "anchors": [
+    "Arakhin 32b:6-8"
+   ],
+   "label": "מגילה י:"
+  },
+  {
+   "ref": "Tosefta Arakhin 5:7",
+   "anchors": [
+    "Arakhin 32b:7"
+   ],
+   "label": "תוספתא ערכין ה:ז"
+  },
+  {
+   "ref": "Sifra, Behar, Section 4 7",
+   "anchors": [
+    "Arakhin 32b:8"
+   ],
+   "label": "ספרא ז"
+  },
+  {
+   "ref": "Megillah 3b:15",
+   "anchors": [
+    "Arakhin 32b:8"
+   ],
+   "label": "מגילה ג:"
+  },
+  {
+   "ref": "Bava Metzia 28a:17",
+   "anchors": [
+    "Arakhin 32b:15"
+   ],
+   "label": "בבא מציעא כח."
+  },
+  {
+   "ref": "Sifra, Behar, Chapter 2 3",
+   "anchors": [
+    "Arakhin 32b:15"
+   ],
+   "label": "ספרא ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 7:14",
+   "anchors": [
+    "Arakhin 32b:3"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ז:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:15",
+   "anchors": [
+    "Arakhin 32b:7",
+    "Arakhin 32b:10"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל יב:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 10:8",
+   "anchors": [
+    "Arakhin 32b:16"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל י:ח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 3:4",
+   "anchors": [
+    "Arakhin 32b:6"
+   ],
+   "text": "ונלכד את כל עריו בעת ההוא לא היתה קריה אשר לא לקחנו מאתם ששים עיר כל חבל ארגב ממלכת עוג בבשן",
+   "label": "דברים ג:ד"
+  },
+  {
+   "ref": "Nehemiah 8:17",
+   "anchors": [
+    "Arakhin 32b:9",
+    "Arakhin 32b:13"
+   ],
+   "text": "ויעשו כל הקהל השבים מן השבי סכות וישבו בסכות כי לא עשו מימי ישוע בן נון כן בני ישראל עד היום ההוא ותהי שמחה גדולה מאד",
+   "label": "נחמיה ח:יז"
+  },
+  {
+   "ref": "Deuteronomy 30:5",
+   "anchors": [
+    "Arakhin 32b:11"
+   ],
+   "text": "והביאך יהוה אלהיך אל הארץ אשר ירשו אבתיך וירשתה והיטבך והרבך מאבתיך",
+   "label": "דברים ל:ה"
+  },
+  {
+   "ref": "Ezra 2:64",
+   "anchors": [
+    "Arakhin 32b:15"
+   ],
+   "text": "כל הקהל כאחד ארבע רבוא אלפים שלש מאות ששים",
+   "label": "עזרא ב:סד"
+  },
+  {
+   "ref": "I Chronicles 5:26",
+   "anchors": [
+    "Arakhin 32b:15"
+   ],
+   "text": "ויער אלהי ישראל את רוח פול מלך אשור ואת רוח תלגת פלנסר מלך אשור ויגלם לראובני ולגדי ולחצי שבט מנשה ויביאם לחלח וחבור והרא ונהר גוזן עד היום הזה",
+   "label": "דברי הימים א ה:כו"
+  },
+  {
+   "ref": "Leviticus 25:10",
+   "anchors": [
+    "Arakhin 32b:16"
+   ],
+   "text": "וקדשתם את שנת החמשים שנה וקראתם דרור בארץ לכל ישביה יובל הוא תהיה לכם ושבתם איש אל אחזתו ואיש אל משפחתו תשבו",
+   "label": "ויקרא כה:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 1,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 16,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 3,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 15,
+   "word": 11,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 15,
+   "word": 18,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 16,
+   "word": 12,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  }
+ ]
+}

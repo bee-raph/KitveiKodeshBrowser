@@ -1,0 +1,211 @@
+{
+ "ref": "Temurah 32a",
+ "scan": {
+  "width": 618.5,
+  "height": 853.0,
+  "left": {
+   "x": 42.1,
+   "end": 108.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.1,
+      47.2,
+      60.5,
+      67.4,
+      74.4,
+      81.2,
+      88.1,
+      94.9,
+      101.8,
+      108.6,
+      115.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      139.3,
+      150.0,
+      156.8,
+      163.7,
+      170.5,
+      177.3,
+      184.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.9,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.9,
+      60.2,
+      67.0,
+      73.9,
+      80.7,
+      87.5,
+      94.4,
+      101.2,
+      108.1,
+      114.9,
+      121.7,
+      128.6,
+      135.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bekhorot 53b:10",
+   "anchors": [
+    "Temurah 32a:1"
+   ],
+   "label": "בכורות נג:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Substitution 4:11",
+   "anchors": [
+    "Temurah 32a:1"
+   ],
+   "label": "משנה תורה, הלכות תמורה ד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:11",
+   "anchors": [
+    "Temurah 32a:1"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:12",
+   "anchors": [
+    "Temurah 32a:1"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:13",
+   "anchors": [
+    "Temurah 32a:1"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:14",
+   "anchors": [
+    "Temurah 32a:1"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:12",
+   "anchors": [
+    "Temurah 32a:1"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:8",
+   "anchors": [
+    "Temurah 32a:3",
+    "Temurah 32a:6"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:10",
+   "anchors": [
+    "Temurah 32a:12"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:28",
+   "anchors": [
+    "Temurah 32a:2",
+    "Temurah 32a:11"
+   ],
+   "text": "אך כל חרם אשר יחרם איש ליהוה מכל אשר לו מאדם ובהמה ומשדה אחזתו לא ימכר ולא יגאל כל חרם קדש קדשים הוא ליהוה",
+   "label": "ויקרא כז:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 16,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

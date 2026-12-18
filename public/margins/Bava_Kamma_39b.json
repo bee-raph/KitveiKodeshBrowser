@@ -1,0 +1,143 @@
+{
+ "ref": "Bava Kamma 39b",
+ "scan": {
+  "width": 632.7,
+  "height": 852.3,
+  "left": {
+   "x": 45.4,
+   "end": 101.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.2,
+      56.7,
+      64.3,
+      71.8,
+      79.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.9,
+   "end": 583.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.3,
+      42.3,
+      56.4,
+      63.9,
+      71.4,
+      79.0,
+      86.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 6:4",
+   "anchors": [
+    "Bava Kamma 39b:1"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון ו:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 6:3",
+   "anchors": [
+    "Bava Kamma 39b:3",
+    "Bava Kamma 39b:6"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון ו:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 6:6",
+   "anchors": [
+    "Bava Kamma 39b:7"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון ו:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Kamma 4:4",
+   "anchors": [
+    "Bava Kamma 39b:3-4"
+   ],
+   "label": "תוספתא בבא קמא ד:ד"
+  },
+  {
+   "ref": "Shabbat 37a:5",
+   "anchors": [
+    "Bava Kamma 39b:17"
+   ],
+   "label": "שבת לז."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "ref": "Bava Kamma 43a",
+ "scan": {
+  "width": 629.5,
+  "height": 853.0,
+  "left": {
+   "x": 47.2,
+   "end": 103.7,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      43.9,
+      60.3,
+      67.8,
+      75.4,
+      82.9,
+      90.5,
+      98.0,
+      105.5,
+      113.1,
+      120.6,
+      128.2,
+      135.7,
+      143.3,
+      150.8,
+      158.3,
+      165.9,
+      173.4,
+      181.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.4,
+   "end": 586.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.1,
+      60.1,
+      67.5,
+      74.8,
+      82.7,
+      90.1,
+      97.8,
+      105.4,
+      112.9,
+      120.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Emor, Section 3 12",
+   "anchors": [
+    "Bava Kamma 43a:6"
+   ],
+   "label": "ספרא יב"
+  },
+  {
+   "ref": "Bava Batra 124b:16",
+   "anchors": [
+    "Bava Kamma 43a:6"
+   ],
+   "label": "בבא בתרא קכד:"
+  },
+  {
+   "ref": "Bava Kamma 15b:1-2",
+   "anchors": [
+    "Bava Kamma 43a:11"
+   ],
+   "label": "בבא קמא טו:"
+  },
+  {
+   "ref": "Ketubot 41a:1",
+   "anchors": [
+    "Bava Kamma 43a:11"
+   ],
+   "label": "כתובות מא."
+  },
+  {
+   "ref": "Mishnah Ketubot 3:9",
+   "anchors": [
+    "Bava Kamma 43a:11"
+   ],
+   "label": "משנה כתובות ג:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:22",
+   "anchors": [
+    "Bava Kamma 43a:4"
+   ],
+   "text": "וכי ינצו אנשים ונגפו אשה הרה ויצאו ילדיה ולא יהיה אסון ענוש יענש כאשר ישית עליו בעל האשה ונתן בפללים",
+   "label": "שמות כא:כב"
+  },
+  {
+   "ref": "Exodus 21:32",
+   "anchors": [
+    "Bava Kamma 43a:9"
+   ],
+   "text": "אם עבד יגח השור או אמה כסף שלשים שקלים יתן לאדניו והשור יסקל",
+   "label": "שמות כא:לב"
+  },
+  {
+   "ref": "Exodus 21:29",
+   "anchors": [
+    "Bava Kamma 43a:10"
+   ],
+   "text": "ואם שור נגח הוא מתמל שלשם והועד בבעליו ולא ישמרנו והמית איש או אשה השור יסקל וגם בעליו יומת",
+   "label": "שמות כא:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 16,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 15,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

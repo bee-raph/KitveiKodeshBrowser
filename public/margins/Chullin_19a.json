@@ -1,0 +1,224 @@
+{
+ "ref": "Chullin 19a",
+ "scan": {
+  "width": 624.2,
+  "height": 848.9,
+  "left": {
+   "x": 50.6,
+   "end": 106.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.5,
+      43.3,
+      57.0,
+      64.6,
+      72.1,
+      79.7,
+      87.3,
+      94.8,
+      102.4,
+      109.9,
+      117.5,
+      144.8,
+      154.6,
+      162.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.8,
+   "end": 590.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      56.8,
+      64.2,
+      71.6,
+      79.0,
+      86.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Kiddushin 75b:7",
+   "anchors": [
+    "Chullin 19a:3"
+   ],
+   "label": "קידושין עה:"
+  },
+  {
+   "ref": "Zevachim 116b:16-17",
+   "anchors": [
+    "Chullin 19a:4-6"
+   ],
+   "label": "זבחים קטז:"
+  },
+  {
+   "ref": "Mishnah Chullin 2:1",
+   "anchors": [
+    "Chullin 19a:12"
+   ],
+   "label": "משנה חולין ב:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:6",
+   "anchors": [
+    "Chullin 19a:1"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 3:12",
+   "anchors": [
+    "Chullin 19a:1"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ג:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 19a:1",
+    "Chullin 19a:10",
+    "Chullin 19a:18",
+    "Chullin 19a:19"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 20",
+   "anchors": [
+    "Chullin 19a:1"
+   ],
+   "label": "טור, יורה דעה כ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 20:1",
+   "anchors": [
+    "Chullin 19a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה כ:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 3:13",
+   "anchors": [
+    "Chullin 19a:10",
+    "Chullin 19a:18",
+    "Chullin 19a:19"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ג:יג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 24",
+   "anchors": [
+    "Chullin 19a:10",
+    "Chullin 19a:18",
+    "Chullin 19a:19"
+   ],
+   "label": "טור, יורה דעה כד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 24:13",
+   "anchors": [
+    "Chullin 19a:10",
+    "Chullin 19a:18",
+    "Chullin 19a:19"
+   ],
+   "label": "שולחן ערוך, יורה דעה כד:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 18,
+   "word": 15,
+   "items": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

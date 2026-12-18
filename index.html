@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ש״ס · צורת הדף</title>
+<a id="reader" href="public/index.html">פתיחת ש״ס בדפדפן</a>
+<script>
+const target = new URL(document.querySelector('#reader').href)
+target.search = location.search
+target.hash = location.hash
+location.replace(target)
+</script>
+</html>

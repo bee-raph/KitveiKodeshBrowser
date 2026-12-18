@@ -1,0 +1,214 @@
+{
+ "ref": "Yevamot 113b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 62.5,
+   "end": 98.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      59.0,
+      267.6,
+      646.3,
+      700.4,
+      715.9
+     ]
+    }
+   ]
+  },
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 10:23",
+   "anchors": [
+    "Yevamot 113b:8"
+   ],
+   "label": "משנה תורה, הלכות גירושין י:כג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Yevamot 113b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 119",
+   "anchors": [
+    "Yevamot 113b:8"
+   ],
+   "label": "טור, אבן העזר קיט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 119:6",
+   "anchors": [
+    "Yevamot 113b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיט:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 1:10",
+   "anchors": [
+    "Yevamot 113b:13"
+   ],
+   "label": "משנה תורה, הלכות גירושין א:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Yevamot 113b:13"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 136",
+   "anchors": [
+    "Yevamot 113b:13"
+   ],
+   "label": "טור, אבן העזר קלו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 136:5",
+   "anchors": [
+    "Yevamot 113b:13"
+   ],
+   "label": "שולחן ערוך, אבן העזר קלו:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 71b:7-8",
+   "anchors": [
+    "Yevamot 113b:4"
+   ],
+   "label": "גיטין עא:"
+  },
+  {
+   "ref": "Tosefta Ketubot 12:4",
+   "anchors": [
+    "Yevamot 113b:11"
+   ],
+   "label": "תוספתא כתובות יב:ד"
+  },
+  {
+   "ref": "Mishnah Yevamot 14:1",
+   "anchors": [
+    "Yevamot 113b:11"
+   ],
+   "label": "משנה יבמות יד:א"
+  },
+  {
+   "ref": "Gittin 55a:6-7",
+   "anchors": [
+    "Yevamot 113b:13-15"
+   ],
+   "label": "גיטין נה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 24:1",
+   "anchors": [
+    "Yevamot 113b:6",
+    "Yevamot 113b:7"
+   ],
+   "text": "כי יקח איש אשה ובעלה והיה אם לא תמצא חן בעיניו כי מצא בה ערות דבר וכתב לה ספר כריתת ונתן בידה ושלחה מביתו",
+   "label": "דברים כד:א"
+  },
+  {
+   "ref": "Deuteronomy 24:3",
+   "anchors": [
+    "Yevamot 113b:6",
+    "Yevamot 113b:7"
+   ],
+   "text": "ושנאה האיש האחרון וכתב לה ספר כריתת ונתן בידה ושלחה מביתו או כי ימות האיש האחרון אשר לקחה לו לאשה",
+   "label": "דברים כד:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 9,
+   "items": [
+    0,
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 4,
+   "items": [
+    0,
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

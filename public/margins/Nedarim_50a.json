@@ -1,0 +1,62 @@
+{
+ "ref": "Nedarim 50a",
+ "scan": {
+  "width": 628.0,
+  "height": 850.9,
+  "left": {
+   "x": 43.6,
+   "end": 100.2,
+   "regions": []
+  },
+  "right": {
+   "x": 527.0,
+   "end": 583.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.1,
+      51.8,
+      59.4,
+      66.9,
+      74.5,
+      82.1,
+      89.6,
+      97.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      125.0,
+      135.7,
+      143.3,
+      150.8
+     ]
+    }
+   ]
+  }
+ },
+ "verses": [
+  {
+   "ref": "Proverbs 12:10",
+   "anchors": [
+    "Nedarim 50a:5"
+   ],
+   "text": "יודע צדיק נפש בהמתו ורחמי רשעים אכזרי",
+   "label": "משלי יב:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 23,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "ref": "Chullin 57a",
+ "scan": {
+  "width": 620.1,
+  "height": 852.3,
+  "left": {
+   "x": 45.7,
+   "end": 101.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.3,
+      42.3,
+      56.1,
+      63.7,
+      71.2,
+      79.0,
+      86.5,
+      94.1,
+      101.7,
+      109.2,
+      116.8,
+      124.3,
+      131.9,
+      139.5,
+      147.0,
+      154.6,
+      162.1,
+      169.7,
+      196.9,
+      206.8,
+      214.5,
+      222.3,
+      250.9,
+      259.9,
+      267.3,
+      274.6,
+      282.0,
+      289.4,
+      296.8,
+      304.2,
+      311.5,
+      339.9,
+      350.1,
+      357.4,
+      364.8,
+      372.2,
+      379.6,
+      387.0,
+      394.3,
+      401.7,
+      409.1,
+      416.5,
+      423.9,
+      431.2,
+      438.6,
+      446.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.8,
+   "end": 584.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      56.3,
+      63.7,
+      71.1,
+      78.4,
+      85.8,
+      93.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Chullin 4:6",
+   "anchors": [
+    "Chullin 57a:8"
+   ],
+   "label": "משנה חולין ד:ו"
+  },
+  {
+   "ref": "Chullin 76a:1",
+   "anchors": [
+    "Chullin 57a:8"
+   ],
+   "label": "חולין עו."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 8:15",
+   "anchors": [
+    "Chullin 57a:2"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ח:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 57a:2",
+    "Chullin 57a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 55",
+   "anchors": [
+    "Chullin 57a:2",
+    "Chullin 57a:3"
+   ],
+   "label": "טור, יורה דעה נה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 55:1",
+   "anchors": [
+    "Chullin 57a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה נה:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 10:4",
+   "anchors": [
+    "Chullin 57a:3"
+   ],
+   "label": "משנה תורה, הלכות שחיטה י:ד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 53",
+   "anchors": [
+    "Chullin 57a:3"
+   ],
+   "label": "טור, יורה דעה נג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 53:1",
+   "anchors": [
+    "Chullin 57a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה נג:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 55:2",
+   "anchors": [
+    "Chullin 57a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה נה:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 53:3",
+   "anchors": [
+    "Chullin 57a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה נג:ג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 52",
+   "anchors": [
+    "Chullin 57a:5"
+   ],
+   "label": "טור, יורה דעה נב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 52:1",
+   "anchors": [
+    "Chullin 57a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה נב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

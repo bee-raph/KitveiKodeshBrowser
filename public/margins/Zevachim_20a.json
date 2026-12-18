@@ -1,0 +1,322 @@
+{
+ "ref": "Zevachim 20a",
+ "scan": {
+  "width": 626.6,
+  "height": 853.7,
+  "left": {
+   "x": 51.1,
+   "end": 115.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.8,
+      32.7,
+      47.6,
+      54.4,
+      61.2,
+      68.1,
+      74.9,
+      81.8,
+      88.6,
+      95.4,
+      102.3,
+      109.1,
+      116.0,
+      122.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.5,
+   "end": 592.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.5,
+      47.2,
+      54.2,
+      61.1,
+      67.9,
+      74.7,
+      81.6,
+      88.4,
+      95.3,
+      102.1,
+      108.9,
+      115.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 3:18",
+   "anchors": [
+    "Zevachim 20a:6"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ג:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 5:14",
+   "anchors": [
+    "Zevachim 20a:6"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ה:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Service on the Day of Atonement 4:1",
+   "anchors": [
+    "Zevachim 20a:8"
+   ],
+   "label": "משנה תורה, הלכות עבודת יום הכפורים ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 5:15",
+   "anchors": [
+    "Zevachim 20a:9"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ה:טו"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 5:16",
+   "anchors": [
+    "Zevachim 20a:9"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ה:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 5:9",
+   "anchors": [
+    "Zevachim 20a:13"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ה:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 2:13",
+   "anchors": [
+    "Zevachim 20a:17"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ב:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 18a:8",
+   "anchors": [
+    "Zevachim 20a:1"
+   ],
+   "label": "זבחים יח."
+  },
+  {
+   "ref": "Zevachim 40a:7",
+   "anchors": [
+    "Zevachim 20a:1"
+   ],
+   "label": "זבחים מ."
+  },
+  {
+   "ref": "Mishnah Yoma 3:10",
+   "anchors": [
+    "Zevachim 20a:6"
+   ],
+   "label": "משנה יומא ג:י"
+  },
+  {
+   "ref": "Yoma 35b:14",
+   "anchors": [
+    "Zevachim 20a:8"
+   ],
+   "label": "יומא לה:"
+  },
+  {
+   "ref": "Mishnah Yoma 3:8",
+   "anchors": [
+    "Zevachim 20a:8"
+   ],
+   "label": "משנה יומא ג:ח"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Chapter 7 2",
+   "anchors": [
+    "Zevachim 20a:9"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרק ז ב"
+  },
+  {
+   "ref": "Yoma 36a:3-4",
+   "anchors": [
+    "Zevachim 20a:10-11"
+   ],
+   "label": "יומא לו."
+  },
+  {
+   "ref": "Yoma 56b:11",
+   "anchors": [
+    "Zevachim 20a:12"
+   ],
+   "label": "יומא נו:"
+  },
+  {
+   "ref": "Yoma 22a:6",
+   "anchors": [
+    "Zevachim 20a:13"
+   ],
+   "label": "יומא כב."
+  },
+  {
+   "ref": "Yoma 27b:5",
+   "anchors": [
+    "Zevachim 20a:13"
+   ],
+   "label": "יומא כז:"
+  },
+  {
+   "ref": "Tamid 28b:8",
+   "anchors": [
+    "Zevachim 20a:17"
+   ],
+   "label": "תמיד כח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 5,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 2,
+   "items": [
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ז",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ח",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

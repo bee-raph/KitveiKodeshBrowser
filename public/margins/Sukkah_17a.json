@@ -1,0 +1,213 @@
+{
+ "ref": "Sukkah 17a",
+ "scan": {
+  "width": 624.4,
+  "height": 852.1,
+  "left": {
+   "x": 42.5,
+   "end": 98.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.1,
+      42.5,
+      57.6,
+      65.1,
+      72.7,
+      80.6,
+      88.2,
+      95.7,
+      103.3,
+      110.9,
+      118.6,
+      126.2,
+      133.7,
+      161.0,
+      170.8
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      198.9,
+      208.6,
+      216.0,
+      223.4,
+      230.7,
+      238.1,
+      245.5,
+      252.9,
+      260.3,
+      267.6,
+      275.0,
+      282.4,
+      289.8,
+      297.2,
+      304.5,
+      311.9,
+      319.3,
+      326.7,
+      334.1,
+      341.4,
+      348.8,
+      356.2,
+      363.6,
+      371.0,
+      378.3,
+      385.7,
+      393.1,
+      400.5,
+      407.9,
+      415.2,
+      422.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.1,
+   "end": 581.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.8,
+      57.6,
+      65.3,
+      72.9,
+      80.6
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Sukkah 17a:1",
+   "text": "והא דר' אמי אסיקנא שיעור משך סוכה קטנה ז' טפחים. הא דאמור רבנן דבי רב האויר בסוכה פוסל [בג' טפחים] וסכך פסול פוסל בד' טפחים ואקשי רבה עליה ומה אילו איכא סכך פסול פחות מד' טפחים ואויר משלימו לד' כשרה [מליא בשפודין מאי פסולה] ולא יהא האויר החמור דפוסל בג' טפחים כסכך פסול הקל ממנו [דאינו] פוסל עד שיהיה בו ד' טפחים ואמרו לי לדידך נמי דאמרת אויר פוסל בג' טפחים כדתנן הרחיק את הסיכוך ג' טפחים פסול.",
+   "anchors": [
+    "Sukkah 17a:1"
+   ]
+  },
+  {
+   "ref": "Rabbeinu Chananel on Sukkah 17a:2",
+   "text": "סכך פסול בד' אמות כדתנן בית שנפחת וסיכך על גביו אם יש בין סיכוך לכותל ד' אמות פסול.",
+   "anchors": [
+    "Sukkah 17a:2"
+   ]
+  },
+  {
+   "ref": "Rabbeinu Chananel on Sukkah 17a:3",
+   "text": "ואילו איכא פחות סכך פסול פחות מד' אמות ואויר פחות משלשה משלימו לד' אמות כשרה.",
+   "anchors": [
+    "Sukkah 17a:9"
+   ]
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 5:20",
+   "anchors": [
+    "Sukkah 17a:1",
+    "Sukkah 17a:6",
+    "Sukkah 17a:10"
+   ],
+   "label": "משנה תורה, הלכות שופר וסוכה ולולב ה:כ"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 632:2",
+   "anchors": [
+    "Sukkah 17a:1",
+    "Sukkah 17a:6"
+   ],
+   "label": "שולחן ערוך, אורח חיים תרלב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 5:14",
+   "anchors": [
+    "Sukkah 17a:2"
+   ],
+   "label": "משנה תורה, הלכות שופר וסוכה ולולב ה:יד"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 632:1",
+   "anchors": [
+    "Sukkah 17a:2"
+   ],
+   "label": "שולחן ערוך, אורח חיים תרלב:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 632:3",
+   "anchors": [
+    "Sukkah 17a:10"
+   ],
+   "label": "שולחן ערוך, אורח חיים תרלב:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sukkah 19a:2",
+   "anchors": [
+    "Sukkah 17a:3"
+   ],
+   "label": "סוכה יט."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

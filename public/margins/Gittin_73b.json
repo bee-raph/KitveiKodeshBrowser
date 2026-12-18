@@ -1,0 +1,174 @@
+{
+ "ref": "Gittin 73b",
+ "scan": {
+  "width": 630.2,
+  "height": 850.5,
+  "left": {
+   "x": 36.3,
+   "end": 94.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.6,
+      55.6,
+      62.9,
+      70.3,
+      77.6,
+      85.0,
+      92.4,
+      99.7,
+      107.1,
+      115.9,
+      123.4,
+      130.8,
+      138.1,
+      145.5,
+      153.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.8,
+   "end": 577.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.0,
+      42.9,
+      56.1,
+      63.6,
+      71.2,
+      78.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 10:17",
+   "anchors": [
+    "Gittin 73b:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין י:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 73b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 149",
+   "anchors": [
+    "Gittin 73b:3"
+   ],
+   "label": "טור, אבן העזר קמט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 149:1",
+   "anchors": [
+    "Gittin 73b:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמט:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 5:4",
+   "anchors": [
+    "Gittin 73b:2"
+   ],
+   "label": "תוספתא גיטין ה:ד"
+  },
+  {
+   "ref": "Gittin 81b:2",
+   "anchors": [
+    "Gittin 73b:4"
+   ],
+   "label": "גיטין פא:"
+  },
+  {
+   "ref": "Yevamot 108a:11",
+   "anchors": [
+    "Gittin 73b:16-74a:1"
+   ],
+   "label": "יבמות קח."
+  },
+  {
+   "ref": "Tosefta Yevamot 13:2",
+   "anchors": [
+    "Gittin 73b:16-74a:1"
+   ],
+   "label": "תוספתא יבמות יג:ב"
+  },
+  {
+   "ref": "Ketubot 101a:4",
+   "anchors": [
+    "Gittin 73b:16-74a:1"
+   ],
+   "label": "כתובות קא."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:7-9",
+   "anchors": [
+    "Gittin 73b:16"
+   ],
+   "text": "ואם היו תהיה לאיש ונדריה עליה או מבטא שפתיה אשר אסרה על נפשה ושמע אישה ביום שמעו והחריש לה וקמו נדריה ואסרה אשר אסרה על נפשה יקמו ואם ביום שמע אישה יניא אותה והפר את נדרה אשר עליה ואת מבטא שפתיה אשר אסרה על נפשה ויהוה יסלח לה",
+   "label": "במדבר ל:ז-ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 35,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

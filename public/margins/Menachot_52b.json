@@ -1,0 +1,231 @@
+{
+ "ref": "Menachot 52b",
+ "scan": {
+  "width": 627.7,
+  "height": 854.5,
+  "left": {
+   "x": 48.2,
+   "end": 105.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      53.5,
+      60.5,
+      67.5,
+      74.5,
+      81.6,
+      88.6,
+      95.6,
+      102.6,
+      109.6,
+      116.7,
+      123.7,
+      130.7,
+      137.7,
+      144.7,
+      151.8,
+      158.8,
+      165.8,
+      172.8,
+      179.8,
+      186.9,
+      194.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.3,
+   "end": 587.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.1,
+      38.5,
+      53.5,
+      60.3,
+      67.2,
+      74.0,
+      80.8,
+      88.4,
+      95.2,
+      102.4,
+      109.3,
+      116.1,
+      123.0,
+      129.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 3:22",
+   "anchors": [
+    "Menachot 52b:8"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ג:כב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 12:14",
+   "anchors": [
+    "Menachot 52b:12"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יב:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 9:17",
+   "anchors": [
+    "Menachot 52b:12"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ט:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 8:9",
+   "anchors": [
+    "Menachot 52b:12"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 12:3",
+   "anchors": [
+    "Menachot 52b:12"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יב:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 8:8",
+   "anchors": [
+    "Menachot 52b:14"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ח:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 9:18",
+   "anchors": [
+    "Menachot 52b:14"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ט:יח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 20b:14",
+   "anchors": [
+    "Menachot 52b:1"
+   ],
+   "label": "קידושין כ:"
+  },
+  {
+   "ref": "Bava Metzia 33a:16-17",
+   "anchors": [
+    "Menachot 52b:9"
+   ],
+   "label": "בבא מציעא לג."
+  },
+  {
+   "ref": "Beitzah 37b:3",
+   "anchors": [
+    "Menachot 52b:9"
+   ],
+   "label": "ביצה לז:"
+  },
+  {
+   "ref": "Sifra, Emor, Chapter 13 2",
+   "anchors": [
+    "Menachot 52b:13-14"
+   ],
+   "label": "ספרא ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 7:13",
+   "anchors": [
+    "Menachot 52b:12"
+   ],
+   "text": "על חלת לחם חמץ יקריב קרבנו על זבח תודת שלמיו",
+   "label": "ויקרא ז:יג"
+  },
+  {
+   "ref": "Leviticus 23:17",
+   "anchors": [
+    "Menachot 52b:12"
+   ],
+   "text": "ממושבתיכם תביאו לחם תנופה שתים שני עשרנים סלת תהיינה חמץ תאפינה בכורים ליהוה",
+   "label": "ויקרא כג:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

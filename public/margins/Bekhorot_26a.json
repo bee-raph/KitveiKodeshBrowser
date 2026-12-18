@@ -1,0 +1,211 @@
+{
+ "ref": "Bekhorot 26a",
+ "scan": {
+  "width": 624.2,
+  "height": 850.0,
+  "left": {
+   "x": 54.7,
+   "end": 111.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.5,
+      48.8,
+      62.8,
+      69.6,
+      76.4,
+      83.3,
+      90.3,
+      97.1,
+      104.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.8,
+   "end": 593.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.4,
+      62.2,
+      69.1,
+      75.9,
+      82.7,
+      89.6,
+      96.4,
+      103.3,
+      110.1,
+      116.9,
+      123.8,
+      130.6,
+      137.5,
+      144.3,
+      151.1,
+      158.0,
+      164.8,
+      171.7,
+      178.5,
+      185.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Bekhorot 3:4",
+   "anchors": [
+    "Bekhorot 26a:8",
+    "Bekhorot 26a:2"
+   ],
+   "label": "משנה בכורות ג:ד"
+  },
+  {
+   "ref": "Tosefta Bekhorot 2:7",
+   "anchors": [
+    "Bekhorot 26a:2"
+   ],
+   "label": "תוספתא בכורות ב:ז"
+  },
+  {
+   "ref": "Mishnah Eduyot 5:6",
+   "anchors": [
+    "Bekhorot 26a:8",
+    "Bekhorot 26a:2"
+   ],
+   "label": "משנה עדיות ה:ו"
+  },
+  {
+   "ref": "Tosefta Eduyot 2:9",
+   "anchors": [
+    "Bekhorot 26a:2"
+   ],
+   "label": "תוספתא עדויות ב:ט"
+  },
+  {
+   "ref": "Pesachim 37b:6",
+   "anchors": [
+    "Bekhorot 26a:4-5"
+   ],
+   "label": "פסחים לז:"
+  },
+  {
+   "ref": "Ketubot 53b:11",
+   "anchors": [
+    "Bekhorot 26a:4-5"
+   ],
+   "label": "כתובות נג:"
+  },
+  {
+   "ref": "Bava Kamma 21b:4",
+   "anchors": [
+    "Bekhorot 26a:4-5"
+   ],
+   "label": "בבא קמא כא:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Firstlings 3:11",
+   "anchors": [
+    "Bekhorot 26a:8"
+   ],
+   "label": "משנה תורה, הלכות בכורות ג:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 1:10",
+   "anchors": [
+    "Bekhorot 26a:8",
+    "Bekhorot 26a:15"
+   ],
+   "label": "משנה תורה, הלכות מעילה א:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 341",
+   "anchors": [
+    "Bekhorot 26a:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין שמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 308",
+   "anchors": [
+    "Bekhorot 26a:8"
+   ],
+   "label": "טור, יורה דעה שח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 308:1",
+   "anchors": [
+    "Bekhorot 26a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה שח:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

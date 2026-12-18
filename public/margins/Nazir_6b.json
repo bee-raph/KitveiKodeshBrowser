@@ -1,0 +1,158 @@
+{
+ "ref": "Nazir 6b",
+ "scan": {
+  "width": 628.0,
+  "height": 849.0,
+  "left": null,
+  "right": null
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 41b:1",
+   "anchors": [
+    "Nazir 6b"
+   ],
+   "label": "סוכה מא:"
+  },
+  {
+   "ref": "Nazir 16a:7",
+   "anchors": [
+    "Nazir 6b:3"
+   ],
+   "label": "נזיר טז."
+  },
+  {
+   "ref": "Mishnah Nazir 3:4",
+   "anchors": [
+    "Nazir 6b:3"
+   ],
+   "label": "משנה נזיר ג:ד"
+  },
+  {
+   "ref": "Moed Katan 17b:10",
+   "anchors": [
+    "Nazir 6b:3-4"
+   ],
+   "label": "מועד קטן יז:"
+  },
+  {
+   "ref": "Bekhorot 20b:2",
+   "anchors": [
+    "Nazir 6b:3-4"
+   ],
+   "label": "בכורות כ:"
+  },
+  {
+   "ref": "Nazir 20a:4",
+   "anchors": [
+    "Nazir 6b:4"
+   ],
+   "label": "נזיר כ."
+  },
+  {
+   "ref": "Nazir 39b:5-6",
+   "anchors": [
+    "Nazir 6b:6-7"
+   ],
+   "label": "נזיר לט:"
+  },
+  {
+   "ref": "Niddah 58b:21",
+   "anchors": [
+    "Nazir 6b:9"
+   ],
+   "label": "נדה נח:"
+  },
+  {
+   "ref": "Berakhot 26b:15",
+   "anchors": [
+    "Nazir 6b:9"
+   ],
+   "label": "ברכות כו:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:13",
+   "anchors": [
+    "Nazir 6b:4"
+   ],
+   "text": "וזאת תורת הנזיר ביום מלאת ימי נזרו יביא אתו אל פתח אהל מועד",
+   "label": "במדבר ו:יג"
+  },
+  {
+   "ref": "Numbers 6:5",
+   "anchors": [
+    "Nazir 6b:5"
+   ],
+   "text": "כל ימי נדר נזרו תער לא יעבר על ראשו עד מלאת הימם אשר יזיר ליהוה קדש יהיה גדל פרע שער ראשו",
+   "label": "במדבר ו:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 19,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

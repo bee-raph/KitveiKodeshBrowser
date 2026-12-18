@@ -1,0 +1,172 @@
+{
+ "ref": "Nedarim 78b",
+ "scan": {
+  "width": 631.8,
+  "height": 854.5,
+  "left": {
+   "x": 49.0,
+   "end": 119.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.1,
+      56.7,
+      64.1,
+      71.5,
+      78.9,
+      86.3,
+      93.6,
+      101.0,
+      108.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.4,
+   "end": 588.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.2,
+      44.2,
+      56.4,
+      63.9,
+      71.5,
+      79.1,
+      86.6,
+      94.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sanctification of the New Month 1:5",
+   "anchors": [
+    "Nedarim 78b:1"
+   ],
+   "label": "משנה תורה, הלכות קידוש החודש א:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Sanctification of the New Month 1:7",
+   "anchors": [
+    "Nedarim 78b:1"
+   ],
+   "label": "משנה תורה, הלכות קידוש החודש א:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 21:2",
+   "anchors": [
+    "Nedarim 78b:1"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כא:ב"
+  },
+  {
+   "ref": "Bava Batra 121a:3",
+   "anchors": [
+    "Nedarim 78b:1"
+   ],
+   "label": "בבא בתרא קכא."
+  },
+  {
+   "ref": "Nedarim 68a:5",
+   "anchors": [
+    "Nedarim 78b:4"
+   ],
+   "label": "נדרים סח."
+  },
+  {
+   "ref": "Nedarim 72a:1",
+   "anchors": [
+    "Nedarim 78b:4"
+   ],
+   "label": "נדרים עב."
+  },
+  {
+   "ref": "Tosefta Nedarim 6:2",
+   "anchors": [
+    "Nedarim 78b:4"
+   ],
+   "label": "תוספתא נדרים ו:ב"
+  },
+  {
+   "ref": "Tosefta Nedarim 7:8",
+   "anchors": [
+    "Nedarim 78b:6-79a:1"
+   ],
+   "label": "תוספתא נדרים ז:ח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:2",
+   "anchors": [
+    "Nedarim 78b:3"
+   ],
+   "text": "וידבר משה אל ראשי המטות לבני ישראל לאמר זה הדבר אשר צוה יהוה",
+   "label": "במדבר ל:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

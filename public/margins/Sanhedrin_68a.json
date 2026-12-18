@@ -1,0 +1,213 @@
+{
+ "ref": "Sanhedrin 68a",
+ "scan": {
+  "width": 626.2,
+  "height": 852.3,
+  "left": {
+   "x": 51.5,
+   "end": 107.4,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      50.4,
+      65.3,
+      72.5,
+      79.7,
+      86.9,
+      94.1,
+      101.6,
+      109.0,
+      116.2,
+      123.4,
+      130.6,
+      138.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.5,
+   "end": 593.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      50.4,
+      65.3,
+      72.5,
+      79.7,
+      86.9,
+      94.1,
+      101.3,
+      108.5,
+      115.6,
+      122.8,
+      130.0,
+      137.3,
+      144.5,
+      151.7,
+      158.9,
+      166.1,
+      173.2,
+      180.5,
+      187.7,
+      194.9,
+      202.1,
+      209.3,
+      216.5,
+      223.7,
+      230.9,
+      238.1,
+      245.2,
+      252.5,
+      262.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tractate Kallah Rabbati 6:7",
+   "anchors": [
+    "Sanhedrin 68a:2"
+   ],
+   "label": "מסכת כלה רבתי ו:ז"
+  },
+  {
+   "ref": "Avot DeRabbi Natan 25:3",
+   "anchors": [
+    "Sanhedrin 68a:2-3"
+   ],
+   "label": "אבות דרבי נתן כה:ג"
+  },
+  {
+   "ref": "Mishnah Kelim 23:1",
+   "anchors": [
+    "Sanhedrin 68a:8"
+   ],
+   "label": "משנה כלים כג:א"
+  },
+  {
+   "ref": "Mishnah Kelim 26:4",
+   "anchors": [
+    "Sanhedrin 68a:9"
+   ],
+   "label": "משנה כלים כו:ד"
+  },
+  {
+   "ref": "Moed Katan 26a:2",
+   "anchors": [
+    "Sanhedrin 68a:10"
+   ],
+   "label": "מועד קטן כו."
+  },
+  {
+   "ref": "Avodah Zarah 43b:15",
+   "anchors": [
+    "Sanhedrin 68a:12"
+   ],
+   "label": "עבודה זרה מג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:32",
+   "anchors": [
+    "Sanhedrin 68a:8"
+   ],
+   "text": "וכל אשר יפל עליו מהם במתם יטמא מכל כלי עץ או בגד או עור או שק כל כלי אשר יעשה מלאכה בהם במים יובא וטמא עד הערב וטהר",
+   "label": "ויקרא יא:לב"
+  },
+  {
+   "ref": "II Kings 2:12",
+   "anchors": [
+    "Sanhedrin 68a:10"
+   ],
+   "text": "ואלישע ראה והוא מצעק אבי אבי רכב ישראל ופרשיו ולא ראהו עוד ויחזק בבגדיו ויקרעם לשנים קרעים",
+   "label": "מלכים ב ב:יב"
+  },
+  {
+   "ref": "Deuteronomy 18:9",
+   "anchors": [
+    "Sanhedrin 68a:12"
+   ],
+   "text": "כי אתה בא אל הארץ אשר יהוה אלהיך נתן לך לא תלמד לעשות כתועבת הגוים ההם",
+   "label": "דברים יח:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 20,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 12,
+   "word": 12,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

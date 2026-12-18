@@ -1,0 +1,271 @@
+{
+ "ref": "Bekhorot 44b",
+ "scan": {
+  "width": 627.8,
+  "height": 851.4,
+  "left": {
+   "x": 25.0,
+   "end": 81.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.3,
+      66.0,
+      72.8,
+      79.6,
+      86.5,
+      93.3,
+      100.2,
+      107.0,
+      113.8,
+      120.7,
+      127.5,
+      134.4,
+      141.2,
+      148.0,
+      154.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      178.6,
+      189.1,
+      195.7,
+      202.4,
+      209.1,
+      215.7,
+      222.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 508.1,
+   "end": 564.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      42.9,
+      53.1,
+      66.9,
+      74.1,
+      80.9,
+      87.7,
+      94.6,
+      101.4,
+      108.3,
+      115.1,
+      121.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tamid 27b:13",
+   "anchors": [
+    "Bekhorot 44b:10"
+   ],
+   "label": "תמיד כז:"
+  },
+  {
+   "ref": "Otzar Midrashim, Chuppah of Eliyahu, Chuppat Eliyahu Rabbah 110",
+   "anchors": [
+    "Bekhorot 44b:10"
+   ],
+   "label": "אוצר מדרשים, חופת אליהו, חופת אליהו רבה קי"
+  },
+  {
+   "ref": "Berakhot 62b:5",
+   "anchors": [
+    "Bekhorot 44b:10"
+   ],
+   "label": "ברכות סב:"
+  },
+  {
+   "ref": "Berakhot 25a:2",
+   "anchors": [
+    "Bekhorot 44b:10"
+   ],
+   "label": "ברכות כה."
+  },
+  {
+   "ref": "Mishnah Bekhorot 7:5",
+   "anchors": [
+    "Bekhorot 44b:11-12"
+   ],
+   "label": "משנה בכורות ז:ה"
+  },
+  {
+   "ref": "Bekhorot 40a:5",
+   "anchors": [
+    "Bekhorot 44b:14"
+   ],
+   "label": "בכורות מ."
+  },
+  {
+   "ref": "Sifra, Emor, Section 3 15",
+   "anchors": [
+    "Bekhorot 44b:14"
+   ],
+   "label": "ספרא טו"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 8:9",
+   "anchors": [
+    "Bekhorot 44b:1"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 8:16",
+   "anchors": [
+    "Bekhorot 44b:1"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ח:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 8:12",
+   "anchors": [
+    "Bekhorot 44b:1",
+    "Bekhorot 44b:14"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ח:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 7:8",
+   "anchors": [
+    "Bekhorot 44b:14"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ז:ח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 309",
+   "anchors": [
+    "Bekhorot 44b:14"
+   ],
+   "label": "טור, יורה דעה שט"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 8:13",
+   "anchors": [
+    "Bekhorot 44b:18"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ח:יג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 7:14",
+   "anchors": [
+    "Bekhorot 44b:7"
+   ],
+   "text": "ברוך תהיה מכל העמים לא יהיה בך עקר ועקרה ובבהמתך",
+   "label": "דברים ז:יד"
+  },
+  {
+   "ref": "Leviticus 21:20",
+   "anchors": [
+    "Bekhorot 44b:14"
+   ],
+   "text": "או גבן או דק או תבלל בעינו או גרב או ילפת או מרוח אשך",
+   "label": "ויקרא כא:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 14,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

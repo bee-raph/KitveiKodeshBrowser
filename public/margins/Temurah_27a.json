@@ -1,0 +1,279 @@
+{
+ "ref": "Temurah 27a",
+ "scan": {
+  "width": 621.2,
+  "height": 856.1,
+  "left": {
+   "x": 48.1,
+   "end": 109.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      41.4,
+      51.5,
+      65.2,
+      72.1,
+      79.1,
+      85.9,
+      92.8,
+      106.5,
+      113.3,
+      120.1,
+      127.0,
+      133.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      157.3,
+      167.7,
+      174.5,
+      181.3,
+      188.2,
+      195.2,
+      202.0,
+      208.9,
+      215.7,
+      222.6,
+      229.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.9,
+   "end": 590.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      48.3,
+      64.7,
+      71.7,
+      78.6,
+      85.4,
+      92.2,
+      99.1,
+      105.9,
+      112.8,
+      119.6,
+      126.4,
+      133.3,
+      140.1,
+      147.0,
+      153.8,
+      160.6,
+      167.5,
+      174.3,
+      181.2,
+      188.0,
+      194.8,
+      201.7,
+      208.5,
+      215.4,
+      222.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Metzia 57a:4-5",
+   "anchors": [
+    "Temurah 27a:15-17"
+   ],
+   "label": "בבא מציעא נז."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:9",
+   "anchors": [
+    "Temurah 27a:3",
+    "Temurah 27a:16"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 2:2",
+   "anchors": [
+    "Temurah 27a:4"
+   ],
+   "label": "משנה תורה, הלכות תמורה ב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 2:3",
+   "anchors": [
+    "Temurah 27a:5",
+    "Temurah 27a:7",
+    "Temurah 27a:10",
+    "Temurah 27a:12"
+   ],
+   "label": "משנה תורה, הלכות תמורה ב:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:8",
+   "anchors": [
+    "Temurah 27a:16"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 13:8",
+   "anchors": [
+    "Temurah 27a:18"
+   ],
+   "label": "משנה תורה, הלכות מכירה יג:ח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 227",
+   "anchors": [
+    "Temurah 27a:18"
+   ],
+   "label": "טור, חושן משפט רכז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 227:29",
+   "anchors": [
+    "Temurah 27a:18"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכז:כט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 13:23",
+   "anchors": [
+    "Temurah 27a:1"
+   ],
+   "text": "ואם תחתיה תעמד הבהרת לא פשתה צרבת השחין הוא וטהרו הכהן",
+   "label": "ויקרא יג:כג"
+  },
+  {
+   "ref": "Isaiah 60:17",
+   "anchors": [
+    "Temurah 27a:2"
+   ],
+   "text": "תחת הנחשת אביא זהב ותחת הברזל אביא כסף ותחת העצים נחשת ותחת האבנים ברזל ושמתי פקדתך שלום ונגשיך צדקה",
+   "label": "ישעיהו ס:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 14,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 14,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    0,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 18,
+   "word": 2,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

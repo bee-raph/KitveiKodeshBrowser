@@ -1,0 +1,147 @@
+{
+ "ref": "Bava Kamma 100b",
+ "scan": {
+  "width": 628.1,
+  "height": 851.1,
+  "left": {
+   "x": 36.4,
+   "end": 95.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      61.2,
+      68.5,
+      75.9,
+      83.3,
+      90.6,
+      98.0,
+      105.3,
+      112.7,
+      120.1,
+      127.4,
+      134.8,
+      142.1,
+      149.5,
+      156.9,
+      164.2,
+      171.6,
+      179.0,
+      186.3,
+      193.7,
+      201.0,
+      208.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.7,
+   "end": 577.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.3,
+      47.3,
+      61.2,
+      68.7,
+      76.2,
+      83.8,
+      91.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 89",
+   "anchors": [
+    "Bava Kamma 100b:3",
+    "Bava Kamma 100b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין פט"
+  },
+  {
+   "ref": "Mishneh Torah, Hiring 10:4",
+   "anchors": [
+    "Bava Kamma 100b:2",
+    "Bava Kamma 100b:3"
+   ],
+   "label": "משנה תורה, הלכות שכירות י:ד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 306",
+   "anchors": [
+    "Bava Kamma 100b:2",
+    "Bava Kamma 100b:3"
+   ],
+   "label": "טור, חושן משפט שו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 306:3",
+   "anchors": [
+    "Bava Kamma 100b:2",
+    "Bava Kamma 100b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט שו:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Kamma 10:3",
+   "anchors": [
+    "Bava Kamma 100b:2"
+   ],
+   "label": "תוספתא בבא קמא י:ג"
+  },
+  {
+   "ref": "Tosefta Ketubot 8:8",
+   "anchors": [
+    "Bava Kamma 100b:2"
+   ],
+   "label": "תוספתא כתובות ח:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

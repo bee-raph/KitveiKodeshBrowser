@@ -1,0 +1,247 @@
+{
+ "ref": "Menachot 67b",
+ "scan": {
+  "width": 626.6,
+  "height": 853.7,
+  "left": {
+   "x": 48.4,
+   "end": 109.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      54.1,
+      61.0,
+      67.8,
+      74.7,
+      81.5,
+      88.3,
+      95.2,
+      102.0,
+      108.9,
+      115.7,
+      122.5,
+      129.4,
+      136.2,
+      143.1,
+      149.9,
+      156.7,
+      163.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.3,
+   "end": 587.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.0,
+      40.2,
+      54.1,
+      61.0,
+      67.8,
+      74.7,
+      81.5,
+      88.5,
+      95.4,
+      102.2,
+      109.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 3:6",
+   "anchors": [
+    "Menachot 67b:2"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ג:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 4:1",
+   "anchors": [
+    "Menachot 67b:2"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 7:12",
+   "anchors": [
+    "Menachot 67b:4"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ז:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Leavened and Unleavened Bread 3:5",
+   "anchors": [
+    "Menachot 67b:7"
+   ],
+   "label": "משנה תורה, הלכות חמץ ומצה ג:ה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 435",
+   "anchors": [
+    "Menachot 67b:7"
+   ],
+   "label": "טור, אורח חיים תלה"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 435:1",
+   "anchors": [
+    "Menachot 67b:7"
+   ],
+   "label": "שולחן ערוך, אורח חיים תלה:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Berakhot 31a:8",
+   "anchors": [
+    "Menachot 67b:2"
+   ],
+   "label": "ברכות לא."
+  },
+  {
+   "ref": "Avodah Zarah 41b:14",
+   "anchors": [
+    "Menachot 67b:2"
+   ],
+   "label": "עבודה זרה מא:"
+  },
+  {
+   "ref": "Pesachim 9a:9-10",
+   "anchors": [
+    "Menachot 67b:2"
+   ],
+   "label": "פסחים ט."
+  },
+  {
+   "ref": "Tosefta Menachot 10:6",
+   "anchors": [
+    "Menachot 67b:4-5"
+   ],
+   "label": "תוספתא מנחות י:ו"
+  },
+  {
+   "ref": "Pesachim 10b:20-11a:1",
+   "anchors": [
+    "Menachot 67b:5-6"
+   ],
+   "label": "פסחים י:"
+  },
+  {
+   "ref": "Sifra, Emor, Section 10 10",
+   "anchors": [
+    "Menachot 67b:5"
+   ],
+   "label": "ספרא י"
+  },
+  {
+   "ref": "Pesachim 2b:4",
+   "anchors": [
+    "Menachot 67b:7"
+   ],
+   "label": "פסחים ב:"
+  },
+  {
+   "ref": "Pesachim 10b:13",
+   "anchors": [
+    "Menachot 67b:7"
+   ],
+   "label": "פסחים י:"
+  },
+  {
+   "ref": "Mishnah Pesachim 1:3",
+   "anchors": [
+    "Menachot 67b:7"
+   ],
+   "label": "משנה פסחים א:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

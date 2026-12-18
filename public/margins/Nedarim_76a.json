@@ -1,0 +1,142 @@
+{
+ "ref": "Nedarim 76a",
+ "scan": {
+  "width": 627.1,
+  "height": 851.0,
+  "left": {
+   "x": 44.8,
+   "end": 111.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.0,
+      41.0,
+      53.4,
+      61.0,
+      68.6,
+      76.1,
+      83.7,
+      91.2,
+      98.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.3,
+   "end": 585.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      53.6,
+      61.0,
+      68.4,
+      75.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:19",
+   "anchors": [
+    "Nedarim 76a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:1",
+   "anchors": [
+    "Nedarim 76a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 4:5",
+   "anchors": [
+    "Nedarim 76a:4"
+   ],
+   "label": "משנה תורה, הלכות עבדים ד:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 85",
+   "anchors": [
+    "Nedarim 76a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין פה"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 4:1",
+   "anchors": [
+    "Nedarim 76a:4"
+   ],
+   "label": "משנה תורה, הלכות עבדים ד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Arakhin 29b:5",
+   "anchors": [
+    "Nedarim 76a:4"
+   ],
+   "label": "ערכין כט:"
+  },
+  {
+   "ref": "Arakhin 24a:16",
+   "anchors": [
+    "Nedarim 76a:4"
+   ],
+   "label": "ערכין כד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:7",
+   "anchors": [
+    "Nedarim 76a:4"
+   ],
+   "text": "וכי ימכר איש את בתו לאמה לא תצא כצאת העבדים",
+   "label": "שמות כא:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 7,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

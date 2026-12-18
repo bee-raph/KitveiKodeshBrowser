@@ -1,0 +1,209 @@
+{
+ "ref": "Bava Batra 35a",
+ "scan": {
+  "width": 628.2,
+  "height": 853.7,
+  "left": {
+   "x": 58.5,
+   "end": 114.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.5,
+      48.1,
+      60.9,
+      67.7,
+      74.6,
+      81.4,
+      88.3,
+      95.8,
+      102.7,
+      109.5,
+      116.3,
+      123.2,
+      130.0,
+      136.9,
+      143.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 542.3,
+   "end": 598.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.5,
+      60.7,
+      67.6,
+      74.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 5:6",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ה:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 20:3",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כ:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 62",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין סב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 240",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "טור, חושן משפט רמ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 240:3",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רמ:ג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 104",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "טור, חושן משפט קד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 104:8",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט קד:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 104:10",
+   "anchors": [
+    "Bava Batra 35a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט קד:י"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 20:10",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה כ:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 223",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "טור, חושן משפט רכג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 223:1",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכג:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Bava Metzia 8:4",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "משנה בבא מציעא ח:ד"
+  },
+  {
+   "ref": "Bava Metzia 100a:1",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "בבא מציעא ק."
+  },
+  {
+   "ref": "Bava Kamma 96b:18",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "בבא קמא צו:"
+  },
+  {
+   "ref": "Bava Metzia 100b:11-12",
+   "anchors": [
+    "Bava Batra 35a:2"
+   ],
+   "label": "בבא מציעא ק:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 4,
+   "items": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

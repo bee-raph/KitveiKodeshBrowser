@@ -1,0 +1,218 @@
+{
+ "ref": "Bava Batra 119a",
+ "scan": {
+  "width": 620.8,
+  "height": 851.8,
+  "left": {
+   "x": 50.8,
+   "end": 106.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.1,
+      36.5,
+      50.5,
+      57.4,
+      64.4,
+      71.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.7,
+   "end": 590.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.0,
+      50.7,
+      57.5,
+      64.4,
+      71.2,
+      78.1,
+      84.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      108.7,
+      118.9,
+      125.8,
+      132.6,
+      139.4,
+      146.3,
+      153.1,
+      160.0,
+      166.8,
+      173.6,
+      180.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 3:1",
+   "anchors": [
+    "Bava Batra 119a:4"
+   ],
+   "label": "משנה תורה, הלכות נחלות ג:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 119a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 278",
+   "anchors": [
+    "Bava Batra 119a:4"
+   ],
+   "label": "טור, חושן משפט רעח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:3",
+   "anchors": [
+    "Bava Batra 119a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifrei Bamidbar 68:1",
+   "anchors": [
+    "Bava Batra 119a:6-7"
+   ],
+   "label": "ספרי במדבר סח:א"
+  },
+  {
+   "ref": "Sifrei Bamidbar 133:4",
+   "anchors": [
+    "Bava Batra 119a:6"
+   ],
+   "label": "ספרי במדבר קלג:ד"
+  },
+  {
+   "ref": "Sanhedrin 8a:5",
+   "anchors": [
+    "Bava Batra 119a:7"
+   ],
+   "label": "סנהדרין ח."
+  },
+  {
+   "ref": "Sifrei Bamidbar 114:1",
+   "anchors": [
+    "Bava Batra 119a:8-119b:1"
+   ],
+   "label": "ספרי במדבר קיד:א"
+  },
+  {
+   "ref": "Sanhedrin 78b:7",
+   "anchors": [
+    "Bava Batra 119a:8"
+   ],
+   "label": "סנהדרין עח:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Joshua 17:5",
+   "anchors": [
+    "Bava Batra 119a:5"
+   ],
+   "text": "ויפלו חבלי מנשה עשרה לבד מארץ הגלעד והבשן אשר מעבר לירדן",
+   "label": "יהושע יז:ה"
+  },
+  {
+   "ref": "Exodus 31:14",
+   "anchors": [
+    "Bava Batra 119a:8"
+   ],
+   "text": "ושמרתם את השבת כי קדש הוא לכם מחלליה מות יומת כי כל העשה בה מלאכה ונכרתה הנפש ההוא מקרב עמיה",
+   "label": "שמות לא:יד"
+  },
+  {
+   "ref": "Numbers 15:32-36",
+   "anchors": [
+    "Bava Batra 119a:8"
+   ],
+   "text": "ויהיו בני ישראל במדבר וימצאו איש מקשש עצים ביום השבת ויקריבו אתו המצאים אתו מקשש עצים אל משה ואל אהרן ואל כל העדה ויניחו אתו במשמר כי לא פרש מה יעשה לו ויאמר יהוה אל משה מות יומת האיש רגום אתו באבנים כל העדה מחוץ למחנה ויציאו אתו כל העדה אל מחוץ למחנה וירגמו אתו באבנים וימת כאשר צוה יהוה את משה",
+   "label": "במדבר טו:לב-לו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

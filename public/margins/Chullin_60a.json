@@ -1,0 +1,258 @@
+{
+ "ref": "Chullin 60a",
+ "scan": {
+  "width": 617.0,
+  "height": 848.0,
+  "left": {
+   "x": 46.3,
+   "end": 102.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.3,
+      39.1,
+      52.3,
+      59.8,
+      67.4,
+      74.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      103.6,
+      113.5,
+      120.8,
+      128.2,
+      135.6,
+      143.2,
+      150.5,
+      158.1,
+      165.7,
+      173.0,
+      180.8,
+      188.3,
+      195.7,
+      203.1,
+      210.8,
+      218.2,
+      225.6,
+      233.0,
+      240.4,
+      248.5,
+      277.1,
+      287.2,
+      294.7,
+      302.3,
+      309.8,
+      317.4,
+      325.0,
+      332.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.6,
+   "end": 586.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.6,
+      52.1,
+      59.6,
+      67.2,
+      74.8,
+      82.3,
+      89.9,
+      97.4,
+      105.0,
+      112.6,
+      120.1,
+      127.7,
+      135.2,
+      142.8,
+      150.4,
+      157.9,
+      165.5,
+      173.0,
+      180.6,
+      188.2,
+      195.7,
+      203.3,
+      210.8,
+      218.4,
+      226.0,
+      233.5,
+      241.1,
+      248.6,
+      256.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Shabbat 28b:7",
+   "anchors": [
+    "Chullin 60a:7"
+   ],
+   "label": "שבת כח:"
+  },
+  {
+   "ref": "Avodah Zarah 8a:11",
+   "anchors": [
+    "Chullin 60a:7"
+   ],
+   "label": "עבודה זרה ח."
+  },
+  {
+   "ref": "Kohelet Rabbah 1:9:1",
+   "anchors": [
+    "Chullin 60a:7"
+   ],
+   "label": "קוהלת רבה א:ט:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Diverse Species 1:5",
+   "anchors": [
+    "Chullin 60a:13"
+   ],
+   "label": "משנה תורה, הלכות כלאים א:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 279",
+   "anchors": [
+    "Chullin 60a:13"
+   ],
+   "label": "ספר מצוות גדול, לאוין רעט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 295",
+   "anchors": [
+    "Chullin 60a:13"
+   ],
+   "label": "טור, יורה דעה רצה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 295:3",
+   "anchors": [
+    "Chullin 60a:13"
+   ],
+   "label": "שולחן ערוך, יורה דעה רצה:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Psalms 104:3",
+   "anchors": [
+    "Chullin 60a:4"
+   ],
+   "text": "המקרה במים ע‍ליותיו השם עבים רכובו המהלך על כנפי רוח",
+   "label": "תהילים קד:ג"
+  },
+  {
+   "ref": "Psalms 69:32",
+   "anchors": [
+    "Chullin 60a:7"
+   ],
+   "text": "ותיטב ליהוה משור פר מקרן מפריס",
+   "label": "תהילים סט:לב"
+  },
+  {
+   "ref": "Genesis 2:1",
+   "anchors": [
+    "Chullin 60a:9"
+   ],
+   "text": "ויכלו השמים והארץ וכל צבאם",
+   "label": "בראשית ב:א"
+  },
+  {
+   "ref": "Psalms 104:31",
+   "anchors": [
+    "Chullin 60a:10"
+   ],
+   "text": "יהי כבוד יהוה לעולם ישמח יהוה במעשיו",
+   "label": "תהילים קד:לא"
+  },
+  {
+   "ref": "Genesis 1:12",
+   "anchors": [
+    "Chullin 60a:10",
+    "Chullin 60a:12"
+   ],
+   "text": "ותוצא הארץ דשא עשב מזריע זרע למינהו ועץ עשה פרי אשר זרעו בו למינהו וירא אלהים כי טוב",
+   "label": "בראשית א:יב"
+  },
+  {
+   "ref": "Genesis 1:11",
+   "anchors": [
+    "Chullin 60a:10"
+   ],
+   "text": "ויאמר אלהים תדשא הארץ דשא עשב מזריע זרע עץ פרי עשה פרי למינו אשר זרעו בו על הארץ ויהי כן",
+   "label": "בראשית א:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 13,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 15,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 21,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

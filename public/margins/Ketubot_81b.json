@@ -1,0 +1,155 @@
+{
+ "ref": "Ketubot 81b",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 35.8,
+   "end": 92.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.5,
+      50.6,
+      57.8,
+      65.0,
+      72.2,
+      79.4,
+      86.6,
+      93.8,
+      101.0,
+      108.2,
+      115.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.5,
+   "end": 576.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.9,
+      50.8,
+      58.0,
+      65.2,
+      72.9,
+      80.1,
+      87.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 22:11",
+   "anchors": [
+    "Ketubot 81b:6"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Ketubot 81b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 168",
+   "anchors": [
+    "Ketubot 81b:6",
+    "Ketubot 81b:11"
+   ],
+   "label": "טור, אבן העזר קסח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 168:3",
+   "anchors": [
+    "Ketubot 81b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 22:13",
+   "anchors": [
+    "Ketubot 81b:11"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:יג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 168:5",
+   "anchors": [
+    "Ketubot 81b:11"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסח:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 28b:14-29a:1",
+   "anchors": [
+    "Ketubot 81b:2"
+   ],
+   "label": "בבא בתרא כח:"
+  },
+  {
+   "ref": "Tosefta Ketubot 9:1",
+   "anchors": [
+    "Ketubot 81b:9"
+   ],
+   "label": "תוספתא כתובות ט:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

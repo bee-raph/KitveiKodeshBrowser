@@ -1,0 +1,242 @@
+{
+ "ref": "Yevamot 83a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 44.6,
+   "end": 100.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.6,
+      53.0,
+      60.6,
+      68.1,
+      83.1,
+      90.6,
+      98.2,
+      105.8,
+      113.3,
+      120.9,
+      128.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.2,
+   "end": 584.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      52.5,
+      60.0,
+      67.6,
+      75.2,
+      82.7,
+      90.3,
+      97.8,
+      105.4,
+      113.0,
+      120.5,
+      128.1,
+      135.6,
+      143.2,
+      150.8,
+      158.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 2:24",
+   "anchors": [
+    "Yevamot 83a:1"
+   ],
+   "label": "משנה תורה, הלכות אישות ב:כד"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:10",
+   "anchors": [
+    "Yevamot 83a:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:י"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 3:11",
+   "anchors": [
+    "Yevamot 83a:5",
+    "Yevamot 83a:6"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ג:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 267",
+   "anchors": [
+    "Yevamot 83a:5",
+    "Yevamot 83a:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין רסז"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 7:1",
+   "anchors": [
+    "Yevamot 83a:8"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ז:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 111",
+   "anchors": [
+    "Yevamot 83a:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין קיא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Pesachim 55a:9",
+   "anchors": [
+    "Yevamot 83a:5"
+   ],
+   "label": "פסחים נה."
+  },
+  {
+   "ref": "Mishnah Sheviit 2:6",
+   "anchors": [
+    "Yevamot 83a:5"
+   ],
+   "label": "משנה שביעית ב:ו"
+  },
+  {
+   "ref": "Rosh Hashanah 9b:13",
+   "anchors": [
+    "Yevamot 83a:5"
+   ],
+   "label": "ראש השנה ט:"
+  },
+  {
+   "ref": "Mishnah Niddah 4:5",
+   "anchors": [
+    "Yevamot 83a:8"
+   ],
+   "label": "משנה נדה ד:ה"
+  },
+  {
+   "ref": "Sifra, Metzora Parashat Zavim, Section 5 2",
+   "anchors": [
+    "Yevamot 83a:8"
+   ],
+   "label": "ספרא, מצורע פרשת זבים, פרשה ה ב"
+  },
+  {
+   "ref": "Niddah 36b:3",
+   "anchors": [
+    "Yevamot 83a:8"
+   ],
+   "label": "נדה לו:"
+  },
+  {
+   "ref": "Mishnah Kilayim 7:3-4",
+   "anchors": [
+    "Yevamot 83a:9-83b:1"
+   ],
+   "label": "משנה כלאים ז:ג-ד"
+  },
+  {
+   "ref": "Bava Kamma 100a:8",
+   "anchors": [
+    "Yevamot 83a:9"
+   ],
+   "label": "בבא קמא ק."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

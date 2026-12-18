@@ -1,0 +1,248 @@
+{
+ "ref": "Chullin 20b",
+ "scan": {
+  "width": 625.5,
+  "height": 850.9,
+  "left": {
+   "x": 39.1,
+   "end": 95.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.0,
+      57.4,
+      64.7,
+      72.1,
+      79.5,
+      86.9,
+      94.3,
+      101.6,
+      109.0,
+      116.4,
+      123.8,
+      132.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.4,
+   "end": 578.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.9,
+      43.9,
+      57.5,
+      64.9,
+      72.7,
+      80.0,
+      87.4,
+      94.8,
+      102.7,
+      110.1,
+      117.5,
+      124.9,
+      132.2,
+      140.2,
+      147.5,
+      154.9,
+      162.3,
+      190.7,
+      200.3,
+      207.7,
+      215.0,
+      222.4,
+      229.8,
+      237.2,
+      244.6,
+      251.9,
+      259.3,
+      266.7,
+      274.1,
+      281.5,
+      288.8,
+      296.2,
+      303.6,
+      311.0,
+      318.4,
+      325.7,
+      333.1,
+      340.5,
+      347.9,
+      355.3,
+      362.6,
+      370.0,
+      377.4,
+      384.8,
+      392.2,
+      399.5,
+      406.9,
+      414.3,
+      421.7,
+      429.1,
+      436.4,
+      443.8,
+      451.2,
+      458.6,
+      466.0,
+      473.3,
+      480.7,
+      488.1,
+      495.5,
+      502.9,
+      510.2,
+      517.6,
+      525.0,
+      532.4,
+      539.8,
+      547.1,
+      554.5,
+      561.9,
+      569.3,
+      576.7,
+      584.0,
+      591.4,
+      598.8,
+      606.2,
+      613.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:1",
+   "anchors": [
+    "Chullin 20b:1"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 103",
+   "anchors": [
+    "Chullin 20b:1",
+    "Chullin 20b:4",
+    "Chullin 20b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין קג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 13",
+   "anchors": [
+    "Chullin 20b:1"
+   ],
+   "label": "טור, יורה דעה יג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 13:1",
+   "anchors": [
+    "Chullin 20b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה יג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 3:14",
+   "anchors": [
+    "Chullin 20b:4"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ג:יד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 24",
+   "anchors": [
+    "Chullin 20b:4"
+   ],
+   "label": "טור, יורה דעה כד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 24:15",
+   "anchors": [
+    "Chullin 20b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה כד:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 3:19",
+   "anchors": [
+    "Chullin 20b:5"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ג:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 2:1",
+   "anchors": [
+    "Chullin 20b:5"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ב:א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 27",
+   "anchors": [
+    "Chullin 20b:5"
+   ],
+   "label": "טור, יורה דעה כז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 7:3",
+   "anchors": [
+    "Chullin 20b:6"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ז:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 20,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    1,
+    7,
+    8,
+    9
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

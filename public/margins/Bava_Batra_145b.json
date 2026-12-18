@@ -1,0 +1,253 @@
+{
+ "ref": "Bava Batra 145b",
+ "scan": {
+  "width": 624.8,
+  "height": 851.2,
+  "left": {
+   "x": 34.9,
+   "end": 97.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.5,
+      55.4,
+      62.2,
+      69.1,
+      75.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      99.7,
+      109.9,
+      116.8,
+      123.6,
+      130.4,
+      137.3,
+      144.1,
+      151.0,
+      157.8,
+      164.6,
+      171.5,
+      178.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 510.8,
+   "end": 574.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.8,
+      41.2,
+      55.4,
+      62.0,
+      68.7,
+      76.1,
+      82.7,
+      89.4,
+      96.1,
+      103.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 7:5",
+   "anchors": [
+    "Bava Batra 145b:4"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ז:ה"
+  },
+  {
+   "ref": "Tur, Even HaEzer 60",
+   "anchors": [
+    "Bava Batra 145b:4",
+    "Bava Batra 145b:5",
+    "Bava Batra 145b:6"
+   ],
+   "label": "טור, אבן העזר ס"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 7:7",
+   "anchors": [
+    "Bava Batra 145b:5"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ז:ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 60:1",
+   "anchors": [
+    "Bava Batra 145b:5",
+    "Bava Batra 145b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר ס:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 7:4",
+   "anchors": [
+    "Bava Batra 145b:6"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 7:3",
+   "anchors": [
+    "Bava Batra 145b:6"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ז:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bekhorot 6:5",
+   "anchors": [
+    "Bava Batra 145b:3"
+   ],
+   "label": "תוספתא בכורות ו:ה"
+  },
+  {
+   "ref": "Tosefta Bekhorot 6:9",
+   "anchors": [
+    "Bava Batra 145b:3"
+   ],
+   "label": "תוספתא בכורות ו:ט"
+  },
+  {
+   "ref": "Sanhedrin 100b:13-14",
+   "anchors": [
+    "Bava Batra 145b:9-10"
+   ],
+   "label": "סנהדרין ק:"
+  },
+  {
+   "ref": "Tractate Kallah Rabbati 10:3",
+   "anchors": [
+    "Bava Batra 145b:11-12"
+   ],
+   "label": "מסכת כלה רבתי י:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 15:2",
+   "anchors": [
+    "Bava Batra 145b:2"
+   ],
+   "text": "וזה דבר השמטה שמוט כל בעל משה ידו אשר ישה ברעהו לא יגש את רעהו ואת אחיו כי קרא שמטה ליהוה",
+   "label": "דברים טו:ב"
+  },
+  {
+   "ref": "Proverbs 15:15",
+   "anchors": [
+    "Bava Batra 145b:9"
+   ],
+   "text": "כל ימי עני רעים וטוב לב משתה תמיד",
+   "label": "משלי טו:טו"
+  },
+  {
+   "ref": "Ecclesiastes 10:9",
+   "anchors": [
+    "Bava Batra 145b:10"
+   ],
+   "text": "מסיע אבנים יעצב בהם בוקע עצים יסכן בם",
+   "label": "קהלת י:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 3,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

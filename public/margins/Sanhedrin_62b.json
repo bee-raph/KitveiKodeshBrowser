@@ -1,0 +1,217 @@
+{
+ "ref": "Sanhedrin 62b",
+ "scan": {
+  "width": 627.3,
+  "height": 853.0,
+  "left": {
+   "x": 37.8,
+   "end": 97.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.9,
+      66.7,
+      73.9,
+      81.1,
+      88.2,
+      95.5,
+      102.6,
+      109.9,
+      117.0,
+      124.3,
+      131.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.5,
+   "end": 577.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      43.4,
+      54.0,
+      66.3,
+      73.6,
+      80.8,
+      88.0,
+      95.2,
+      102.4,
+      109.6,
+      116.8,
+      124.0,
+      131.2,
+      138.4,
+      145.6,
+      152.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 2:7",
+   "anchors": [
+    "Sanhedrin 62b:12",
+    "Sanhedrin 62b:13"
+   ],
+   "label": "משנה תורה, הלכות שגגות ב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 7:11",
+   "anchors": [
+    "Sanhedrin 62b:12",
+    "Sanhedrin 62b:13"
+   ],
+   "label": "משנה תורה, הלכות שגגות ז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 1:8",
+   "anchors": [
+    "Sanhedrin 62b:12",
+    "Sanhedrin 62b:13"
+   ],
+   "label": "משנה תורה, הלכות שבת א:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 1:12",
+   "anchors": [
+    "Sanhedrin 62b:13"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה א:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 213",
+   "anchors": [
+    "Sanhedrin 62b:13"
+   ],
+   "label": "ספר מצוות גדול, לאוין ריג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 17",
+   "anchors": [
+    "Sanhedrin 62b:13"
+   ],
+   "label": "ספר מצוות גדול, לאוין יז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 72b:2-3",
+   "anchors": [
+    "Sanhedrin 62b:1-2"
+   ],
+   "label": "שבת עב:"
+  },
+  {
+   "ref": "Keritot 3a:29-3b:1",
+   "anchors": [
+    "Sanhedrin 62b:7-9"
+   ],
+   "label": "כריתות ג."
+  },
+  {
+   "ref": "Keritot 19b:13-14",
+   "anchors": [
+    "Sanhedrin 62b:12-13"
+   ],
+   "label": "כריתות יט:"
+  },
+  {
+   "ref": "Keritot 19b:1-2",
+   "anchors": [
+    "Sanhedrin 62b:12-13"
+   ],
+   "label": "כריתות יט:"
+  },
+  {
+   "ref": "Bava Metzia 41a:7",
+   "anchors": [
+    "Sanhedrin 62b:15"
+   ],
+   "label": "בבא מציעא מא."
+  },
+  {
+   "ref": "Eruvin 27b:4",
+   "anchors": [
+    "Sanhedrin 62b:15"
+   ],
+   "label": "עירובין כז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 12,
+   "word": 4,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

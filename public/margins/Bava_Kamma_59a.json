@@ -1,0 +1,161 @@
+{
+ "ref": "Bava Kamma 59a",
+ "scan": {
+  "width": 629.9,
+  "height": 854.3,
+  "left": {
+   "x": 49.9,
+   "end": 106.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.2,
+      50.2,
+      64.0,
+      71.6,
+      79.1,
+      86.7,
+      94.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.9,
+   "end": 588.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.7,
+      63.7,
+      71.2,
+      78.9,
+      87.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      113.9,
+      124.5,
+      132.1,
+      139.6,
+      147.2,
+      154.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 4:14",
+   "anchors": [
+    "Bava Kamma 59a:19"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון ד:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 67",
+   "anchors": [
+    "Bava Kamma 59a:19"
+   ],
+   "label": "ספר מצוות גדול, עשין סז"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 394",
+   "anchors": [
+    "Bava Kamma 59a:19"
+   ],
+   "label": "טור, חושן משפט שצד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 394:6",
+   "anchors": [
+    "Bava Kamma 59a:19"
+   ],
+   "label": "שולחן ערוך, חושן משפט שצד:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 6b:12-13",
+   "anchors": [
+    "Bava Kamma 59a:6"
+   ],
+   "label": "בבא קמא ו:"
+  },
+  {
+   "ref": "Gittin 48b:14",
+   "anchors": [
+    "Bava Kamma 59a:6"
+   ],
+   "label": "גיטין מח:"
+  },
+  {
+   "ref": "Ketubot 39a:9-39b:1",
+   "anchors": [
+    "Bava Kamma 59a:13"
+   ],
+   "label": "כתובות לט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:4",
+   "anchors": [
+    "Bava Kamma 59a:6"
+   ],
+   "text": "כי יבער איש שדה או כרם ושלח את בעירה [בעירו] ובער בשדה אחר מיטב שדהו ומיטב כרמו ישלם",
+   "label": "שמות כב:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

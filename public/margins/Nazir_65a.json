@@ -1,0 +1,227 @@
+{
+ "ref": "Nazir 65a",
+ "scan": {
+  "width": 633.6,
+  "height": 850.2,
+  "left": {
+   "x": 39.3,
+   "end": 102.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      23.3,
+      33.5,
+      49.7,
+      57.0,
+      64.4,
+      71.7,
+      79.1,
+      86.5,
+      93.8,
+      101.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      129.6,
+      139.6,
+      147.0,
+      154.3,
+      161.7,
+      169.6,
+      197.1,
+      207.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.0,
+   "end": 588.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.3,
+      49.7,
+      57.0,
+      64.4,
+      71.7,
+      79.1,
+      86.5,
+      93.8,
+      101.2,
+      108.6,
+      115.9,
+      123.3,
+      130.6,
+      138.0,
+      145.4,
+      152.7,
+      160.1,
+      167.4,
+      174.8,
+      182.2,
+      189.5,
+      196.9,
+      204.3,
+      211.6,
+      242.0,
+      252.4,
+      259.7,
+      267.1,
+      274.5,
+      281.8,
+      289.2,
+      296.5,
+      303.9,
+      311.3,
+      318.6,
+      326.0,
+      333.4,
+      340.7,
+      348.1,
+      355.4,
+      362.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 9:6",
+   "anchors": [
+    "Nazir 65a:2",
+    "Nazir 65a:4"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ט:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 9:3",
+   "anchors": [
+    "Nazir 65a:2",
+    "Nazir 65a:3",
+    "Nazir 65a:4"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 9:5",
+   "anchors": [
+    "Nazir 65a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ט:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 9:8",
+   "anchors": [
+    "Nazir 65a:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ט:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nazir 51b:5",
+   "anchors": [
+    "Nazir 65a:3"
+   ],
+   "label": "נזיר נא:"
+  },
+  {
+   "ref": "Tosefta Oholot 16:2",
+   "anchors": [
+    "Nazir 65a:4"
+   ],
+   "label": "תוספתא אהלות טז:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 47:30",
+   "anchors": [
+    "Nazir 65a:6"
+   ],
+   "text": "ושכבתי עם אבתי ונשאתני ממצרים וקברתני בקברתם ויאמר אנכי אעשה כדברך",
+   "label": "בראשית מז:ל"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

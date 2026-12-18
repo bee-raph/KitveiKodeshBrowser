@@ -1,0 +1,188 @@
+{
+ "ref": "Niddah 69a",
+ "scan": {
+  "width": 582.8,
+  "height": 850.5,
+  "left": {
+   "x": 46.0,
+   "end": 107.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.3,
+      34.2,
+      47.0,
+      60.7,
+      66.8,
+      77.5,
+      152.5,
+      159.9,
+      168.9,
+      189.4,
+      210.4,
+      218.8,
+      231.0,
+      240.6,
+      260.9,
+      281.6,
+      302.8,
+      310.0,
+      316.6,
+      325.3,
+      332.1,
+      345.3,
+      357.2,
+      366.9,
+      389.5,
+      401.5,
+      424.7,
+      436.6,
+      448.8,
+      459.4,
+      483.6,
+      495.6,
+      506.4,
+      518.8,
+      530.3,
+      541.2,
+      551.6,
+      571.9,
+      577.7,
+      585.4,
+      593.8,
+      615.7,
+      626.0,
+      636.3,
+      646.4,
+      656.5,
+      668.0,
+      677.1,
+      687.0,
+      698.3,
+      707.8,
+      728.6,
+      749.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 510.0,
+   "end": 566.7,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Niddah 18b:4-5",
+   "anchors": [
+    "Niddah 69a:11-12"
+   ],
+   "label": "נדה יח:"
+  },
+  {
+   "ref": "Niddah 29a:25",
+   "anchors": [
+    "Niddah 69a:11-12"
+   ],
+   "label": "נדה כט."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 6:22",
+   "anchors": [
+    "Niddah 69a:2",
+    "Niddah 69a:6",
+    "Niddah 69a:8"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ו:כב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 196",
+   "anchors": [
+    "Niddah 69a:2",
+    "Niddah 69a:6",
+    "Niddah 69a:8"
+   ],
+   "label": "טור, יורה דעה קצו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 196:4",
+   "anchors": [
+    "Niddah 69a:2",
+    "Niddah 69a:6",
+    "Niddah 69a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה קצו:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 15:28",
+   "anchors": [
+    "Niddah 69a:6"
+   ],
+   "text": "ואם טהרה מזובה וספרה לה שבעת ימים ואחר תטהר",
+   "label": "ויקרא טו:כח"
+  },
+  {
+   "ref": "Leviticus 12:2",
+   "anchors": [
+    "Niddah 69a:12"
+   ],
+   "text": "דבר אל בני ישראל לאמר אשה כי תזריע וילדה זכר וטמאה שבעת ימים כימי נדת דותה תטמא",
+   "label": "ויקרא יב:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

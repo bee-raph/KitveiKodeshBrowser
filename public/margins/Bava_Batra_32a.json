@@ -1,0 +1,224 @@
+{
+ "ref": "Bava Batra 32a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 52.4,
+   "end": 108.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      20.7,
+      31.2,
+      44.2,
+      51.0,
+      57.8,
+      64.9,
+      71.7,
+      78.5,
+      85.4,
+      92.2,
+      99.1,
+      105.9,
+      112.7,
+      119.6,
+      126.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.1,
+   "end": 591.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      27.9,
+      44.2,
+      50.8,
+      57.5,
+      64.1,
+      70.8,
+      78.2,
+      85.0,
+      92.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 20:16",
+   "anchors": [
+    "Bava Batra 32a:2",
+    "Bava Batra 32a:4"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה כ:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 122",
+   "anchors": [
+    "Bava Batra 32a:2",
+    "Bava Batra 32a:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין קכב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 3",
+   "anchors": [
+    "Bava Batra 32a:2",
+    "Bava Batra 32a:4"
+   ],
+   "label": "טור, אבן העזר ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 3:7",
+   "anchors": [
+    "Bava Batra 32a:2",
+    "Bava Batra 32a:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר ג:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 4:2",
+   "anchors": [
+    "Bava Batra 32a:4"
+   ],
+   "label": "משנה תורה, הלכות עדות ד:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 109",
+   "anchors": [
+    "Bava Batra 32a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין קט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 30",
+   "anchors": [
+    "Bava Batra 32a:4"
+   ],
+   "label": "טור, חושן משפט ל"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 30:6",
+   "anchors": [
+    "Bava Batra 32a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט ל:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 4:4",
+   "anchors": [
+    "Bava Batra 32a:4"
+   ],
+   "label": "משנה תורה, הלכות עדות ד:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 30:9",
+   "anchors": [
+    "Bava Batra 32a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט ל:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 9a:6-7",
+   "anchors": [
+    "Bava Batra 32a:1-2"
+   ],
+   "label": "גיטין ט."
+  },
+  {
+   "ref": "Ketubot 26a:5",
+   "anchors": [
+    "Bava Batra 32a:2"
+   ],
+   "label": "כתובות כו."
+  },
+  {
+   "ref": "Tosefta Sanhedrin 5:6",
+   "anchors": [
+    "Bava Batra 32a:6"
+   ],
+   "label": "תוספתא סנהדרין ה:ו"
+  },
+  {
+   "ref": "Sanhedrin 30a:20-21",
+   "anchors": [
+    "Bava Batra 32a:6"
+   ],
+   "label": "סנהדרין ל."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 24,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

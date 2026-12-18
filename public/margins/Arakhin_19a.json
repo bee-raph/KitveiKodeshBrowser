@@ -1,0 +1,228 @@
+{
+ "ref": "Arakhin 19a",
+ "scan": {
+  "width": 627.5,
+  "height": 854.3,
+  "left": {
+   "x": 52.9,
+   "end": 112.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      46.5,
+      56.5,
+      70.3,
+      77.3,
+      84.1,
+      91.0,
+      98.0,
+      104.8,
+      111.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.6,
+   "end": 593.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      53.3,
+      69.7,
+      76.6,
+      83.4,
+      90.2,
+      97.1,
+      103.9,
+      110.8,
+      117.6,
+      124.4,
+      131.3,
+      138.1,
+      162.0,
+      172.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Bava Batra 4:9",
+   "anchors": [
+    "Arakhin 19a:12-13"
+   ],
+   "label": "משנה בבא בתרא ד:ט"
+  },
+  {
+   "ref": "Bava Batra 138b:4-5",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "בבא בתרא קלח:"
+  },
+  {
+   "ref": "Nazir 7b:4-5",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "נזיר ז:"
+  },
+  {
+   "ref": "Bava Batra 71a:2-3",
+   "anchors": [
+    "Arakhin 19a:12-13"
+   ],
+   "label": "בבא בתרא עא."
+  },
+  {
+   "ref": "Bava Batra 64a:4",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "בבא בתרא סד."
+  },
+  {
+   "ref": "Mishnah Bava Batra 4:2",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "משנה בבא בתרא ד:ב"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 2:7",
+   "anchors": [
+    "Arakhin 19a:4",
+    "Arakhin 19a:7",
+    "Arakhin 19a:10"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 2:6",
+   "anchors": [
+    "Arakhin 19a:11"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ב:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 24:15",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "משנה תורה, הלכות מכירה כד:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 25:2",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "משנה תורה, הלכות מכירה כה:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 214",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "טור, חושן משפט ריד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:1",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:2",
+   "anchors": [
+    "Arakhin 19a:12"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

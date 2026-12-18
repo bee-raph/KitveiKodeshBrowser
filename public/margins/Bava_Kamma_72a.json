@@ -1,0 +1,167 @@
+{
+ "ref": "Bava Kamma 72a",
+ "scan": {
+  "width": 633.8,
+  "height": 855.2,
+  "left": {
+   "x": 50.5,
+   "end": 106.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.3,
+      52.7,
+      60.1,
+      67.5,
+      74.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.5,
+   "end": 588.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.3,
+      52.5,
+      59.9,
+      67.3,
+      74.6,
+      82.0,
+      89.4,
+      96.7,
+      104.1,
+      111.4,
+      118.8,
+      126.2,
+      133.5,
+      140.9,
+      148.2,
+      155.6,
+      163.0,
+      170.3,
+      177.7,
+      185.1,
+      192.4,
+      199.8,
+      207.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Theft 2:8",
+   "anchors": [
+    "Bava Kamma 72a:8"
+   ],
+   "label": "משנה תורה, הלכות גניבה ב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 2:3",
+   "anchors": [
+    "Bava Kamma 72a:8"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ב:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 30a:8",
+   "anchors": [
+    "Bava Kamma 72a:4-5"
+   ],
+   "label": "זבחים ל."
+  },
+  {
+   "ref": "Chullin 29b:3",
+   "anchors": [
+    "Bava Kamma 72a:4-5"
+   ],
+   "label": "חולין כט:"
+  },
+  {
+   "ref": "Ketubot 34a:7",
+   "anchors": [
+    "Bava Kamma 72a:5"
+   ],
+   "label": "כתובות לד."
+  },
+  {
+   "ref": "Kiddushin 63a:11",
+   "anchors": [
+    "Bava Kamma 72a:8"
+   ],
+   "label": "קידושין סג."
+  },
+  {
+   "ref": "Kiddushin 48a:15-48b:1",
+   "anchors": [
+    "Bava Kamma 72a:8"
+   ],
+   "label": "קידושין מח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:37",
+   "anchors": [
+    "Bava Kamma 72a:3",
+    "Bava Kamma 72a:6"
+   ],
+   "text": "כי יגנב איש שור או שה וטבחו או מכרו חמשה בקר ישלם תחת השור וארבע צאן תחת השה",
+   "label": "שמות כא:לז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

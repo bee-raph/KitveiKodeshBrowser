@@ -1,0 +1,201 @@
+{
+ "ref": "Sanhedrin 80a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 51.5,
+   "end": 107.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      42.7,
+      53.3,
+      65.5,
+      72.7,
+      80.4,
+      87.6,
+      94.8,
+      102.0,
+      109.2,
+      116.7,
+      124.0,
+      131.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.5,
+   "end": 593.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.2,
+      65.8,
+      73.3,
+      80.6,
+      87.8,
+      94.9,
+      102.2,
+      109.3,
+      116.6,
+      124.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 4:6",
+   "anchors": [
+    "Sanhedrin 80a:2"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ד:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 163",
+   "anchors": [
+    "Sanhedrin 80a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין קסג"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 11:10",
+   "anchors": [
+    "Sanhedrin 80a:3"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יא:י"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 11:11",
+   "anchors": [
+    "Sanhedrin 80a:4",
+    "Sanhedrin 80a:5"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יא:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 11:12",
+   "anchors": [
+    "Sanhedrin 80a:4"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יא:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:12",
+   "anchors": [
+    "Sanhedrin 80a:5"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:13",
+   "anchors": [
+    "Sanhedrin 80a:5"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Avodah Zarah 24a:7",
+   "anchors": [
+    "Sanhedrin 80a:5-6"
+   ],
+   "label": "עבודה זרה כד."
+  },
+  {
+   "ref": "Temurah 30b:3-4",
+   "anchors": [
+    "Sanhedrin 80a:5"
+   ],
+   "label": "תמורה ל:"
+  },
+  {
+   "ref": "Temurah 30b:24",
+   "anchors": [
+    "Sanhedrin 80a:7-80b:1"
+   ],
+   "label": "תמורה ל:"
+  },
+  {
+   "ref": "Avodah Zarah 48b:12",
+   "anchors": [
+    "Sanhedrin 80a:7-80b:1"
+   ],
+   "label": "עבודה זרה מח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

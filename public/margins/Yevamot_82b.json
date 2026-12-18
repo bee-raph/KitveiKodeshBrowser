@@ -1,0 +1,173 @@
+{
+ "ref": "Yevamot 82b",
+ "scan": {
+  "width": 626.0,
+  "height": 851.2,
+  "left": {
+   "x": 38.5,
+   "end": 94.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.8,
+      60.2,
+      67.6,
+      75.0,
+      82.4,
+      91.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      117.7,
+      127.7,
+      135.2,
+      142.8,
+      150.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.2,
+   "end": 578.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.5,
+      53.4,
+      60.9,
+      68.5,
+      76.2,
+      83.8,
+      91.4,
+      98.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Immersion Pools 4:7",
+   "anchors": [
+    "Yevamot 82b:4"
+   ],
+   "label": "משנה תורה, הלכות מקואות ד:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 248",
+   "anchors": [
+    "Yevamot 82b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין רמח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 201",
+   "anchors": [
+    "Yevamot 82b:4"
+   ],
+   "label": "טור, יורה דעה רא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 201:24",
+   "anchors": [
+    "Yevamot 82b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רא:כד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 1:15",
+   "anchors": [
+    "Yevamot 82b:11"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה א:טו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Niddah 46b:16-18",
+   "anchors": [
+    "Yevamot 82b:2-3"
+   ],
+   "label": "נדה מו:"
+  },
+  {
+   "ref": "Zevachim 22a:12",
+   "anchors": [
+    "Yevamot 82b:4"
+   ],
+   "label": "זבחים כב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 30:5",
+   "anchors": [
+    "Yevamot 82b:2"
+   ],
+   "text": "והביאך יהוה אלהיך אל הארץ אשר ירשו אבתיך וירשתה והיטבך והרבך מאבתיך",
+   "label": "דברים ל:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

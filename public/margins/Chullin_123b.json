@@ -1,0 +1,220 @@
+{
+ "ref": "Chullin 123b",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 41.6,
+   "end": 99.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      51.6,
+      59.1,
+      66.7,
+      74.1,
+      81.5,
+      88.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.4,
+   "end": 581.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.8,
+      51.6,
+      59.0,
+      66.3,
+      73.7,
+      81.5,
+      88.8,
+      95.9,
+      126.4,
+      136.5,
+      143.9,
+      151.3,
+      158.7,
+      166.1,
+      173.4,
+      180.8,
+      188.2,
+      195.6,
+      203.0,
+      210.3,
+      217.7,
+      225.1,
+      232.5,
+      239.9,
+      247.2,
+      254.6,
+      262.0,
+      269.4,
+      276.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Chullin 9:3",
+   "anchors": [
+    "Chullin 123b:16",
+    "Chullin 123b:4-5"
+   ],
+   "label": "משנה חולין ט:ג"
+  },
+  {
+   "ref": "Tosefta Chullin 8:6",
+   "anchors": [
+    "Chullin 123b:16",
+    "Chullin 123b:4-5"
+   ],
+   "label": "תוספתא חולין ח:ו"
+  },
+  {
+   "ref": "Zevachim 94b:16",
+   "anchors": [
+    "Chullin 123b:12"
+   ],
+   "label": "זבחים צד:"
+  },
+  {
+   "ref": "Mishnah Kelim 26:9",
+   "anchors": [
+    "Chullin 123b:14"
+   ],
+   "label": "משנה כלים כו:ט"
+  },
+  {
+   "ref": "Sifra, Shemini, Chapter 10 2",
+   "anchors": [
+    "Chullin 123b:20-124a:1"
+   ],
+   "label": "ספרא, שמיני, פרק י ב"
+  },
+  {
+   "ref": "Mishnah Kelim 5:7",
+   "anchors": [
+    "Chullin 123b:20-124a:1"
+   ],
+   "label": "משנה כלים ה:ז"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:10",
+   "anchors": [
+    "Chullin 123b:9"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 24:8",
+   "anchors": [
+    "Chullin 123b:14"
+   ],
+   "label": "משנה תורה, הלכות כלים כד:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 16:2",
+   "anchors": [
+    "Chullin 123b:20"
+   ],
+   "label": "משנה תורה, הלכות כלים טז:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 22,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

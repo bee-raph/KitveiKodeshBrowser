@@ -1,0 +1,208 @@
+{
+ "ref": "Chullin 109a",
+ "scan": {
+  "width": 627.3,
+  "height": 851.2,
+  "left": {
+   "x": 42.1,
+   "end": 101.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.4,
+      42.0,
+      54.5,
+      61.9,
+      69.3,
+      77.2,
+      84.6,
+      92.0,
+      99.3,
+      106.7,
+      114.1,
+      122.2,
+      152.1,
+      162.2,
+      169.5,
+      176.9,
+      184.3,
+      191.7,
+      199.1,
+      206.4,
+      213.8,
+      221.2,
+      228.6,
+      236.0,
+      243.3,
+      250.7,
+      258.1,
+      265.5,
+      272.9,
+      280.2,
+      287.6,
+      295.0,
+      302.4,
+      309.8,
+      317.1,
+      324.5,
+      331.9,
+      339.3,
+      346.7,
+      354.0,
+      361.4,
+      368.8,
+      376.2,
+      383.6,
+      390.9,
+      398.3,
+      405.7,
+      413.1,
+      420.5,
+      427.8,
+      435.2,
+      442.6,
+      450.0,
+      457.4,
+      464.7,
+      472.1,
+      492.1,
+      499.7,
+      507.2,
+      514.8,
+      522.3,
+      529.9,
+      537.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.1,
+   "end": 585.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      54.7,
+      64.1,
+      72.7,
+      80.1,
+      87.5,
+      94.8,
+      102.2,
+      109.6,
+      117.0,
+      124.4,
+      131.7,
+      138.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 36b:1",
+   "anchors": [
+    "Chullin 109a"
+   ],
+   "label": "סוכה לו:"
+  },
+  {
+   "ref": "Tosefta Chullin 8:2",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "תוספתא חולין ח:ב"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 9:12",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ט:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 141",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 90",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "טור, יורה דעה צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 90:1",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה צ:א"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 6:6",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ו:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 137",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין קלז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 72",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "טור, יורה דעה עב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 72:1",
+   "anchors": [
+    "Chullin 109a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה עב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "ref": "Tamid 25b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 66.4,
+   "end": 95.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      72.1,
+      79.3,
+      86.5,
+      93.7,
+      108.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.6,
+   "end": 598.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      122.8,
+      130.0,
+      152.5,
+      173.4,
+      445.3,
+      454.9,
+      591.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Middot 1:1",
+   "anchors": [
+    "Tamid 25b:1"
+   ],
+   "label": "משנה מדות א:א"
+  },
+  {
+   "ref": "Mishnah Middot 1:8",
+   "anchors": [
+    "Tamid 25b:2-3"
+   ],
+   "label": "משנה מדות א:ח"
+  },
+  {
+   "ref": "Mishnah Middot 1:9",
+   "anchors": [
+    "Tamid 25b:3-26a:1"
+   ],
+   "label": "משנה מדות א:ט"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 8:5",
+   "anchors": [
+    "Tamid 25b:1"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ח:ה"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 8:6",
+   "anchors": [
+    "Tamid 25b:3"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ח:ו"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 8:7",
+   "anchors": [
+    "Tamid 25b:3"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ח:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "ref": "Nedarim 76b",
+ "scan": {
+  "width": 629.1,
+  "height": 852.5,
+  "left": {
+   "x": 44.3,
+   "end": 110.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.0,
+      55.1,
+      62.4,
+      69.8,
+      77.2,
+      84.6,
+      92.0,
+      99.3,
+      106.7,
+      114.1,
+      121.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      150.2,
+      160.9,
+      168.5,
+      176.0,
+      183.6,
+      191.1,
+      198.7,
+      206.3,
+      213.8,
+      221.4,
+      228.9,
+      235.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 584.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.4,
+      42.6,
+      54.7,
+      62.3,
+      69.8,
+      77.6,
+      85.1,
+      92.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 12:15",
+   "anchors": [
+    "Nedarim 76b:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 76b:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 76b:2",
+    "Nedarim 76b:6"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:21",
+   "anchors": [
+    "Nedarim 76b:2",
+    "Nedarim 76b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 12:16",
+   "anchors": [
+    "Nedarim 76b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:טז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chullin 124b:10",
+   "anchors": [
+    "Nedarim 76b:1"
+   ],
+   "label": "חולין קכד:"
+  },
+  {
+   "ref": "Chullin 125a:2",
+   "anchors": [
+    "Nedarim 76b:1"
+   ],
+   "label": "חולין קכה."
+  },
+  {
+   "ref": "Mishnah Chullin 9:5",
+   "anchors": [
+    "Nedarim 76b:1"
+   ],
+   "label": "משנה חולין ט:ה"
+  },
+  {
+   "ref": "Sifrei Bamidbar 126:1",
+   "anchors": [
+    "Nedarim 76b:1"
+   ],
+   "label": "ספרי במדבר קכו:א"
+  },
+  {
+   "ref": "Shabbat 157a:11",
+   "anchors": [
+    "Nedarim 76b:2-4"
+   ],
+   "label": "שבת קנז."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:14",
+   "anchors": [
+    "Nedarim 76b:1"
+   ],
+   "text": "כל נדר וכל שבעת אסר לענת נפש אישה יקימנו ואישה יפרנו",
+   "label": "במדבר ל:יד"
+  },
+  {
+   "ref": "Numbers 30:6",
+   "anchors": [
+    "Nedarim 76b:4"
+   ],
+   "text": "ואם הניא אביה אתה ביום שמעו כל נדריה ואסריה אשר אסרה על נפשה לא יקום ויהוה יסלח לה כי הניא אביה אתה",
+   "label": "במדבר ל:ו"
+  },
+  {
+   "ref": "Numbers 30:13",
+   "anchors": [
+    "Nedarim 76b:4"
+   ],
+   "text": "ואם הפר יפר אתם אישה ביום שמעו כל מוצא שפתיה לנדריה ולאסר נפשה לא יקום אישה הפרם ויהוה יסלח לה",
+   "label": "במדבר ל:יג"
+  },
+  {
+   "ref": "Numbers 30:15",
+   "anchors": [
+    "Nedarim 76b:5"
+   ],
+   "text": "ואם החרש יחריש לה אישה מיום אל יום והקים את כל נדריה או את כל אסריה אשר עליה הקים אתם כי החרש לה ביום שמעו",
+   "label": "במדבר ל:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 13,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

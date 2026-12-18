@@ -1,0 +1,343 @@
+{
+ "ref": "Arakhin 6b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 36.9,
+   "end": 101.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.0,
+      60.0,
+      66.8,
+      74.0,
+      80.8,
+      87.7,
+      94.5,
+      101.4,
+      108.2,
+      115.0,
+      121.9,
+      128.7,
+      135.6,
+      142.4,
+      149.2,
+      156.1,
+      162.9,
+      169.8,
+      176.6,
+      183.4,
+      190.3,
+      197.1,
+      204.0,
+      210.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 516.1,
+   "end": 578.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.8,
+      47.1,
+      60.3,
+      67.2,
+      74.4,
+      81.2,
+      88.0,
+      94.9,
+      101.7,
+      108.6,
+      115.4,
+      122.2,
+      129.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      152.6,
+      162.9,
+      169.8,
+      176.6,
+      183.5,
+      190.3,
+      197.1,
+      221.0,
+      231.1,
+      238.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 37b:9-10",
+   "anchors": [
+    "Arakhin 6b"
+   ],
+   "label": "כתובות לז:"
+  },
+  {
+   "ref": "Tosefta Megillah 2:9",
+   "anchors": [
+    "Arakhin 6b:3"
+   ],
+   "label": "תוספתא מגילה ב:ט"
+  },
+  {
+   "ref": "Tosefta Arakhin 1:2",
+   "anchors": [
+    "Arakhin 6b:8"
+   ],
+   "label": "תוספתא ערכין א:ב"
+  },
+  {
+   "ref": "Ketubot 37b:9-13",
+   "anchors": [
+    "Arakhin 6b:10-13"
+   ],
+   "label": "כתובות לז:"
+  },
+  {
+   "ref": "Bava Metzia 15a:4",
+   "anchors": [
+    "Arakhin 6b:16-17"
+   ],
+   "label": "בבא מציעא טו."
+  },
+  {
+   "ref": "Arakhin 20a:13-14",
+   "anchors": [
+    "Arakhin 6b:17"
+   ],
+   "label": "ערכין כ."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Gifts to the Poor 8:6",
+   "anchors": [
+    "Arakhin 6b:2"
+   ],
+   "label": "משנה תורה, הלכות מתנות עניים ח:ו"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 259",
+   "anchors": [
+    "Arakhin 6b:2"
+   ],
+   "label": "טור, יורה דעה רנט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 259:3",
+   "anchors": [
+    "Arakhin 6b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רנט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Gifts to the Poor 8:7",
+   "anchors": [
+    "Arakhin 6b:3"
+   ],
+   "label": "משנה תורה, הלכות מתנות עניים ח:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:13",
+   "anchors": [
+    "Arakhin 6b:8"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין א:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:14",
+   "anchors": [
+    "Arakhin 6b:8"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין א:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 11:4",
+   "anchors": [
+    "Arakhin 6b:16"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה יא:ד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 107",
+   "anchors": [
+    "Arakhin 6b:16"
+   ],
+   "label": "טור, חושן משפט קז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 107:1",
+   "anchors": [
+    "Arakhin 6b:16"
+   ],
+   "label": "שולחן ערוך, חושן משפט קז:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:8",
+   "anchors": [
+    "Arakhin 6b:9",
+    "Arakhin 6b:8"
+   ],
+   "text": "ואם מך הוא מערכך והעמידו לפני הכהן והעריך אתו הכהן על פי אשר תשיג יד הנדר יעריכנו הכהן",
+   "label": "ויקרא כז:ח"
+  },
+  {
+   "ref": "Leviticus 27:29",
+   "anchors": [
+    "Arakhin 6b:10",
+    "Arakhin 6b:12"
+   ],
+   "text": "כל חרם אשר יחרם מן האדם לא יפדה מות יומת",
+   "label": "ויקרא כז:כט"
+  },
+  {
+   "ref": "Leviticus 27:28",
+   "anchors": [
+    "Arakhin 6b:10"
+   ],
+   "text": "אך כל חרם אשר יחרם איש ליהוה מכל אשר לו מאדם ובהמה ומשדה אחזתו לא ימכר ולא יגאל כל חרם קדש קדשים הוא ליהוה",
+   "label": "ויקרא כז:כח"
+  },
+  {
+   "ref": "Exodus 21:30",
+   "anchors": [
+    "Arakhin 6b:12"
+   ],
+   "text": "אם כפר יושת עליו ונתן פדין נפשו ככל אשר יושת עליו",
+   "label": "שמות כא:ל"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 4,
+   "items": [
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 23,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 12,
+   "word": 20,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

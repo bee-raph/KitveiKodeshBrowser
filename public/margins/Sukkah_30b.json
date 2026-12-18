@@ -1,0 +1,222 @@
+{
+ "ref": "Sukkah 30b",
+ "scan": {
+  "width": 625.3,
+  "height": 849.6,
+  "left": {
+   "x": 35.5,
+   "end": 91.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.1,
+      57.8,
+      65.4,
+      72.9,
+      80.5,
+      88.0,
+      95.6,
+      103.2,
+      110.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.9,
+   "end": 574.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.9,
+      43.1,
+      58.5,
+      66.1,
+      73.6,
+      81.2
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      109.0,
+      118.6,
+      126.0,
+      133.4,
+      140.8,
+      148.2,
+      155.5,
+      162.9,
+      170.3,
+      177.7,
+      185.1,
+      192.4,
+      199.8,
+      207.2,
+      214.6,
+      222.0
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Sukkah 30b:1",
+   "text": "וקרקע אינה נגזלת.",
+   "anchors": [
+    "Sukkah 30b:1"
+   ]
+  },
+  {
+   "ref": "Rabbeinu Chananel on Sukkah 30b:2",
+   "text": "ואוקימנא בהושענא דאונכרי גופייהו. אבל בהושענא דבעלי בתים אפי' היא גזולה אפי' גזולה אונכרי גופייהו כשירה כו'.",
+   "anchors": [
+    "Sukkah 30b:2"
+   ]
+  },
+  {
+   "ref": "Rabbeinu Chananel on Sukkah 30b:3",
+   "text": "ואסיקנא לולב אין צריך אגד. ואפי' מאן דסבר דצריך אגד. [כיון] דאי שרי ליה חוזר לכמות שהיה. אינו שינוי דקי\"ל שינוי החוזר לברייתו אינו שינוי ושינוי השם אינו שינוי דמעיקרא נמי אסא דהושענא קרו ליה:",
+   "anchors": [
+    "Sukkah 30b:3"
+   ]
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 12:10",
+   "anchors": [
+    "Sukkah 30b:4-5"
+   ],
+   "label": "משנה תורה, הלכות גזילה ואבידה יב:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 360:5",
+   "anchors": [
+    "Sukkah 30b:4-5"
+   ],
+   "label": "שולחן ערוך, חושן משפט שס:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sukkah 31a:3",
+   "anchors": [
+    "Sukkah 30b:1"
+   ],
+   "label": "סוכה לא."
+  },
+  {
+   "ref": "Bava Kamma 95a",
+   "anchors": [
+    "Sukkah 30b:1"
+   ],
+   "label": "בבא קמא צה."
+  },
+  {
+   "ref": "Sukkah 11b:11",
+   "anchors": [
+    "Sukkah 30b:3",
+    "Sukkah 30b:4-5"
+   ],
+   "label": "סוכה יא:"
+  },
+  {
+   "ref": "Sukkah 33a:10",
+   "anchors": [
+    "Sukkah 30b:3"
+   ],
+   "label": "סוכה לג."
+  },
+  {
+   "ref": "Sanhedrin 88b",
+   "anchors": [
+    "Sukkah 30b:3",
+    "Sukkah 30b:4-5"
+   ],
+   "label": "סנהדרין פח:"
+  },
+  {
+   "ref": "Sukkah 11b:8",
+   "anchors": [
+    "Sukkah 30b:4-5"
+   ],
+   "label": "סוכה יא:"
+  },
+  {
+   "ref": "Sukkah 31a:16",
+   "anchors": [
+    "Sukkah 30b:4-5"
+   ],
+   "label": "סוכה לא."
+  },
+  {
+   "ref": "Sukkah 33a:13",
+   "anchors": [
+    "Sukkah 30b:4-5"
+   ],
+   "label": "סוכה לג."
+  },
+  {
+   "ref": "Sukkah 36b:9",
+   "anchors": [
+    "Sukkah 30b:4-5"
+   ],
+   "label": "סוכה לו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

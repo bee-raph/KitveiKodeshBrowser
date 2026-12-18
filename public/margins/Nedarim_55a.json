@@ -1,0 +1,197 @@
+{
+ "ref": "Nedarim 55a",
+ "scan": {
+  "width": 626.9,
+  "height": 852.8,
+  "left": {
+   "x": 44.5,
+   "end": 107.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.2,
+      43.0,
+      55.4,
+      62.6,
+      69.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.5,
+   "end": 584.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      55.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      203.9,
+      214.7,
+      222.3,
+      229.8,
+      237.4,
+      245.0,
+      252.3,
+      259.7,
+      267.1,
+      274.5,
+      281.9,
+      289.2,
+      296.6,
+      304.5,
+      312.1,
+      319.7,
+      327.2,
+      334.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 9:9",
+   "anchors": [
+    "Nedarim 55a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:ט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Nedarim 55a:1"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:18",
+   "anchors": [
+    "Nedarim 55a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:יח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 110b:3",
+   "anchors": [
+    "Nedarim 55a:6"
+   ],
+   "label": "בבא קמא קי:"
+  },
+  {
+   "ref": "Eruvin 54a:22-23",
+   "anchors": [
+    "Nedarim 55a:7-8"
+   ],
+   "label": "עירובין נד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "II Chronicles 31:5",
+   "anchors": [
+    "Nedarim 55a:2"
+   ],
+   "text": "וכפרץ הדבר הרבו בני ישראל ראשית דגן תירוש ויצהר ודבש וכל תבואת שדה ומעשר הכל לרב הביאו",
+   "label": "דברי הימים ב לא:ה"
+  },
+  {
+   "ref": "Numbers 21:18-19",
+   "anchors": [
+    "Nedarim 55a:8"
+   ],
+   "text": "באר חפרוה שרים כרוה נדיבי העם במחקק במשענתם וממדבר מתנה וממתנה נחליאל ומנחליאל במות",
+   "label": "במדבר כא:יח-יט"
+  },
+  {
+   "ref": "Numbers 21:18",
+   "anchors": [
+    "Nedarim 55a:8"
+   ],
+   "text": "באר חפרוה שרים כרוה נדיבי העם במחקק במשענתם וממדבר מתנה",
+   "label": "במדבר כא:יח"
+  },
+  {
+   "ref": "Numbers 21:20",
+   "anchors": [
+    "Nedarim 55a:9"
+   ],
+   "text": "ומבמות הגיא אשר בשדה מואב ראש הפסגה ונשקפה על פני הישימן",
+   "label": "במדבר כא:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 13,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 52,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

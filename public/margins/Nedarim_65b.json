@@ -1,0 +1,260 @@
+{
+ "ref": "Nedarim 65b",
+ "scan": {
+  "width": 628.0,
+  "height": 851.6,
+  "left": {
+   "x": 43.2,
+   "end": 109.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.2,
+      57.9,
+      65.3,
+      72.7,
+      80.1,
+      87.5,
+      95.6,
+      102.9,
+      110.3,
+      118.2,
+      125.8,
+      133.4,
+      140.9,
+      148.5,
+      156.0,
+      163.6,
+      171.2,
+      178.7,
+      186.3,
+      193.8,
+      201.4,
+      209.0,
+      216.5,
+      224.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      251.9,
+      262.6,
+      270.2,
+      277.7,
+      285.3,
+      292.8,
+      300.4,
+      308.0,
+      315.5,
+      323.1,
+      330.6,
+      338.2,
+      345.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.9,
+   "end": 582.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.0,
+      46.0,
+      58.1,
+      65.5,
+      73.1,
+      80.4,
+      88.0,
+      95.4,
+      102.8,
+      110.9,
+      139.0,
+      149.7,
+      157.3,
+      164.9,
+      172.4,
+      180.0,
+      187.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 8:3",
+   "anchors": [
+    "Nedarim 65b:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ח:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 65b:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 232",
+   "anchors": [
+    "Nedarim 65b:1"
+   ],
+   "label": "טור, יורה דעה רלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:6",
+   "anchors": [
+    "Nedarim 65b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלב:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 6:11",
+   "anchors": [
+    "Nedarim 65b:2"
+   ],
+   "label": "משנה תורה, הלכות שבועות ו:יא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 228",
+   "anchors": [
+    "Nedarim 65b:2",
+    "Nedarim 65b:4"
+   ],
+   "label": "טור, יורה דעה רכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:10",
+   "anchors": [
+    "Nedarim 65b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:9",
+   "anchors": [
+    "Nedarim 65b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Nedarim 9:10",
+   "anchors": [
+    "Nedarim 65b:1"
+   ],
+   "label": "משנה נדרים ט:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 19:18",
+   "anchors": [
+    "Nedarim 65b:2"
+   ],
+   "text": "לא תקם ולא תטר את בני עמך ואהבת לרעך כמוך אני יהוה",
+   "label": "ויקרא יט:יח"
+  },
+  {
+   "ref": "Leviticus 19:17",
+   "anchors": [
+    "Nedarim 65b:2"
+   ],
+   "text": "לא תשנא את אחיך בלבבך הוכח תוכיח את עמיתך ולא תשא עליו חטא",
+   "label": "ויקרא יט:יז"
+  },
+  {
+   "ref": "Leviticus 25:36",
+   "anchors": [
+    "Nedarim 65b:2"
+   ],
+   "text": "אל תקח מאתו נשך ותרבית ויראת מאלהיך וחי אחיך עמך",
+   "label": "ויקרא כה:לו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    5,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 24,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 29,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 2,
+   "word": 32,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

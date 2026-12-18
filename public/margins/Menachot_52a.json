@@ -1,0 +1,244 @@
+{
+ "ref": "Menachot 52a",
+ "scan": {
+  "width": 625.9,
+  "height": 853.2,
+  "left": {
+   "x": 43.0,
+   "end": 104.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.9,
+      39.1,
+      53.8,
+      60.8,
+      67.9,
+      75.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.5,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.1,
+      53.6,
+      60.7,
+      67.7,
+      74.7,
+      81.7,
+      88.7,
+      95.8,
+      102.9,
+      109.8,
+      116.8,
+      123.8,
+      130.9,
+      137.9,
+      144.9,
+      151.9,
+      158.9,
+      166.0,
+      173.0,
+      180.0,
+      187.0,
+      194.0,
+      201.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      225.8,
+      236.7,
+      243.5,
+      250.4,
+      257.2,
+      264.1,
+      271.3,
+      278.1,
+      284.9,
+      292.5,
+      299.5,
+      306.5,
+      313.6,
+      320.6,
+      327.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:2",
+   "anchors": [
+    "Menachot 52a:4"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 3:22",
+   "anchors": [
+    "Menachot 52a:10",
+    "Menachot 52a:20"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ג:כב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Horayot 3b:18",
+   "anchors": [
+    "Menachot 52a:4"
+   ],
+   "label": "הוריות ג:"
+  },
+  {
+   "ref": "Bekhorot 25b:11",
+   "anchors": [
+    "Menachot 52a:12"
+   ],
+   "label": "בכורות כה:"
+  },
+  {
+   "ref": "Yoma 57a:12",
+   "anchors": [
+    "Menachot 52a:12"
+   ],
+   "label": "יומא נז."
+  },
+  {
+   "ref": "Zevachim 60b:13",
+   "anchors": [
+    "Menachot 52a:12"
+   ],
+   "label": "זבחים ס:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 28:2",
+   "anchors": [
+    "Menachot 52a:9"
+   ],
+   "text": "צו את בני ישראל ואמרת אלהם את קרבני לחמי לאשי ריח ניחחי תשמרו להקריב לי במועדו",
+   "label": "במדבר כח:ב"
+  },
+  {
+   "ref": "Numbers 29:18",
+   "anchors": [
+    "Menachot 52a:14"
+   ],
+   "text": "ומנחתם ונסכיהם לפרים לאילם ולכבשים במספרם כמשפט",
+   "label": "במדבר כט:יח"
+  },
+  {
+   "ref": "Numbers 29:33",
+   "anchors": [
+    "Menachot 52a:14"
+   ],
+   "text": "ומנחתם ונסכהם לפרים לאילם ולכבשים במספרם כמשפטם",
+   "label": "במדבר כט:לג"
+  },
+  {
+   "ref": "Leviticus 6:13",
+   "anchors": [
+    "Menachot 52a:17"
+   ],
+   "text": "זה קרבן אהרן ובניו אשר יקריבו ליהוה ביום המשח אתו עשירת האפה סלת מנחה תמיד מחציתה בבקר ומחציתה בערב",
+   "label": "ויקרא ו:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 17,
+   "word": 9,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

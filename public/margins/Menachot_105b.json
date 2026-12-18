@@ -1,0 +1,78 @@
+{
+ "ref": "Menachot 105b",
+ "scan": {
+  "width": 626.9,
+  "height": 851.9,
+  "left": {
+   "x": 41.4,
+   "end": 110.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.1,
+      50.0,
+      57.0,
+      64.0,
+      71.0,
+      78.1,
+      85.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.0,
+   "end": 587.2,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Nazir 6:1",
+   "anchors": [
+    "Menachot 105b:2"
+   ],
+   "label": "תוספתא נזיר ו:א"
+  },
+  {
+   "ref": "Tosefta Menachot 8:4",
+   "anchors": [
+    "Menachot 105b:8"
+   ],
+   "label": "תוספתא מנחות ח:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 14:14",
+   "anchors": [
+    "Menachot 105b:2"
+   ],
+   "text": "ולקח הכהן מדם האשם ונתן הכהן על תנוך אזן המטהר הימנית ועל בהן ידו הימנית ועל בהן רגלו הימנית",
+   "label": "ויקרא יד:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "ref": "Zevachim 58b",
+ "scan": {
+  "width": 619.9,
+  "height": 854.1,
+  "left": {
+   "x": 39.4,
+   "end": 103.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.7,
+      60.5,
+      67.4,
+      74.2,
+      81.0,
+      87.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.9,
+   "end": 577.8,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      37.6,
+      54.0,
+      60.7,
+      67.4,
+      74.0,
+      80.7,
+      87.3,
+      95.1,
+      101.7,
+      108.4,
+      115.1,
+      122.4,
+      129.5,
+      136.1,
+      142.8,
+      150.0,
+      156.6,
+      163.3,
+      170.0,
+      177.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Yoma 3:5",
+   "anchors": [
+    "Zevachim 58b:1-2"
+   ],
+   "label": "תוספתא יומא ג:ה"
+  },
+  {
+   "ref": "Yoma 16a:10-16b:1",
+   "anchors": [
+    "Zevachim 58b:12"
+   ],
+   "label": "יומא טז."
+  },
+  {
+   "ref": "Yoma 22a:13-22b:1",
+   "anchors": [
+    "Zevachim 58b:14"
+   ],
+   "label": "יומא כב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 4:7",
+   "anchors": [
+    "Zevachim 58b:3"
+   ],
+   "text": "ונתן הכהן מן הדם על קרנות מזבח קטרת הסמים לפני יהוה אשר באהל מועד ואת כל דם הפר ישפך אל יסוד מזבח העלה אשר פתח אהל מועד",
+   "label": "ויקרא ד:ז"
+  },
+  {
+   "ref": "Leviticus 16:12",
+   "anchors": [
+    "Zevachim 58b:4"
+   ],
+   "text": "ולקח מלא המחתה גחלי אש מעל המזבח מלפני יהוה ומלא חפניו קטרת סמים דקה והביא מבית לפרכת",
+   "label": "ויקרא טז:יב"
+  },
+  {
+   "ref": "Exodus 40:7",
+   "anchors": [
+    "Zevachim 58b:16"
+   ],
+   "text": "ונתת את הכיר בין אהל מועד ובין המזבח ונתת שם מים",
+   "label": "שמות מ:ז"
+  },
+  {
+   "ref": "Exodus 40:6",
+   "anchors": [
+    "Zevachim 58b:16"
+   ],
+   "text": "ונתתה את מזבח העלה לפני פתח משכן אהל מועד",
+   "label": "שמות מ:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 16,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 16,
+   "word": 16,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 16,
+   "word": 20,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

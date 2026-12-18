@@ -1,0 +1,181 @@
+{
+ "ref": "Nazir 30b",
+ "scan": {
+  "width": 634.0,
+  "height": 849.1,
+  "left": {
+   "x": 49.9,
+   "end": 110.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.1,
+      54.0,
+      61.6,
+      69.1,
+      96.8,
+      106.8,
+      114.3,
+      121.9,
+      129.4,
+      137.0,
+      144.6,
+      152.1,
+      179.8,
+      189.4,
+      196.9,
+      204.8,
+      212.1,
+      219.6,
+      227.2,
+      234.7,
+      242.3,
+      249.9,
+      257.4,
+      265.0,
+      272.5,
+      280.1,
+      287.7,
+      295.2,
+      302.8,
+      310.3,
+      317.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.0,
+   "end": 591.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.4,
+      38.8,
+      54.7,
+      62.3,
+      69.9,
+      77.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:15",
+   "anchors": [
+    "Nazir 30b:2",
+    "Nazir 30b:4",
+    "Nazir 30b:5",
+    "Nazir 30b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:16",
+   "anchors": [
+    "Nazir 30b:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:17",
+   "anchors": [
+    "Nazir 30b:9"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:יז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 24a:7-8",
+   "anchors": [
+    "Nazir 30b:2"
+   ],
+   "label": "בבא מציעא כד."
+  },
+  {
+   "ref": "Shabbat 136a:10",
+   "anchors": [
+    "Nazir 30b:2"
+   ],
+   "label": "שבת קלו."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 20,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

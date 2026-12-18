@@ -1,0 +1,335 @@
+{
+ "ref": "Temurah 14b",
+ "scan": {
+  "width": 619.2,
+  "height": 852.5,
+  "left": {
+   "x": 26.5,
+   "end": 99.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.1,
+      59.1,
+      65.9,
+      72.7,
+      79.6,
+      86.4,
+      93.3,
+      100.1,
+      106.9,
+      113.8,
+      120.6,
+      127.5,
+      134.3,
+      141.1,
+      148.0,
+      154.8,
+      161.7,
+      168.5,
+      191.5,
+      202.9,
+      209.7,
+      216.5,
+      223.4,
+      230.2,
+      237.2,
+      244.1,
+      250.9,
+      257.8,
+      264.6,
+      271.4,
+      278.3,
+      285.1,
+      292.0,
+      298.8,
+      305.6,
+      312.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 514.4,
+   "end": 582.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.3,
+      45.4,
+      59.4,
+      66.6,
+      73.5,
+      80.3,
+      87.1,
+      94.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Gittin 60b:5",
+   "anchors": [
+    "Temurah 14b:3-4"
+   ],
+   "label": "גיטין ס:"
+  },
+  {
+   "ref": "Menachot 100a:14",
+   "anchors": [
+    "Temurah 14b:7"
+   ],
+   "label": "מנחות ק."
+  },
+  {
+   "ref": "Yoma 29b:2",
+   "anchors": [
+    "Temurah 14b:7"
+   ],
+   "label": "יומא כט:"
+  },
+  {
+   "ref": "Zevachim 102a:22",
+   "anchors": [
+    "Temurah 14b:11"
+   ],
+   "label": "זבחים קב."
+  },
+  {
+   "ref": "Zevachim 102a:21",
+   "anchors": [
+    "Temurah 14b:12"
+   ],
+   "label": "זבחים קב."
+  },
+  {
+   "ref": "Kiddushin 15a:14-15",
+   "anchors": [
+    "Temurah 14b:12"
+   ],
+   "label": "קידושין טו."
+  },
+  {
+   "ref": "Tosefta Zevachim 13:5",
+   "anchors": [
+    "Temurah 14b:15-16"
+   ],
+   "label": "תוספתא זבחים יג:ה"
+  },
+  {
+   "ref": "Nazir 5a:14",
+   "anchors": [
+    "Temurah 14b:22"
+   ],
+   "label": "נזיר ה."
+  },
+  {
+   "ref": "Bamidbar Rabbah 10:17",
+   "anchors": [
+    "Temurah 14b:22"
+   ],
+   "label": "במדבר רבה י:יז"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 4:5",
+   "anchors": [
+    "Temurah 14b:8",
+    "Temurah 14b:13"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ד:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Festival Offering 1:10",
+   "anchors": [
+    "Temurah 14b:10"
+   ],
+   "label": "משנה תורה, הלכות חגיגה א:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 34:27",
+   "anchors": [
+    "Temurah 14b:3"
+   ],
+   "text": "ויאמר יהוה אל משה כתב לך את הדברים האלה כי על פי הדברים האלה כרתי אתך ברית ואת ישראל",
+   "label": "שמות לד:כז"
+  },
+  {
+   "ref": "Psalms 119:126",
+   "anchors": [
+    "Temurah 14b:5"
+   ],
+   "text": "עת לעשות ליהוה הפרו תורתך",
+   "label": "תהילים קיט:קכו"
+  },
+  {
+   "ref": "Numbers 29:39",
+   "anchors": [
+    "Temurah 14b:9"
+   ],
+   "text": "אלה תעשו ליהוה במועדיכם לבד מנדריכם ונדבתיכם לעלתיכם ולמנחתיכם ולנסכיכם ולשלמיכם",
+   "label": "במדבר כט:לט"
+  },
+  {
+   "ref": "II Samuel 15:7",
+   "anchors": [
+    "Temurah 14b:17",
+    "Temurah 14b:20"
+   ],
+   "text": "ויהי מקץ ארבעים שנה ויאמר אבשלום אל המלך אלכה נא ואשלם את נדרי אשר נדרתי ליהוה בחברון",
+   "label": "שמואל ב טו:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 16,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 12,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 17,
+   "word": 10,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 20,
+   "word": 6,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

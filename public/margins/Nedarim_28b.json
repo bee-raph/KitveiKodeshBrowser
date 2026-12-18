@@ -1,0 +1,62 @@
+{
+ "ref": "Nedarim 28b",
+ "scan": {
+  "width": 628.2,
+  "height": 851.8,
+  "left": {
+   "x": 49.1,
+   "end": 108.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      56.0,
+      63.4,
+      70.8,
+      78.2,
+      85.6,
+      92.9,
+      100.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.7,
+   "end": 591.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.9,
+      42.7,
+      56.0,
+      63.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 4:11",
+   "anchors": [
+    "Nedarim 28b:5"
+   ],
+   "label": "משנה תורה, הלכות מעילה ד:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

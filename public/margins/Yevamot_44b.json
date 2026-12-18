@@ -1,0 +1,143 @@
+{
+ "ref": "Yevamot 44b",
+ "scan": {
+  "width": 625.7,
+  "height": 851.9,
+  "left": {
+   "x": 40.3,
+   "end": 99.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      52.8,
+      60.2,
+      67.6,
+      75.0,
+      82.4,
+      89.7,
+      97.1,
+      104.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 583.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      41.3,
+      53.0,
+      60.6,
+      68.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 11:12",
+   "anchors": [
+    "Yevamot 44b:5"
+   ],
+   "label": "משנה תורה, הלכות גירושין יא:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 82",
+   "anchors": [
+    "Yevamot 44b:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין פב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 15b:9-10",
+   "anchors": [
+    "Yevamot 44b:1-2"
+   ],
+   "label": "יבמות טו:"
+  },
+  {
+   "ref": "Tosefta Yevamot 2:3",
+   "anchors": [
+    "Yevamot 44b:5"
+   ],
+   "label": "תוספתא יבמות ב:ג"
+  },
+  {
+   "ref": "Tosefta Yevamot 6:6",
+   "anchors": [
+    "Yevamot 44b:5"
+   ],
+   "label": "תוספתא יבמות ו:ו"
+  },
+  {
+   "ref": "Yevamot 84b:14",
+   "anchors": [
+    "Yevamot 44b:6-7"
+   ],
+   "label": "יבמות פד:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 24:4",
+   "anchors": [
+    "Yevamot 44b:4"
+   ],
+   "text": "לא יוכל בעלה הראשון אשר שלחה לשוב לקחתה להיות לו לאשה אחרי אשר הטמאה כי תועבה הוא לפני יהוה ולא תחטיא את הארץ אשר יהוה אלהיך נתן לך נחלה",
+   "label": "דברים כד:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "ref": "Nazir 19a",
+ "scan": {
+  "width": 631.3,
+  "height": 851.3,
+  "left": {
+   "x": 48.5,
+   "end": 106.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.2,
+      38.6,
+      54.1,
+      61.6,
+      69.1,
+      76.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      104.9,
+      114.4,
+      121.9,
+      129.5,
+      137.0,
+      144.6,
+      152.1,
+      159.6,
+      167.0,
+      174.4,
+      181.7,
+      189.1,
+      217.6,
+      227.5,
+      235.0,
+      242.6,
+      250.1,
+      257.7,
+      265.2,
+      272.8,
+      280.3,
+      287.8,
+      295.4,
+      302.9,
+      310.5,
+      318.0,
+      325.5,
+      333.1,
+      340.6,
+      368.8,
+      378.3,
+      385.7,
+      393.1,
+      400.4,
+      407.8,
+      415.1,
+      423.6,
+      431.1,
+      438.7,
+      446.2,
+      453.7,
+      461.3,
+      468.8,
+      476.4,
+      483.9,
+      491.7,
+      499.0,
+      527.2,
+      536.5,
+      544.1,
+      551.6,
+      559.1,
+      566.7,
+      574.2,
+      588.2,
+      597.2,
+      606.9,
+      628.4,
+      637.4,
+      648.2,
+      657.7,
+      670.6,
+      680.3,
+      690.0,
+      698.7,
+      706.2,
+      713.7,
+      721.3,
+      728.8,
+      736.4,
+      748.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.8,
+   "end": 587.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.3,
+      53.9,
+      61.4,
+      69.0,
+      76.5,
+      84.0,
+      91.6,
+      99.1,
+      106.7,
+      114.2,
+      121.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 14b:13",
+   "anchors": [
+    "Nazir 19a:1"
+   ],
+   "label": "סוכה יד:"
+  },
+  {
+   "ref": "Nedarim 83a:5",
+   "anchors": [
+    "Nazir 19a:2"
+   ],
+   "label": "נדרים פג."
+  },
+  {
+   "ref": "Nazir 22a:2",
+   "anchors": [
+    "Nazir 19a:2"
+   ],
+   "label": "נזיר כב."
+  },
+  {
+   "ref": "Nedarim 10a:9",
+   "anchors": [
+    "Nazir 19a:4-5"
+   ],
+   "label": "נדרים י."
+  },
+  {
+   "ref": "Bava Kamma 91b:12",
+   "anchors": [
+    "Nazir 19a:5"
+   ],
+   "label": "בבא קמא צא:"
+  },
+  {
+   "ref": "Taanit 11a:14",
+   "anchors": [
+    "Nazir 19a:5"
+   ],
+   "label": "תענית יא."
+  },
+  {
+   "ref": "Mishnah Nazir 3:5",
+   "anchors": [
+    "Nazir 19a:10"
+   ],
+   "label": "משנה נזיר ג:ה"
+  },
+  {
+   "ref": "Nazir 16b:4",
+   "anchors": [
+    "Nazir 19a:10"
+   ],
+   "label": "נזיר טז:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 9:11",
+   "anchors": [
+    "Nazir 19a:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ט:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:10",
+   "anchors": [
+    "Nazir 19a:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:11",
+   "anchors": [
+    "Nazir 19a:5"
+   ],
+   "text": "ועשה הכהן אחד לחטאת ואחד לעלה וכפר עליו מאשר חטא על הנפש וקדש את ראשו ביום ההוא",
+   "label": "במדבר ו:יא"
+  },
+  {
+   "ref": "Numbers 6:12",
+   "anchors": [
+    "Nazir 19a:10"
+   ],
+   "text": "והזיר ליהוה את ימי נזרו והביא כבש בן שנתו לאשם והימים הראשנים יפלו כי טמא נזרו",
+   "label": "במדבר ו:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 18,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "ref": "Bekhorot 60a",
+ "scan": {
+  "width": 630.4,
+  "height": 858.4,
+  "left": {
+   "x": 63.0,
+   "end": 120.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      49.1,
+      59.1,
+      72.6,
+      79.7,
+      86.5,
+      93.3,
+      100.2,
+      107.0,
+      113.9,
+      138.9,
+      148.4,
+      155.1,
+      161.8,
+      168.4,
+      175.1,
+      181.7,
+      188.4,
+      195.1,
+      201.7,
+      208.4,
+      215.0,
+      221.7,
+      228.4,
+      235.0,
+      241.7,
+      248.3,
+      255.0,
+      261.7,
+      268.3,
+      275.0,
+      281.6,
+      288.3,
+      295.0,
+      301.6,
+      308.3,
+      314.9,
+      321.6,
+      328.3,
+      334.9,
+      341.6,
+      348.2,
+      354.9,
+      361.6,
+      368.2,
+      374.9,
+      381.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.7,
+   "end": 595.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      56.3,
+      71.9,
+      78.8,
+      86.5,
+      92.4,
+      95.7,
+      99.3,
+      106.1,
+      113.0,
+      119.8,
+      126.6,
+      133.5,
+      137.1,
+      140.3,
+      147.2,
+      154.0,
+      160.8,
+      167.7,
+      174.5,
+      181.4,
+      188.2,
+      195.0,
+      201.9,
+      208.7,
+      215.6,
+      222.4,
+      229.2,
+      236.1,
+      244.7,
+      253.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Bechukotai, Chapter 13 1-2",
+   "anchors": [
+    "Bekhorot 60a:7-8",
+    "Bekhorot 60a:16-60b:1"
+   ],
+   "label": "ספרא א-ב"
+  },
+  {
+   "ref": "Sifra, Bechukotai, Chapter 13 3",
+   "anchors": [
+    "Bekhorot 60a:8-9"
+   ],
+   "label": "ספרא ג"
+  },
+  {
+   "ref": "Tosefta Bekhorot 7:7",
+   "anchors": [
+    "Bekhorot 60a:8"
+   ],
+   "label": "תוספתא בכורות ז:ז"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 212",
+   "anchors": [
+    "Bekhorot 60a:7",
+    "Bekhorot 60a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין ריב"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:1",
+   "anchors": [
+    "Bekhorot 60a:1"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:א"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:11",
+   "anchors": [
+    "Bekhorot 60a:3"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:5",
+   "anchors": [
+    "Bekhorot 60a:7",
+    "Bekhorot 60a:10",
+    "Bekhorot 60a:11"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:3",
+   "anchors": [
+    "Bekhorot 60a:9"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:7",
+   "anchors": [
+    "Bekhorot 60a:15"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

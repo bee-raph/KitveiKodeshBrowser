@@ -1,0 +1,283 @@
+{
+ "ref": "Sanhedrin 68b",
+ "scan": {
+  "width": 626.8,
+  "height": 852.8,
+  "left": {
+   "x": 35.3,
+   "end": 93.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.0,
+      65.9,
+      73.1,
+      80.3,
+      87.6,
+      94.8,
+      102.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      130.0,
+      138.9,
+      146.1,
+      153.3,
+      160.5,
+      167.7,
+      174.9,
+      182.1,
+      189.3,
+      196.5,
+      203.7,
+      211.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.9,
+   "end": 574.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      42.9,
+      53.5,
+      65.8,
+      73.0,
+      80.2,
+      87.4,
+      94.6,
+      101.8,
+      109.0,
+      116.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Rebels 7:5",
+   "anchors": [
+    "Sanhedrin 68b:1",
+    "Sanhedrin 68b:2",
+    "Sanhedrin 68b:6"
+   ],
+   "label": "משנה תורה, הלכות ממרים ז:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 220",
+   "anchors": [
+    "Sanhedrin 68b:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רכ"
+  },
+  {
+   "ref": "Mishneh Torah, Rebels 7:11",
+   "anchors": [
+    "Sanhedrin 68b:2"
+   ],
+   "label": "משנה תורה, הלכות ממרים ז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Rebels 7:6",
+   "anchors": [
+    "Sanhedrin 68b:7"
+   ],
+   "label": "משנה תורה, הלכות ממרים ז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 8:6",
+   "anchors": [
+    "Sanhedrin 68b:10"
+   ],
+   "label": "משנה תורה, הלכות גזילה ואבידה ח:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Niddah 52a:3-4",
+   "anchors": [
+    "Sanhedrin 68b:1-2"
+   ],
+   "label": "נדה נב."
+  },
+  {
+   "ref": "Mishnah Niddah 6:11",
+   "anchors": [
+    "Sanhedrin 68b:1-2"
+   ],
+   "label": "משנה נדה ו:יא"
+  },
+  {
+   "ref": "Shevuot 9a:8-9",
+   "anchors": [
+    "Sanhedrin 68b:7-8"
+   ],
+   "label": "שבועות ט."
+  },
+  {
+   "ref": "Sanhedrin 46b:7",
+   "anchors": [
+    "Sanhedrin 68b:8"
+   ],
+   "label": "סנהדרין מו:"
+  },
+  {
+   "ref": "Sifrei Bamidbar 4:1",
+   "anchors": [
+    "Sanhedrin 68b:9"
+   ],
+   "label": "ספרי במדבר ד:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 21:18",
+   "anchors": [
+    "Sanhedrin 68b:2",
+    "Sanhedrin 68b:5"
+   ],
+   "text": "כי יהיה לאיש בן סורר ומורה איננו שמע בקול אביו ובקול אמו ויסרו אתו ולא ישמע אליהם",
+   "label": "דברים כא:יח"
+  },
+  {
+   "ref": "Numbers 5:8",
+   "anchors": [
+    "Sanhedrin 68b:9"
+   ],
+   "text": "ואם אין לאיש גאל להשיב האשם אליו האשם המושב ליהוה לכהן מלבד איל הכפרים אשר יכפר בו עליו",
+   "label": "במדבר ה:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 20,
+   "items": [
+    0,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

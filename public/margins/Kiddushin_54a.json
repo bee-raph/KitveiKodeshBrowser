@@ -1,0 +1,181 @@
+{
+ "ref": "Kiddushin 54a",
+ "scan": {
+  "width": 631.7,
+  "height": 848.7,
+  "left": {
+   "x": 47.2,
+   "end": 103.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.2,
+      37.0,
+      50.2,
+      57.7,
+      65.3,
+      72.8,
+      80.4,
+      87.9,
+      95.4,
+      103.0,
+      110.5,
+      118.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.2,
+   "end": 583.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.4,
+      50.0,
+      57.4,
+      64.7,
+      72.1,
+      79.5,
+      86.8,
+      94.2,
+      101.6,
+      108.9,
+      116.3,
+      123.6,
+      131.0,
+      138.4,
+      145.7,
+      153.1,
+      160.4,
+      167.8,
+      175.2,
+      182.5,
+      189.9,
+      197.3,
+      204.6,
+      212.0,
+      219.3,
+      226.7,
+      234.1,
+      241.4,
+      248.8,
+      256.1,
+      263.5,
+      270.9,
+      278.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 5:14",
+   "anchors": [
+    "Kiddushin 54a:3"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 6:13",
+   "anchors": [
+    "Kiddushin 54a:4"
+   ],
+   "label": "משנה תורה, הלכות מעילה ו:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:8",
+   "anchors": [
+    "Kiddushin 54a:5"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:14",
+   "anchors": [
+    "Kiddushin 54a:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:יד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 204",
+   "anchors": [
+    "Kiddushin 54a:7"
+   ],
+   "label": "טור, יורה דעה רד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 204:2",
+   "anchors": [
+    "Kiddushin 54a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רד:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 11a:4-6",
+   "anchors": [
+    "Kiddushin 54a:7-54b:1"
+   ],
+   "label": "נדרים יא."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

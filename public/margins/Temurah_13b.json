@@ -1,0 +1,134 @@
+{
+ "ref": "Temurah 13b",
+ "scan": {
+  "width": 618.8,
+  "height": 854.3,
+  "left": {
+   "x": 23.0,
+   "end": 93.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.3,
+      62.5,
+      69.3,
+      76.2,
+      83.0,
+      89.8,
+      96.7,
+      103.5,
+      110.4,
+      117.2,
+      124.0,
+      130.9,
+      137.7,
+      144.6,
+      151.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 509.0,
+   "end": 579.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.5,
+      47.8,
+      62.7,
+      69.5,
+      76.3,
+      83.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Shabbat 44a:5",
+   "anchors": [
+    "Temurah 13b:10-11"
+   ],
+   "label": "שבת מד."
+  },
+  {
+   "ref": "Temurah 9a:21-9b:1",
+   "anchors": [
+    "Temurah 13b:12"
+   ],
+   "label": "תמורה ט."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:9",
+   "anchors": [
+    "Temurah 13b:9"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ה:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:6",
+   "anchors": [
+    "Temurah 13b:12"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:33",
+   "anchors": [
+    "Temurah 13b:3"
+   ],
+   "text": "לא יבקר בין טוב לרע ולא ימירנו ואם המר ימירנו והיה הוא ותמורתו יהיה קדש לא יגאל",
+   "label": "ויקרא כז:לג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

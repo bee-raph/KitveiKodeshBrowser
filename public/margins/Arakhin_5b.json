@@ -1,0 +1,396 @@
+{
+ "ref": "Arakhin 5b",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 35.3,
+   "end": 95.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.2,
+      63.4,
+      70.3,
+      77.1,
+      83.9,
+      90.8,
+      97.6,
+      104.5,
+      111.3,
+      118.1,
+      125.0,
+      131.8,
+      138.7,
+      145.5,
+      152.3,
+      159.2,
+      166.0,
+      172.9,
+      179.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.4,
+   "end": 577.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.6,
+      49.7,
+      63.2,
+      70.1,
+      76.9,
+      83.8,
+      90.6,
+      97.4,
+      104.3,
+      111.1,
+      118.0,
+      124.8,
+      131.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      155.5,
+      165.8,
+      172.5,
+      179.4,
+      185.8,
+      193.0,
+      199.7,
+      206.3,
+      213.0,
+      219.7,
+      226.3,
+      233.0,
+      240.5,
+      247.7,
+      254.4,
+      261.1,
+      286.6,
+      295.4,
+      302.1,
+      308.8,
+      315.4,
+      322.1,
+      328.7,
+      335.4,
+      342.1,
+      348.7,
+      355.4,
+      362.0,
+      368.7,
+      375.4,
+      382.0,
+      388.7,
+      395.3,
+      402.0,
+      408.7,
+      415.3,
+      422.0,
+      428.6,
+      435.3,
+      442.0,
+      448.6,
+      455.3,
+      461.9,
+      468.6,
+      475.3,
+      481.9,
+      488.6,
+      495.2,
+      501.9,
+      508.6,
+      515.2,
+      521.9,
+      528.5,
+      535.2,
+      541.9,
+      548.5,
+      555.2,
+      561.8,
+      568.5,
+      575.2,
+      581.8,
+      588.5,
+      595.1,
+      601.8,
+      608.5,
+      615.1,
+      621.8,
+      628.4,
+      635.1,
+      641.8,
+      648.4,
+      655.1,
+      661.7,
+      668.4,
+      675.1,
+      681.7,
+      688.4,
+      695.0,
+      701.7,
+      708.4,
+      726.0,
+      732.7,
+      739.3,
+      746.0,
+      752.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Arakhin 20a:18-19",
+   "anchors": [
+    "Arakhin 5b:4-5"
+   ],
+   "label": "ערכין כ."
+  },
+  {
+   "ref": "Nazir 61a:9-10",
+   "anchors": [
+    "Arakhin 5b:8-9"
+   ],
+   "label": "נזיר סא."
+  },
+  {
+   "ref": "Sifra, Bechukotai, Section 3 2",
+   "anchors": [
+    "Arakhin 5b:8-9"
+   ],
+   "label": "ספרא ב"
+  },
+  {
+   "ref": "Rosh Hashanah 9b:4",
+   "anchors": [
+    "Arakhin 5b:10"
+   ],
+   "label": "ראש השנה ט:"
+  },
+  {
+   "ref": "Meilah 3a:2",
+   "anchors": [
+    "Arakhin 5b:18"
+   ],
+   "label": "מעילה ג."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:6",
+   "anchors": [
+    "Arakhin 5b:7"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין א:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:11",
+   "anchors": [
+    "Arakhin 5b:7",
+    "Arakhin 5b:15"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין א:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:12",
+   "anchors": [
+    "Arakhin 5b:17"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין א:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 3:4",
+   "anchors": [
+    "Arakhin 5b:18"
+   ],
+   "label": "משנה תורה, הלכות מעילה ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 5:15",
+   "anchors": [
+    "Arakhin 5b:19"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:טו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:2",
+   "anchors": [
+    "Arakhin 5b:9",
+    "Arakhin 5b:8",
+    "Arakhin 5b:12"
+   ],
+   "text": "דבר אל בני ישראל ואמרת אלהם איש כי יפלא נדר בערכך נפשת ליהוה",
+   "label": "ויקרא כז:ב"
+  },
+  {
+   "ref": "Ezra 4:3",
+   "anchors": [
+    "Arakhin 5b:15"
+   ],
+   "text": "ויאמר להם זרבבל וישוע ושאר ראשי האבות לישראל לא לכם ולנו לבנות בית לאלהינו כי אנחנו יחד נבנה ליהוה אלהי ישראל כאשר צונו המלך כורש מלך פרס",
+   "label": "עזרא ד:ג"
+  },
+  {
+   "ref": "Leviticus 5:15",
+   "anchors": [
+    "Arakhin 5b:18"
+   ],
+   "text": "נפש כי תמעל מעל וחטאה בשגגה מקדשי יהוה והביא את אשמו ליהוה איל תמים מן הצאן בערכך כסף שקלים בשקל הקדש לאשם",
+   "label": "ויקרא ה:טו"
+  },
+  {
+   "ref": "Ezra 4:4",
+   "anchors": [
+    "Arakhin 5b:20"
+   ],
+   "text": "ויהי עם הארץ מרפים ידי עם יהודה ומבלהים [ומבהלים] אותם לבנות",
+   "label": "עזרא ד:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 5,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 12,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 15,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 20,
+   "word": 8,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

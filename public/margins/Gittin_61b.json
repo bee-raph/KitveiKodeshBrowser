@@ -1,0 +1,207 @@
+{
+ "ref": "Gittin 61b",
+ "scan": {
+  "width": 630.8,
+  "height": 853.0,
+  "left": {
+   "x": 43.6,
+   "end": 103.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.3,
+      63.0,
+      70.5,
+      78.1,
+      85.6,
+      93.2,
+      100.7,
+      108.2,
+      115.8,
+      123.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.1,
+   "end": 585.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.7,
+      49.5,
+      64.4,
+      74.7,
+      85.1,
+      95.1,
+      105.1,
+      117.2,
+      127.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 12:8",
+   "anchors": [
+    "Gittin 61b:3",
+    "Gittin 61b:4",
+    "Gittin 61b:6"
+   ],
+   "label": "משנה תורה, הלכות תרומות יב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 11:12",
+   "anchors": [
+    "Gittin 61b:10",
+    "Gittin 61b:12"
+   ],
+   "label": "משנה תורה, הלכות מעשרות יא:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Demai 4:20",
+   "anchors": [
+    "Gittin 61b:1"
+   ],
+   "label": "תוספתא דמאי ד:כ"
+  },
+  {
+   "ref": "Yoma 30b:6",
+   "anchors": [
+    "Gittin 61b:9"
+   ],
+   "label": "יומא ל:"
+  },
+  {
+   "ref": "Mishnah Demai 3:5",
+   "anchors": [
+    "Gittin 61b:10"
+   ],
+   "label": "משנה דמאי ג:ה"
+  },
+  {
+   "ref": "Mishnah Demai 3:6",
+   "anchors": [
+    "Gittin 61b:10"
+   ],
+   "label": "משנה דמאי ג:ו"
+  },
+  {
+   "ref": "Tosefta Tahorot 8:3",
+   "anchors": [
+    "Gittin 61b:13"
+   ],
+   "label": "תוספתא טהרות ח:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:38",
+   "anchors": [
+    "Gittin 61b:6"
+   ],
+   "text": "וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם",
+   "label": "ויקרא יא:לח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

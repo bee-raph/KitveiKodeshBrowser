@@ -1,0 +1,308 @@
+{
+ "ref": "Tamid 26b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 70.9,
+   "end": 103.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      72.1,
+      79.3,
+      86.5,
+      93.7,
+      101.0,
+      108.2,
+      390.0,
+      411.7,
+      455.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.0,
+   "end": 597.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      58.2,
+      121.0,
+      277.2,
+      308.6,
+      390.1,
+      445.3,
+      487.1,
+      541.8,
+      570.2,
+      675.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Yoma 19a:6",
+   "anchors": [
+    "Tamid 26b:2"
+   ],
+   "label": "יומא יט."
+  },
+  {
+   "ref": "Mishnah Middot 1:5",
+   "anchors": [
+    "Tamid 26b:2"
+   ],
+   "label": "משנה מדות א:ה"
+  },
+  {
+   "ref": "Sifrei Bamidbar 112:1",
+   "anchors": [
+    "Tamid 26b:3-4"
+   ],
+   "label": "ספרי במדבר קיב:א"
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 21:4",
+   "anchors": [
+    "Tamid 26b:3-4"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כא:ד"
+  },
+  {
+   "ref": "Sifrei Bamidbar 107:1",
+   "anchors": [
+    "Tamid 26b:3-4"
+   ],
+   "label": "ספרי במדבר קז:א"
+  },
+  {
+   "ref": "Sifrei Bamidbar 4:1",
+   "anchors": [
+    "Tamid 26b:3-4"
+   ],
+   "label": "ספרי במדבר ד:א"
+  },
+  {
+   "ref": "Sifrei Bamidbar 69:2",
+   "anchors": [
+    "Tamid 26b:3-4"
+   ],
+   "label": "ספרי במדבר סט:ב"
+  },
+  {
+   "ref": "Sifrei Bamidbar 35:1",
+   "anchors": [
+    "Tamid 26b:3-4"
+   ],
+   "label": "ספרי במדבר לה:א"
+  },
+  {
+   "ref": "Mishnah Middot 1:7",
+   "anchors": [
+    "Tamid 26b:6"
+   ],
+   "label": "משנה מדות א:ז"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 8:5",
+   "anchors": [
+    "Tamid 26b:2"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ח:ה"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 8:11",
+   "anchors": [
+    "Tamid 26b:6"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ח:יא"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 1:8",
+   "anchors": [
+    "Tamid 26b:8"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה א:ח"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 8:6",
+   "anchors": [
+    "Tamid 26b:9"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ח:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 18:2",
+   "anchors": [
+    "Tamid 26b:3",
+    "Tamid 26b:4"
+   ],
+   "text": "וגם את אחיך מטה לוי שבט אביך הקרב אתך וילוו עליך וישרתוך ואתה ובניך אתך לפני אהל העדת",
+   "label": "במדבר יח:ב"
+  },
+  {
+   "ref": "Numbers 18:4",
+   "anchors": [
+    "Tamid 26b:4"
+   ],
+   "text": "ונלוו עליך ושמרו את משמרת אהל מועד לכל עבדת האהל וזר לא יקרב אליכם",
+   "label": "במדבר יח:ד"
+  },
+  {
+   "ref": "I Kings 6:7",
+   "anchors": [
+    "Tamid 26b:7"
+   ],
+   "text": "והבית בהבנתו אבן שלמה מסע נבנה ומקבות והגרזן כל כלי ברזל לא נשמע בבית בהבנתו",
+   "label": "מלכים א ו:ז"
+  },
+  {
+   "ref": "I Kings 7:10",
+   "anchors": [
+    "Tamid 26b:8"
+   ],
+   "text": "ומיסד אבנים יקרות אבנים גדלות אבני עשר אמות ואבני שמנה אמות",
+   "label": "מלכים א ז:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 11,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 4,
+   "word": 25,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 7,
+   "word": 17,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 8,
+   "word": 10,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

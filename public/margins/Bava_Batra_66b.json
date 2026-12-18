@@ -1,0 +1,125 @@
+{
+ "ref": "Bava Batra 66b",
+ "scan": {
+  "width": 617.0,
+  "height": 848.0,
+  "left": {
+   "x": 32.6,
+   "end": 89.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      52.0,
+      58.8,
+      65.7,
+      72.5,
+      79.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.5,
+   "end": 572.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.4,
+      39.9,
+      52.7,
+      59.6,
+      66.4,
+      73.2,
+      80.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Immersion Pools 4:1",
+   "anchors": [
+    "Bava Batra 66b:1"
+   ],
+   "label": "משנה תורה, הלכות מקואות ד:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 248",
+   "anchors": [
+    "Bava Batra 66b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין רמח"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 11:24",
+   "anchors": [
+    "Bava Batra 66b:1"
+   ],
+   "label": "משנה תורה, הלכות כלים יא:כד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 78b:23",
+   "anchors": [
+    "Bava Batra 66b:5"
+   ],
+   "label": "בבא קמא עח:"
+  },
+  {
+   "ref": "Ketubot 69a:14",
+   "anchors": [
+    "Bava Batra 66b:6-67a:1"
+   ],
+   "label": "כתובות סט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:38",
+   "anchors": [
+    "Bava Batra 66b:4"
+   ],
+   "text": "וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם",
+   "label": "ויקרא יא:לח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "ref": "Yevamot 71b",
+ "scan": {
+  "width": 628.6,
+  "height": 852.1,
+  "left": {
+   "x": 45.0,
+   "end": 104.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.1,
+      56.9,
+      64.4,
+      72.0,
+      79.5,
+      87.1,
+      94.7,
+      102.4,
+      110.0,
+      117.5,
+      125.1,
+      132.6,
+      140.2,
+      147.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.2,
+   "end": 587.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.9,
+      43.7,
+      56.7,
+      64.4,
+      72.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      99.1,
+      109.6,
+      117.2,
+      124.7,
+      132.3,
+      139.8,
+      147.2,
+      154.6,
+      162.0,
+      169.4,
+      177.5,
+      184.8,
+      192.2,
+      199.6,
+      207.5,
+      215.3,
+      222.6,
+      230.0,
+      237.4,
+      244.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Red Heifer 11:3",
+   "anchors": [
+    "Yevamot 71b:10"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה יא:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 233",
+   "anchors": [
+    "Yevamot 71b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין רלג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 137a:26-27",
+   "anchors": [
+    "Yevamot 71b:2-3"
+   ],
+   "label": "שבת קלז."
+  },
+  {
+   "ref": "Otzar Midrashim, The Creation of the Embryo, Introduction 2",
+   "anchors": [
+    "Yevamot 71b:8"
+   ],
+   "label": "אוצר מדרשים, יצירת הולד, הקדמה ב"
+  },
+  {
+   "ref": "Niddah 30b:18",
+   "anchors": [
+    "Yevamot 71b:8"
+   ],
+   "label": "נדה ל:"
+  },
+  {
+   "ref": "Pesikta DeRav Kahana 28:4",
+   "anchors": [
+    "Yevamot 71b:14"
+   ],
+   "label": "פסיקתא דרב כהנא כח:ד"
+  },
+  {
+   "ref": "Yevamot 47b:12",
+   "anchors": [
+    "Yevamot 71b:17-18"
+   ],
+   "label": "יבמות מז:"
+  },
+  {
+   "ref": "Mishnah Shabbat 19:6",
+   "anchors": [
+    "Yevamot 71b:17"
+   ],
+   "label": "משנה שבת יט:ו"
+  },
+  {
+   "ref": "Shabbat 137a:28",
+   "anchors": [
+    "Yevamot 71b:17"
+   ],
+   "label": "שבת קלז."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Joshua 4:19",
+   "anchors": [
+    "Yevamot 71b:10"
+   ],
+   "text": "והעם עלו מן הירדן בעשור לחדש הראשון ויחנו בגלגל בקצה מזרח יריחו",
+   "label": "יהושע ד:יט"
+  },
+  {
+   "ref": "Joshua 5:10",
+   "anchors": [
+    "Yevamot 71b:12",
+    "Yevamot 71b:10"
+   ],
+   "text": "ויחנו בני ישראל בגלגל ויעשו את הפסח בארבעה עשר יום לחדש בערב בערבות יריחו",
+   "label": "יהושע ה:י"
+  },
+  {
+   "ref": "Joshua 5:2",
+   "anchors": [
+    "Yevamot 71b:14"
+   ],
+   "text": "בעת ההיא אמר יהוה אל יהושע עשה לך חרבות צרים ושוב מל את בני ישראל שנית",
+   "label": "יהושע ה:ב"
+  },
+  {
+   "ref": "Joshua 5:5",
+   "anchors": [
+    "Yevamot 71b:15"
+   ],
+   "text": "כי מלים היו כל העם היצאים וכל העם הילדים במדבר בדרך בצאתם ממצרים לא מלו",
+   "label": "יהושע ה:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 6,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 12,
+   "word": 9,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 14,
+   "word": 17,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 15,
+   "word": 5,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

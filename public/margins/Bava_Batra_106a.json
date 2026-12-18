@@ -1,0 +1,100 @@
+{
+ "ref": "Bava Batra 106a",
+ "scan": {
+  "width": 617.0,
+  "height": 848.0,
+  "left": {
+   "x": 55.6,
+   "end": 111.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.9,
+      41.3,
+      54.0,
+      60.9,
+      67.7,
+      74.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.4,
+   "end": 594.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      53.8,
+      60.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 28:12",
+   "anchors": [
+    "Bava Batra 106a:1",
+    "Bava Batra 106a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה כח:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 106a:1",
+    "Bava Batra 106a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 218",
+   "anchors": [
+    "Bava Batra 106a:1",
+    "Bava Batra 106a:2"
+   ],
+   "label": "טור, חושן משפט ריח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 218:15",
+   "anchors": [
+    "Bava Batra 106a:1",
+    "Bava Batra 106a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריח:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

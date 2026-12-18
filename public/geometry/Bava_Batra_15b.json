@@ -1,0 +1,2355 @@
+{
+  "ref": "Bava Batra 15b",
+  "width": 622.97998046875,
+  "sideCues": [
+    {
+      "left": 423,
+      "centerY": 355.6666666666667,
+      "width": 19.333333333333314,
+      "columnLeft": 408.6666666666667,
+      "lineCenterY": 346.3333333333333,
+      "role": "tosafot"
+    },
+    {
+      "left": 120,
+      "centerY": 717.8333333333333,
+      "width": 15.333333333333343,
+      "columnLeft": 105,
+      "lineCenterY": 707.3333333333334,
+      "role": "rashi"
+    }
+  ],
+  "lines": [
+    {
+      "left": 417.3333333333333,
+      "right": 438.6666666666667,
+      "centerY": 49.666666666666664,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.8199881178707225,
+      "firstKey": "2c4300b140f0173c658f4f72",
+      "lastKey": null,
+      "sources": [
+        6
+      ]
+    },
+    {
+      "left": 444,
+      "right": 517.3333333333334,
+      "centerY": 49.83333333333333,
+      "height": 11.666666666666664,
+      "role": "tosafot",
+      "confidence": 0.4526041666666667,
+      "firstKey": "f05aa50858e8d82b8ca78215",
+      "lastKey": "cf7c39473d7c6500b09453bb",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "left": 316.6666666666667,
+      "right": 411.6666666666667,
+      "centerY": 49.83333333333333,
+      "height": 8.333333333333336,
+      "role": "tosafot",
+      "confidence": 0.8362391774891775,
+      "firstKey": "3025286274498c7f64e5ad44",
+      "lastKey": "3d803dfe245026d880a2c5e5",
+      "sources": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "extraKeys": [
+        "b4559c447eb2dbabd5fd710a",
+        "73d536ae070f6ecc1a04296e",
+        "87ae3e8f1266980b0160fda5"
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 306.3333333333333,
+      "centerY": 50.83333333333333,
+      "height": 10.333333333333336,
+      "role": "rashi",
+      "confidence": 0.9616874376337706,
+      "firstKey": "bb2ca76892466f086d0a4bc3",
+      "lastKey": "8a8a128ba58d33cb6d3a5ce6",
+      "sources": [
+        10
+      ]
+    },
+    {
+      "left": 104.33333333333333,
+      "right": 306,
+      "centerY": 59.5,
+      "height": 9,
+      "role": "rashi",
+      "confidence": 0.9998719152354039,
+      "firstKey": "0d1434ec9953337051b8951c",
+      "lastKey": "b2d7b4bfa77abf9d3b7fa2f8",
+      "sources": [
+        16
+      ]
+    },
+    {
+      "left": 350.6666666666667,
+      "right": 455,
+      "centerY": 59.666666666666664,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.9651839930807263,
+      "firstKey": "242557f583e9286fc8ada362",
+      "lastKey": "56f9c1849b612aa73be713da",
+      "sources": [
+        15
+      ]
+    },
+    {
+      "left": 316.6666666666667,
+      "right": 517.3333333333334,
+      "centerY": 69.16666666666667,
+      "height": 9,
+      "role": "tosafot",
+      "confidence": 0.9864812619882894,
+      "firstKey": "bb2ca76892466f086d0a4bc3",
+      "lastKey": "14265718e80d8bdaaec2de13",
+      "sources": [
+        19
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 306.3333333333333,
+      "centerY": 69.66666666666667,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.992233026346515,
+      "firstKey": "feca04c7ef2b4292e8c27014",
+      "lastKey": "614bcf706453df8e5f2a6f63",
+      "sources": [
+        24
+      ]
+    },
+    {
+      "left": 316.6666666666667,
+      "right": 394.3333333333333,
+      "centerY": 78.66666666666667,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.49008928571428567,
+      "firstKey": null,
+      "lastKey": "4c2974ec660c819c72cf628d",
+      "sources": [
+        28
+      ]
+    },
+    {
+      "left": 398.6666666666667,
+      "right": 487,
+      "centerY": 79.33333333333333,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "8b36a10b090152ce3e76e03f",
+      "lastKey": null,
+      "sources": [
+        28
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 306.3333333333333,
+      "centerY": 79.5,
+      "height": 8.333333333333343,
+      "role": "rashi",
+      "confidence": 0.9998719152354039,
+      "firstKey": "b614adc2474799cd0397c6e8",
+      "lastKey": "8146ba283b8432efd0110d48",
+      "sources": [
+        29
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 89,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "56343e9a62086d99840e0541",
+      "lastKey": "a68316dec61c2e4e5562adbf",
+      "sources": [
+        34
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 89,
+      "height": 10,
+      "role": "rashi",
+      "confidence": 0.9995446252646344,
+      "firstKey": "7ad1db6a78e81e65365566a0",
+      "lastKey": "b9a5fc374794938ea0fc8a56",
+      "sources": [
+        35
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 98.83333333333334,
+      "height": 8.333333333333329,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "5139babd0841a47883039ecd",
+      "lastKey": "3d9f1433a13bddbf83e8fbcb",
+      "sources": [
+        39
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 99.83333333333334,
+      "height": 8.333333333333329,
+      "role": "rashi",
+      "confidence": 0.9997017423151133,
+      "firstKey": "bfe5d4493af99ceb7c222d97",
+      "lastKey": "73d536ae070f6ecc1a04296e",
+      "sources": [
+        40
+      ]
+    },
+    {
+      "left": 309,
+      "right": 395.3333333333333,
+      "centerY": 101.33333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9675,
+      "firstKey": "bb2ca76892466f086d0a4bc3",
+      "lastKey": null,
+      "sources": [
+        38
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 304.6666666666667,
+      "centerY": 101.33333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9713095238095238,
+      "firstKey": null,
+      "lastKey": "d831dab2e6068b8f1c7f0076",
+      "sources": [
+        38
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 108.33333333333333,
+      "height": 10,
+      "role": "tosafot",
+      "confidence": 0.9998894528508413,
+      "firstKey": "12f30925d9cd2962d04aa766",
+      "lastKey": "8b9f797e496d5d664b1f02c3",
+      "sources": [
+        43
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 110,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "fe721508a5267b779ed49fc4",
+      "lastKey": "2efb9f6d4c79bbaf81360020",
+      "sources": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "extraKeys": [
+        "6a2b750192793cb37706e160",
+        "3a516a141f4823beb94209ed",
+        "9ae4abad3f21b2eb20bf22cb"
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395,
+      "centerY": 112.33333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9940972222222222,
+      "firstKey": "f8ac355d9c7077c75e53c2cb",
+      "lastKey": "526eb63b0bf7015e09f96241",
+      "sources": [
+        45
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517,
+      "centerY": 118.33333333333333,
+      "height": 10,
+      "role": "tosafot",
+      "confidence": 0.9988024963291022,
+      "firstKey": "3ef73a6811a6e723efcb3c97",
+      "lastKey": "3a516a141f4823beb94209ed",
+      "sources": [
+        52,
+        55
+      ],
+      "extraKeys": [
+        "8b15f287ceaed9c4f1bddcfc"
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 120.33333333333333,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "327034b4e3eb87cd8b96465f",
+      "lastKey": "d7c90c17bfc563ac241c92cd",
+      "sources": [
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "extraKeys": [
+        "71b6e217d1cd20ca834471c3",
+        "a68316dec61c2e4e5562adbf",
+        "88ff41c13a2bbc794acb0e01"
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395.3333333333333,
+      "centerY": 123.66666666666666,
+      "height": 9.999999999999986,
+      "role": "gemara",
+      "confidence": 0.9909722222222223,
+      "firstKey": "78501fa41aab2820bcff4ed1",
+      "lastKey": "9a85c16fb8fed532a4efb1a7",
+      "sources": [
+        56
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517,
+      "centerY": 128.16666666666666,
+      "height": 8.999999999999986,
+      "role": "tosafot",
+      "confidence": 0.9998894528508413,
+      "firstKey": "fd1e2471bde7c96f1ad53c8b",
+      "lastKey": "69e274b984bf2e4370c7337a",
+      "sources": [
+        64
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 130.5,
+      "height": 8.333333333333329,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "0c26b0a4acc619ceb5715704",
+      "lastKey": "e5425009fa60874f780c9e2b",
+      "sources": [
+        67
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395,
+      "centerY": 134.66666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9940972222222222,
+      "firstKey": "f028a92403e30121c62378b8",
+      "lastKey": "fb08ed13a7a5690710449e2e",
+      "sources": [
+        68
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 138.5,
+      "height": 8.333333333333314,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "1f9623793c2c91325a45fd8e",
+      "lastKey": "825c141e6fbca7a04261bbb9",
+      "sources": [
+        70
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 140.83333333333331,
+      "height": 8.333333333333343,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "3d2df65dddb18cc22ae68164",
+      "lastKey": "a68316dec61c2e4e5562adbf",
+      "sources": [
+        71
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395,
+      "centerY": 146.16666666666669,
+      "height": 10.333333333333343,
+      "role": "gemara",
+      "confidence": 0.9940972222222222,
+      "firstKey": "31e5074f552a26d6c4757a2f",
+      "lastKey": "5df6f3e852ce1ad9a42645d3",
+      "sources": [
+        72
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 148.66666666666666,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "a3e297cb13f8b0cd43425a90",
+      "lastKey": "1e434796bf5f9c63e0ddffde",
+      "sources": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "extraKeys": [
+        "23e5aa37112d45b87768232c",
+        "c6824e5f1eb147d6cde625a1",
+        "b15d61ffcb9e995659523842",
+        "2264df78fe958abf145e9211"
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 151.33333333333334,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "3c485fa5e11f62bfd708be86",
+      "lastKey": "ae98990caa746d9683b1271f",
+      "sources": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "extraKeys": [
+        "759717c540de78abc1d45ea9",
+        "ea944852abcaf34a166ab141",
+        "2db85e47ac787bd0ae63f801",
+        "021f81e7db55819c29af486b",
+        "0d1434ec9953337051b8951c"
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395,
+      "centerY": 157.33333333333334,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9972222222222222,
+      "firstKey": "8b15f287ceaed9c4f1bddcfc",
+      "lastKey": "8410d9cecefa4e54b7901093",
+      "sources": [
+        88
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 158.33333333333334,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "799eca81725ae6987fd95e5c",
+      "lastKey": "fd8767d9977780bb2de98f09",
+      "sources": [
+        89,
+        90
+      ],
+      "extraKeys": [
+        "fb08ed13a7a5690710449e2e"
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 161.33333333333334,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "adab150e03dc4965b18d9517",
+      "lastKey": "a68316dec61c2e4e5562adbf",
+      "sources": [
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "extraKeys": [
+        "d16e3a40ca129bd30e8b17bd",
+        "630933fc73edd299d0d7ce20",
+        "a0b644dfa0461e910c126946"
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517,
+      "centerY": 168.33333333333334,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "aea34dee6950ba5edf3e2412",
+      "lastKey": "864b5e2f62acd08c47e3f1a0",
+      "sources": [
+        100
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395.3333333333333,
+      "centerY": 168.66666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9972222222222222,
+      "firstKey": "54faa70fc661a44a2f163e36",
+      "lastKey": "78501fa41aab2820bcff4ed1",
+      "sources": [
+        99
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 171.5,
+      "height": 8.333333333333314,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "de789c33c489e593a8727ba1",
+      "lastKey": "abd4d2758052700fffdcf3ad",
+      "sources": [
+        104
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517,
+      "centerY": 177.66666666666666,
+      "height": 10,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "31e5074f552a26d6c4757a2f",
+      "lastKey": "4fd25180f9ba40ec1d187ba7",
+      "sources": [
+        107
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 362.6666666666667,
+      "centerY": 179.66666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 1,
+      "firstKey": null,
+      "lastKey": "78501fa41aab2820bcff4ed1",
+      "sources": [
+        106
+      ]
+    },
+    {
+      "left": 370.3333333333333,
+      "right": 395,
+      "centerY": 179.83333333333331,
+      "height": 10.333333333333343,
+      "role": "gemara",
+      "confidence": 0.9008630952380953,
+      "firstKey": "8146ba283b8432efd0110d48",
+      "lastKey": null,
+      "sources": [
+        106
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 181.66666666666666,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "e2204b756175e49cc344ac5b",
+      "lastKey": "d96d83d79a9f2f936ac893d0",
+      "sources": [
+        112
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 188,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "00eb27e0d80502764dbd51fc",
+      "lastKey": "d7ea4a372df6ab29a2da65b0",
+      "sources": [
+        115
+      ]
+    },
+    {
+      "left": 367,
+      "right": 395.3333333333333,
+      "centerY": 190.66666666666666,
+      "height": 12,
+      "role": "gemara",
+      "confidence": 0.8958035714285714,
+      "firstKey": "8146ba283b8432efd0110d48",
+      "lastKey": null,
+      "sources": [
+        116
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 360.3333333333333,
+      "centerY": 190.83333333333334,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 1,
+      "firstKey": null,
+      "lastKey": "5086d5f5fee728d0a267dbc5",
+      "sources": [
+        116
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.33333333333334,
+      "centerY": 192,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "a68316dec61c2e4e5562adbf",
+      "lastKey": "614bcf706453df8e5f2a6f63",
+      "sources": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "extraKeys": [
+        "1c645148239faa14d2637ea6",
+        "a9efb2242096837f3f6452d0",
+        "64474af9e4d24e509427093e",
+        "de789c33c489e593a8727ba1"
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 198,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "3a516a141f4823beb94209ed",
+      "lastKey": "46f0110d99de922b1a74ab31",
+      "sources": [
+        125
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 201.83333333333331,
+      "height": 8.333333333333343,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "51aa599182b9ae034f60d8d3",
+      "lastKey": "062d1142198c2762bef09253",
+      "sources": [
+        132
+      ]
+    },
+    {
+      "left": 366.6666666666667,
+      "right": 395.3333333333333,
+      "centerY": 202,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.99,
+      "firstKey": "78501fa41aab2820bcff4ed1",
+      "lastKey": "78501fa41aab2820bcff4ed1",
+      "sources": [
+        128
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 357.3333333333333,
+      "centerY": 202.16666666666666,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 1,
+      "firstKey": "8146ba283b8432efd0110d48",
+      "lastKey": "d3f4e61f89280b86a717045e",
+      "sources": [
+        129,
+        130
+      ],
+      "extraKeys": [
+        "e40b0a42958f964c356c68ed"
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 207.66666666666666,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "3ef73a6811a6e723efcb3c97",
+      "lastKey": "cf481e116a8523471f2b4b02",
+      "sources": [
+        134
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 212.66666666666669,
+      "height": 7.333333333333343,
+      "role": "rashi",
+      "confidence": 0.9997017423151133,
+      "firstKey": "033f0ccc168825b650d9fd64",
+      "lastKey": "de2ad9ea262d991002c8002d",
+      "sources": [
+        137,
+        138,
+        139
+      ],
+      "extraKeys": [
+        "2c2f12e5c80fc0525e7ca390",
+        "63645e268c8824b52e42476a"
+      ]
+    },
+    {
+      "left": 365.3333333333333,
+      "right": 395.3333333333333,
+      "centerY": 213.16666666666669,
+      "height": 9.666666666666657,
+      "role": "gemara",
+      "confidence": 0.99,
+      "firstKey": "b47eb13b6ff163f9aafac50f",
+      "lastKey": null,
+      "sources": [
+        136
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 357,
+      "centerY": 213.33333333333334,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 1,
+      "firstKey": null,
+      "lastKey": "78501fa41aab2820bcff4ed1",
+      "sources": [
+        136
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 217.33333333333331,
+      "height": 8.666666666666657,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "1f63eff92173ab1ed5713a1f",
+      "lastKey": "2c288e975694cf9b18d00c08",
+      "sources": [
+        142,
+        143,
+        144,
+        145
+      ],
+      "extraKeys": [
+        "ec8aa9604a181dfb8637e9e0",
+        "68279a02aa28e1bb0ec628a2",
+        "2830e339f05e556711053e66"
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 222.66666666666666,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "02d12542a1c0c5fdc10ecd94",
+      "lastKey": "cf481e116a8523471f2b4b02",
+      "sources": [
+        149,
+        150,
+        151,
+        152,
+        153
+      ],
+      "extraKeys": [
+        "761b01dd92229fba117ce541",
+        "c33bae59f95b997039b6e05a",
+        "73e04b690c722403c354e74b"
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395.3333333333333,
+      "centerY": 224.5,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "8146ba283b8432efd0110d48",
+      "lastKey": "8146ba283b8432efd0110d48",
+      "sources": [
+        148
+      ]
+    },
+    {
+      "left": 408.6666666666667,
+      "right": 497,
+      "centerY": 227.5,
+      "height": 7,
+      "role": "tosafot",
+      "confidence": 0.997475659747393,
+      "firstKey": "7bcf65e34e0414c0d238d3d2",
+      "lastKey": "ae381c186056ddd4c2ae25ef",
+      "sources": [
+        156
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 232.83333333333331,
+      "height": 8.333333333333343,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "3a516a141f4823beb94209ed",
+      "lastKey": "c69438a55c73c618d6c1848d",
+      "sources": [
+        159
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395,
+      "centerY": 235.66666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9890972222222223,
+      "firstKey": "9a85c16fb8fed532a4efb1a7",
+      "lastKey": "b41aaacb08e29008a9ea24bb",
+      "sources": [
+        160
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517,
+      "centerY": 237.83333333333331,
+      "height": 7.666666666666657,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "a3e297cb13f8b0cd43425a90",
+      "lastKey": "b47eb13b6ff163f9aafac50f",
+      "sources": [
+        162
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.33333333333334,
+      "centerY": 243,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "6377dc237a5dd596be5bd37f",
+      "lastKey": "259737b61a34f2b26ed47d60",
+      "sources": [
+        165,
+        166,
+        167,
+        168
+      ],
+      "extraKeys": [
+        "48990f038cf6bd45d7185b3e",
+        "3a516a141f4823beb94209ed",
+        "090f0a26689bdaff6ad203e5",
+        "aaf87aeb05acdb4e3eb5d74f"
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395.3333333333333,
+      "centerY": 247,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "a15875e2f3d813c759a206d6",
+      "lastKey": "7e434433845ce4fd6fca545b",
+      "sources": [
+        169
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517,
+      "centerY": 247.33333333333334,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "b9af4a264e23b632a2fa1e9f",
+      "lastKey": "beaf72802fe8bb36cda217de",
+      "sources": [
+        171
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.66666666666666,
+      "centerY": 253.33333333333331,
+      "height": 7.999999999999972,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "8b97d4146a21787dc5b92e2a",
+      "lastKey": "3a516a141f4823beb94209ed",
+      "sources": [
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "extraKeys": [
+        "d7ea4a372df6ab29a2da65b0",
+        "e2204b756175e49cc344ac5b",
+        "b72df9e03c08c3b510209887"
+      ]
+    },
+    {
+      "left": 427.6666666666667,
+      "right": 498.3333333333333,
+      "centerY": 257.1666666666667,
+      "height": 7.000000000000028,
+      "role": "tosafot",
+      "confidence": 0.8828801510893843,
+      "firstKey": "3ef73a6811a6e723efcb3c97",
+      "lastKey": "ed4e437ffd66788549ae736b",
+      "sources": [
+        180
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395,
+      "centerY": 258.16666666666663,
+      "height": 10.333333333333314,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "e128d9d4e3fbcce771daa674",
+      "lastKey": "9ce562f61371b8968a60f890",
+      "sources": [
+        178
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.33333333333334,
+      "centerY": 263.5,
+      "height": 8.333333333333371,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "8410d9cecefa4e54b7901093",
+      "lastKey": "6bec47cd5a1d1b747c15b7ac",
+      "sources": [
+        182
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 266.6666666666667,
+      "height": 10,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "4daf41e2198157ff49c1a58d",
+      "lastKey": "c69438a55c73c618d6c1848d",
+      "sources": [
+        183
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395.3333333333333,
+      "centerY": 269.3333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "e6ca511524db5cee8e9a136c",
+      "lastKey": "22f10c39564af7d3c4397dd7",
+      "sources": [
+        185
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.66666666666666,
+      "centerY": 273.6666666666667,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "b592b2efbe02a52307a50fb1",
+      "lastKey": "d7de34bee4cddb55ecfa7a1f",
+      "sources": [
+        188
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 481.6666666666667,
+      "centerY": 276.8333333333333,
+      "height": 7,
+      "role": "tosafot",
+      "confidence": 0.9713298264140597,
+      "firstKey": "75390a4a535d596a6eac8cc9",
+      "lastKey": "43e12ece99e8a36530d44a09",
+      "sources": [
+        190,
+        191,
+        192
+      ],
+      "extraKeys": [
+        "904c3307ee265f75abbd06c2"
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395.3333333333333,
+      "centerY": 280.6666666666667,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "14daeee011b68b1c1e58ecf9",
+      "lastKey": "0ad32b204c0adb9c7d78ff7f",
+      "sources": [
+        193
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.66666666666666,
+      "centerY": 284,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "05ec787e543de73f35035a83",
+      "lastKey": "033f0ccc168825b650d9fd64",
+      "sources": [
+        196
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 286.5,
+      "height": 9,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "178792dd27927c4717b02ea1",
+      "lastKey": "93c557a5ae4715f3c4706e50",
+      "sources": [
+        197
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395.3333333333333,
+      "centerY": 291.8333333333333,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "a68316dec61c2e4e5562adbf",
+      "lastKey": "c0921a830e65d63559a54730",
+      "sources": [
+        200
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.33333333333334,
+      "centerY": 294.3333333333333,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "738bf4d421bbf0804dd4efdc",
+      "lastKey": "cf481e116a8523471f2b4b02",
+      "sources": [
+        201
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 296.1666666666667,
+      "height": 9,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "904c3307ee265f75abbd06c2",
+      "lastKey": "b1bca420a67f38edaa884c42",
+      "sources": [
+        206
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395,
+      "centerY": 303,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9890972222222223,
+      "firstKey": "738bf4d421bbf0804dd4efdc",
+      "lastKey": "07a1953b8f13e4130ea34daf",
+      "sources": [
+        207
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.66666666666666,
+      "centerY": 304.5,
+      "height": 8.333333333333371,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "8b97d4146a21787dc5b92e2a",
+      "lastKey": "dea804d43e76af314a57958e",
+      "sources": [
+        210
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 306.5,
+      "height": 9,
+      "role": "tosafot",
+      "confidence": 0.9995446252646344,
+      "firstKey": "1f9623793c2c91325a45fd8e",
+      "lastKey": "5390696273f5b7453868f635",
+      "sources": [
+        211
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395.3333333333333,
+      "centerY": 314.3333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "eef83bcecfbeeb70e17aefea",
+      "lastKey": "0ad32b204c0adb9c7d78ff7f",
+      "sources": [
+        214
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.33333333333334,
+      "centerY": 314.6666666666667,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "ec91309ca29122b69123df81",
+      "lastKey": "26efe260a9d4f934086fd693",
+      "sources": [
+        215,
+        216,
+        217,
+        218,
+        219
+      ],
+      "extraKeys": [
+        "2830e339f05e556711053e66",
+        "9329a5d5a184813da851c4af",
+        "68279a02aa28e1bb0ec628a2"
+      ]
+    },
+    {
+      "left": 408.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 317.16666666666663,
+      "height": 7.666666666666686,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "cb106810cf8c73ff26991f02",
+      "lastKey": "30754b4ee8bc909283ce772d",
+      "sources": [
+        224
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 325.16666666666663,
+      "height": 8.333333333333314,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "31b439d7b67061b5bac42890",
+      "lastKey": "021f81e7db55819c29af486b",
+      "sources": [
+        228
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395.3333333333333,
+      "centerY": 325.6666666666667,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "22f10c39564af7d3c4397dd7",
+      "lastKey": "e2204b756175e49cc344ac5b",
+      "sources": [
+        227
+      ]
+    },
+    {
+      "left": 408.6666666666667,
+      "right": 517.3333333333334,
+      "centerY": 326.33333333333337,
+      "height": 8.666666666666686,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "e00ce062fb19a554fab324cd",
+      "lastKey": "994d8c7df025d6dd82cc4474",
+      "sources": [
+        230,
+        231,
+        232,
+        233,
+        234
+      ],
+      "extraKeys": [
+        "9d9f7768551b029026d61772",
+        "1a51da4d01a3e5cbe8483730",
+        "7a8696fbfe2f89705ac3640e"
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.33333333333334,
+      "centerY": 335.3333333333333,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "797f19a13ae5f35f16ef7004",
+      "lastKey": "009e27d0f90f8e715dde1afe",
+      "sources": [
+        236
+      ]
+    },
+    {
+      "left": 408.6666666666667,
+      "right": 517.3333333333334,
+      "centerY": 336.6666666666667,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.999975659747393,
+      "firstKey": "bb30b3ea59481ce821709da5",
+      "lastKey": "8b97d4146a21787dc5b92e2a",
+      "sources": [
+        239
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395.3333333333333,
+      "centerY": 336.6666666666667,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "dd3ca686fd43ffb826c3c6b0",
+      "lastKey": "1c7fe04578f8fb3385b8276a",
+      "sources": [
+        237
+      ]
+    },
+    {
+      "left": 104.66666666666667,
+      "right": 214.66666666666666,
+      "centerY": 345.5,
+      "height": 8.333333333333371,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "5390696273f5b7453868f635",
+      "lastKey": "8daad72004f3fbe1557343a4",
+      "sources": [
+        241
+      ]
+    },
+    {
+      "left": 408.6666666666667,
+      "right": 517.3333333333334,
+      "centerY": 346.3333333333333,
+      "height": 8,
+      "role": "tosafot",
+      "confidence": 0.9958089930807263,
+      "firstKey": "4387920bae30e74021fec09f",
+      "lastKey": "09f6db25b34901e58df71620",
+      "sources": [
+        243
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 395.3333333333333,
+      "centerY": 347.8333333333333,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9922222222222222,
+      "firstKey": "2028c2b4e8ed1c9e99cf3933",
+      "lastKey": "1f63eff92173ab1ed5713a1f",
+      "sources": [
+        242
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 355.6666666666667,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "89fa7322f7cb5b68540b375b",
+      "lastKey": "740ece9242011b665bafd876",
+      "sources": [
+        246
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 395.3333333333333,
+      "centerY": 359.1666666666667,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9872222222222223,
+      "firstKey": "eb92797bd7728bb5ded12388",
+      "lastKey": "738bf4d421bbf0804dd4efdc",
+      "sources": [
+        248
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 365.83333333333337,
+      "height": 8.333333333333314,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "8525530620eff19f4cfbd4d0",
+      "lastKey": "8daad72004f3fbe1557343a4",
+      "sources": [
+        252
+      ]
+    },
+    {
+      "left": 501,
+      "right": 517,
+      "centerY": 369.8333333333333,
+      "height": 9,
+      "role": "tosafot",
+      "confidence": 0.4908468614718614,
+      "firstKey": "c4dc1053a5ccae58fc990041",
+      "lastKey": null,
+      "sources": [
+        256
+      ]
+    },
+    {
+      "left": 227.33333333333334,
+      "right": 496.6666666666667,
+      "centerY": 370.1666666666667,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9564285714285714,
+      "firstKey": null,
+      "lastKey": "62defde0986e79e593f9f39b",
+      "sources": [
+        256
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.33333333333334,
+      "centerY": 375.83333333333337,
+      "height": 8.333333333333314,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "f8113f6c52e25e48ab2e9cf1",
+      "lastKey": "7ece521ff8858fc1dedd3eb0",
+      "sources": [
+        259
+      ]
+    },
+    {
+      "left": 500.3333333333333,
+      "right": 517.3333333333334,
+      "centerY": 381.16666666666663,
+      "height": 10.333333333333314,
+      "role": "gemara",
+      "confidence": 0.5753138528138528,
+      "firstKey": "4085b4ec7fbacbbe0cdcdadc",
+      "lastKey": null,
+      "sources": [
+        262
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 494,
+      "centerY": 381.3333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9839285714285715,
+      "firstKey": null,
+      "lastKey": "346deace86011d1ec2639c75",
+      "sources": [
+        262
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 386.3333333333333,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "a9f3231b43d8372fa827935a",
+      "lastKey": "cedadfb6f4d61e4acdd1fb60",
+      "sources": [
+        264
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517.3333333333334,
+      "centerY": 392.5,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9469940476190477,
+      "firstKey": "a68316dec61c2e4e5562adbf",
+      "lastKey": "b81c02cac5331a4639d31fc5",
+      "sources": [
+        266
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 396.3333333333333,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "a28af76f3698ca9031173110",
+      "lastKey": "c2b8076ce87df3b1074692b9",
+      "sources": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        276
+      ],
+      "extraKeys": [
+        "3025286274498c7f64e5ad44",
+        "67a057fb85d55eaa1da711ad",
+        "0d17898dfddd0eee80f0b937",
+        "824ce6422cff860284dcba32"
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517,
+      "centerY": 403.6666666666667,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9964285714285713,
+      "firstKey": "983b305684328fdd70f59825",
+      "lastKey": "fd14915ef218310d94ffda2a",
+      "sources": [
+        279,
+        280
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 406.6666666666667,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "24afc5bb8b03dbe670adfd01",
+      "lastKey": "4c3a2e0ec651ad8776aea8bd",
+      "sources": [
+        283,
+        284,
+        285
+      ],
+      "extraKeys": [
+        "adf08dba5a335afe7e8ae411",
+        "1e96082596a7c8469a1e3792",
+        "c2b8076ce87df3b1074692b9"
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517.3333333333334,
+      "centerY": 415.16666666666663,
+      "height": 10.333333333333314,
+      "role": "gemara",
+      "confidence": 0.9734226190476191,
+      "firstKey": "6b67f12c03a71644b2219dc6",
+      "lastKey": "864b5e2f62acd08c47e3f1a0",
+      "sources": [
+        288
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 416.83333333333337,
+      "height": 8.333333333333314,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "0a411f52dd2c40d079d9f917",
+      "lastKey": "46cb8760f00a85c45f04b368",
+      "sources": [
+        289
+      ]
+    },
+    {
+      "left": 479,
+      "right": 517,
+      "centerY": 426.16666666666663,
+      "height": 10.333333333333314,
+      "role": "gemara",
+      "confidence": 0.5222470238095237,
+      "firstKey": "623d9092bc85dabc9d2d46de",
+      "lastKey": null,
+      "sources": [
+        293,
+        297
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 472,
+      "centerY": 426.3333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9600000000000001,
+      "firstKey": "75390a4a535d596a6eac8cc9",
+      "lastKey": "ab12f077405f87855dffee1d",
+      "sources": [
+        293,
+        294
+      ],
+      "extraKeys": [
+        "ec8aa9604a181dfb8637e9e0"
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 426.6666666666667,
+      "height": 10,
+      "role": "rashi",
+      "confidence": 0.9995446252646344,
+      "firstKey": "ec012316feaae8fb36dd5f99",
+      "lastKey": "2d1a76638798d58370057463",
+      "sources": [
+        296
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 437.3333333333333,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "ee874f115cbe0c314c82fad7",
+      "lastKey": "0549359972e36df9eaef59b3",
+      "sources": [
+        302,
+        303,
+        304,
+        305,
+        306,
+        307
+      ],
+      "extraKeys": [
+        "55f567bf488d87a9180f8984",
+        "700df723b45d48d7a52a5658",
+        "3292cfde613f159493ce4fdd",
+        "0d1434ec9953337051b8951c",
+        "2264df78fe958abf145e9211"
+      ]
+    },
+    {
+      "left": 479.6666666666667,
+      "right": 517,
+      "centerY": 437.5,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.49937448686371094,
+      "firstKey": "3a516a141f4823beb94209ed",
+      "lastKey": null,
+      "sources": [
+        301
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 472.3333333333333,
+      "centerY": 437.5,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.935,
+      "firstKey": null,
+      "lastKey": "a72cfb87737c6c3251bd25cc",
+      "sources": [
+        301
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 447.3333333333333,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": "7e9f9591abeb29d4be5f166b",
+      "lastKey": "c8b2af1eb9e56188c4a5921b",
+      "sources": [
+        311
+      ]
+    },
+    {
+      "left": 480.6666666666667,
+      "right": 517.3333333333334,
+      "centerY": 448.6666666666667,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.5811160714285715,
+      "firstKey": "77431966e79ecefe3c711ddc",
+      "lastKey": null,
+      "sources": [
+        313
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 472,
+      "centerY": 448.8333333333333,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.935,
+      "firstKey": null,
+      "lastKey": "3be0cd2b06c219329b68831f",
+      "sources": [
+        313
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 457.83333333333337,
+      "height": 8.333333333333314,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 474,
+      "right": 517.3333333333334,
+      "centerY": 460,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.6130803571428571,
+      "firstKey": "77431966e79ecefe3c711ddc",
+      "lastKey": null,
+      "sources": [
+        321
+      ]
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 467.3333333333333,
+      "centerY": 460,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9516666666666668,
+      "firstKey": null,
+      "lastKey": "b592b2efbe02a52307a50fb1",
+      "sources": [
+        321
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 468.16666666666663,
+      "height": 8.333333333333314,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 228,
+      "right": 517,
+      "centerY": 471.3333333333333,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.977827380952381,
+      "firstKey": "2d1a76638798d58370057463",
+      "lastKey": "b7793cb682627b436584afe1",
+      "sources": [
+        331
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 214.33333333333334,
+      "centerY": 478.5,
+      "height": 8.333333333333371,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517,
+      "centerY": 482.6666666666667,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 1,
+      "firstKey": "60c5dac68907dc3bfa03259b",
+      "lastKey": "caff5b21218080328a6684ed",
+      "sources": [
+        337
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.33333333333334,
+      "centerY": 488.6666666666667,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517,
+      "centerY": 493.8333333333333,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9628571428571429,
+      "firstKey": "caff5b21218080328a6684ed",
+      "lastKey": "114677ee402fcd95e80dce02",
+      "sources": [
+        342
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 214.33333333333334,
+      "centerY": 499,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 228,
+      "right": 517,
+      "centerY": 505,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.977827380952381,
+      "firstKey": null,
+      "lastKey": "0ad32b204c0adb9c7d78ff7f",
+      "sources": [
+        348
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 509.1666666666667,
+      "height": 8.333333333333371,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517.3333333333334,
+      "centerY": 516.3333333333334,
+      "height": 10.000000000000057,
+      "role": "gemara",
+      "confidence": 0.977827380952381,
+      "firstKey": "1f63eff92173ab1ed5713a1f",
+      "lastKey": "3c485fa5e11f62bfd708be86",
+      "sources": [
+        357
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 214.66666666666666,
+      "centerY": 519.3333333333334,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517.3333333333334,
+      "centerY": 527.5,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.9628571428571429,
+      "firstKey": "2ec9552de928bf01b46132da",
+      "lastKey": "824ce6422cff860284dcba32",
+      "sources": [
+        367
+      ]
+    },
+    {
+      "left": 105,
+      "right": 214.66666666666666,
+      "centerY": 529.6666666666667,
+      "height": 6.666666666666629,
+      "role": "rashi",
+      "confidence": 0.9770589930807264,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517.3333333333334,
+      "centerY": 538.6666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.8751190476190477,
+      "firstKey": "deafc1b1ac0d1ed11de378c6",
+      "lastKey": "d3fbeeb8dab358ceced9f1d0",
+      "sources": [
+        377
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 214.66666666666666,
+      "centerY": 539.6666666666666,
+      "height": 8,
+      "role": "rashi",
+      "confidence": 0.999975659747393,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 227.66666666666666,
+      "right": 517,
+      "centerY": 549.6666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.973125,
+      "firstKey": "f2a38064d8ba3f24520a83cb",
+      "lastKey": "55663480f74176b1a821239c",
+      "sources": [
+        386
+      ]
+    },
+    {
+      "left": 119.33333333333333,
+      "right": 133.33333333333334,
+      "centerY": 549.6666666666667,
+      "height": 6.666666666666629,
+      "role": "rashi",
+      "confidence": 0.7959107369183414,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": []
+    },
+    {
+      "left": 276.6666666666667,
+      "right": 517.3333333333334,
+      "centerY": 560.8333333333334,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.8561805555555555,
+      "firstKey": "efcc4fc9b5e97e7694cdfa7c",
+      "lastKey": null,
+      "sources": [
+        392
+      ]
+    },
+    {
+      "left": 217.66666666666666,
+      "right": 270.6666666666667,
+      "centerY": 561,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9372619047619049,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": [
+        392
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 211.66666666666666,
+      "centerY": 561,
+      "height": 10,
+      "role": "rashi",
+      "confidence": 0.743655303030303,
+      "firstKey": null,
+      "lastKey": "47e9a1603326620b927073fb",
+      "sources": [
+        392
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 212.66666666666666,
+      "centerY": 572.3333333333334,
+      "height": 10,
+      "role": "rashi",
+      "confidence": 0.9079022988505747,
+      "firstKey": null,
+      "lastKey": "4c3a2e0ec651ad8776aea8bd",
+      "sources": [
+        396
+      ]
+    },
+    {
+      "left": 219.33333333333334,
+      "right": 517.3333333333334,
+      "centerY": 572.5,
+      "height": 11,
+      "role": "gemara",
+      "confidence": 0.6681042568542568,
+      "firstKey": "fbddd0bd0a7b2d4fd04bfd9b",
+      "lastKey": null,
+      "sources": [
+        396
+      ]
+    },
+    {
+      "left": 105,
+      "right": 517,
+      "centerY": 583.3333333333334,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.6144931457431457,
+      "firstKey": "a8668aed13f2fb52ef604ff9",
+      "lastKey": "dacf7ee31fce3bb90495dba3",
+      "sources": [
+        401
+      ]
+    },
+    {
+      "left": 432,
+      "right": 517,
+      "centerY": 594.3333333333334,
+      "height": 10,
+      "role": "tosafot",
+      "confidence": 0.5019246031746032,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": [
+        406
+      ]
+    },
+    {
+      "left": 369,
+      "right": 427,
+      "centerY": 594.3333333333334,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.5314484126984127,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": [
+        406
+      ]
+    },
+    {
+      "left": 105,
+      "right": 363.6666666666667,
+      "centerY": 594.6666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9330357142857142,
+      "firstKey": null,
+      "lastKey": "a2b36cf76922cdd72972871e",
+      "sources": [
+        406
+      ]
+    },
+    {
+      "left": 367,
+      "right": 429.6666666666667,
+      "centerY": 605.6666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.7164632936507938,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": [
+        410
+      ]
+    },
+    {
+      "left": 436.6666666666667,
+      "right": 517,
+      "centerY": 605.8333333333334,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.6395833333333333,
+      "firstKey": "bb30b3ea59481ce821709da5",
+      "lastKey": null,
+      "sources": [
+        410
+      ]
+    },
+    {
+      "left": 105,
+      "right": 359.6666666666667,
+      "centerY": 606.1666666666666,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.6130357142857142,
+      "firstKey": null,
+      "lastKey": "8cb120d9d561f6ef9ed8b5a0",
+      "sources": [
+        410
+      ]
+    },
+    {
+      "left": 367.3333333333333,
+      "right": 404.6666666666667,
+      "centerY": 617,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.945,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": [
+        415
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 360.6666666666667,
+      "centerY": 617,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.7304464285714286,
+      "firstKey": null,
+      "lastKey": "7f195922eeb31173e3de6aad",
+      "sources": [
+        415
+      ]
+    },
+    {
+      "left": 412,
+      "right": 517.3333333333334,
+      "centerY": 617.3333333333333,
+      "height": 10.666666666666629,
+      "role": "gemara",
+      "confidence": 0.4974746852764095,
+      "firstKey": "47f5424188a38304ed469783",
+      "lastKey": null,
+      "sources": [
+        415
+      ]
+    },
+    {
+      "left": 369.6666666666667,
+      "right": 407,
+      "centerY": 628.1666666666667,
+      "height": 10.333333333333371,
+      "role": "gemara",
+      "confidence": 0.9064583333333334,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": [
+        420
+      ]
+    },
+    {
+      "left": 412.6666666666667,
+      "right": 517,
+      "centerY": 628.5,
+      "height": 11,
+      "role": "tosafot",
+      "confidence": 0.531235632183908,
+      "firstKey": null,
+      "lastKey": null,
+      "sources": [
+        420
+      ]
+    },
+    {
+      "left": 105,
+      "right": 363.6666666666667,
+      "centerY": 628.5,
+      "height": 10.333333333333258,
+      "role": "gemara",
+      "confidence": 0.9070535714285715,
+      "firstKey": null,
+      "lastKey": "0549359972e36df9eaef59b3",
+      "sources": [
+        420
+      ]
+    },
+    {
+      "left": 413.6666666666667,
+      "right": 517,
+      "centerY": 639.6666666666667,
+      "height": 8.666666666666629,
+      "role": "tosafot",
+      "confidence": 0.7139172824302135,
+      "firstKey": "6b0847a06d734d31736d133c",
+      "lastKey": null,
+      "sources": [
+        427
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 408.3333333333333,
+      "centerY": 639.8333333333334,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.8450892857142858,
+      "firstKey": null,
+      "lastKey": "79348a5edeae722bf08477a4",
+      "sources": [
+        427
+      ]
+    },
+    {
+      "left": 411.6666666666667,
+      "right": 517.3333333333334,
+      "centerY": 650.6666666666666,
+      "height": 10,
+      "role": "tosafot",
+      "confidence": 0.6142757936507937,
+      "firstKey": "008b82ae192fce707ab4eded",
+      "lastKey": null,
+      "sources": [
+        431
+      ]
+    },
+    {
+      "left": 105,
+      "right": 407.3333333333333,
+      "centerY": 650.8333333333333,
+      "height": 10.333333333333371,
+      "role": "gemara",
+      "confidence": 0.9101785714285715,
+      "firstKey": null,
+      "lastKey": "7f5f9a04b97a74c0cd1e86ba",
+      "sources": [
+        431
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 517,
+      "centerY": 662.1666666666666,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.5925288600288601,
+      "firstKey": "22f119f9018cdb1891630033",
+      "lastKey": "aa58f2e3c6cc18f3e55f4d20",
+      "sources": [
+        436
+      ]
+    },
+    {
+      "left": 201.66666666666666,
+      "right": 517,
+      "centerY": 673.1666666666666,
+      "height": 9,
+      "role": "gemara",
+      "confidence": 0.8599404761904763,
+      "firstKey": "d0a78239f7f7eebc8435afde",
+      "lastKey": null,
+      "sources": [
+        440
+      ]
+    },
+    {
+      "left": 105.33333333333333,
+      "right": 195.33333333333334,
+      "centerY": 673.5,
+      "height": 9,
+      "role": "rashi",
+      "confidence": 0.5877565836940837,
+      "firstKey": null,
+      "lastKey": "3ef73a6811a6e723efcb3c97",
+      "sources": [
+        440
+      ]
+    },
+    {
+      "left": 200.66666666666666,
+      "right": 517,
+      "centerY": 684.6666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.8610565476190475,
+      "firstKey": "a4a1bba60456a8f9fa99826f",
+      "lastKey": null,
+      "sources": [
+        444
+      ]
+    },
+    {
+      "left": 105,
+      "right": 194.66666666666666,
+      "centerY": 684.8333333333334,
+      "height": 9,
+      "role": "rashi",
+      "confidence": 0.7335730579308068,
+      "firstKey": null,
+      "lastKey": "e5014dfa1104afd1adb8523f",
+      "sources": [
+        444
+      ]
+    },
+    {
+      "left": 203.66666666666666,
+      "right": 517,
+      "centerY": 695.6666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.9142708333333334,
+      "firstKey": "e7a6b35f6f089f14f72dac73",
+      "lastKey": null,
+      "sources": [
+        449
+      ]
+    },
+    {
+      "left": 105,
+      "right": 197,
+      "centerY": 696,
+      "height": 10,
+      "role": "rashi",
+      "confidence": 0.6393637265512265,
+      "firstKey": null,
+      "lastKey": "e5425009fa60874f780c9e2b",
+      "sources": [
+        449
+      ]
+    },
+    {
+      "left": 201,
+      "right": 517,
+      "centerY": 707.3333333333334,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.8865624999999999,
+      "firstKey": "ec3167725474a1a8ce26477a",
+      "lastKey": null,
+      "sources": [
+        453
+      ]
+    },
+    {
+      "left": 105,
+      "right": 197,
+      "centerY": 707.3333333333334,
+      "height": 10,
+      "role": "rashi",
+      "confidence": 0.49815340909090916,
+      "firstKey": null,
+      "lastKey": "178792dd27927c4717b02ea1",
+      "sources": [
+        453
+      ]
+    }
+  ]
+}

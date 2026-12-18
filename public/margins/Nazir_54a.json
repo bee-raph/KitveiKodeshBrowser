@@ -1,0 +1,236 @@
+{
+ "ref": "Nazir 54a",
+ "scan": {
+  "width": 630.8,
+  "height": 850.0,
+  "left": {
+   "x": 42.0,
+   "end": 99.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      23.8,
+      34.2,
+      49.9,
+      57.5,
+      65.0,
+      72.6,
+      80.1,
+      87.6,
+      95.4,
+      102.9,
+      110.4,
+      118.0,
+      125.5,
+      133.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.0,
+   "end": 581.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.5,
+      49.4,
+      56.9,
+      64.5,
+      72.0,
+      79.6,
+      87.1,
+      94.6,
+      102.2,
+      109.7,
+      117.3,
+      124.8,
+      132.3,
+      139.9,
+      147.4,
+      155.0,
+      162.5,
+      170.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      198.5,
+      208.3,
+      215.8,
+      223.4,
+      230.9,
+      238.5,
+      246.0,
+      253.5,
+      281.5,
+      291.2,
+      298.8,
+      306.3,
+      313.9,
+      321.4,
+      329.0,
+      336.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 7:4",
+   "anchors": [
+    "Nazir 54a:1"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 7:5",
+   "anchors": [
+    "Nazir 54a:1"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ז:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 7:6",
+   "anchors": [
+    "Nazir 54a:1"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 3:2",
+   "anchors": [
+    "Nazir 54a:1",
+    "Nazir 54a:4"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ג:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 1:13",
+   "anchors": [
+    "Nazir 54a:2"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת א:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:6",
+   "anchors": [
+    "Nazir 54a:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:7",
+   "anchors": [
+    "Nazir 54a:10"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nazir 49b:4",
+   "anchors": [
+    "Nazir 54a:9-54b:1"
+   ],
+   "label": "נזיר מט:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 19:16",
+   "anchors": [
+    "Nazir 54a:1"
+   ],
+   "text": "וכל אשר יגע על פני השדה בחלל חרב או במת או בעצם אדם או בקבר יטמא שבעת ימים",
+   "label": "במדבר יט:טז"
+  },
+  {
+   "ref": "Numbers 19:18",
+   "anchors": [
+    "Nazir 54a:1"
+   ],
+   "text": "ולקח אזוב וטבל במים איש טהור והזה על האהל ועל כל הכלים ועל הנפשות אשר היו שם ועל הנגע בעצם או בחלל או במת או בקבר",
+   "label": "במדבר יט:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 15,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

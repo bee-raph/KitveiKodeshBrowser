@@ -1,0 +1,184 @@
+{
+ "ref": "Bava Batra 155a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 51.7,
+   "end": 107.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      41.3,
+      55.2,
+      62.1,
+      68.9,
+      75.7,
+      82.6,
+      89.4,
+      96.3,
+      103.1,
+      109.9,
+      116.8,
+      123.6,
+      130.5,
+      137.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.1,
+   "end": 590.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.6,
+      55.4,
+      62.2,
+      69.1,
+      75.9,
+      82.8,
+      89.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 29:16",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה כט:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 155a:2",
+    "Bava Batra 155a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 235",
+   "anchors": [
+    "Bava Batra 155a:2",
+    "Bava Batra 155a:3"
+   ],
+   "label": "טור, חושן משפט רלה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 235:3",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלה:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 29:9",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה כט:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 24:5",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כד:ה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 46",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "טור, חושן משפט מו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 46:38",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט מו:לח"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 29:13",
+   "anchors": [
+    "Bava Batra 155a:3"
+   ],
+   "label": "משנה תורה, הלכות מכירה כט:יג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 235:9",
+   "anchors": [
+    "Bava Batra 155a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלה:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 19a:1",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "כתובות יט."
+  },
+  {
+   "ref": "Sanhedrin 29b:19",
+   "anchors": [
+    "Bava Batra 155a:2"
+   ],
+   "label": "סנהדרין כט:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 14,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

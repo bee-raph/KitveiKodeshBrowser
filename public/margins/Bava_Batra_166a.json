@@ -1,0 +1,184 @@
+{
+ "ref": "Bava Batra 166a",
+ "scan": {
+  "width": 626.9,
+  "height": 850.9,
+  "left": {
+   "x": 50.9,
+   "end": 111.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.2,
+      53.0,
+      59.9,
+      67.1,
+      73.9,
+      80.8,
+      87.6,
+      94.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.8,
+   "end": 592.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.2,
+      60.1,
+      66.9,
+      73.7,
+      80.6,
+      87.4,
+      94.3,
+      101.1,
+      107.9,
+      114.8,
+      121.6,
+      128.5,
+      135.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:17",
+   "anchors": [
+    "Bava Batra 166a:2",
+    "Bava Batra 166a:4"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 166a:2",
+    "Bava Batra 166a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 42",
+   "anchors": [
+    "Bava Batra 166a:2",
+    "Bava Batra 166a:4"
+   ],
+   "label": "טור, חושן משפט מב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 42:13",
+   "anchors": [
+    "Bava Batra 166a:2",
+    "Bava Batra 166a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט מב:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Those with Incomplete Atonement 1:10",
+   "anchors": [
+    "Bava Batra 166a:6"
+   ],
+   "label": "משנה תורה, הלכות מחוסרי כפרה א:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Tahorot 4:13",
+   "anchors": [
+    "Bava Batra 166a:6"
+   ],
+   "label": "משנה טהרות ד:יג"
+  },
+  {
+   "ref": "Mishnah Keritot 1:7",
+   "anchors": [
+    "Bava Batra 166a:6-7"
+   ],
+   "label": "משנה כריתות א:ז"
+  },
+  {
+   "ref": "Keritot 8a:15",
+   "anchors": [
+    "Bava Batra 166a:6"
+   ],
+   "label": "כריתות ח."
+  },
+  {
+   "ref": "Sifra, Tazria Parashat Yoledet, Chapter 3 6",
+   "anchors": [
+    "Bava Batra 166a:6-166b:1"
+   ],
+   "label": "ספרא, תזריע פרשת יולדת, פרק ג ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 15:29",
+   "anchors": [
+    "Bava Batra 166a:7"
+   ],
+   "text": "וביום השמיני תקח לה שתי תרים או שני בני יונה והביאה אותם אל הכהן אל פתח אהל מועד",
+   "label": "ויקרא טו:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

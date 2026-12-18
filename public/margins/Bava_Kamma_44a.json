@@ -1,0 +1,226 @@
+{
+ "ref": "Bava Kamma 44a",
+ "scan": {
+  "width": 630.4,
+  "height": 853.6,
+  "left": {
+   "x": 44.2,
+   "end": 100.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.3,
+      46.2,
+      60.1,
+      67.5,
+      74.8,
+      82.7,
+      90.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      117.5,
+      128.1,
+      135.7,
+      143.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.0,
+   "end": 582.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.4,
+      59.9,
+      67.3,
+      74.6,
+      82.0,
+      89.4,
+      96.7,
+      104.1,
+      111.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 10:9",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון י:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 67",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין סז"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 10:10",
+   "anchors": [
+    "Bava Kamma 44a:10",
+    "Bava Kamma 44a:11",
+    "Bava Kamma 44a:12",
+    "Bava Kamma 44a:13"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון י:י"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 10:13",
+   "anchors": [
+    "Bava Kamma 44a:10",
+    "Bava Kamma 44a:11",
+    "Bava Kamma 44a:12",
+    "Bava Kamma 44a:13"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון י:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 41b:14",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "בבא קמא מא:"
+  },
+  {
+   "ref": "Tosefta Bava Kamma 4:6",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "תוספתא בבא קמא ד:ו"
+  },
+  {
+   "ref": "Sanhedrin 78b:14",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "סנהדרין עח:"
+  },
+  {
+   "ref": "Tosefta Sanhedrin 12:2",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "תוספתא סנהדרין יב:ב"
+  },
+  {
+   "ref": "Makkot 7b:5",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "מכות ז:"
+  },
+  {
+   "ref": "Mishnah Sanhedrin 9:2",
+   "anchors": [
+    "Bava Kamma 44a:9"
+   ],
+   "label": "משנה סנהדרין ט:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:31",
+   "anchors": [
+    "Bava Kamma 44a:2"
+   ],
+   "text": "או בן יגח או בת יגח כמשפט הזה יעשה לו",
+   "label": "שמות כא:לא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

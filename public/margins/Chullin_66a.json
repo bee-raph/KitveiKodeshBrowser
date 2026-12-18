@@ -1,0 +1,145 @@
+{
+ "ref": "Chullin 66a",
+ "scan": {
+  "width": 617.0,
+  "height": 850.0,
+  "left": {
+   "x": 49.9,
+   "end": 106.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.2,
+      45.2,
+      58.4,
+      65.8,
+      73.1,
+      80.5,
+      87.9,
+      116.1,
+      126.2,
+      155.2,
+      164.0,
+      171.4,
+      178.8,
+      186.2,
+      193.6,
+      200.9,
+      208.3,
+      215.7,
+      223.1,
+      230.5,
+      237.8,
+      245.2,
+      252.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.2,
+   "end": 589.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.4,
+      57.7,
+      65.2,
+      73.0,
+      80.5,
+      87.9,
+      95.3,
+      102.7,
+      110.0,
+      117.4,
+      126.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Chullin 3:9",
+   "anchors": [
+    "Chullin 66a:9-66b:1"
+   ],
+   "label": "תוספתא חולין ג:ט"
+  },
+  {
+   "ref": "Avodah Zarah 39a:3",
+   "anchors": [
+    "Chullin 66a:9-66b:1"
+   ],
+   "label": "עבודה זרה לט."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 1:24",
+   "anchors": [
+    "Chullin 66a:8"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות א:כד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 42",
+   "anchors": [
+    "Chullin 66a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין מב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 83",
+   "anchors": [
+    "Chullin 66a:8"
+   ],
+   "label": "טור, יורה דעה פג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 83:1",
+   "anchors": [
+    "Chullin 66a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה פג:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:21",
+   "anchors": [
+    "Chullin 66a:2"
+   ],
+   "text": "אך את זה תאכלו מכל שרץ העוף ההלך על ארבע אשר לא [לו] כרעים ממעל לרגליו לנתר בהן על הארץ",
+   "label": "ויקרא יא:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

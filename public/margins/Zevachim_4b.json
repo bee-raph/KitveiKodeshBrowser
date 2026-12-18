@@ -1,0 +1,266 @@
+{
+ "ref": "Zevachim 4b",
+ "scan": {
+  "width": 639.4,
+  "height": 857.4,
+  "left": {
+   "x": 50.6,
+   "end": 116.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.4,
+      50.3,
+      57.1,
+      63.9,
+      70.8,
+      77.6,
+      84.4,
+      91.2,
+      98.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.8,
+   "end": 590.5,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      33.6,
+      49.8,
+      56.8,
+      63.6,
+      70.4,
+      77.2,
+      84.0,
+      90.9,
+      97.7,
+      104.5,
+      111.3,
+      118.2,
+      125.2,
+      132.0,
+      138.8,
+      145.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Megillah 8a:7-8",
+   "anchors": [
+    "Zevachim 4b:5-6"
+   ],
+   "label": "מגילה ח."
+  },
+  {
+   "ref": "Zevachim 8b:11",
+   "anchors": [
+    "Zevachim 4b:14"
+   ],
+   "label": "זבחים ח:"
+  },
+  {
+   "ref": "Yoma 63b:1",
+   "anchors": [
+    "Zevachim 4b:16"
+   ],
+   "label": "יומא סג:"
+  },
+  {
+   "ref": "Menachot 92b:20",
+   "anchors": [
+    "Zevachim 4b:24-25"
+   ],
+   "label": "מנחות צב:"
+  },
+  {
+   "ref": "Zevachim 44a:14-15",
+   "anchors": [
+    "Zevachim 4b:24-25"
+   ],
+   "label": "זבחים מד."
+  },
+  {
+   "ref": "Zevachim 7b:21",
+   "anchors": [
+    "Zevachim 4b:25"
+   ],
+   "label": "זבחים ז:"
+  },
+  {
+   "ref": "Zevachim 8a:20",
+   "anchors": [
+    "Zevachim 4b:25"
+   ],
+   "label": "זבחים ח."
+  },
+  {
+   "ref": "Zevachim 2a:10-2b:1",
+   "anchors": [
+    "Zevachim 4b:27"
+   ],
+   "label": "זבחים ב."
+  },
+  {
+   "ref": "Menachot 2a:7",
+   "anchors": [
+    "Zevachim 4b:27"
+   ],
+   "label": "מנחות ב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 1:4",
+   "anchors": [
+    "Zevachim 4b:4"
+   ],
+   "text": "וסמך ידו על ראש העלה ונרצה לו לכפר עליו",
+   "label": "ויקרא א:ד"
+  },
+  {
+   "ref": "Numbers 6:17",
+   "anchors": [
+    "Zevachim 4b:10"
+   ],
+   "text": "ואת האיל יעשה זבח שלמים ליהוה על סל המצות ועשה הכהן את מנחתו ואת נסכו",
+   "label": "במדבר ו:יז"
+  },
+  {
+   "ref": "Leviticus 3:2",
+   "anchors": [
+    "Zevachim 4b:24"
+   ],
+   "text": "וסמך ידו על ראש קרבנו ושחטו פתח אהל מועד וזרקו בני אהרן הכהנים את הדם על המזבח סביב",
+   "label": "ויקרא ג:ב"
+  },
+  {
+   "ref": "Leviticus 7:37",
+   "anchors": [
+    "Zevachim 4b:25"
+   ],
+   "text": "זאת התורה לעלה למנחה ולחטאת ולאשם ולמלואים ולזבח השלמים",
+   "label": "ויקרא ז:לז"
+  },
+  {
+   "ref": "Deuteronomy 23:24",
+   "anchors": [
+    "Zevachim 4b:27"
+   ],
+   "text": "מוצא שפתיך תשמר ועשית כאשר נדרת ליהוה אלהיך נדבה אשר דברת בפיך",
+   "label": "דברים כג:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 24,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 25,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 27,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 25,
+   "word": 3,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 27,
+   "word": 2,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  }
+ ]
+}

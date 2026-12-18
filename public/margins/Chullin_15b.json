@@ -1,0 +1,360 @@
+{
+ "ref": "Chullin 15b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 45.5,
+   "end": 102.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.2,
+      56.4,
+      63.8,
+      71.2,
+      78.6,
+      86.5,
+      94.1,
+      101.8,
+      109.2,
+      116.6,
+      123.9,
+      131.3,
+      138.7,
+      146.1,
+      154.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.2,
+   "end": 586.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.3,
+      42.1,
+      55.7,
+      63.1,
+      71.2,
+      78.6,
+      86.0,
+      93.3,
+      101.3,
+      108.6,
+      116.0,
+      123.4,
+      130.8,
+      138.2,
+      145.5,
+      152.9,
+      160.3,
+      167.7,
+      175.1,
+      182.4,
+      189.8,
+      197.2,
+      204.6,
+      212.0,
+      219.3,
+      226.7,
+      234.1,
+      241.5,
+      248.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chullin 3a:2",
+   "anchors": [
+    "Chullin 15b:9"
+   ],
+   "label": "חולין ג."
+  },
+  {
+   "ref": "Kiddushin 56b:13",
+   "anchors": [
+    "Chullin 15b:9"
+   ],
+   "label": "קידושין נו:"
+  },
+  {
+   "ref": "Megillah 19b:14",
+   "anchors": [
+    "Chullin 15b:11"
+   ],
+   "label": "מגילה יט:"
+  },
+  {
+   "ref": "Berakhot 15a:21-22",
+   "anchors": [
+    "Chullin 15b:11-12"
+   ],
+   "label": "ברכות טו."
+  },
+  {
+   "ref": "Megillah 19b:15-20a:1",
+   "anchors": [
+    "Chullin 15b:13-14"
+   ],
+   "label": "מגילה יט:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:22",
+   "anchors": [
+    "Chullin 15b:7",
+    "Chullin 15b:9"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:כב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 15b:7",
+    "Chullin 15b:8",
+    "Chullin 15b:16"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 6",
+   "anchors": [
+    "Chullin 15b:7",
+    "Chullin 15b:8",
+    "Chullin 15b:9",
+    "Chullin 15b:10",
+    "Chullin 15b:15",
+    "Chullin 15b:16"
+   ],
+   "label": "טור, יורה דעה ו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 6:1",
+   "anchors": [
+    "Chullin 15b:7",
+    "Chullin 15b:8",
+    "Chullin 15b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה ו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:28",
+   "anchors": [
+    "Chullin 15b:8"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:כח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 11",
+   "anchors": [
+    "Chullin 15b:8"
+   ],
+   "label": "טור, יורה דעה יא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 11:1",
+   "anchors": [
+    "Chullin 15b:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה יא:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:14",
+   "anchors": [
+    "Chullin 15b:8",
+    "Chullin 15b:9"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:19",
+   "anchors": [
+    "Chullin 15b:8",
+    "Chullin 15b:10",
+    "Chullin 15b:15"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:יט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 6:2",
+   "anchors": [
+    "Chullin 15b:8",
+    "Chullin 15b:10",
+    "Chullin 15b:15"
+   ],
+   "label": "שולחן ערוך, יורה דעה ו:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:20",
+   "anchors": [
+    "Chullin 15b:10",
+    "Chullin 15b:15"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 2:13",
+   "anchors": [
+    "Chullin 15b:16"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ב:יג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 7",
+   "anchors": [
+    "Chullin 15b:16"
+   ],
+   "label": "טור, יורה דעה ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 7:1",
+   "anchors": [
+    "Chullin 15b:16"
+   ],
+   "label": "שולחן ערוך, יורה דעה ז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 2:8",
+   "anchors": [
+    "Chullin 15b:16"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ב:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 6:4",
+   "anchors": [
+    "Chullin 15b:16"
+   ],
+   "label": "שולחן ערוך, יורה דעה ו:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

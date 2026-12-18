@@ -1,0 +1,75 @@
+{
+ "ref": "Yevamot 9b",
+ "scan": {
+  "width": 628.1,
+  "height": 848.0,
+  "left": {
+   "x": 45.1,
+   "end": 105.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.9,
+      53.2,
+      60.8,
+      68.3,
+      75.9,
+      83.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.6,
+   "end": 587.0,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Yevamot 28b:9-14",
+   "anchors": [
+    "Yevamot 9b:4-9"
+   ],
+   "label": "יבמות כח:"
+  },
+  {
+   "ref": "Yevamot 26a:18-19",
+   "anchors": [
+    "Yevamot 9b:5"
+   ],
+   "label": "יבמות כו."
+  },
+  {
+   "ref": "Mishnah Yevamot 3:3",
+   "anchors": [
+    "Yevamot 9b:5"
+   ],
+   "label": "משנה יבמות ג:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

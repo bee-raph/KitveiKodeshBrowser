@@ -1,0 +1,60 @@
+{
+ "ref": "Bava Metzia 84b",
+ "scan": {
+  "width": 620.5,
+  "height": 854.5,
+  "left": {
+   "x": 29.7,
+   "end": 87.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.1,
+      62.4,
+      70.1,
+      77.9,
+      85.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 512.6,
+   "end": 571.0,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      46.2,
+      62.6,
+      70.1,
+      77.1
+     ]
+    }
+   ]
+  }
+ },
+ "verses": [
+  {
+   "ref": "Proverbs 31:14",
+   "anchors": [
+    "Bava Metzia 84b:5"
+   ],
+   "text": "היתה כאניות סוחר ממרחק תביא לחמה",
+   "label": "משלי לא:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 23,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

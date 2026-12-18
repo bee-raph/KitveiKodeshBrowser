@@ -1,0 +1,204 @@
+{
+ "ref": "Gittin 46a",
+ "scan": {
+  "width": 630.0,
+  "height": 853.4,
+  "left": {
+   "x": 44.7,
+   "end": 102.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.8,
+      40.8,
+      54.6,
+      62.1,
+      69.6,
+      77.4,
+      84.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.1,
+   "end": 583.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.1,
+      54.6,
+      62.3,
+      70.0,
+      77.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      104.9,
+      114.9,
+      122.4,
+      130.0,
+      137.5,
+      145.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 10:12",
+   "anchors": [
+    "Gittin 46a:5"
+   ],
+   "label": "משנה תורה, הלכות גירושין י:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Gittin 46a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Niddah 12b:7",
+   "anchors": [
+    "Gittin 46a:4"
+   ],
+   "label": "נדה יב:"
+  },
+  {
+   "ref": "Tosefta Gittin 3:9",
+   "anchors": [
+    "Gittin 46a:4"
+   ],
+   "label": "תוספתא גיטין ג:ט"
+  },
+  {
+   "ref": "Tosefta Gittin 3:10",
+   "anchors": [
+    "Gittin 46a:4"
+   ],
+   "label": "תוספתא גיטין ג:י"
+  },
+  {
+   "ref": "Bava Batra 64b:2",
+   "anchors": [
+    "Gittin 46a:11-12"
+   ],
+   "label": "בבא בתרא סד:"
+  },
+  {
+   "ref": "Ketubot 74b:3",
+   "anchors": [
+    "Gittin 46a:11-12"
+   ],
+   "label": "כתובות עד:"
+  },
+  {
+   "ref": "Gittin 74b:5-6",
+   "anchors": [
+    "Gittin 46a:13-14"
+   ],
+   "label": "גיטין עד:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Joshua 9:18",
+   "anchors": [
+    "Gittin 46a:6"
+   ],
+   "text": "ולא הכום בני ישראל כי נשבעו להם נשיאי העדה ביהוה אלהי ישראל וילנו כל העדה על הנשיאים",
+   "label": "יהושע ט:יח"
+  },
+  {
+   "ref": "Joshua 9:6",
+   "anchors": [
+    "Gittin 46a:7"
+   ],
+   "text": "וילכו אל יהושע אל המחנה הגלגל ויאמרו אליו ואל איש ישראל מארץ רחוקה באנו ועתה כרתו לנו ברית",
+   "label": "יהושע ט:ו"
+  },
+  {
+   "ref": "Leviticus 15:25",
+   "anchors": [
+    "Gittin 46a:9"
+   ],
+   "text": "ואשה כי יזוב זוב דמה ימים רבים בלא עת נדתה או כי תזוב על נדתה כל ימי זוב טמאתה כימי נדתה תהיה טמאה הוא",
+   "label": "ויקרא טו:כה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 25,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 10,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

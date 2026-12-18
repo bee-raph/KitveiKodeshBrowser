@@ -1,0 +1,231 @@
+{
+ "ref": "Kiddushin 75b",
+ "scan": {
+  "width": 632.2,
+  "height": 851.1,
+  "left": {
+   "x": 49.7,
+   "end": 105.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.7,
+      51.5,
+      58.8,
+      66.2,
+      73.5,
+      80.9,
+      88.3,
+      95.6,
+      103.0,
+      110.4,
+      117.7,
+      125.1,
+      132.4,
+      139.8,
+      147.2,
+      154.5,
+      161.9,
+      169.2,
+      176.6,
+      184.0,
+      191.3,
+      198.7,
+      206.1,
+      213.4,
+      220.8,
+      228.1,
+      235.5,
+      242.9,
+      250.2,
+      281.2,
+      291.3,
+      298.7,
+      306.1,
+      313.4,
+      320.8,
+      328.1,
+      336.2,
+      343.6,
+      351.0,
+      358.3,
+      366.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.2,
+   "end": 585.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.9,
+      37.7,
+      51.1,
+      58.5,
+      65.8,
+      73.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 18:2",
+   "anchors": [
+    "Kiddushin 75b:2"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יח:ב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 6",
+   "anchors": [
+    "Kiddushin 75b:2"
+   ],
+   "label": "טור, אבן העזר ו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 6:8",
+   "anchors": [
+    "Kiddushin 75b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר ו:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 68b:13-69a:1",
+   "anchors": [
+    "Kiddushin 75b:2-3"
+   ],
+   "label": "יבמות סח:"
+  },
+  {
+   "ref": "Sotah 26b:8",
+   "anchors": [
+    "Kiddushin 75b:2-3"
+   ],
+   "label": "סוטה כו:"
+  },
+  {
+   "ref": "Yevamot 45a:10",
+   "anchors": [
+    "Kiddushin 75b:2-3"
+   ],
+   "label": "יבמות מה."
+  },
+  {
+   "ref": "Yevamot 14a:18",
+   "anchors": [
+    "Kiddushin 75b:6-7"
+   ],
+   "label": "יבמות יד."
+  },
+  {
+   "ref": "Chullin 19a:3",
+   "anchors": [
+    "Kiddushin 75b:7"
+   ],
+   "label": "חולין יט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 22:13",
+   "anchors": [
+    "Kiddushin 75b:2"
+   ],
+   "text": "ובת כהן כי תהיה אלמנה וגרושה וזרע אין לה ושבה אל בית אביה כנעוריה מלחם אביה תאכל וכל זר לא יאכל בו",
+   "label": "ויקרא כב:יג"
+  },
+  {
+   "ref": "II Kings 17:32",
+   "anchors": [
+    "Kiddushin 75b:8",
+    "Kiddushin 75b:9"
+   ],
+   "text": "ויהיו יראים את יהוה ויעשו להם מקצותם כהני במות ויהיו עשים להם בבית הבמות",
+   "label": "מלכים ב יז:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 26,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 14,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 14,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

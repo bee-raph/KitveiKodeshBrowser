@@ -1,0 +1,239 @@
+{
+ "ref": "Chullin 59b",
+ "scan": {
+  "width": 617.0,
+  "height": 846.0,
+  "left": {
+   "x": 29.7,
+   "end": 87.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.6,
+      51.7,
+      59.1,
+      66.5,
+      73.9,
+      81.2,
+      88.6,
+      96.0,
+      103.4,
+      110.8,
+      118.1,
+      125.5,
+      132.9,
+      140.3,
+      147.7,
+      155.0,
+      162.4,
+      169.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      200.1,
+      210.3,
+      217.7,
+      225.1,
+      232.4,
+      239.8,
+      247.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.2,
+   "end": 568.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.4,
+      39.4,
+      51.7,
+      59.3,
+      66.8,
+      74.4,
+      82.0,
+      89.5,
+      97.1,
+      104.6,
+      112.2,
+      140.7,
+      149.6,
+      157.0,
+      164.4,
+      171.8,
+      179.2,
+      186.5,
+      193.9,
+      201.3,
+      208.7,
+      216.1,
+      223.4,
+      230.8,
+      238.2,
+      245.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Chullin 3:7",
+   "anchors": [
+    "Chullin 59b:1-2"
+   ],
+   "label": "תוספתא חולין ג:ז"
+  },
+  {
+   "ref": "Berakhot 10a:3-4",
+   "anchors": [
+    "Chullin 59b:10"
+   ],
+   "label": "ברכות י."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 1:10",
+   "anchors": [
+    "Chullin 59b:5"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות א:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 62",
+   "anchors": [
+    "Chullin 59b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין סב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 80",
+   "anchors": [
+    "Chullin 59b:5",
+    "Chullin 59b:8"
+   ],
+   "label": "טור, יורה דעה פ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 80:1",
+   "anchors": [
+    "Chullin 59b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה פ:א"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 1:12",
+   "anchors": [
+    "Chullin 59b:8"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות א:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 80:4",
+   "anchors": [
+    "Chullin 59b:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה פ:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 14:5",
+   "anchors": [
+    "Chullin 59b:1-2"
+   ],
+   "text": "איל וצבי ויחמור ואקו ודישן ותאו וזמר",
+   "label": "דברים יד:ה"
+  },
+  {
+   "ref": "Proverbs 18:20",
+   "anchors": [
+    "Chullin 59b:6"
+   ],
+   "text": "מפרי פי איש תשבע בטנו תבואת שפתיו ישבע",
+   "label": "משלי יח:כ"
+  },
+  {
+   "ref": "Amos 3:8",
+   "anchors": [
+    "Chullin 59b:9"
+   ],
+   "text": "אריה שאג מי לא יירא אדני יהוה דבר מי לא ינבא",
+   "label": "עמוס ג:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 28,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

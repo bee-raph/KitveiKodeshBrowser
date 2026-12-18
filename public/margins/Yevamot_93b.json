@@ -1,0 +1,226 @@
+{
+ "ref": "Yevamot 93b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 75.5,
+   "end": 100.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      59.0,
+      74.5,
+      90.0,
+      105.3,
+      113.1,
+      128.5,
+      383.4,
+      398.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 551.3,
+   "end": 606.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      129.0,
+      160.0,
+      175.3,
+      190.8,
+      244.8,
+      275.8,
+      314.4,
+      345.2,
+      407.0,
+      453.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 3:5",
+   "anchors": [
+    "Yevamot 93b:10"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Yevamot 93b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 158",
+   "anchors": [
+    "Yevamot 93b:10"
+   ],
+   "label": "טור, אבן העזר קנח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 158:3",
+   "anchors": [
+    "Yevamot 93b:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנח:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 45a:9",
+   "anchors": [
+    "Yevamot 93b:3"
+   ],
+   "label": "גיטין מה."
+  },
+  {
+   "ref": "Kiddushin 62b:6",
+   "anchors": [
+    "Yevamot 93b:5"
+   ],
+   "label": "קידושין סב:"
+  },
+  {
+   "ref": "Yevamot 115a:7",
+   "anchors": [
+    "Yevamot 93b:7"
+   ],
+   "label": "יבמות קטו."
+  },
+  {
+   "ref": "Yevamot 116b:2",
+   "anchors": [
+    "Yevamot 93b:7"
+   ],
+   "label": "יבמות קטז:"
+  },
+  {
+   "ref": "Mishnah Yevamot 10:3",
+   "anchors": [
+    "Yevamot 93b:8"
+   ],
+   "label": "משנה יבמות י:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "II Kings 18:21",
+   "anchors": [
+    "Yevamot 93b:1"
+   ],
+   "text": "עתה הנה בטחת לך על משענת הקנה הרצוץ הזה על מצרים אשר יסמך איש עליו ובא בכפו ונקבה כן פרעה מלך מצרים לכל הבטחים עליו",
+   "label": "מלכים ב יח:כא"
+  },
+  {
+   "ref": "Isaiah 42:3",
+   "anchors": [
+    "Yevamot 93b:2"
+   ],
+   "text": "קנה רצוץ לא ישבור ופשתה כהה לא יכבנה לאמת יוציא משפט",
+   "label": "ישעיהו מב:ג"
+  },
+  {
+   "ref": "Deuteronomy 23:16",
+   "anchors": [
+    "Yevamot 93b:3"
+   ],
+   "text": "לא תסגיר עבד אל אדניו אשר ינצל אליך מעם אדניו",
+   "label": "דברים כג:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 2,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

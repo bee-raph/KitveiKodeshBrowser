@@ -1,0 +1,92 @@
+{
+ "ref": "Yevamot 33a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 47.0,
+   "end": 105.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.4,
+      44.2,
+      57.0,
+      64.4,
+      71.8,
+      79.2,
+      86.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.8,
+   "end": 590.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      56.0,
+      63.5,
+      71.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 17:8",
+   "anchors": [
+    "Yevamot 33a:1",
+    "Yevamot 33a:4"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:1",
+   "anchors": [
+    "Yevamot 33a:1",
+    "Yevamot 33a:4"
+   ],
+   "label": "משנה תורה, הלכות שגגות ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:6",
+   "anchors": [
+    "Yevamot 33a:1",
+    "Yevamot 33a:4"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

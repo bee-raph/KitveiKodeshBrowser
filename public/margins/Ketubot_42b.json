@@ -1,0 +1,170 @@
+{
+ "ref": "Ketubot 42b",
+ "scan": {
+  "width": 630.2,
+  "height": 851.4,
+  "left": {
+   "x": 33.5,
+   "end": 89.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      28.5,
+      43.5,
+      50.7,
+      57.9,
+      65.1,
+      72.3,
+      79.5,
+      86.7,
+      93.9,
+      101.1,
+      108.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.0,
+   "end": 572.4,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      29.2,
+      43.4,
+      50.6,
+      57.8,
+      65.0,
+      72.2,
+      79.9,
+      87.1,
+      94.3,
+      101.5,
+      108.7,
+      115.9,
+      123.8,
+      131.0,
+      138.2,
+      145.4,
+      152.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 22 9",
+   "anchors": [
+    "Ketubot 42b:2"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק כב ט"
+  },
+  {
+   "ref": "Gittin 12a:6-7",
+   "anchors": [
+    "Ketubot 42b:3-4"
+   ],
+   "label": "גיטין יב."
+  },
+  {
+   "ref": "Bava Kamma 66b:14",
+   "anchors": [
+    "Ketubot 42b:9"
+   ],
+   "label": "בבא קמא סו:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:21",
+   "anchors": [
+    "Ketubot 42b:2",
+    "Ketubot 42b:6",
+    "Ketubot 42b:16"
+   ],
+   "text": "נפש כי תחטא ומעלה מעל ביהוה וכחש בעמיתו בפקדון או בתשומת יד או בגזל או עשק את עמיתו",
+   "label": "ויקרא ה:כא"
+  },
+  {
+   "ref": "Deuteronomy 22:29",
+   "anchors": [
+    "Ketubot 42b:9"
+   ],
+   "text": "ונתן האיש השכב עמה לאבי הנער [הנערה] חמשים כסף ולו תהיה לאשה תחת אשר ענה לא יוכל שלחה כל ימיו",
+   "label": "דברים כב:כט"
+  },
+  {
+   "ref": "Exodus 21:32",
+   "anchors": [
+    "Ketubot 42b:11"
+   ],
+   "text": "אם עבד יגח השור או אמה כסף שלשים שקלים יתן לאדניו והשור יסקל",
+   "label": "שמות כא:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 31,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 24,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 5,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

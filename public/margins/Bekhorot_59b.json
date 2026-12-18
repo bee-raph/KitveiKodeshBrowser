@@ -1,0 +1,150 @@
+{
+ "ref": "Bekhorot 59b",
+ "scan": {
+  "width": 625.7,
+  "height": 851.0,
+  "left": {
+   "x": 30.2,
+   "end": 89.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      48.0,
+      63.7,
+      70.4,
+      77.0,
+      83.7,
+      90.3,
+      97.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      122.4,
+      131.9,
+      138.7,
+      145.6,
+      152.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.4,
+   "end": 571.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      40.1,
+      50.0,
+      63.5,
+      70.5,
+      77.4,
+      90.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 36b:1",
+   "anchors": [
+    "Bekhorot 59b"
+   ],
+   "label": "סוכה לו:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Firstlings 8:9",
+   "anchors": [
+    "Bekhorot 59b:11"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:10",
+   "anchors": [
+    "Bekhorot 59b:11",
+    "Bekhorot 59b:12",
+    "Bekhorot 59b:14",
+    "Bekhorot 59b:15"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:י"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 7:9",
+   "anchors": [
+    "Bekhorot 59b:17"
+   ],
+   "label": "משנה תורה, הלכות בכורות ז:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:32",
+   "anchors": [
+    "Bekhorot 59b:10"
+   ],
+   "text": "וכל מעשר בקר וצאן כל אשר יעבר תחת השבט העשירי יהיה קדש ליהוה",
+   "label": "ויקרא כז:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 11,
+   "word": 3,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

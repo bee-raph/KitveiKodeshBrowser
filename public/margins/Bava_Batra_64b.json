@@ -1,0 +1,110 @@
+{
+ "ref": "Bava Batra 64b",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 30.6,
+   "end": 86.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.3,
+      50.1,
+      57.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.9,
+   "end": 570.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.5,
+      37.3,
+      49.5,
+      56.4,
+      63.2,
+      70.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 25:3",
+   "anchors": [
+    "Bava Batra 64b:1"
+   ],
+   "label": "משנה תורה, הלכות מכירה כה:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 64b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 216",
+   "anchors": [
+    "Bava Batra 64b:1"
+   ],
+   "label": "טור, חושן משפט רטז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 216:4",
+   "anchors": [
+    "Bava Batra 64b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רטז:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 46a:11-12",
+   "anchors": [
+    "Bava Batra 64b:2"
+   ],
+   "label": "גיטין מו."
+  },
+  {
+   "ref": "Ketubot 75a:2",
+   "anchors": [
+    "Bava Batra 64b:2"
+   ],
+   "label": "כתובות עה."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

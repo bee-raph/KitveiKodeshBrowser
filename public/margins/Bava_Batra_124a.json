@@ -1,0 +1,250 @@
+{
+ "ref": "Bava Batra 124a",
+ "scan": {
+  "width": 619.7,
+  "height": 851.9,
+  "left": {
+   "x": 49.9,
+   "end": 106.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.1,
+      35.7,
+      49.5,
+      56.3,
+      63.2,
+      70.2,
+      77.0,
+      83.9,
+      90.7,
+      97.6,
+      104.6,
+      111.4,
+      118.3,
+      125.1,
+      131.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.3,
+   "end": 590.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.6,
+      49.3,
+      56.2,
+      62.8,
+      69.5,
+      76.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      100.5,
+      110.9,
+      117.7,
+      124.6,
+      131.4,
+      138.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 3:4",
+   "anchors": [
+    "Bava Batra 124a:2",
+    "Bava Batra 124a:8"
+   ],
+   "label": "משנה תורה, הלכות נחלות ג:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 124a:2",
+    "Bava Batra 124a:6",
+    "Bava Batra 124a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 278",
+   "anchors": [
+    "Bava Batra 124a:2",
+    "Bava Batra 124a:3",
+    "Bava Batra 124a:8"
+   ],
+   "label": "טור, חושן משפט רעח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:6",
+   "anchors": [
+    "Bava Batra 124a:2",
+    "Bava Batra 124a:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:ו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:10",
+   "anchors": [
+    "Bava Batra 124a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:י"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 3:8",
+   "anchors": [
+    "Bava Batra 124a:6"
+   ],
+   "label": "משנה תורה, הלכות נחלות ג:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 12:2",
+   "anchors": [
+    "Bava Batra 124a:6"
+   ],
+   "label": "משנה תורה, הלכות שכנים יב:ב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 174",
+   "anchors": [
+    "Bava Batra 124a:6"
+   ],
+   "label": "טור, חושן משפט קעד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 174:2",
+   "anchors": [
+    "Bava Batra 124a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט קעד:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bekhorot 6:9",
+   "anchors": [
+    "Bava Batra 124a:2"
+   ],
+   "label": "תוספתא בכורות ו:ט"
+  },
+  {
+   "ref": "Tosefta Bekhorot 6:5",
+   "anchors": [
+    "Bava Batra 124a:2"
+   ],
+   "label": "תוספתא בכורות ו:ה"
+  },
+  {
+   "ref": "Bekhorot 52b:9",
+   "anchors": [
+    "Bava Batra 124a:5"
+   ],
+   "label": "בכורות נב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 21:17",
+   "anchors": [
+    "Bava Batra 124a:4",
+    "Bava Batra 124a:5"
+   ],
+   "text": "כי את הבכר בן השנואה יכיר לתת לו פי שנים בכל אשר ימצא לו כי הוא ראשית אנו לו משפט הבכרה",
+   "label": "דברים כא:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 7,
+   "items": [
+    2,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 6,
+   "items": [
+    1,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "ref": "Keritot 2b",
+ "scan": {
+  "width": 620.5,
+  "height": 854.5,
+  "left": {
+   "x": 52.0,
+   "end": 121.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.7,
+      61.6,
+      67.7,
+      73.8,
+      79.9,
+      86.0,
+      92.2,
+      98.3,
+      104.4,
+      110.5,
+      116.6,
+      122.8,
+      128.9,
+      135.0,
+      141.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      163.0,
+      172.4,
+      178.6,
+      184.7,
+      190.8,
+      196.9,
+      203.0,
+      209.2,
+      215.3,
+      221.4,
+      227.5,
+      233.6,
+      239.8,
+      245.9,
+      252.2,
+      258.3,
+      264.4,
+      270.7,
+      276.8,
+      283.0,
+      289.1,
+      295.2,
+      301.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 491.2,
+   "end": 554.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      40.2,
+      49.4,
+      61.9,
+      68.2,
+      74.3,
+      80.5,
+      86.6,
+      92.7,
+      98.8,
+      104.9,
+      111.1,
+      117.2,
+      123.5,
+      129.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Makkot 14a:3",
+   "anchors": [
+    "Keritot 2b:1"
+   ],
+   "label": "מכות יד."
+  },
+  {
+   "ref": "Shabbat 70b:3",
+   "anchors": [
+    "Keritot 2b:1"
+   ],
+   "label": "שבת ע:"
+  },
+  {
+   "ref": "Shabbat 96b:16",
+   "anchors": [
+    "Keritot 2b:1"
+   ],
+   "label": "שבת צו:"
+  },
+  {
+   "ref": "Shabbat 6b:8",
+   "anchors": [
+    "Keritot 2b:1",
+    "Keritot 2b:17"
+   ],
+   "label": "שבת ו:"
+  },
+  {
+   "ref": "Shabbat 69a:5",
+   "anchors": [
+    "Keritot 2b:1"
+   ],
+   "label": "שבת סט."
+  },
+  {
+   "ref": "Shabbat 73a:4",
+   "anchors": [
+    "Keritot 2b:1"
+   ],
+   "label": "שבת עג."
+  },
+  {
+   "ref": "Mishnah Shabbat 7:1",
+   "anchors": [
+    "Keritot 2b:2"
+   ],
+   "label": "משנה שבת ז:א"
+  },
+  {
+   "ref": "Mishnah Shabbat 7:2",
+   "anchors": [
+    "Keritot 2b:2"
+   ],
+   "label": "משנה שבת ז:ב"
+  },
+  {
+   "ref": "Keritot 9b:3",
+   "anchors": [
+    "Keritot 2b:8"
+   ],
+   "label": "כריתות ט:"
+  },
+  {
+   "ref": "Nazir 18a:8",
+   "anchors": [
+    "Keritot 2b:8"
+   ],
+   "label": "נזיר יח."
+  },
+  {
+   "ref": "Keritot 9b:4-7",
+   "anchors": [
+    "Keritot 2b:9-12"
+   ],
+   "label": "כריתות ט:"
+  },
+  {
+   "ref": "Yevamot 55a:17",
+   "anchors": [
+    "Keritot 2b:17"
+   ],
+   "label": "יבמות נה."
+  },
+  {
+   "ref": "Sifra, Baraita DeRabbi Yishmael 2",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "ספרא, ברייתא דרבי ישמעאל ב"
+  },
+  {
+   "ref": "Bekhorot 6a:2-3",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "בכורות ו."
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 21:1",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כא:א"
+  },
+  {
+   "ref": "Bamidbar Rabbah 3:7",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "במדבר רבה ג:ז"
+  },
+  {
+   "ref": "Yevamot 7a:8",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "יבמות ז."
+  },
+  {
+   "ref": "Menachot 55b:7",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "מנחות נה:"
+  },
+  {
+   "ref": "Sifra, Baraita DeRabbi Yishmael 11",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "ספרא, ברייתא דרבי ישמעאל יא"
+  },
+  {
+   "ref": "Pesachim 120a:12",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "פסחים קכ."
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 21:24",
+   "anchors": [
+    "Keritot 2b:21-22"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כא:כד"
+  },
+  {
+   "ref": "Kiddushin 67b:15-16",
+   "anchors": [
+    "Keritot 2b:25-26"
+   ],
+   "label": "קידושין סז:"
+  },
+  {
+   "ref": "Bava Metzia 116a:4",
+   "anchors": [
+    "Keritot 2b:26"
+   ],
+   "label": "בבא מציעא קטז."
+  },
+  {
+   "ref": "Yevamot 54b:3",
+   "anchors": [
+    "Keritot 2b:26"
+   ],
+   "label": "יבמות נד:"
+  },
+  {
+   "ref": "Yevamot 8a:6",
+   "anchors": [
+    "Keritot 2b:26"
+   ],
+   "label": "יבמות ח."
+  },
+  {
+   "ref": "Makkot 13b:3",
+   "anchors": [
+    "Keritot 2b:27-28"
+   ],
+   "label": "מכות יג:"
+  },
+  {
+   "ref": "Keritot 15a:8-9",
+   "anchors": [
+    "Keritot 2b:30"
+   ],
+   "label": "כריתות טו."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:1",
+   "anchors": [
+    "Keritot 2b:1"
+   ],
+   "label": "משנה תורה, הלכות שגגות ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 7:3",
+   "anchors": [
+    "Keritot 2b:2"
+   ],
+   "label": "משנה תורה, הלכות שגגות ז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Those with Incomplete Atonement 1:2",
+   "anchors": [
+    "Keritot 2b:4"
+   ],
+   "label": "משנה תורה, הלכות מחוסרי כפרה א:ב"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 8:1",
+   "anchors": [
+    "Keritot 2b:16"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ח:א"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:4",
+   "anchors": [
+    "Keritot 2b:16"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 18:13",
+   "anchors": [
+    "Keritot 2b:22"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יח:יג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:1",
+   "anchors": [
+    "Keritot 2b:5"
+   ],
+   "text": "ונפש כי תחטא ושמעה קול אלה והוא עד או ראה או ידע אם לוא יגיד ונשא עונו",
+   "label": "ויקרא ה:א"
+  },
+  {
+   "ref": "Leviticus 5:21-26",
+   "anchors": [
+    "Keritot 2b:5"
+   ],
+   "text": "נפש כי תחטא ומעלה מעל ביהוה וכחש בעמיתו בפקדון או בתשומת יד או בגזל או עשק את עמיתו או מצא אבדה וכחש בה ונשבע על שקר על אחת מכל אשר יעשה האדם לחטא בהנה והיה כי יחטא ואשם והשיב את הגזלה אשר גזל או את העשק אשר עשק או את הפקדון אשר הפקד אתו או את האבדה אשר מצא או מכל אשר ישבע עליו לשקר ושלם אתו בראשו וחמשתיו יסף עליו לאשר הוא לו יתננו ביום אשמתו ואת אשמו יביא ליהוה איל תמים מן הצאן בערכך לאשם אל הכהן וכפר עליו הכהן לפני יהוה ונסלח לו על אחת מכל אשר יעשה לאשמה בה",
+   "label": "ויקרא ה:כא-כו"
+  },
+  {
+   "ref": "Numbers 6:9-12",
+   "anchors": [
+    "Keritot 2b:5"
+   ],
+   "text": "וכי ימות מת עליו בפתע פתאם וטמא ראש נזרו וגלח ראשו ביום טהרתו ביום השביעי יגלחנו וביום השמיני יבא שתי תרים או שני בני יונה אל הכהן אל פתח אהל מועד ועשה הכהן אחד לחטאת ואחד לעלה וכפר עליו מאשר חטא על הנפש וקדש את ראשו ביום ההוא והזיר ליהוה את ימי נזרו והביא כבש בן שנתו לאשם והימים הראשנים יפלו כי טמא נזרו",
+   "label": "במדבר ו:ט-יב"
+  },
+  {
+   "ref": "Leviticus 19:20-22",
+   "anchors": [
+    "Keritot 2b:5"
+   ],
+   "text": "ואיש כי ישכב את אשה שכבת זרע והוא שפחה נחרפת לאיש והפדה לא נפדתה או חפשה לא נתן לה בקרת תהיה לא יומתו כי לא חפשה והביא את אשמו ליהוה אל פתח אהל מועד איל אשם וכפר עליו הכהן באיל האשם לפני יהוה על חטאתו אשר חטא ונסלח לו מחטאתו אשר חטא",
+   "label": "ויקרא יט:כ-כב"
+  },
+  {
+   "ref": "Numbers 6:11",
+   "anchors": [
+    "Keritot 2b:12"
+   ],
+   "text": "ועשה הכהן אחד לחטאת ואחד לעלה וכפר עליו מאשר חטא על הנפש וקדש את ראשו ביום ההוא",
+   "label": "במדבר ו:יא"
+  },
+  {
+   "ref": "Leviticus 18:29",
+   "anchors": [
+    "Keritot 2b:18",
+    "Keritot 2b:27",
+    "Keritot 2b:26",
+    "Keritot 2b:19"
+   ],
+   "text": "כי כל אשר יעשה מכל התועבות האלה ונכרתו הנפשות העשת מקרב עמם",
+   "label": "ויקרא יח:כט"
+  },
+  {
+   "ref": "Leviticus 20:17",
+   "anchors": [
+    "Keritot 2b:31",
+    "Keritot 2b:27",
+    "Keritot 2b:19"
+   ],
+   "text": "ואיש אשר יקח את אחתו בת אביו או בת אמו וראה את ערותה והיא תראה את ערותו חסד הוא ונכרתו לעיני בני עמם ערות אחתו גלה עונו ישא",
+   "label": "ויקרא כ:יז"
+  },
+  {
+   "ref": "Leviticus 7:20",
+   "anchors": [
+    "Keritot 2b:22"
+   ],
+   "text": "והנפש אשר תאכל בשר מזבח השלמים אשר ליהוה וטמאתו עליו ונכרתה הנפש ההוא מעמיה",
+   "label": "ויקרא ז:כ"
+  },
+  {
+   "ref": "Leviticus 18:19",
+   "anchors": [
+    "Keritot 2b:28"
+   ],
+   "text": "ואל אשה בנדת טמאתה לא תקרב לגלות ערותה",
+   "label": "ויקרא יח:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    3,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ז",
+   "segment": 25,
+   "word": 0,
+   "items": [
+    21
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ח",
+   "segment": 26,
+   "word": 0,
+   "items": [
+    22,
+    23,
+    24
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ט",
+   "segment": 27,
+   "word": 0,
+   "items": [
+    25
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "י",
+   "segment": 30,
+   "word": 0,
+   "items": [
+    26
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 12,
+   "word": 8,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 18,
+   "word": 7,
+   "items": [
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 22,
+   "word": 1,
+   "items": [
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 26,
+   "word": 11,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 28,
+   "word": 6,
+   "items": [
+    8
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 31,
+   "word": 12,
+   "items": [
+    6
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "ref": "Bava Batra 166b",
+ "scan": {
+  "width": 628.9,
+  "height": 852.3,
+  "left": {
+   "x": 38.9,
+   "end": 96.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.5,
+      52.5,
+      59.3,
+      66.2,
+      73.0,
+      79.9,
+      86.7,
+      93.5,
+      100.4,
+      107.2,
+      114.1,
+      120.9,
+      127.7,
+      134.6,
+      141.4,
+      148.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.9,
+   "end": 579.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      39.9,
+      52.5,
+      59.3,
+      66.2,
+      73.2,
+      80.0,
+      86.9,
+      93.7,
+      100.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:14",
+   "anchors": [
+    "Bava Batra 166b:2"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 166b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 42",
+   "anchors": [
+    "Bava Batra 166b:2",
+    "Bava Batra 166b:6",
+    "Bava Batra 166b:7",
+    "Bava Batra 166b:8"
+   ],
+   "label": "טור, חושן משפט מב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 42:6",
+   "anchors": [
+    "Bava Batra 166b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט מב:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:15",
+   "anchors": [
+    "Bava Batra 166b:6",
+    "Bava Batra 166b:7",
+    "Bava Batra 166b:8"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 42:7",
+   "anchors": [
+    "Bava Batra 166b:6",
+    "Bava Batra 166b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט מב:ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 42:15",
+   "anchors": [
+    "Bava Batra 166b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט מב:טו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Batra 11:3",
+   "anchors": [
+    "Bava Batra 166b:2-3"
+   ],
+   "label": "תוספתא בבא בתרא יא:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

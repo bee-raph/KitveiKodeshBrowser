@@ -1,0 +1,62 @@
+{
+ "ref": "Nedarim 49b",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 41.4,
+   "end": 98.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.6,
+      59.4,
+      66.8,
+      74.1,
+      81.5,
+      88.9,
+      96.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      124.5,
+      135.2,
+      142.7,
+      150.3,
+      157.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.1,
+   "end": 581.4,
+   "regions": []
+  }
+ },
+ "verses": [
+  {
+   "ref": "Ecclesiastes 8:1",
+   "anchors": [
+    "Nedarim 49b:9"
+   ],
+   "text": "מי כהחכם ומי יודע פשר דבר חכמת אדם תאיר פניו ועז פניו ישנא",
+   "label": "קהלת ח:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 28,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

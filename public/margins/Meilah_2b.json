@@ -1,0 +1,242 @@
+{
+ "ref": "Meilah 2b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 40.4,
+   "end": 112.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      86.5,
+      93.7,
+      101.0,
+      115.4,
+      122.6,
+      151.5,
+      158.7,
+      173.3,
+      180.5,
+      187.7,
+      194.9,
+      199.5,
+      209.4,
+      217.5,
+      223.8,
+      231.0,
+      245.4,
+      252.7,
+      267.1,
+      294.1,
+      317.6,
+      322.5,
+      360.5,
+      369.8,
+      388.8,
+      412.1,
+      470.0,
+      502.4,
+      559.1,
+      578.1,
+      690.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.1,
+   "end": 578.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      137.6,
+      144.8,
+      159.2,
+      173.7,
+      209.8,
+      217.0,
+      238.6,
+      246.0,
+      455.4,
+      527.6,
+      534.8,
+      542.0,
+      549.3,
+      585.4,
+      599.8,
+      614.2,
+      621.4,
+      628.8,
+      650.4,
+      657.6,
+      715.4,
+      729.8,
+      737.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 27b:2",
+   "anchors": [
+    "Meilah 2b:3-4"
+   ],
+   "label": "זבחים כז:"
+  },
+  {
+   "ref": "Meilah 15a:11",
+   "anchors": [
+    "Meilah 2b:7"
+   ],
+   "label": "מעילה טו."
+  },
+  {
+   "ref": "Meilah 12a:10",
+   "anchors": [
+    "Meilah 2b:7"
+   ],
+   "label": "מעילה יב."
+  },
+  {
+   "ref": "Mishnah Meilah 5:1",
+   "anchors": [
+    "Meilah 2b:10"
+   ],
+   "label": "משנה מעילה ה:א"
+  },
+  {
+   "ref": "Tosefta Meilah 2:2",
+   "anchors": [
+    "Meilah 2b:10"
+   ],
+   "label": "תוספתא מעילה ב:ב"
+  },
+  {
+   "ref": "Meilah 15a:8",
+   "anchors": [
+    "Meilah 2b:10"
+   ],
+   "label": "מעילה טו."
+  },
+  {
+   "ref": "Meilah 18a:10",
+   "anchors": [
+    "Meilah 2b:10"
+   ],
+   "label": "מעילה יח."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 3:7",
+   "anchors": [
+    "Meilah 2b:1"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ג:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 1:3",
+   "anchors": [
+    "Meilah 2b:6"
+   ],
+   "label": "משנה תורה, הלכות מעילה א:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 1:6",
+   "anchors": [
+    "Meilah 2b:6"
+   ],
+   "label": "משנה תורה, הלכות מעילה א:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 3:1",
+   "anchors": [
+    "Meilah 2b:7"
+   ],
+   "label": "משנה תורה, הלכות מעילה ג:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:16",
+   "anchors": [
+    "Meilah 2b:6"
+   ],
+   "text": "ואת אשר חטא מן הקדש ישלם ואת חמישתו יוסף עליו ונתן אתו לכהן והכהן יכפר עליו באיל האשם ונסלח לו",
+   "label": "ויקרא ה:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "ref": "Bava Batra 112a",
+ "scan": {
+  "width": 618.7,
+  "height": 847.3,
+  "left": {
+   "x": 52.0,
+   "end": 109.5,
+   "regions": []
+  },
+  "right": {
+   "x": 535.0,
+   "end": 591.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.1,
+      57.0,
+      63.7
+     ]
+    }
+   ]
+  }
+ },
+ "verses": [
+  {
+   "ref": "Numbers 36:7",
+   "anchors": [
+    "Bava Batra 112a:2"
+   ],
+   "text": "ולא תסב נחלה לבני ישראל ממטה אל מטה כי איש בנחלת מטה אבתיו ידבקו בני ישראל",
+   "label": "במדבר לו:ז"
+  },
+  {
+   "ref": "Numbers 36:9",
+   "anchors": [
+    "Bava Batra 112a:3"
+   ],
+   "text": "ולא תסב נחלה ממטה למטה אחר כי איש בנחלתו ידבקו מטות בני ישראל",
+   "label": "במדבר לו:ט"
+  },
+  {
+   "ref": "Joshua 24:33",
+   "anchors": [
+    "Bava Batra 112a:4"
+   ],
+   "text": "ואלעזר בן אהרן מת ויקברו אתו בגבעת פינחס בנו אשר נתן לו בהר אפרים",
+   "label": "יהושע כד:לג"
+  },
+  {
+   "ref": "I Chronicles 2:22",
+   "anchors": [
+    "Bava Batra 112a:5"
+   ],
+   "text": "ושגוב הוליד את יאיר ויהי לו עשרים ושלוש ערים בארץ הגלעד",
+   "label": "דברי הימים א ב:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 4,
+   "word": 9,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 5,
+   "word": 11,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

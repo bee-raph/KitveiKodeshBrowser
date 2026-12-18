@@ -1,0 +1,222 @@
+{
+ "ref": "Nazir 12b",
+ "scan": {
+  "width": 628.0,
+  "height": 848.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 13:9",
+   "anchors": [
+    "Nazir 12b:3",
+    "Nazir 12b:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים יג:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nazir 12b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nazir 12b:3",
+    "Nazir 12b:4"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:30",
+   "anchors": [
+    "Nazir 12b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:ל"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:28",
+   "anchors": [
+    "Nazir 12b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:כח"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:20",
+   "anchors": [
+    "Nazir 12b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:18",
+   "anchors": [
+    "Nazir 12b:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:17",
+   "anchors": [
+    "Nazir 12b:10"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:יז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 96a:20",
+   "anchors": [
+    "Nazir 12b:3"
+   ],
+   "label": "בבא מציעא צו."
+  },
+  {
+   "ref": "Nedarim 72b:8-9",
+   "anchors": [
+    "Nazir 12b:3"
+   ],
+   "label": "נדרים עב:"
+  },
+  {
+   "ref": "Sifrei Bamidbar 154:3",
+   "anchors": [
+    "Nazir 12b:3"
+   ],
+   "label": "ספרי במדבר קנד:ג"
+  },
+  {
+   "ref": "Sifrei Bamidbar 153:6",
+   "anchors": [
+    "Nazir 12b:3"
+   ],
+   "label": "ספרי במדבר קנג:ו"
+  },
+  {
+   "ref": "Nedarim 75a:5",
+   "anchors": [
+    "Nazir 12b:4"
+   ],
+   "label": "נדרים עה."
+  },
+  {
+   "ref": "Nedarim 72b:6",
+   "anchors": [
+    "Nazir 12b:4"
+   ],
+   "label": "נדרים עב:"
+  },
+  {
+   "ref": "Mishnah Nedarim 10:7",
+   "anchors": [
+    "Nazir 12b:4"
+   ],
+   "label": "משנה נדרים י:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:14",
+   "anchors": [
+    "Nazir 12b:3"
+   ],
+   "text": "כל נדר וכל שבעת אסר לענת נפש אישה יקימנו ואישה יפרנו",
+   "label": "במדבר ל:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 24,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

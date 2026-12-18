@@ -1,0 +1,248 @@
+{
+ "ref": "Chullin 101a",
+ "scan": {
+  "width": 626.6,
+  "height": 851.8,
+  "left": {
+   "x": 42.3,
+   "end": 98.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.6,
+      41.4,
+      55.1,
+      62.5,
+      69.9,
+      77.3,
+      84.7,
+      92.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      119.4,
+      129.7,
+      137.0,
+      144.4,
+      151.8,
+      159.2,
+      166.6,
+      196.2,
+      205.5,
+      212.9,
+      220.3,
+      227.7,
+      235.0,
+      263.9,
+      273.4,
+      280.8,
+      288.1,
+      295.5,
+      302.9,
+      310.3,
+      317.7,
+      325.0,
+      332.4,
+      339.8,
+      347.2,
+      354.6,
+      361.9,
+      369.3,
+      376.7,
+      384.1,
+      391.5,
+      398.8,
+      406.2,
+      413.6,
+      421.0,
+      428.4,
+      435.7,
+      443.1,
+      450.5,
+      457.9,
+      465.3,
+      472.6,
+      480.0,
+      487.4,
+      494.8,
+      502.2,
+      509.5,
+      516.9,
+      524.3,
+      531.7,
+      539.1,
+      546.4,
+      553.8,
+      561.2,
+      568.6,
+      576.0,
+      583.3,
+      590.7,
+      598.1,
+      605.5,
+      612.9,
+      620.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.3,
+   "end": 585.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      54.6,
+      62.0,
+      69.4,
+      76.7,
+      84.1,
+      91.5,
+      98.9,
+      106.3,
+      113.6,
+      121.0,
+      128.4,
+      135.8,
+      143.2,
+      150.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 70a:8",
+   "anchors": [
+    "Chullin 101a:2"
+   ],
+   "label": "זבחים ע."
+  },
+  {
+   "ref": "Kiddushin 77b:5",
+   "anchors": [
+    "Chullin 101a:2"
+   ],
+   "label": "קידושין עז:"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 10 7",
+   "anchors": [
+    "Chullin 101a:7-9"
+   ],
+   "label": "ספרא, אחרי מות, פרק י ז"
+  },
+  {
+   "ref": "Zevachim 106a:11",
+   "anchors": [
+    "Chullin 101a:7-9"
+   ],
+   "label": "זבחים קו."
+  },
+  {
+   "ref": "Mishnah Zevachim 13:2",
+   "anchors": [
+    "Chullin 101a:7-9"
+   ],
+   "label": "משנה זבחים יג:ב"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:6",
+   "anchors": [
+    "Chullin 101a:4",
+    "Chullin 101a:5"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 18:13",
+   "anchors": [
+    "Chullin 101a:7"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יח:יג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 32:33",
+   "anchors": [
+    "Chullin 101a:3"
+   ],
+   "text": "על כן לא יאכלו בני ישראל את גיד הנשה אשר על כף הירך עד היום הזה כי נגע בכף ירך יעקב בגיד הנשה",
+   "label": "בראשית לב:לג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "ref": "Avodah Zarah 2a",
+ "scan": {
+  "width": 634.5,
+  "height": 855.9,
+  "left": {
+   "x": 49.9,
+   "end": 105.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.6,
+      44.2,
+      57.1,
+      64.5,
+      71.8,
+      79.2
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      106.1,
+      115.5,
+      122.7,
+      129.8,
+      137.0,
+      144.2,
+      151.4,
+      158.6,
+      165.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.1,
+   "end": 588.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      57.5,
+      64.8,
+      72.2,
+      79.6,
+      86.9,
+      94.5,
+      102.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      128.6,
+      138.1,
+      145.3,
+      152.5,
+      159.8,
+      167.4,
+      174.7,
+      182.1,
+      189.4,
+      196.8,
+      204.2,
+      211.5,
+      218.9,
+      226.3,
+      233.6,
+      240.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 9:1",
+   "anchors": [
+    "Avodah Zarah 2a:1"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ט:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 45",
+   "anchors": [
+    "Avodah Zarah 2a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין מה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 148",
+   "anchors": [
+    "Avodah Zarah 2a:1"
+   ],
+   "label": "טור, יורה דעה קמח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 148:1",
+   "anchors": [
+    "Avodah Zarah 2a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה קמח:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Moed Katan 9b:15",
+   "anchors": [
+    "Avodah Zarah 2a:1"
+   ],
+   "label": "מועד קטן ט:"
+  },
+  {
+   "ref": "Bava Kamma 60a:3",
+   "anchors": [
+    "Avodah Zarah 2a:3"
+   ],
+   "label": "בבא קמא ס."
+  },
+  {
+   "ref": "Bava Kamma 116b:17-18",
+   "anchors": [
+    "Avodah Zarah 2a:3"
+   ],
+   "label": "בבא קמא קטז:"
+  },
+  {
+   "ref": "Sukkah 50b:1",
+   "anchors": [
+    "Avodah Zarah 2a:3"
+   ],
+   "label": "סוכה נ:"
+  },
+  {
+   "ref": "Beitzah 35b:9",
+   "anchors": [
+    "Avodah Zarah 2a:3"
+   ],
+   "label": "ביצה לה:"
+  },
+  {
+   "ref": "Avodah Zarah 4b:15",
+   "anchors": [
+    "Avodah Zarah 2a:5"
+   ],
+   "label": "עבודה זרה ד:"
+  },
+  {
+   "ref": "Otzar Midrashim, Pesikta, Pesikta Chadata 26",
+   "anchors": [
+    "Avodah Zarah 2a:5"
+   ],
+   "label": "אוצר מדרשים, פסיקתא, פסיקתא חדתא כו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 32:35",
+   "anchors": [
+    "Avodah Zarah 2a:3"
+   ],
+   "text": "לי נקם ושלם לעת תמוט רגלם כי קרוב יום אידם וחש עתדת למו",
+   "label": "דברים לב:לה"
+  },
+  {
+   "ref": "Isaiah 43:9",
+   "anchors": [
+    "Avodah Zarah 2a:3",
+    "Avodah Zarah 2a:8"
+   ],
+   "text": "כל הגוים נקבצו יחדו ויאספו לאמים מי בהם יגיד זאת וראשנות ישמיענו יתנו עדיהם ויצדקו וישמעו ויאמרו אמת",
+   "label": "ישעיהו מג:ט"
+  },
+  {
+   "ref": "Isaiah 44:9",
+   "anchors": [
+    "Avodah Zarah 2a:6"
+   ],
+   "text": "יצרי פסל כלם תהו וחמודיהם בל יועילו ועדיהם המה בל יראו ובל ידעו למען יבשו",
+   "label": "ישעיהו מד:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 16,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 8,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

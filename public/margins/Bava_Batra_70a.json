@@ -1,0 +1,210 @@
+{
+ "ref": "Bava Batra 70a",
+ "scan": {
+  "width": 618.7,
+  "height": 850.3,
+  "left": {
+   "x": 51.7,
+   "end": 108.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.9,
+      42.4,
+      55.4,
+      62.2,
+      69.0,
+      76.1,
+      82.9,
+      89.7,
+      96.6,
+      103.4,
+      110.3,
+      117.1,
+      123.9,
+      149.9,
+      158.9,
+      165.5,
+      172.2,
+      178.8,
+      185.5,
+      192.2,
+      198.8,
+      205.5,
+      212.1,
+      218.8,
+      225.5,
+      232.1,
+      238.8,
+      245.4,
+      252.1,
+      258.8,
+      265.4,
+      272.1,
+      278.7,
+      285.4,
+      292.1,
+      298.7,
+      305.4,
+      312.0,
+      318.7,
+      325.4,
+      332.0,
+      338.7,
+      345.3,
+      352.0,
+      358.7,
+      365.3,
+      372.0,
+      378.6,
+      385.3,
+      392.0,
+      398.6,
+      405.3,
+      411.9,
+      418.6,
+      425.3,
+      431.9,
+      438.6,
+      445.2,
+      451.9,
+      458.6,
+      465.2,
+      471.9,
+      478.5,
+      485.2,
+      491.9,
+      513.8,
+      520.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.8,
+   "end": 592.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.7,
+      55.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 24:12",
+   "anchors": [
+    "Bava Batra 70a:1"
+   ],
+   "label": "משנה תורה, הלכות מכירה כד:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 70a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 216",
+   "anchors": [
+    "Bava Batra 70a:1",
+    "Bava Batra 70a:2",
+    "Bava Batra 70a:5"
+   ],
+   "label": "טור, חושן משפט רטז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 216:4",
+   "anchors": [
+    "Bava Batra 70a:1",
+    "Bava Batra 70a:2",
+    "Bava Batra 70a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט רטז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Hiring 2:12",
+   "anchors": [
+    "Bava Batra 70a:8"
+   ],
+   "label": "משנה תורה, הלכות שכירות ב:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 89",
+   "anchors": [
+    "Bava Batra 70a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין פט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 296",
+   "anchors": [
+    "Bava Batra 70a:8"
+   ],
+   "label": "טור, חושן משפט רצו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 296:2",
+   "anchors": [
+    "Bava Batra 70a:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט רצו:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 3,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

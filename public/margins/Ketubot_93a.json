@@ -1,0 +1,226 @@
+{
+ "ref": "Ketubot 93a",
+ "scan": {
+  "width": 625.5,
+  "height": 850.9,
+  "left": {
+   "x": 47.0,
+   "end": 118.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.7,
+      37.5,
+      49.6,
+      56.8,
+      64.4,
+      71.6,
+      78.8,
+      86.0,
+      93.2,
+      100.4,
+      107.6,
+      114.8,
+      122.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.3,
+   "end": 598.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      49.6,
+      56.8,
+      64.0,
+      71.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 19:2",
+   "anchors": [
+    "Ketubot 93a:1",
+    "Ketubot 93a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה יט:ב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 226",
+   "anchors": [
+    "Ketubot 93a:1",
+    "Ketubot 93a:2"
+   ],
+   "label": "טור, חושן משפט רכו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 226:5",
+   "anchors": [
+    "Ketubot 93a:1",
+    "Ketubot 93a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכו:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 17:8",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "משנה תורה, הלכות אישות יז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 20:4",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כ:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 21:1",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כא:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Even HaEzer 96",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "טור, אבן העזר צו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 96:18",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "שולחן ערוך, אבן העזר צו:יח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 104",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "טור, חושן משפט קד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 104:10",
+   "anchors": [
+    "Ketubot 93a:3",
+    "Ketubot 93a:16"
+   ],
+   "label": "שולחן ערוך, חושן משפט קד:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 44a:1",
+   "anchors": [
+    "Ketubot 93a:1"
+   ],
+   "label": "נדרים מד."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 1,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

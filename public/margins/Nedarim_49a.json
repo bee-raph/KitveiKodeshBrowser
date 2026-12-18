@@ -1,0 +1,200 @@
+{
+ "ref": "Nedarim 49a",
+ "scan": {
+  "width": 624.1,
+  "height": 849.8,
+  "left": {
+   "x": 45.9,
+   "end": 102.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.4,
+      47.4,
+      59.6,
+      67.1,
+      74.7,
+      82.2,
+      90.0,
+      97.5,
+      105.1,
+      112.7,
+      120.2,
+      127.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.9,
+   "end": 586.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.3,
+      59.2,
+      66.6,
+      74.0,
+      81.3,
+      88.7,
+      96.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      124.3,
+      135.0,
+      142.5,
+      150.1,
+      157.7,
+      165.2,
+      172.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 9:1",
+   "anchors": [
+    "Nedarim 49a:1",
+    "Nedarim 49a:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 49a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Nedarim 49a:1",
+    "Nedarim 49a:3"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:1",
+   "anchors": [
+    "Nedarim 49a:1",
+    "Nedarim 49a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 9:7",
+   "anchors": [
+    "Nedarim 49a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:2",
+   "anchors": [
+    "Nedarim 49a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 51a:10-11",
+   "anchors": [
+    "Nedarim 49a:1-2"
+   ],
+   "label": "נדרים נא."
+  },
+  {
+   "ref": "Tosefta Nedarim 3:1",
+   "anchors": [
+    "Nedarim 49a:7"
+   ],
+   "label": "תוספתא נדרים ג:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "II Chronicles 35:13",
+   "anchors": [
+    "Nedarim 49a:2"
+   ],
+   "text": "ויבשלו הפסח באש כמשפט והקדשים בשלו בסירות ובדודים ובצלחות ויריצו לכל בני העם",
+   "label": "דברי הימים ב לה:יג"
+  },
+  {
+   "ref": "Exodus 12:9",
+   "anchors": [
+    "Nedarim 49a:2"
+   ],
+   "text": "אל תאכלו ממנו נא ובשל מבשל במים כי אם צלי אש ראשו על כרעיו ועל קרבו",
+   "label": "שמות יב:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 16,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "ref": "Bava Batra 59b",
+ "scan": {
+  "width": 618.1,
+  "height": 850.7,
+  "left": {
+   "x": 31.3,
+   "end": 88.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.0,
+      54.5,
+      61.4,
+      68.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 510.5,
+   "end": 571.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.8,
+      42.4,
+      54.9,
+      61.7,
+      68.6,
+      75.4,
+      82.4,
+      89.3,
+      96.3,
+      103.1,
+      110.0,
+      116.8,
+      123.6,
+      130.5,
+      137.3,
+      144.2,
+      151.0,
+      157.8,
+      164.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Neighbors 8:3",
+   "anchors": [
+    "Bava Batra 59b:2"
+   ],
+   "label": "משנה תורה, הלכות שכנים ח:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 59b:2",
+    "Bava Batra 59b:7",
+    "Bava Batra 59b:9",
+    "Bava Batra 59b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 153",
+   "anchors": [
+    "Bava Batra 59b:2",
+    "Bava Batra 59b:3"
+   ],
+   "label": "טור, חושן משפט קנג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 153:4",
+   "anchors": [
+    "Bava Batra 59b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 8:1",
+   "anchors": [
+    "Bava Batra 59b:3"
+   ],
+   "label": "משנה תורה, הלכות שכנים ח:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 153:1",
+   "anchors": [
+    "Bava Batra 59b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 5:6",
+   "anchors": [
+    "Bava Batra 59b:7",
+    "Bava Batra 59b:10"
+   ],
+   "label": "משנה תורה, הלכות שכנים ה:ו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 154",
+   "anchors": [
+    "Bava Batra 59b:7",
+    "Bava Batra 59b:9",
+    "Bava Batra 59b:10"
+   ],
+   "label": "טור, חושן משפט קנד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 154:3",
+   "anchors": [
+    "Bava Batra 59b:7",
+    "Bava Batra 59b:9",
+    "Bava Batra 59b:10"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 5:8",
+   "anchors": [
+    "Bava Batra 59b:7"
+   ],
+   "label": "משנה תורה, הלכות שכנים ה:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 154:1",
+   "anchors": [
+    "Bava Batra 59b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 7:6",
+   "anchors": [
+    "Bava Batra 59b:9"
+   ],
+   "label": "משנה תורה, הלכות שכנים ז:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 53b:6-7",
+   "anchors": [
+    "Bava Batra 59b:4-5"
+   ],
+   "label": "גיטין נג:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 18,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 1,
+   "items": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    7,
+    8,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

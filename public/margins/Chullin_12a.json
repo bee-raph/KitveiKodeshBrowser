@@ -1,0 +1,284 @@
+{
+ "ref": "Chullin 12a",
+ "scan": {
+  "width": 624.8,
+  "height": 850.3,
+  "left": {
+   "x": 47.2,
+   "end": 105.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      40.3,
+      53.7,
+      61.3,
+      68.7,
+      76.2,
+      83.6,
+      91.0,
+      99.1,
+      106.5,
+      113.9,
+      121.4,
+      128.8,
+      136.2,
+      144.3,
+      151.7,
+      159.0,
+      166.4,
+      173.8,
+      181.2,
+      188.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.4,
+   "end": 588.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      52.7,
+      60.0,
+      67.4,
+      75.3,
+      82.7,
+      90.5,
+      97.8,
+      105.2,
+      112.6,
+      120.0,
+      127.4,
+      134.7,
+      143.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Eruvin 31b:19-20",
+   "anchors": [
+    "Chullin 12a:9"
+   ],
+   "label": "עירובין לא:"
+  },
+  {
+   "ref": "Bava Metzia 24b:9-10",
+   "anchors": [
+    "Chullin 12a:11"
+   ],
+   "label": "בבא מציעא כד:"
+  },
+  {
+   "ref": "Chullin 52a:4",
+   "anchors": [
+    "Chullin 12a:13"
+   ],
+   "label": "חולין נב."
+  },
+  {
+   "ref": "Chullin 106a:8",
+   "anchors": [
+    "Chullin 12a:13"
+   ],
+   "label": "חולין קו."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 4:7",
+   "anchors": [
+    "Chullin 12a:5",
+    "Chullin 12a:6"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ד:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 12a:5",
+    "Chullin 12a:6",
+    "Chullin 12a:13"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 1",
+   "anchors": [
+    "Chullin 12a:5",
+    "Chullin 12a:6",
+    "Chullin 12a:7",
+    "Chullin 12a:13"
+   ],
+   "label": "טור, יורה דעה א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 1:1",
+   "anchors": [
+    "Chullin 12a:5",
+    "Chullin 12a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה א:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 1:4",
+   "anchors": [
+    "Chullin 12a:5",
+    "Chullin 12a:6",
+    "Chullin 12a:13"
+   ],
+   "label": "שולחן ערוך, יורה דעה א:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 1:3",
+   "anchors": [
+    "Chullin 12a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה א:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 4:6",
+   "anchors": [
+    "Chullin 12a:8",
+    "Chullin 12a:9"
+   ],
+   "label": "משנה תורה, הלכות תרומות ד:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 4:3",
+   "anchors": [
+    "Chullin 12a:10"
+   ],
+   "label": "משנה תורה, הלכות תרומות ד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 4:8",
+   "anchors": [
+    "Chullin 12a:13"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ד:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

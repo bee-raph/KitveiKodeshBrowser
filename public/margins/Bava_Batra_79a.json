@@ -1,0 +1,288 @@
+{
+ "ref": "Bava Batra 79a",
+ "scan": {
+  "width": 617.0,
+  "height": 848.0,
+  "left": {
+   "x": 46.6,
+   "end": 109.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.9,
+      37.7,
+      49.8,
+      56.9,
+      63.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.4,
+   "end": 589.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      49.7,
+      56.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      80.4,
+      90.7,
+      97.5,
+      104.4,
+      111.2,
+      118.1,
+      124.9,
+      131.7,
+      138.6,
+      145.8,
+      152.6,
+      159.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 5:1",
+   "anchors": [
+    "Bava Batra 79a:4"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:א"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 5:6",
+   "anchors": [
+    "Bava Batra 79a:7",
+    "Bava Batra 79a:11",
+    "Bava Batra 79a:12"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Meilah 12b:11-13a:5",
+   "anchors": [
+    "Bava Batra 79a:4-6"
+   ],
+   "label": "מעילה יב:"
+  },
+  {
+   "ref": "Tosefta Meilah 1:8",
+   "anchors": [
+    "Bava Batra 79a:4"
+   ],
+   "label": "תוספתא מעילה א:ח"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 20 3",
+   "anchors": [
+    "Bava Batra 79a:4"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק כ ג"
+  },
+  {
+   "ref": "Mishnah Meilah 3:6",
+   "anchors": [
+    "Bava Batra 79a:4-6"
+   ],
+   "label": "משנה מעילה ג:ו"
+  },
+  {
+   "ref": "Megillah 15a:19",
+   "anchors": [
+    "Bava Batra 79a:6"
+   ],
+   "label": "מגילה טו."
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 20 5",
+   "anchors": [
+    "Bava Batra 79a:6"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק כ ה"
+  },
+  {
+   "ref": "Arakhin 28a:16",
+   "anchors": [
+    "Bava Batra 79a:10"
+   ],
+   "label": "ערכין כח."
+  },
+  {
+   "ref": "Tosefta Meilah 1:10",
+   "anchors": [
+    "Bava Batra 79a:11"
+   ],
+   "label": "תוספתא מעילה א:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 21:30",
+   "anchors": [
+    "Bava Batra 79a:1"
+   ],
+   "text": "ונירם אבד חשבון עד דיבון ונשים עד נפח אשר עד מידבא",
+   "label": "במדבר כא:ל"
+  },
+  {
+   "ref": "Ezekiel 15:7",
+   "anchors": [
+    "Bava Batra 79a:2"
+   ],
+   "text": "ונתתי את פני בהם מהאש יצאו והאש תאכלם וידעתם כי אני יהוה בשומי את פני בהם",
+   "label": "יחזקאל טו:ז"
+  },
+  {
+   "ref": "Jeremiah 23:29",
+   "anchors": [
+    "Bava Batra 79a:2"
+   ],
+   "text": "הלוא כה דברי כאש נאם יהוה וכפטיש יפצץ סלע",
+   "label": "ירמיהו כג:כט"
+  },
+  {
+   "ref": "Proverbs 21:16",
+   "anchors": [
+    "Bava Batra 79a:3"
+   ],
+   "text": "אדם תועה מדרך השכל בקהל רפאים ינוח",
+   "label": "משלי כא:טז"
+  },
+  {
+   "ref": "Proverbs 9:18",
+   "anchors": [
+    "Bava Batra 79a:3"
+   ],
+   "text": "ולא ידע כי רפאים שם בעמקי שאול קראיה",
+   "label": "משלי ט:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 15,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 27,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "ref": "Yevamot 29a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 43.4,
+   "end": 103.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.1,
+      38.1,
+      50.0,
+      57.6,
+      65.1,
+      72.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.4,
+   "end": 586.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      49.5,
+      57.0,
+      64.6,
+      72.2,
+      79.7,
+      87.3,
+      94.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 7:6",
+   "anchors": [
+    "Yevamot 29a:6"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ז:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Yevamot 29a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 175",
+   "anchors": [
+    "Yevamot 29a:6"
+   ],
+   "label": "טור, אבן העזר קעה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 175:6",
+   "anchors": [
+    "Yevamot 29a:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעה:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 51b:5",
+   "anchors": [
+    "Yevamot 29a:5-6"
+   ],
+   "label": "יבמות נא:"
+  },
+  {
+   "ref": "Tosefta Yevamot 5:3",
+   "anchors": [
+    "Yevamot 29a:5"
+   ],
+   "label": "תוספתא יבמות ה:ג"
+  },
+  {
+   "ref": "Mishnah Yevamot 3:6",
+   "anchors": [
+    "Yevamot 29a:5"
+   ],
+   "label": "משנה יבמות ג:ו"
+  },
+  {
+   "ref": "Yevamot 41a:10",
+   "anchors": [
+    "Yevamot 29a:5"
+   ],
+   "label": "יבמות מא."
+  },
+  {
+   "ref": "Mishnah Eduyot 4:9",
+   "anchors": [
+    "Yevamot 29a:5-6"
+   ],
+   "label": "משנה עדיות ד:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "ref": "Zevachim 49b",
+ "scan": {
+  "width": 619.6,
+  "height": 853.7,
+  "left": {
+   "x": 42.3,
+   "end": 106.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.5,
+      49.8,
+      56.8,
+      63.7,
+      70.5,
+      77.3,
+      84.2,
+      91.0,
+      97.9,
+      104.7,
+      111.5,
+      118.4,
+      125.2,
+      132.1,
+      138.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.3,
+   "end": 581.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.8,
+      36.1,
+      50.0,
+      56.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      80.5,
+      90.8,
+      97.7,
+      103.3,
+      111.4,
+      118.2,
+      125.0,
+      131.9,
+      138.7,
+      145.6,
+      152.6,
+      159.4,
+      166.3,
+      173.1,
+      180.3,
+      187.1,
+      194.0,
+      200.8,
+      205.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 12:8",
+   "anchors": [
+    "Zevachim 49b:16"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת יב:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 55a:2",
+   "anchors": [
+    "Zevachim 49b:6"
+   ],
+   "label": "זבחים נה."
+  },
+  {
+   "ref": "Zevachim 41a:4",
+   "anchors": [
+    "Zevachim 49b:9-10"
+   ],
+   "label": "זבחים מא."
+  },
+  {
+   "ref": "Niddah 19a:14-16",
+   "anchors": [
+    "Zevachim 49b:16-17"
+   ],
+   "label": "נדה יט."
+  },
+  {
+   "ref": "Sanhedrin 87b:17-88a:2",
+   "anchors": [
+    "Zevachim 49b:16-17"
+   ],
+   "label": "סנהדרין פז:"
+  },
+  {
+   "ref": "Shevuot 10a:9",
+   "anchors": [
+    "Zevachim 49b:19"
+   ],
+   "label": "שבועות י."
+  },
+  {
+   "ref": "Temurah 21b:1",
+   "anchors": [
+    "Zevachim 49b:19"
+   ],
+   "label": "תמורה כא:"
+  },
+  {
+   "ref": "Zevachim 41a:3",
+   "anchors": [
+    "Zevachim 49b:24-50a:2"
+   ],
+   "label": "זבחים מא."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 14:13",
+   "anchors": [
+    "Zevachim 49b:3",
+    "Zevachim 49b:5"
+   ],
+   "text": "ושחט את הכבש במקום אשר ישחט את החטאת ואת העלה במקום הקדש כי כחטאת האשם הוא לכהן קדש קדשים הוא",
+   "label": "ויקרא יד:יג"
+  },
+  {
+   "ref": "Leviticus 4:10",
+   "anchors": [
+    "Zevachim 49b:9",
+    "Zevachim 49b:11"
+   ],
+   "text": "כאשר יורם משור זבח השלמים והקטירם הכהן על מזבח העלה",
+   "label": "ויקרא ד:י"
+  },
+  {
+   "ref": "Leviticus 4:20",
+   "anchors": [
+    "Zevachim 49b:10"
+   ],
+   "text": "ועשה לפר כאשר עשה לפר החטאת כן יעשה לו וכפר עלהם הכהן ונסלח להם",
+   "label": "ויקרא ד:כ"
+  },
+  {
+   "ref": "Leviticus 13:55",
+   "anchors": [
+    "Zevachim 49b:16"
+   ],
+   "text": "וראה הכהן אחרי הכבס את הנגע והנה לא הפך הנגע את עינו והנגע לא פשה טמא הוא באש תשרפנו פחתת הוא בקרחתו או בגבחתו",
+   "label": "ויקרא יג:נה"
+  },
+  {
+   "ref": "Leviticus 13:42",
+   "anchors": [
+    "Zevachim 49b:16"
+   ],
+   "text": "וכי יהיה בקרחת או בגבחת נגע לבן אדמדם צרעת פרחת הוא בקרחתו או בגבחתו",
+   "label": "ויקרא יג:מב"
+  },
+  {
+   "ref": "Leviticus 13:13",
+   "anchors": [
+    "Zevachim 49b:17",
+    "Zevachim 49b:18"
+   ],
+   "text": "וראה הכהן והנה כסתה הצרעת את כל בשרו וטהר את הנגע כלו הפך לבן טהור הוא",
+   "label": "ויקרא יג:יג"
+  },
+  {
+   "ref": "Leviticus 13:12",
+   "anchors": [
+    "Zevachim 49b:18"
+   ],
+   "text": "ואם פרוח תפרח הצרעת בעור וכסתה הצרעת את כל עור הנגע מראשו ועד רגליו לכל מראה עיני הכהן",
+   "label": "ויקרא יג:יב"
+  },
+  {
+   "ref": "Leviticus 6:18",
+   "anchors": [
+    "Zevachim 49b:20"
+   ],
+   "text": "דבר אל אהרן ואל בניו לאמר זאת תורת החטאת במקום אשר תשחט העלה תשחט החטאת לפני יהוה קדש קדשים הוא",
+   "label": "ויקרא ו:יח"
+  },
+  {
+   "ref": "Leviticus 7:1",
+   "anchors": [
+    "Zevachim 49b:20"
+   ],
+   "text": "וזאת תורת האשם קדש קדשים הוא",
+   "label": "ויקרא ז:א"
+  },
+  {
+   "ref": "Numbers 18:9",
+   "anchors": [
+    "Zevachim 49b:23"
+   ],
+   "text": "זה יהיה לך מקדש הקדשים מן האש כל קרבנם לכל מנחתם ולכל חטאתם ולכל אשמם אשר ישיבו לי קדש קדשים לך הוא ולבניך",
+   "label": "במדבר יח:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 16,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 24,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 11,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 18,
+   "word": 4,
+   "items": [
+    6
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 18,
+   "word": 13,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 23,
+   "word": 0,
+   "items": [
+    9
+   ],
+   "method": "quotation"
+  }
+ ]
+}

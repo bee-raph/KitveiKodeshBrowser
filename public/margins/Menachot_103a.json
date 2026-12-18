@@ -1,0 +1,271 @@
+{
+ "ref": "Menachot 103a",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 45.7,
+   "end": 101.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.9,
+      36.3,
+      51.1,
+      58.1,
+      65.1,
+      72.1,
+      79.1,
+      86.2,
+      93.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.3,
+   "end": 584.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.5,
+      51.4,
+      58.4,
+      65.5,
+      72.5,
+      79.5,
+      86.5,
+      93.5,
+      100.6,
+      107.6,
+      114.6,
+      121.6,
+      128.6,
+      135.7,
+      142.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      167.9,
+      178.1,
+      185.2,
+      192.2,
+      199.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:3",
+   "anchors": [
+    "Menachot 103a:1"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:9",
+   "anchors": [
+    "Menachot 103a:5",
+    "Menachot 103a:8",
+    "Menachot 103a:12"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:10",
+   "anchors": [
+    "Menachot 103a:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Chapter 10 6",
+   "anchors": [
+    "Menachot 103a:4"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרק י ו"
+  },
+  {
+   "ref": "Nazir 9b:3",
+   "anchors": [
+    "Menachot 103a:4"
+   ],
+   "label": "נזיר ט:"
+  },
+  {
+   "ref": "Menachot 81b:9-12",
+   "anchors": [
+    "Menachot 103a:5-8"
+   ],
+   "label": "מנחות פא:"
+  },
+  {
+   "ref": "Mishnah Nazir 2:1",
+   "anchors": [
+    "Menachot 103a:7"
+   ],
+   "label": "משנה נזיר ב:א"
+  },
+  {
+   "ref": "Nazir 9a:1",
+   "anchors": [
+    "Menachot 103a:7"
+   ],
+   "label": "נזיר ט."
+  },
+  {
+   "ref": "Nedarim 27a:1",
+   "anchors": [
+    "Menachot 103a:8"
+   ],
+   "label": "נדרים כז."
+  },
+  {
+   "ref": "Nazir 9b:8",
+   "anchors": [
+    "Menachot 103a:11-12"
+   ],
+   "label": "נזיר ט:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 23:24",
+   "anchors": [
+    "Menachot 103a:2"
+   ],
+   "text": "מוצא שפתיך תשמר ועשית כאשר נדרת ליהוה אלהיך נדבה אשר דברת בפיך",
+   "label": "דברים כג:כד"
+  },
+  {
+   "ref": "Leviticus 2:1",
+   "anchors": [
+    "Menachot 103a:4"
+   ],
+   "text": "ונפש כי תקריב קרבן מנחה ליהוה סלת יהיה קרבנו ויצק עליה שמן ונתן עליה לבנה",
+   "label": "ויקרא ב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 25,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 6,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

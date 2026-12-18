@@ -1,0 +1,222 @@
+{
+ "ref": "Bava Kamma 107a",
+ "scan": {
+  "width": 634.4,
+  "height": 853.6,
+  "left": {
+   "x": 44.7,
+   "end": 102.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.3,
+      47.3,
+      61.3,
+      68.9,
+      76.4,
+      84.0,
+      112.1,
+      122.6,
+      129.9,
+      137.3,
+      144.7,
+      152.0,
+      159.4,
+      166.7,
+      174.1,
+      181.5,
+      188.8,
+      196.2,
+      203.6,
+      210.9,
+      218.3,
+      225.6,
+      233.0,
+      240.4,
+      247.7,
+      255.1,
+      262.4,
+      269.8,
+      277.2,
+      284.5,
+      291.9,
+      299.3,
+      306.6,
+      314.0,
+      321.3,
+      328.7,
+      336.1,
+      343.4,
+      350.8,
+      358.1,
+      365.5,
+      372.9,
+      380.2,
+      387.6,
+      395.0,
+      402.3,
+      409.7,
+      417.0,
+      424.4,
+      431.8,
+      439.1,
+      446.5,
+      453.8,
+      461.2,
+      468.6,
+      475.9,
+      483.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.5,
+   "end": 584.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.9,
+      61.7,
+      69.1,
+      76.4,
+      83.8,
+      91.2,
+      98.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      126.6,
+      137.1,
+      144.5,
+      151.8,
+      159.2,
+      166.6,
+      173.9,
+      181.3,
+      188.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 65",
+   "anchors": [
+    "Bava Kamma 107a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין סה"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 1:1",
+   "anchors": [
+    "Bava Kamma 107a:1"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען א:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 87",
+   "anchors": [
+    "Bava Kamma 107a:1"
+   ],
+   "label": "טור, חושן משפט פז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:1",
+   "anchors": [
+    "Bava Kamma 107a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט פז:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shevuot 42b:2-3",
+   "anchors": [
+    "Bava Kamma 107a:2-3"
+   ],
+   "label": "שבועות מב:"
+  },
+  {
+   "ref": "Gittin 51b:7-8",
+   "anchors": [
+    "Bava Kamma 107a:2-3"
+   ],
+   "label": "גיטין נא:"
+  },
+  {
+   "ref": "Ketubot 18a:9-18b:1",
+   "anchors": [
+    "Bava Kamma 107a:2-3"
+   ],
+   "label": "כתובות יח."
+  },
+  {
+   "ref": "Bava Metzia 5b:13",
+   "anchors": [
+    "Bava Kamma 107a:5-107b:1"
+   ],
+   "label": "בבא מציעא ה:"
+  },
+  {
+   "ref": "Bava Metzia 5a:4",
+   "anchors": [
+    "Bava Kamma 107a:5-107b:1"
+   ],
+   "label": "בבא מציעא ה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:8",
+   "anchors": [
+    "Bava Kamma 107a:1"
+   ],
+   "text": "על כל דבר פשע על שור על חמור על שה על שלמה על כל אבדה אשר יאמר כי הוא זה עד האלהים יבא דבר שניהם אשר ירשיען אלהים ישלם שנים לרעהו",
+   "label": "שמות כב:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

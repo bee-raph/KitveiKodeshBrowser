@@ -1,0 +1,269 @@
+{
+ "ref": "Bava Metzia 103b",
+ "scan": {
+  "width": 620.3,
+  "height": 856.3,
+  "left": {
+   "x": 33.3,
+   "end": 92.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.3,
+      59.2,
+      66.5,
+      73.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.0,
+   "end": 573.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.5,
+      44.5,
+      59.3,
+      66.7,
+      74.1,
+      82.2,
+      89.6,
+      97.1,
+      104.5,
+      112.3,
+      119.6,
+      127.0,
+      134.4,
+      141.8,
+      149.7,
+      157.1,
+      164.5,
+      171.8,
+      188.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Hiring 8:6",
+   "anchors": [
+    "Bava Metzia 103b:2",
+    "Bava Metzia 103b:5",
+    "Bava Metzia 103b:6",
+    "Bava Metzia 103b:7",
+    "Bava Metzia 103b:8"
+   ],
+   "label": "משנה תורה, הלכות שכירות ח:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 89",
+   "anchors": [
+    "Bava Metzia 103b:2",
+    "Bava Metzia 103b:5",
+    "Bava Metzia 103b:13"
+   ],
+   "label": "ספר מצוות גדול, עשין פט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 320",
+   "anchors": [
+    "Bava Metzia 103b:2",
+    "Bava Metzia 103b:5",
+    "Bava Metzia 103b:6",
+    "Bava Metzia 103b:7",
+    "Bava Metzia 103b:8",
+    "Bava Metzia 103b:10"
+   ],
+   "label": "טור, חושן משפט שכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 320:4",
+   "anchors": [
+    "Bava Metzia 103b:2",
+    "Bava Metzia 103b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט שכ:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 320:5",
+   "anchors": [
+    "Bava Metzia 103b:6",
+    "Bava Metzia 103b:7",
+    "Bava Metzia 103b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט שכ:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Hiring 8:2",
+   "anchors": [
+    "Bava Metzia 103b:10"
+   ],
+   "label": "משנה תורה, הלכות שכירות ח:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 320:3",
+   "anchors": [
+    "Bava Metzia 103b:10"
+   ],
+   "label": "שולחן ערוך, חושן משפט שכ:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Hiring 8:4",
+   "anchors": [
+    "Bava Metzia 103b:13",
+    "Bava Metzia 103b:14"
+   ],
+   "label": "משנה תורה, הלכות שכירות ח:ד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 321",
+   "anchors": [
+    "Bava Metzia 103b:13",
+    "Bava Metzia 103b:14"
+   ],
+   "label": "טור, חושן משפט שכא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 321:1",
+   "anchors": [
+    "Bava Metzia 103b:13",
+    "Bava Metzia 103b:14"
+   ],
+   "label": "שולחן ערוך, חושן משפט שכא:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 321:2",
+   "anchors": [
+    "Bava Metzia 103b:13"
+   ],
+   "label": "שולחן ערוך, חושן משפט שכא:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Metzia 9:2",
+   "anchors": [
+    "Bava Metzia 103b:13"
+   ],
+   "label": "תוספתא בבא מציעא ט:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 4,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

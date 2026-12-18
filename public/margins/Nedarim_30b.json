@@ -1,0 +1,261 @@
+{
+ "ref": "Nedarim 30b",
+ "scan": {
+  "width": 628.7,
+  "height": 853.2,
+  "left": {
+   "x": 49.0,
+   "end": 113.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.6,
+      57.7,
+      65.1,
+      72.5,
+      79.9,
+      87.3,
+      94.6,
+      103.1,
+      110.7,
+      118.0,
+      125.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.1,
+   "end": 592.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.7,
+      44.6,
+      57.9,
+      65.3,
+      73.2,
+      80.8,
+      88.2,
+      95.9,
+      103.3,
+      110.7,
+      118.2,
+      125.6,
+      133.3,
+      140.7,
+      148.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      176.2,
+      185.9,
+      193.3,
+      200.7,
+      208.0,
+      215.4,
+      222.8,
+      231.3,
+      238.6,
+      246.0,
+      253.4,
+      260.8,
+      268.2,
+      275.5,
+      282.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 9:19",
+   "anchors": [
+    "Nedarim 30b:2",
+    "Nedarim 30b:3",
+    "Nedarim 30b:4",
+    "Nedarim 30b:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:יט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Nedarim 30b:2",
+    "Nedarim 30b:3",
+    "Nedarim 30b:4",
+    "Nedarim 30b:5",
+    "Nedarim 30b:12",
+    "Nedarim 30b:13"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:33",
+   "anchors": [
+    "Nedarim 30b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:לג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:34",
+   "anchors": [
+    "Nedarim 30b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:לד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:36",
+   "anchors": [
+    "Nedarim 30b:3",
+    "Nedarim 30b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:לו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:37",
+   "anchors": [
+    "Nedarim 30b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:לז"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 9:1",
+   "anchors": [
+    "Nedarim 30b:12"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 30b:12"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:1",
+   "anchors": [
+    "Nedarim 30b:12"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 48:5",
+   "anchors": [
+    "Nedarim 30b:11"
+   ],
+   "text": "ועתה שני בניך הנולדים לך בארץ מצרים עד באי אליך מצרימה לי הם אפרים ומנשה כראובן ושמעון יהיו לי",
+   "label": "בראשית מח:ה"
+  },
+  {
+   "ref": "I Kings 13:2",
+   "anchors": [
+    "Nedarim 30b:12"
+   ],
+   "text": "ויקרא על המזבח בדבר יהוה ויאמר מזבח מזבח כה אמר יהוה הנה בן נולד לבית דוד יאשיהו שמו וזבח עליך את כהני הבמות המקטרים עליך ועצמות אדם ישרפו עליך",
+   "label": "מלכים א יג:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 11,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 12,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

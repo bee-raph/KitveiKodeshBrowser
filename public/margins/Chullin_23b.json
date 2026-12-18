@@ -1,0 +1,173 @@
+{
+ "ref": "Chullin 23b",
+ "scan": {
+  "width": 625.7,
+  "height": 848.0,
+  "left": {
+   "x": 49.9,
+   "end": 105.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      53.1,
+      60.4,
+      67.8,
+      75.2,
+      82.6,
+      90.0,
+      97.3,
+      104.7,
+      112.1,
+      119.5,
+      126.9,
+      134.2,
+      141.6,
+      149.0,
+      156.4,
+      163.8,
+      171.1,
+      178.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.5,
+   "end": 590.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.5,
+      39.3,
+      52.9,
+      60.3,
+      67.6,
+      75.0,
+      82.4,
+      89.8,
+      97.9,
+      105.3,
+      133.8,
+      143.2,
+      150.6,
+      158.0,
+      165.4,
+      172.8,
+      180.1,
+      187.5,
+      194.9,
+      202.3,
+      209.7,
+      217.0,
+      224.4,
+      231.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Menachot 53a:4-5",
+   "anchors": [
+    "Chullin 23b:4-7"
+   ],
+   "label": "מנחות נג."
+  },
+  {
+   "ref": "Mishnah Chullin 1:5-6",
+   "anchors": [
+    "Chullin 23b:12"
+   ],
+   "label": "משנה חולין א:ה-ו"
+  },
+  {
+   "ref": "Keritot 25a:5",
+   "anchors": [
+    "Chullin 23b:12"
+   ],
+   "label": "כריתות כה."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:11",
+   "anchors": [
+    "Chullin 23b:8",
+    "Chullin 23b:9"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Red Heifer 1:9",
+   "anchors": [
+    "Chullin 23b:12"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה א:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 9:3",
+   "anchors": [
+    "Chullin 23b:12"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ט:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 3,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

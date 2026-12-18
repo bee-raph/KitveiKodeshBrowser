@@ -1,0 +1,211 @@
+{
+ "ref": "Bava Kamma 72b",
+ "scan": {
+  "width": 635.3,
+  "height": 856.3,
+  "left": {
+   "x": 48.7,
+   "end": 105.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.4,
+      50.1,
+      57.4,
+      64.8,
+      72.2,
+      79.5,
+      86.9,
+      94.2,
+      101.6,
+      109.0,
+      116.3,
+      123.7,
+      131.0,
+      138.4,
+      145.8,
+      153.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      182.8,
+      193.5,
+      201.0,
+      208.6,
+      216.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.8,
+   "end": 586.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.7,
+      35.4,
+      49.7,
+      57.3,
+      64.8,
+      72.3,
+      79.9,
+      87.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Testimony 21:6",
+   "anchors": [
+    "Bava Kamma 72b:4",
+    "Bava Kamma 72b:5",
+    "Bava Kamma 72b:6",
+    "Bava Kamma 72b:7"
+   ],
+   "label": "משנה תורה, הלכות עדות כא:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 10:4",
+   "anchors": [
+    "Bava Kamma 72b:8"
+   ],
+   "label": "משנה תורה, הלכות עדות י:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 214",
+   "anchors": [
+    "Bava Kamma 72b:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין ריד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 34",
+   "anchors": [
+    "Bava Kamma 72b:8"
+   ],
+   "label": "טור, חושן משפט לד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 34:8",
+   "anchors": [
+    "Bava Kamma 72b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט לד:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 75a:19",
+   "anchors": [
+    "Bava Kamma 72b:5"
+   ],
+   "label": "בבא קמא עה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:37",
+   "anchors": [
+    "Bava Kamma 72b:2"
+   ],
+   "text": "כי יגנב איש שור או שה וטבחו או מכרו חמשה בקר ישלם תחת השור וארבע צאן תחת השה",
+   "label": "שמות כא:לז"
+  },
+  {
+   "ref": "Deuteronomy 19:19",
+   "anchors": [
+    "Bava Kamma 72b:4"
+   ],
+   "text": "ועשיתם לו כאשר זמם לעשות לאחיו ובערת הרע מקרבך",
+   "label": "דברים יט:יט"
+  },
+  {
+   "ref": "Exodus 23:1",
+   "anchors": [
+    "Bava Kamma 72b:9"
+   ],
+   "text": "לא תשא שמע שוא אל תשת ידך עם רשע להית עד חמס",
+   "label": "שמות כג:א"
+  },
+  {
+   "ref": "Deuteronomy 23:1",
+   "anchors": [
+    "Bava Kamma 72b:9"
+   ],
+   "text": "לא יקח איש את אשת אביו ולא יגלה כנף אביו",
+   "label": "דברים כג:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "ref": "Bava Batra 26b",
+ "scan": {
+  "width": 625.3,
+  "height": 851.6,
+  "left": {
+   "x": 40.1,
+   "end": 96.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.1,
+      51.1,
+      57.9,
+      64.8,
+      71.6,
+      78.4,
+      85.3,
+      92.1,
+      99.0,
+      105.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.6,
+   "end": 579.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.2,
+      37.7,
+      51.3,
+      57.9,
+      64.6,
+      71.2,
+      77.9,
+      85.3,
+      91.9,
+      98.6,
+      105.3,
+      112.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 5:6",
+   "anchors": [
+    "Bava Batra 26b:3",
+    "Bava Batra 26b:5",
+    "Bava Batra 26b:7"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 10:7",
+   "anchors": [
+    "Bava Batra 26b:7"
+   ],
+   "label": "משנה תורה, הלכות שכנים י:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 26b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 155",
+   "anchors": [
+    "Bava Batra 26b:7"
+   ],
+   "label": "טור, חושן משפט קנה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 155:30",
+   "anchors": [
+    "Bava Batra 26b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנה:ל"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 3:5",
+   "anchors": [
+    "Bava Batra 26b:9"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 267",
+   "anchors": [
+    "Bava Batra 26b:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין רסז"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 3:2",
+   "anchors": [
+    "Bava Batra 26b:11"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ג:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Meilah 3:7",
+   "anchors": [
+    "Bava Batra 26b:3"
+   ],
+   "label": "משנה מעילה ג:ז"
+  },
+  {
+   "ref": "Meilah 13b:1",
+   "anchors": [
+    "Bava Batra 26b:3"
+   ],
+   "label": "מעילה יג:"
+  },
+  {
+   "ref": "Avodah Zarah 42b:7-8",
+   "anchors": [
+    "Bava Batra 26b:5-6"
+   ],
+   "label": "עבודה זרה מב:"
+  },
+  {
+   "ref": "Pesachim 56b:2",
+   "anchors": [
+    "Bava Batra 26b:6-7"
+   ],
+   "label": "פסחים נו:"
+  },
+  {
+   "ref": "Mishnah Sheviit 1:6",
+   "anchors": [
+    "Bava Batra 26b:9-10"
+   ],
+   "label": "משנה שביעית א:ו"
+  },
+  {
+   "ref": "Mishnah Sheviit 1:5",
+   "anchors": [
+    "Bava Batra 26b:11-27a:1"
+   ],
+   "label": "משנה שביעית א:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 2,
+   "items": [
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 11,
+   "word": 1,
+   "items": [
+    5
+   ],
+   "method": "scan"
+  }
+ ]
+}

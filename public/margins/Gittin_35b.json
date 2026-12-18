@@ -1,0 +1,234 @@
+{
+ "ref": "Gittin 35b",
+ "scan": {
+  "width": 634.5,
+  "height": 853.6,
+  "left": {
+   "x": 45.4,
+   "end": 101.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      58.3,
+      65.9,
+      73.2,
+      80.6,
+      88.0,
+      95.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.0,
+   "end": 584.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.2,
+      44.2,
+      58.0,
+      65.7,
+      73.2,
+      80.8,
+      88.3,
+      95.9,
+      103.4,
+      110.9,
+      118.5,
+      126.0,
+      133.6,
+      141.1,
+      148.6,
+      156.2,
+      163.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 78",
+   "anchors": [
+    "Gittin 35b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין עח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 96:19",
+   "anchors": [
+    "Gittin 35b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר צו:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:12",
+   "anchors": [
+    "Gittin 35b:2"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:יב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 96",
+   "anchors": [
+    "Gittin 35b:2"
+   ],
+   "label": "טור, אבן העזר צו"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 11:22",
+   "anchors": [
+    "Gittin 35b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:כב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Gittin 35b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:35",
+   "anchors": [
+    "Gittin 35b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:לה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Gittin 35b:3"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 6:5",
+   "anchors": [
+    "Gittin 35b:8"
+   ],
+   "label": "משנה תורה, הלכות שבועות ו:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 4:5",
+   "anchors": [
+    "Gittin 35b:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים ד:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 241",
+   "anchors": [
+    "Gittin 35b:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 228",
+   "anchors": [
+    "Gittin 35b:8"
+   ],
+   "label": "טור, יורה דעה רכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:14",
+   "anchors": [
+    "Gittin 35b:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 6:9",
+   "anchors": [
+    "Gittin 35b:11"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ו:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bekhorot 45b:17-18",
+   "anchors": [
+    "Gittin 35b:4-5"
+   ],
+   "label": "בכורות מה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 21:7",
+   "anchors": [
+    "Gittin 35b:11"
+   ],
+   "text": "אשה זנה וחללה לא יקחו ואשה גרושה מאישה לא יקחו כי קדש הוא לאלהיו",
+   "label": "ויקרא כא:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 10,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    13
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

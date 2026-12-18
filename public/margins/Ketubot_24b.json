@@ -1,0 +1,263 @@
+{
+ "ref": "Ketubot 24b",
+ "scan": {
+  "width": 628.6,
+  "height": 850.0,
+  "left": {
+   "x": 45.5,
+   "end": 101.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.5,
+      47.5,
+      55.1,
+      63.0,
+      70.2,
+      77.4,
+      84.6,
+      91.8,
+      99.0,
+      106.2,
+      113.4,
+      120.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.7,
+   "end": 584.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.7,
+      35.5,
+      47.0,
+      54.2,
+      61.4,
+      68.6,
+      75.8,
+      83.0,
+      90.2,
+      98.1,
+      105.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      132.2,
+      142.4,
+      149.6,
+      156.8,
+      164.0,
+      171.2,
+      178.4,
+      185.6,
+      192.8,
+      200.0,
+      207.2,
+      214.4,
+      221.6,
+      228.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 12:23",
+   "anchors": [
+    "Ketubot 24b:2",
+    "Ketubot 24b:3",
+    "Ketubot 24b:4",
+    "Ketubot 24b:6"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב יב:כג"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 20:9",
+   "anchors": [
+    "Ketubot 24b:9"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה כ:ט"
+  },
+  {
+   "ref": "Tur, Even HaEzer 3",
+   "anchors": [
+    "Ketubot 24b:9"
+   ],
+   "label": "טור, אבן העזר ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 3:2",
+   "anchors": [
+    "Ketubot 24b:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר ג:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 20:4",
+   "anchors": [
+    "Ketubot 24b:13"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה כ:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 20:11",
+   "anchors": [
+    "Ketubot 24b:13"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה כ:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Tahorot 7:1",
+   "anchors": [
+    "Ketubot 24b:2"
+   ],
+   "label": "משנה טהרות ז:א"
+  },
+  {
+   "ref": "Sotah 48b:5",
+   "anchors": [
+    "Ketubot 24b:14"
+   ],
+   "label": "סוטה מח:"
+  },
+  {
+   "ref": "Tosefta Sotah 13:3",
+   "anchors": [
+    "Ketubot 24b:14"
+   ],
+   "label": "תוספתא סוטה יג:ג"
+  },
+  {
+   "ref": "Kiddushin 69b:9-10",
+   "anchors": [
+    "Ketubot 24b:14-15"
+   ],
+   "label": "קידושין סט:"
+  },
+  {
+   "ref": "Otzar Midrashim, Midrashim on Missing and Extra Letters 1:6",
+   "anchors": [
+    "Ketubot 24b:14"
+   ],
+   "label": "אוצר מדרשים, מדרשי חסר ויתר א:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ezra 2:61",
+   "anchors": [
+    "Ketubot 24b:14"
+   ],
+   "text": "ומבני הכהנים בני חביה בני הקוץ בני ברזלי אשר לקח מבנות ברזלי הגלעדי אשה ויקרא על שמם",
+   "label": "עזרא ב:סא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 14,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

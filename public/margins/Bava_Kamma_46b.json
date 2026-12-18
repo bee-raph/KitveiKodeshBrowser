@@ -1,0 +1,215 @@
+{
+ "ref": "Bava Kamma 46b",
+ "scan": {
+  "width": 635.4,
+  "height": 854.5,
+  "left": {
+   "x": 49.0,
+   "end": 106.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.5,
+      59.2,
+      66.7,
+      74.3,
+      81.8,
+      89.4,
+      96.9,
+      104.4,
+      112.0,
+      119.5,
+      127.1,
+      134.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      161.5,
+      172.7,
+      180.0,
+      187.4,
+      194.8,
+      202.1,
+      209.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.1,
+   "end": 588.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.0,
+      43.7,
+      58.8,
+      66.2,
+      73.6,
+      80.9,
+      88.3,
+      95.6,
+      103.0,
+      110.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 16:5",
+   "anchors": [
+    "Bava Kamma 46b:3"
+   ],
+   "label": "משנה תורה, הלכות מכירה טז:ה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 232",
+   "anchors": [
+    "Bava Kamma 46b:3"
+   ],
+   "label": "טור, חושן משפט רלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 232:23",
+   "anchors": [
+    "Bava Kamma 46b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלב:כג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 106",
+   "anchors": [
+    "Bava Kamma 46b:26-27",
+    "Bava Kamma 46b:7",
+    "Bava Kamma 46b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין קו"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 2:20",
+   "anchors": [
+    "Bava Kamma 46b:7",
+    "Bava Kamma 46b:8"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ב:כ"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 24",
+   "anchors": [
+    "Bava Kamma 46b:7",
+    "Bava Kamma 46b:8"
+   ],
+   "label": "טור, חושן משפט כד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 24:1",
+   "anchors": [
+    "Bava Kamma 46b:7",
+    "Bava Kamma 46b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט כד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 92b:1-3",
+   "anchors": [
+    "Bava Kamma 46b:1-3"
+   ],
+   "label": "בבא בתרא צב:"
+  },
+  {
+   "ref": "Pesachim 70b:7",
+   "anchors": [
+    "Bava Kamma 46b:7"
+   ],
+   "label": "פסחים ע:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 24:14",
+   "anchors": [
+    "Bava Kamma 46b:5"
+   ],
+   "text": "ואל הזקנים אמר שבו לנו בזה עד אשר נשוב אליכם והנה אהרן וחור עמכם מי בעל דברים יגש אלהם",
+   "label": "שמות כד:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "ref": "Bava Batra 169a",
+ "scan": {
+  "width": 626.0,
+  "height": 853.4,
+  "left": {
+   "x": 46.3,
+   "end": 113.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.6,
+      44.1,
+      56.8,
+      63.7,
+      70.5,
+      77.3,
+      84.2,
+      91.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.3,
+   "end": 597.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.1,
+      56.3,
+      63.1,
+      70.0,
+      76.8,
+      83.6,
+      90.5,
+      97.3,
+      104.2,
+      111.0,
+      117.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 23:10",
+   "anchors": [
+    "Bava Batra 169a:3"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כג:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 169a:3",
+    "Bava Batra 169a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 41",
+   "anchors": [
+    "Bava Batra 169a:3"
+   ],
+   "label": "טור, חושן משפט מא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 41:1",
+   "anchors": [
+    "Bava Batra 169a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט מא:א"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 22:13",
+   "anchors": [
+    "Bava Batra 169a:5"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כב:יג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 98",
+   "anchors": [
+    "Bava Batra 169a:5"
+   ],
+   "label": "טור, חושן משפט צח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 98:10",
+   "anchors": [
+    "Bava Batra 169a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט צח:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

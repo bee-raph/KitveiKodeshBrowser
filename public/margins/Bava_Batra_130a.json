@@ -1,0 +1,210 @@
+{
+ "ref": "Bava Batra 130a",
+ "scan": {
+  "width": 618.5,
+  "height": 849.1,
+  "left": {
+   "x": 49.7,
+   "end": 105.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.3,
+      38.9,
+      52.7,
+      59.5,
+      66.4,
+      73.4,
+      80.2,
+      87.1,
+      93.9,
+      100.7,
+      107.6,
+      114.4,
+      121.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.8,
+   "end": 588.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      51.8,
+      58.6,
+      65.5,
+      72.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      103.4,
+      113.5,
+      120.4,
+      127.2,
+      134.0,
+      140.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 7:22",
+   "anchors": [
+    "Bava Batra 130a:1"
+   ],
+   "label": "משנה תורה, הלכות אישות ז:כב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 40",
+   "anchors": [
+    "Bava Batra 130a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין מ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 49",
+   "anchors": [
+    "Bava Batra 130a:1"
+   ],
+   "label": "טור, אבן העזר מט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 49:2",
+   "anchors": [
+    "Bava Batra 130a:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר מט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 6:2",
+   "anchors": [
+    "Bava Batra 130a:2"
+   ],
+   "label": "משנה תורה, הלכות נחלות ו:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 130a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 281",
+   "anchors": [
+    "Bava Batra 130a:2"
+   ],
+   "label": "טור, חושן משפט רפא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 281:1",
+   "anchors": [
+    "Bava Batra 130a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רפא:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 12:1",
+   "anchors": [
+    "Bava Batra 130a:2"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה יב:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Batra 7:5",
+   "anchors": [
+    "Bava Batra 130a:2"
+   ],
+   "label": "תוספתא בבא בתרא ז:ה"
+  },
+  {
+   "ref": "Bava Batra 122b:11",
+   "anchors": [
+    "Bava Batra 130a:2"
+   ],
+   "label": "בבא בתרא קכב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 21:16",
+   "anchors": [
+    "Bava Batra 130a:9",
+    "Bava Batra 130a:10"
+   ],
+   "text": "והיה ביום הנחילו את בניו את אשר יהיה לו לא יוכל לבכר את בן האהובה על פני בן השנואה הבכר",
+   "label": "דברים כא:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "ref": "Yevamot 10b",
+ "scan": {
+  "width": 632.4,
+  "height": 851.3,
+  "left": {
+   "x": 51.0,
+   "end": 113.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.9,
+      47.6,
+      55.1,
+      62.7,
+      70.2,
+      77.7,
+      85.3,
+      92.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.0,
+   "end": 595.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.3,
+      35.0,
+      47.6,
+      55.3,
+      63.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      90.5,
+      100.4,
+      107.9,
+      115.4,
+      123.0,
+      130.5,
+      138.1,
+      145.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 1:22",
+   "anchors": [
+    "Yevamot 10b:8"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה א:כב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 162",
+   "anchors": [
+    "Yevamot 10b:8"
+   ],
+   "label": "טור, אבן העזר קסב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 162:2",
+   "anchors": [
+    "Yevamot 10b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסב:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 40b:30",
+   "anchors": [
+    "Yevamot 10b:8"
+   ],
+   "label": "יבמות מ:"
+  },
+  {
+   "ref": "Yevamot 35b:6",
+   "anchors": [
+    "Yevamot 10b:13"
+   ],
+   "label": "יבמות לה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 25:9",
+   "anchors": [
+    "Yevamot 10b:8",
+    "Yevamot 10b:9"
+   ],
+   "text": "ונגשה יבמתו אליו לעיני הזקנים וחלצה נעלו מעל רגלו וירקה בפניו וענתה ואמרה ככה יעשה לאיש אשר לא יבנה את בית אחיו",
+   "label": "דברים כה:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 23,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

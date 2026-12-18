@@ -1,0 +1,192 @@
+{
+ "ref": "Bava Batra 153b",
+ "scan": {
+  "width": 624.4,
+  "height": 850.1,
+  "left": {
+   "x": 35.8,
+   "end": 92.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.5,
+      53.2,
+      60.1,
+      66.9,
+      73.7,
+      80.6,
+      87.4,
+      94.3
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      340.5,
+      347.3,
+      354.2,
+      361.0,
+      367.9,
+      374.7,
+      381.5,
+      388.4,
+      395.2,
+      402.1,
+      408.9,
+      415.7,
+      422.6,
+      429.4,
+      436.3,
+      443.1,
+      449.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.1,
+   "end": 575.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      40.1,
+      53.4,
+      60.2,
+      67.1,
+      74.3,
+      81.1,
+      88.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 8:27",
+   "anchors": [
+    "Bava Batra 153b:1"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ח:כז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 153b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 251",
+   "anchors": [
+    "Bava Batra 153b:1"
+   ],
+   "label": "טור, חושן משפט רנא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 251:2",
+   "anchors": [
+    "Bava Batra 153b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רנא:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 20:6",
+   "anchors": [
+    "Bava Batra 153b:4",
+    "Bava Batra 153b:6"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות כ:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 79b:1-2",
+   "anchors": [
+    "Bava Batra 153b:2-3"
+   ],
+   "label": "קידושין עט:"
+  },
+  {
+   "ref": "Tosefta Bava Batra 10:5",
+   "anchors": [
+    "Bava Batra 153b:2-3"
+   ],
+   "label": "תוספתא בבא בתרא י:ה"
+  },
+  {
+   "ref": "Shabbat 6b:10",
+   "anchors": [
+    "Bava Batra 153b:4-5"
+   ],
+   "label": "שבת ו:"
+  },
+  {
+   "ref": "Mishnah Tahorot 6:7",
+   "anchors": [
+    "Bava Batra 153b:4-5"
+   ],
+   "label": "משנה טהרות ו:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

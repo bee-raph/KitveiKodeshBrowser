@@ -1,0 +1,298 @@
+{
+ "ref": "Yevamot 67a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 45.7,
+   "end": 104.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.1,
+      54.2,
+      61.7,
+      69.3,
+      77.2,
+      84.8,
+      92.3,
+      99.9,
+      107.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.3,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.6,
+      61.2,
+      68.7,
+      76.3,
+      83.9,
+      91.4,
+      99.0,
+      106.5,
+      114.1,
+      121.7,
+      149.4,
+      159.4,
+      166.8,
+      174.2,
+      181.6,
+      188.9,
+      196.3,
+      203.7,
+      211.1,
+      218.5,
+      225.8,
+      233.2,
+      240.6,
+      248.0,
+      255.4,
+      262.7,
+      270.1,
+      277.5,
+      284.9,
+      292.3,
+      299.6,
+      307.0,
+      314.4,
+      321.8,
+      329.2,
+      336.5,
+      343.9,
+      351.3,
+      358.7,
+      366.1,
+      373.4,
+      380.8,
+      388.2,
+      395.6,
+      403.0,
+      410.3,
+      417.7,
+      425.1,
+      432.5,
+      439.9,
+      447.2,
+      454.6,
+      462.0,
+      469.4,
+      476.8,
+      484.1,
+      491.5,
+      498.9,
+      506.3,
+      513.7,
+      521.0,
+      528.4,
+      535.8,
+      543.2,
+      550.6,
+      557.9,
+      565.3,
+      572.7,
+      580.1,
+      587.5,
+      594.8,
+      602.2,
+      609.6,
+      617.0,
+      624.4,
+      631.7,
+      639.1,
+      646.5,
+      653.9,
+      661.3,
+      668.6,
+      676.0,
+      683.4,
+      690.8,
+      698.2,
+      705.5,
+      712.9,
+      720.3,
+      727.7,
+      735.1,
+      742.4,
+      749.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 22:26",
+   "anchors": [
+    "Yevamot 67a:2"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:כו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 88",
+   "anchors": [
+    "Yevamot 67a:2"
+   ],
+   "label": "טור, אבן העזר פח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 88:3",
+   "anchors": [
+    "Yevamot 67a:2",
+    "Yevamot 67a:13",
+    "Yevamot 67a:14"
+   ],
+   "label": "שולחן ערוך, אבן העזר פח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 8:4",
+   "anchors": [
+    "Yevamot 67a:4",
+    "Yevamot 67a:7",
+    "Yevamot 67a:13",
+    "Yevamot 67a:14"
+   ],
+   "label": "משנה תורה, הלכות תרומות ח:ד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Yevamot 67a:4",
+    "Yevamot 67a:7",
+    "Yevamot 67a:13",
+    "Yevamot 67a:14"
+   ],
+   "label": "טור, יורה דעה שלא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shev Shmateta, Shmatta 6 16:3",
+   "anchors": [
+    "Yevamot 67a:4"
+   ],
+   "label": "שב שמעתתא, שמעתתא ו טז:ג"
+  },
+  {
+   "ref": "Ketubot 7b:6",
+   "anchors": [
+    "Yevamot 67a:11"
+   ],
+   "label": "כתובות ז:"
+  },
+  {
+   "ref": "Bava Batra 142b:7",
+   "anchors": [
+    "Yevamot 67a:11"
+   ],
+   "label": "בבא בתרא קמב:"
+  },
+  {
+   "ref": "Tosefta Yevamot 9:2",
+   "anchors": [
+    "Yevamot 67a:13"
+   ],
+   "label": "תוספתא יבמות ט:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

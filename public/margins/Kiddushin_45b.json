@@ -1,0 +1,247 @@
+{
+ "ref": "Kiddushin 45b",
+ "scan": {
+  "width": 633.3,
+  "height": 851.8,
+  "left": {
+   "x": 41.3,
+   "end": 110.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      56.1,
+      63.4,
+      70.8,
+      78.2,
+      85.5,
+      92.9,
+      100.3,
+      108.3,
+      115.9,
+      123.4,
+      130.8,
+      138.1,
+      145.5,
+      152.9,
+      160.2,
+      167.6,
+      174.9,
+      182.3,
+      189.7,
+      197.0,
+      204.4,
+      211.8,
+      219.1,
+      226.5,
+      233.8,
+      241.2,
+      248.6,
+      255.9,
+      263.3,
+      270.6,
+      278.0,
+      285.4,
+      292.7,
+      300.1,
+      307.5,
+      318.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      346.2,
+      355.9,
+      363.3,
+      370.7,
+      378.0,
+      385.4,
+      393.3,
+      400.6,
+      408.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.8,
+   "end": 597.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.8,
+      42.9,
+      55.9,
+      63.3,
+      71.2,
+      78.5,
+      85.9,
+      93.8,
+      101.1,
+      108.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 8:16",
+   "anchors": [
+    "Kiddushin 45b:7",
+    "Kiddushin 45b:9",
+    "Kiddushin 45b:11"
+   ],
+   "label": "משנה תורה, הלכות תרומות ח:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 22:5",
+   "anchors": [
+    "Kiddushin 45b:8"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Kiddushin 45b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 81",
+   "anchors": [
+    "Kiddushin 45b:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין פא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 90",
+   "anchors": [
+    "Kiddushin 45b:8"
+   ],
+   "label": "טור, אבן העזר צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:4",
+   "anchors": [
+    "Kiddushin 45b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 71b:8",
+   "anchors": [
+    "Kiddushin 45b:11"
+   ],
+   "label": "מנחות עא:"
+  },
+  {
+   "ref": "Menachot 17b:7",
+   "anchors": [
+    "Kiddushin 45b:11"
+   ],
+   "label": "מנחות יז:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Zephaniah 3:13",
+   "anchors": [
+    "Kiddushin 45b:5"
+   ],
+   "text": "שארית ישראל לא יעשו עולה ולא ידברו כזב ולא ימצא בפיהם לשון תרמית כי המה ירעו ורבצו ואין מחריד",
+   "label": "צפניה ג:יג"
+  },
+  {
+   "ref": "Proverbs 10:26",
+   "anchors": [
+    "Kiddushin 45b:11"
+   ],
+   "text": "כחמץ לשנים וכעשן לעינים כן העצל לשלחיו",
+   "label": "משלי י:כו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 20,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 11,
+   "word": 25,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

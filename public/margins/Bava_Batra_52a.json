@@ -1,0 +1,221 @@
+{
+ "ref": "Bava Batra 52a",
+ "scan": {
+  "width": 621.7,
+  "height": 854.5,
+  "left": {
+   "x": 51.7,
+   "end": 109.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      40.9,
+      53.8,
+      60.6,
+      67.5,
+      74.3,
+      81.2,
+      88.0,
+      94.8,
+      101.9,
+      108.7,
+      115.5,
+      122.4,
+      129.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.3,
+   "end": 593.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.9,
+      53.4,
+      60.3,
+      67.1,
+      74.0,
+      80.8,
+      87.6,
+      94.5,
+      101.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 7:10",
+   "anchors": [
+    "Bava Batra 52a:3"
+   ],
+   "label": "משנה תורה, הלכות שאלה ופיקדון ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 22:32",
+   "anchors": [
+    "Bava Batra 52a:3",
+    "Bava Batra 52a:5"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:לב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 85",
+   "anchors": [
+    "Bava Batra 52a:3",
+    "Bava Batra 52a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין פה"
+  },
+  {
+   "ref": "Tur, Even HaEzer 86",
+   "anchors": [
+    "Bava Batra 52a:3",
+    "Bava Batra 52a:5"
+   ],
+   "label": "טור, אבן העזר פו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 86:1",
+   "anchors": [
+    "Bava Batra 52a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר פו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 9:7",
+   "anchors": [
+    "Bava Batra 52a:8"
+   ],
+   "label": "משנה תורה, הלכות נחלות ט:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 9:8",
+   "anchors": [
+    "Bava Batra 52a:8"
+   ],
+   "label": "משנה תורה, הלכות נחלות ט:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 97",
+   "anchors": [
+    "Bava Batra 52a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין צז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 88",
+   "anchors": [
+    "Bava Batra 52a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין פח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 62",
+   "anchors": [
+    "Bava Batra 52a:8"
+   ],
+   "label": "טור, חושן משפט סב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 62:1",
+   "anchors": [
+    "Bava Batra 52a:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט סב:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 87b:13",
+   "anchors": [
+    "Bava Batra 52a:5"
+   ],
+   "label": "בבא קמא פז:"
+  },
+  {
+   "ref": "Bava Metzia 116a:8",
+   "anchors": [
+    "Bava Batra 52a:9"
+   ],
+   "label": "בבא מציעא קטז."
+  },
+  {
+   "ref": "Shevuot 46b:3",
+   "anchors": [
+    "Bava Batra 52a:9"
+   ],
+   "label": "שבועות מו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 19,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

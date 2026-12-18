@@ -1,0 +1,135 @@
+{
+ "ref": "Sotah 25b",
+ "scan": {
+  "width": 626.6,
+  "height": 850.7,
+  "left": {
+   "x": 49.9,
+   "end": 105.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.0,
+      52.5,
+      59.9,
+      67.3,
+      74.7,
+      82.1,
+      89.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      117.8,
+      128.3,
+      135.7,
+      143.1,
+      150.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.8,
+   "end": 589.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.1,
+      52.7,
+      60.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 2:2",
+   "anchors": [
+    "Sotah 25b:4"
+   ],
+   "label": "משנה תורה, הלכות סוטה ב:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Sotah 5:2",
+   "anchors": [
+    "Sotah 25b:3-4"
+   ],
+   "label": "תוספתא סוטה ה:ב"
+  },
+  {
+   "ref": "Tosefta Sotah 5:1",
+   "anchors": [
+    "Sotah 25b:4"
+   ],
+   "label": "תוספתא סוטה ה:א"
+  },
+  {
+   "ref": "Mishnah Sotah 4:2-3",
+   "anchors": [
+    "Sotah 25b:4-26a:1"
+   ],
+   "label": "משנה סוטה ד:ב-ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:28",
+   "anchors": [
+    "Sotah 25b:3"
+   ],
+   "text": "ואם לא נטמאה האשה וטהרה הוא ונקתה ונזרעה זרע",
+   "label": "במדבר ה:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

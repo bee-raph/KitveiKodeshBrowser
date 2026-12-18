@@ -1,0 +1,249 @@
+{
+ "ref": "Sanhedrin 77b",
+ "scan": {
+  "width": 626.9,
+  "height": 852.8,
+  "left": {
+   "x": 35.1,
+   "end": 93.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.5,
+      66.3,
+      73.6,
+      80.7,
+      87.9,
+      95.2,
+      102.4,
+      109.5,
+      116.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.1,
+   "end": 574.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      43.1,
+      53.9,
+      65.9,
+      73.2,
+      80.3,
+      87.5,
+      95.1,
+      102.4,
+      109.6,
+      116.9,
+      124.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 3:11",
+   "anchors": [
+    "Sanhedrin 77b:3",
+    "Sanhedrin 77b:4"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ג:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 3:12",
+   "anchors": [
+    "Sanhedrin 77b:7",
+    "Sanhedrin 77b:9"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ג:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Red Heifer 9:2",
+   "anchors": [
+    "Sanhedrin 77b:11"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה ט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Red Heifer 12:3",
+   "anchors": [
+    "Sanhedrin 77b:13"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה יב:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 3:13",
+   "anchors": [
+    "Sanhedrin 77b:15",
+    "Sanhedrin 77b:16"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ג:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 50b:10-11",
+   "anchors": [
+    "Sanhedrin 77b:8-9"
+   ],
+   "label": "קידושין נ:"
+  },
+  {
+   "ref": "Mishnah Shabbat 11:3",
+   "anchors": [
+    "Sanhedrin 77b:9"
+   ],
+   "label": "משנה שבת יא:ג"
+  },
+  {
+   "ref": "Shabbat 100a:9",
+   "anchors": [
+    "Sanhedrin 77b:9"
+   ],
+   "label": "שבת ק."
+  },
+  {
+   "ref": "Mishnah Parah 6:1",
+   "anchors": [
+    "Sanhedrin 77b:11"
+   ],
+   "label": "משנה פרה ו:א"
+  },
+  {
+   "ref": "Mishnah Parah 12:2",
+   "anchors": [
+    "Sanhedrin 77b:13"
+   ],
+   "label": "משנה פרה יב:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 6,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

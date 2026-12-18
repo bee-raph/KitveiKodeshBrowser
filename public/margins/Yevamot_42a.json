@@ -1,0 +1,302 @@
+{
+ "ref": "Yevamot 42a",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 46.4,
+   "end": 105.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.9,
+      41.7,
+      53.9,
+      61.3,
+      68.7,
+      76.6,
+      84.0,
+      91.7,
+      99.1,
+      107.0,
+      114.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.3,
+   "end": 588.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.6,
+      54.1,
+      61.7,
+      69.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      172.3,
+      182.8,
+      190.2,
+      197.6,
+      205.0,
+      212.3,
+      219.7,
+      227.3,
+      234.7,
+      242.0,
+      249.4,
+      257.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 11:19",
+   "anchors": [
+    "Yevamot 42a:3",
+    "Yevamot 42a:6",
+    "Yevamot 42a:7",
+    "Yevamot 42a:8"
+   ],
+   "label": "משנה תורה, הלכות גירושין יא:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 52",
+   "anchors": [
+    "Yevamot 42a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין נב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 13",
+   "anchors": [
+    "Yevamot 42a:3",
+    "Yevamot 42a:6",
+    "Yevamot 42a:7",
+    "Yevamot 42a:8",
+    "Yevamot 42a:22"
+   ],
+   "label": "טור, אבן העזר יג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 13:1",
+   "anchors": [
+    "Yevamot 42a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר יג:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 13:5",
+   "anchors": [
+    "Yevamot 42a:6",
+    "Yevamot 42a:7",
+    "Yevamot 42a:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר יג:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 11:25",
+   "anchors": [
+    "Yevamot 42a:22",
+    "Yevamot 42a:26"
+   ],
+   "label": "משנה תורה, הלכות גירושין יא:כה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 13:11",
+   "anchors": [
+    "Yevamot 42a:22"
+   ],
+   "label": "שולחן ערוך, אבן העזר יג:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 94a:8",
+   "anchors": [
+    "Yevamot 42a:4"
+   ],
+   "label": "יבמות צד."
+  },
+  {
+   "ref": "Niddah 38b:3",
+   "anchors": [
+    "Yevamot 42a:17-18"
+   ],
+   "label": "נדה לח:"
+  },
+  {
+   "ref": "Rosh Hashanah 11a:15",
+   "anchors": [
+    "Yevamot 42a:17-18"
+   ],
+   "label": "ראש השנה יא."
+  },
+  {
+   "ref": "Sotah 26a:2",
+   "anchors": [
+    "Yevamot 42a:22"
+   ],
+   "label": "סוטה כו."
+  },
+  {
+   "ref": "Yevamot 36b:8",
+   "anchors": [
+    "Yevamot 42a:22"
+   ],
+   "label": "יבמות לו:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 17:7",
+   "anchors": [
+    "Yevamot 42a:6"
+   ],
+   "text": "והקמתי את בריתי ביני ובינך ובין זרעך אחריך לדרתם לברית עולם להיות לך לאלהים ולזרעך אחריך",
+   "label": "בראשית יז:ז"
+  },
+  {
+   "ref": "I Samuel 1:20",
+   "anchors": [
+    "Yevamot 42a:18"
+   ],
+   "text": "ויהי לתקפות הימים ותהר חנה ותלד בן ותקרא את שמו שמואל כי מיהוה שאלתיו",
+   "label": "שמואל א א:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 9,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 22,
+   "word": 8,
+   "items": [
+    2,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 26,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 18,
+   "word": 1,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "ref": "Menachot 58b",
+ "scan": {
+  "width": 626.2,
+  "height": 854.3,
+  "left": {
+   "x": 50.9,
+   "end": 107.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      54.3,
+      61.3,
+      68.4,
+      75.4,
+      82.4,
+      89.4,
+      96.4,
+      103.5,
+      110.5,
+      117.5,
+      124.5,
+      131.5,
+      138.6,
+      145.6,
+      152.6,
+      159.6,
+      166.6,
+      173.7,
+      180.7,
+      187.7,
+      194.7,
+      201.7,
+      208.8,
+      215.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.7,
+   "end": 589.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.1,
+      54.5,
+      61.5,
+      68.5,
+      75.6,
+      82.6,
+      89.6,
+      96.6,
+      103.6,
+      128.6,
+      138.4,
+      145.4,
+      152.4,
+      159.4,
+      166.5,
+      173.5,
+      180.5,
+      187.5,
+      194.5,
+      201.6,
+      208.6,
+      215.6,
+      222.6,
+      229.6,
+      236.7,
+      243.7,
+      250.7,
+      257.7,
+      264.7,
+      271.8,
+      278.8,
+      285.8,
+      292.8,
+      299.8,
+      306.9,
+      313.9,
+      320.9,
+      327.9,
+      334.9,
+      342.0,
+      349.0,
+      356.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 13:14",
+   "anchors": [
+    "Menachot 58b:2"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יג:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 5:2",
+   "anchors": [
+    "Menachot 58b:2"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ה:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 5:1",
+   "anchors": [
+    "Menachot 58b:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ה:א"
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 18:2",
+   "anchors": [
+    "Menachot 58b:4"
+   ],
+   "label": "משנה תורה, הלכות סנהדרין והעונשין המסורין להם יח:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Pesachim 41b:2-4",
+   "anchors": [
+    "Menachot 58b:4-6"
+   ],
+   "label": "פסחים מא:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 2:11",
+   "anchors": [
+    "Menachot 58b:3"
+   ],
+   "text": "כל המנחה אשר תקריבו ליהוה לא תעשה חמץ כי כל שאר וכל דבש לא תקטירו ממנו אשה ליהוה",
+   "label": "ויקרא ב:יא"
+  },
+  {
+   "ref": "Deuteronomy 25:4",
+   "anchors": [
+    "Menachot 58b:6"
+   ],
+   "text": "לא תחסם שור בדישו",
+   "label": "דברים כה:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

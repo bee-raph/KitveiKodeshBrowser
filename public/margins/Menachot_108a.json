@@ -1,0 +1,280 @@
+{
+ "ref": "Menachot 108a",
+ "scan": {
+  "width": 626.2,
+  "height": 854.3,
+  "left": {
+   "x": 42.5,
+   "end": 106.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.7,
+      38.3,
+      53.0,
+      60.0,
+      67.1,
+      74.1,
+      81.1,
+      88.3,
+      95.3,
+      102.3,
+      109.4,
+      116.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      140.7,
+      151.3,
+      158.1,
+      165.0,
+      171.8,
+      178.7,
+      185.5,
+      192.3,
+      200.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.1,
+   "end": 580.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.6,
+      53.0,
+      60.0,
+      67.1,
+      74.1,
+      81.1,
+      88.1,
+      95.1,
+      102.1,
+      109.2,
+      116.2,
+      123.2,
+      130.2,
+      137.3,
+      144.3,
+      151.3,
+      158.3,
+      165.3,
+      172.4,
+      179.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 3:7",
+   "anchors": [
+    "Menachot 108a:6"
+   ],
+   "label": "משנה תורה, הלכות שקלים ג:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:8",
+   "anchors": [
+    "Menachot 108a:12",
+    "Menachot 108a:13",
+    "Menachot 108a:15",
+    "Menachot 108a:18"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ה:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:9",
+   "anchors": [
+    "Menachot 108a:15"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ה:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 2:2",
+   "anchors": [
+    "Menachot 108a:15"
+   ],
+   "label": "משנה תורה, הלכות שקלים ב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 16:6",
+   "anchors": [
+    "Menachot 108a:21",
+    "Menachot 108a:22"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טז:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 104a:7",
+   "anchors": [
+    "Menachot 108a:7"
+   ],
+   "label": "מנחות קד."
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 21 6",
+   "anchors": [
+    "Menachot 108a:15"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק כא ו"
+  },
+  {
+   "ref": "Mishnah Shekalim 2:5",
+   "anchors": [
+    "Menachot 108a:15"
+   ],
+   "label": "משנה שקלים ב:ה"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Section 5 4",
+   "anchors": [
+    "Menachot 108a:15"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרשה ה ד"
+  },
+  {
+   "ref": "Tosefta Menachot 13:2",
+   "anchors": [
+    "Menachot 108a:21"
+   ],
+   "label": "תוספתא מנחות יג:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:11",
+   "anchors": [
+    "Menachot 108a:19",
+    "Menachot 108a:17"
+   ],
+   "text": "ואם לא תשיג ידו לשתי תרים או לשני בני יונה והביא את קרבנו אשר חטא עשירת האפה סלת לחטאת לא ישים עליה שמן ולא יתן עליה לבנה כי חטאת היא",
+   "label": "ויקרא ה:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 19,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

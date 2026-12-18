@@ -1,0 +1,245 @@
+{
+ "ref": "Nedarim 57a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 45.4,
+   "end": 104.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.8,
+      45.6,
+      57.9,
+      65.3,
+      72.7,
+      80.1,
+      88.4,
+      95.7,
+      103.5,
+      110.9,
+      118.2,
+      125.6,
+      133.0,
+      141.1,
+      148.5,
+      155.9,
+      184.8,
+      195.3,
+      202.7,
+      210.0,
+      217.4,
+      224.8,
+      232.2,
+      239.6,
+      246.9,
+      254.3,
+      261.7,
+      269.1,
+      276.5,
+      283.8,
+      291.2,
+      298.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.0,
+   "end": 585.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      57.4,
+      65.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 5:13",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:יג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 216",
+   "anchors": [
+    "Nedarim 57a:1",
+    "Nedarim 57a:2"
+   ],
+   "label": "טור, יורה דעה רטז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 216:1",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 5:14",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:יד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 216:2",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטז:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 5:15",
+   "anchors": [
+    "Nedarim 57a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 216:3",
+   "anchors": [
+    "Nedarim 57a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 10:12",
+   "anchors": [
+    "Nedarim 57a:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים י:יב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 220",
+   "anchors": [
+    "Nedarim 57a:3"
+   ],
+   "label": "טור, יורה דעה רכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 220:21",
+   "anchors": [
+    "Nedarim 57a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכ:כא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 220:22",
+   "anchors": [
+    "Nedarim 57a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכ:כב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 47a:3",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "נדרים מז."
+  },
+  {
+   "ref": "Pesachim 34a:4",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "פסחים לד."
+  },
+  {
+   "ref": "Mishnah Terumot 9:6",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "משנה תרומות ט:ו"
+  },
+  {
+   "ref": "Nedarim 52b:8",
+   "anchors": [
+    "Nedarim 57a:1"
+   ],
+   "label": "נדרים נב:"
+  },
+  {
+   "ref": "Nedarim 15a:9",
+   "anchors": [
+    "Nedarim 57a:3"
+   ],
+   "label": "נדרים טו."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 40,
+   "items": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

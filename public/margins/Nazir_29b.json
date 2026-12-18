@@ -1,0 +1,147 @@
+{
+ "ref": "Nazir 29b",
+ "scan": {
+  "width": 631.1,
+  "height": 850.4,
+  "left": {
+   "x": 54.9,
+   "end": 112.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      55.5,
+      63.1,
+      70.6,
+      78.2,
+      85.7,
+      93.2,
+      121.1,
+      130.9,
+      138.5,
+      146.0,
+      153.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.9,
+   "end": 595.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.4,
+      39.6,
+      55.4,
+      62.9,
+      70.4,
+      78.0,
+      85.5,
+      93.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:15",
+   "anchors": [
+    "Nazir 29b:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 11:4",
+   "anchors": [
+    "Nazir 29b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nazir 29b:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 233",
+   "anchors": [
+    "Nazir 29b:6"
+   ],
+   "label": "טור, יורה דעה רלג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 233:1",
+   "anchors": [
+    "Nazir 29b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלג:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Niddah 5:6",
+   "anchors": [
+    "Nazir 29b:9"
+   ],
+   "label": "תוספתא נדה ה:ו"
+  },
+  {
+   "ref": "Pesachim 3b:6",
+   "anchors": [
+    "Nazir 29b:10"
+   ],
+   "label": "פסחים ג:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

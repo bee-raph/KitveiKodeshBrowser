@@ -1,0 +1,142 @@
+{
+ "ref": "Bava Batra 69a",
+ "scan": {
+  "width": 619.9,
+  "height": 852.1,
+  "left": {
+   "x": 51.3,
+   "end": 107.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.2,
+      43.8,
+      55.8,
+      62.6,
+      69.5,
+      76.3,
+      100.3,
+      110.5,
+      117.3,
+      124.2,
+      131.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.8,
+   "end": 592.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      55.8,
+      62.6,
+      69.5,
+      76.3,
+      83.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 26:2",
+   "anchors": [
+    "Bava Batra 69a:1",
+    "Bava Batra 69a:2",
+    "Bava Batra 69a:3",
+    "Bava Batra 69a:4"
+   ],
+   "label": "משנה תורה, הלכות מכירה כו:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 69a:1",
+    "Bava Batra 69a:2",
+    "Bava Batra 69a:3",
+    "Bava Batra 69a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 215",
+   "anchors": [
+    "Bava Batra 69a:1",
+    "Bava Batra 69a:2",
+    "Bava Batra 69a:3",
+    "Bava Batra 69a:4"
+   ],
+   "label": "טור, חושן משפט רטו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 215:5",
+   "anchors": [
+    "Bava Batra 69a:1",
+    "Bava Batra 69a:2",
+    "Bava Batra 69a:3",
+    "Bava Batra 69a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט רטו:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

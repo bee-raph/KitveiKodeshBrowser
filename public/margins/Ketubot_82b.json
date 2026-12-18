@@ -1,0 +1,273 @@
+{
+ "ref": "Ketubot 82b",
+ "scan": {
+  "width": 626.0,
+  "height": 850.1,
+  "left": {
+   "x": 37.1,
+   "end": 97.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.0,
+      49.4,
+      56.6,
+      63.8,
+      71.6,
+      78.8,
+      86.0,
+      93.2,
+      100.4,
+      107.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      134.4,
+      144.3,
+      151.5,
+      158.7,
+      165.9,
+      173.1,
+      180.3,
+      188.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.5,
+   "end": 576.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.2,
+      36.6,
+      49.4,
+      56.6,
+      63.8,
+      71.0,
+      78.8,
+      86.0,
+      93.2,
+      100.4,
+      107.6,
+      115.7,
+      122.9,
+      130.1,
+      137.3,
+      144.5,
+      151.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 22:14",
+   "anchors": [
+    "Ketubot 82b:4"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Ketubot 82b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 168",
+   "anchors": [
+    "Ketubot 82b:4",
+    "Ketubot 82b:5",
+    "Ketubot 82b:7",
+    "Ketubot 82b:8"
+   ],
+   "label": "טור, אבן העזר קסח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 168:8",
+   "anchors": [
+    "Ketubot 82b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסח:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 168:9",
+   "anchors": [
+    "Ketubot 82b:4",
+    "Ketubot 82b:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 22:11",
+   "anchors": [
+    "Ketubot 82b:5"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:יא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 168:3",
+   "anchors": [
+    "Ketubot 82b:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסח:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 168:2",
+   "anchors": [
+    "Ketubot 82b:7",
+    "Ketubot 82b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסח:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:30",
+   "anchors": [
+    "Ketubot 82b:8"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:ל"
+  },
+  {
+   "ref": "Tur, Even HaEzer 100",
+   "anchors": [
+    "Ketubot 82b:8",
+    "Ketubot 82b:13"
+   ],
+   "label": "טור, אבן העזר ק"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:15",
+   "anchors": [
+    "Ketubot 82b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר ק:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:10",
+   "anchors": [
+    "Ketubot 82b:13"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:1",
+   "anchors": [
+    "Ketubot 82b:13"
+   ],
+   "label": "שולחן ערוך, אבן העזר ק:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 52a:12",
+   "anchors": [
+    "Ketubot 82b:4"
+   ],
+   "label": "יבמות נב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 25:5",
+   "anchors": [
+    "Ketubot 82b:2"
+   ],
+   "text": "כי ישבו אחים יחדו ומת אחד מהם ובן אין לו לא תהיה אשת המת החוצה לאיש זר יבמה יבא עליה ולקחה לו לאשה ויבמה",
+   "label": "דברים כה:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    9,
+    11,
+    12
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

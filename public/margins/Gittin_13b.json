@@ -1,0 +1,251 @@
+{
+ "ref": "Gittin 13b",
+ "scan": {
+  "width": 630.9,
+  "height": 850.2,
+  "left": {
+   "x": 42.6,
+   "end": 105.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.3,
+      57.3,
+      64.9,
+      72.4,
+      80.0,
+      87.5,
+      95.4,
+      102.9,
+      110.5,
+      118.0,
+      125.6,
+      133.1,
+      140.3,
+      168.2,
+      178.0,
+      185.5,
+      193.1,
+      200.6,
+      208.2,
+      215.7,
+      223.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.8,
+   "end": 583.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.6,
+      44.5,
+      58.8,
+      69.4,
+      76.9,
+      86.2,
+      96.3,
+      104.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 6:7",
+   "anchors": [
+    "Gittin 13b:7",
+    "Gittin 13b:8"
+   ],
+   "label": "משנה תורה, הלכות מכירה ו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 3:3",
+   "anchors": [
+    "Gittin 13b:7",
+    "Gittin 13b:8"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ג:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Gittin 13b:7",
+    "Gittin 13b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 126",
+   "anchors": [
+    "Gittin 13b:7",
+    "Gittin 13b:8"
+   ],
+   "label": "טור, חושן משפט קכו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 126:8",
+   "anchors": [
+    "Gittin 13b:7",
+    "Gittin 13b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט קכו:ח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 66",
+   "anchors": [
+    "Gittin 13b:7",
+    "Gittin 13b:8"
+   ],
+   "label": "טור, חושן משפט סו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 66:19",
+   "anchors": [
+    "Gittin 13b:8",
+    "Gittin 13b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט סו:יט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chullin 75b:16",
+   "anchors": [
+    "Gittin 13b:4-5"
+   ],
+   "label": "חולין עה:"
+  },
+  {
+   "ref": "Gittin 65b:15",
+   "anchors": [
+    "Gittin 13b:4-5"
+   ],
+   "label": "גיטין סה:"
+  },
+  {
+   "ref": "Mishnah Gittin 6:5",
+   "anchors": [
+    "Gittin 13b:4-5"
+   ],
+   "label": "משנה גיטין ו:ה"
+  },
+  {
+   "ref": "Mishnah Tevul Yom 4:5",
+   "anchors": [
+    "Gittin 13b:4-5"
+   ],
+   "label": "משנה טבול יום ד:ה"
+  },
+  {
+   "ref": "Bava Batra 146b:5",
+   "anchors": [
+    "Gittin 13b:4-5"
+   ],
+   "label": "בבא בתרא קמו:"
+  },
+  {
+   "ref": "Menachot 30b:11",
+   "anchors": [
+    "Gittin 13b:4-5"
+   ],
+   "label": "מנחות ל:"
+  },
+  {
+   "ref": "Sanhedrin 72a:5-6",
+   "anchors": [
+    "Gittin 13b:7-8"
+   ],
+   "label": "סנהדרין עב."
+  },
+  {
+   "ref": "Bava Metzia 33b:13",
+   "anchors": [
+    "Gittin 13b:11"
+   ],
+   "label": "בבא מציעא לג:"
+  },
+  {
+   "ref": "Bava Batra 141b:5-6",
+   "anchors": [
+    "Gittin 13b:11"
+   ],
+   "label": "בבא בתרא קמא:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 3,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "ref": "Nazir 36a",
+ "scan": {
+  "width": 630.0,
+  "height": 849.5,
+  "left": {
+   "x": 48.8,
+   "end": 105.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.2,
+      54.8,
+      62.4,
+      69.9,
+      77.4,
+      85.0,
+      92.5,
+      120.4,
+      130.0,
+      137.6,
+      145.1,
+      152.7,
+      160.2,
+      167.8,
+      175.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.7,
+   "end": 587.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.7,
+      54.5,
+      62.0,
+      69.5,
+      77.1,
+      84.6,
+      92.2,
+      99.7,
+      107.2,
+      114.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 5:2",
+   "anchors": [
+    "Nazir 36a:2"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ה:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 318",
+   "anchors": [
+    "Nazir 36a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין שיח"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 8:12",
+   "anchors": [
+    "Nazir 36a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ח:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 8:13",
+   "anchors": [
+    "Nazir 36a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ח:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Tevul Yom 2:4",
+   "anchors": [
+    "Nazir 36a:3"
+   ],
+   "label": "תוספתא טבול יום ב:ד"
+  },
+  {
+   "ref": "Mishnah Tevul Yom 2:3",
+   "anchors": [
+    "Nazir 36a:3"
+   ],
+   "label": "משנה טבול יום ב:ג"
+  },
+  {
+   "ref": "Mishnah Tevul Yom 2:4",
+   "anchors": [
+    "Nazir 36a:3"
+   ],
+   "label": "משנה טבול יום ב:ד"
+  },
+  {
+   "ref": "Tosefta Tevul Yom 2:1",
+   "anchors": [
+    "Nazir 36a:3"
+   ],
+   "label": "תוספתא טבול יום ב:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 2:11",
+   "anchors": [
+    "Nazir 36a:1"
+   ],
+   "text": "כל המנחה אשר תקריבו ליהוה לא תעשה חמץ כי כל שאר וכל דבש לא תקטירו ממנו אשה ליהוה",
+   "label": "ויקרא ב:יא"
+  },
+  {
+   "ref": "Exodus 12:20",
+   "anchors": [
+    "Nazir 36a:1",
+    "Nazir 36a:2"
+   ],
+   "text": "כל מחמצת לא תאכלו בכל מושבתיכם תאכלו מצות",
+   "label": "שמות יב:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 19,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

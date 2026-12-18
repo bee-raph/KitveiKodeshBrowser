@@ -1,0 +1,132 @@
+{
+ "ref": "Pesachim 121b",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 36.2,
+   "end": 114.7,
+   "regions": []
+  },
+  "right": {
+   "x": 503.3,
+   "end": 576.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.0,
+      54.5,
+      78.3
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      105.2,
+      115.2,
+      122.7,
+      130.3,
+      137.8,
+      149.6,
+      157.5,
+      164.8,
+      174.2,
+      182.3,
+      190.0,
+      241.6,
+      288.4,
+      303.9,
+      339.0,
+      354.6,
+      389.7,
+      405.2,
+      420.7,
+      456.0,
+      471.5,
+      486.9,
+      502.4,
+      537.7,
+      553.2,
+      568.7,
+      584.1,
+      599.6,
+      615.1,
+      630.6,
+      646.1
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Pesachim 121b:1",
+   "text": "רבי שמלאי איקלע לפדיון הבן אמרו ליה על פדיון הבן פשיטא לן דודאי אבי הבן מברך אלא שהחיינו מאן מברך הכהן מברך או אבי הבן מברך ופשטוה מבי מדרשא אבי הבן מברך שתים על פדיון הבן ושהחיינו:",
+   "anchors": [
+    "Pesachim 121b:1"
+   ],
+   "inferred": true
+  },
+  {
+   "ref": "Rabbeinu Chananel on Pesachim 121b:2",
+   "text": "סליקא מסכתא ברחמי שמיא וסימנהא נהור\"א דכל שעת\"א עב\"ר לאת\"ר תדיר\"א אילי\"ן איכדי\"ן איתת\"א דאיסתאב\"ת ברמש\"א .",
+   "anchors": []
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 11:5",
+   "anchors": [
+    "Pesachim 121b:2"
+   ],
+   "label": "משנה תורה, הלכות ביכורים ושאר מתנות כהונה שבגבולין יא:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 144",
+   "anchors": [
+    "Pesachim 121b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין קמד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 305",
+   "anchors": [
+    "Pesachim 121b:2"
+   ],
+   "label": "טור, יורה דעה שה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 305:10",
+   "anchors": [
+    "Pesachim 121b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה שה:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 13:13",
+   "anchors": [
+    "Pesachim 121b:1"
+   ],
+   "text": "וכל פטר חמר תפדה בשה ואם לא תפדה וערפתו וכל בכור אדם בבניך תפדה",
+   "label": "שמות יג:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

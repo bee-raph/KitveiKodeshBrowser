@@ -1,0 +1,227 @@
+{
+ "ref": "Eruvin 37a",
+ "scan": {
+  "width": 625.0,
+  "height": 848.5,
+  "left": {
+   "x": 54.0,
+   "end": 109.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.0,
+      46.1,
+      61.0,
+      68.2,
+      75.4,
+      82.6,
+      89.8,
+      97.0
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      123.7,
+      133.7,
+      140.9,
+      148.1,
+      155.3,
+      162.5,
+      169.7,
+      176.9,
+      184.1,
+      191.3,
+      198.5,
+      205.7,
+      212.9,
+      220.1,
+      227.3,
+      234.5,
+      241.7,
+      248.9,
+      256.1,
+      263.3,
+      270.5,
+      277.7,
+      284.9,
+      292.1,
+      299.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.3,
+   "end": 593.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.9,
+      60.6,
+      67.8,
+      75.0,
+      82.2,
+      89.4,
+      96.6,
+      103.8,
+      111.0,
+      118.2,
+      125.4,
+      132.6,
+      139.8,
+      147.0,
+      154.2,
+      161.4,
+      168.6,
+      175.8,
+      183.0,
+      190.2,
+      197.4,
+      204.6,
+      211.8,
+      219.0,
+      226.2
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Eruvin 37a:1",
+   "text": "ומיחל ושותה דברי ר' מאיר. ור' יהודה ור' יוסי ור' שמעון אוסרין ואקשינן וסבר ר' יוסי אין ברירה והא תנן ר' יוסי אומר ב' נשים [שלקחו את קיניהן] בעירוב או שנתנו דמי קיניהן בעירוב איזה מהן שירצה מקריב עולה. פי' כיון שהקריבה לחטאת נתברר כי זו שלקחה מתחלה לחטאת וכן העולה אלמא אית ליה לר' יוסי ברירה. ופריק רבה (כשהיתה) [כשהתנו] ביניהן בכך. ועל כן א\"ר יוסי איזה שירצה מקריב חטאת.",
+   "anchors": [
+    "Eruvin 37a:1"
+   ]
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 7:1",
+   "anchors": [
+    "Eruvin 37a:1"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ז:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 135",
+   "anchors": [
+    "Eruvin 37a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין קלה"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 8:8",
+   "anchors": [
+    "Eruvin 37a:4",
+    "Eruvin 37a:6"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ח:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Demai 7:5",
+   "anchors": [
+    "Eruvin 37a:1"
+   ],
+   "label": "משנה דמאי ז:ה"
+  },
+  {
+   "ref": "Mishnah Kinnim 1:4",
+   "anchors": [
+    "Eruvin 37a:4"
+   ],
+   "label": "משנה קינים א:ד"
+  },
+  {
+   "ref": "Nazir 26b:6",
+   "anchors": [
+    "Eruvin 37a:6-37b:1"
+   ],
+   "label": "נזיר כו:"
+  },
+  {
+   "ref": "Keritot 28a:9",
+   "anchors": [
+    "Eruvin 37a:6-37b:1"
+   ],
+   "label": "כריתות כח."
+  },
+  {
+   "ref": "Yoma 41a:2",
+   "anchors": [
+    "Eruvin 37a:6-37b:1"
+   ],
+   "label": "יומא מא."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 12,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

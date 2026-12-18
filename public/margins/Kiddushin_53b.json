@@ -1,0 +1,110 @@
+{
+ "ref": "Kiddushin 53b",
+ "scan": {
+  "width": 634.0,
+  "height": 853.2,
+  "left": {
+   "x": 50.8,
+   "end": 108.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.3,
+      56.1,
+      63.4,
+      70.8,
+      78.2,
+      85.5,
+      92.9,
+      100.3,
+      107.6,
+      115.0,
+      122.3,
+      129.7,
+      137.1,
+      144.4,
+      151.8,
+      159.1,
+      166.5,
+      173.9,
+      181.2,
+      188.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.7,
+   "end": 591.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.5,
+      42.4,
+      55.5,
+      62.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 7:10",
+   "anchors": [
+    "Kiddushin 53b:7"
+   ],
+   "label": "משנה תורה, הלכות מעילה ז:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Bava Metzia 3:11",
+   "anchors": [
+    "Kiddushin 53b:7"
+   ],
+   "label": "משנה בבא מציעא ג:יא"
+  },
+  {
+   "ref": "Shabbat 125a:13",
+   "anchors": [
+    "Kiddushin 53b:8"
+   ],
+   "label": "שבת קכה."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

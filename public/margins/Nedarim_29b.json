@@ -1,0 +1,152 @@
+{
+ "ref": "Nedarim 29b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 43.0,
+   "end": 105.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.3,
+      60.9,
+      68.5,
+      76.0,
+      83.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.5,
+   "end": 582.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.2,
+      40.1,
+      53.5,
+      60.9,
+      68.3,
+      76.4,
+      83.8,
+      91.1,
+      98.5,
+      105.9,
+      113.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 7:10",
+   "anchors": [
+    "Nedarim 29b:5",
+    "Nedarim 29b:7"
+   ],
+   "label": "משנה תורה, הלכות אישות ז:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Nedarim 29b:5",
+    "Nedarim 29b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 40",
+   "anchors": [
+    "Nedarim 29b:5",
+    "Nedarim 29b:7"
+   ],
+   "label": "טור, אבן העזר מ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 40:1",
+   "anchors": [
+    "Nedarim 29b:5",
+    "Nedarim 29b:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר מ:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 15:1",
+   "anchors": [
+    "Nedarim 29b:8"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 9:2",
+   "anchors": [
+    "Nedarim 29b:8"
+   ],
+   "label": "משנה תורה, הלכות מכירה ט:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 63b:8",
+   "anchors": [
+    "Nedarim 29b:9"
+   ],
+   "label": "שבת סג:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

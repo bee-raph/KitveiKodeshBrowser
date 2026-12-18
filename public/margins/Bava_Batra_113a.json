@@ -1,0 +1,260 @@
+{
+ "ref": "Bava Batra 113a",
+ "scan": {
+  "width": 617.0,
+  "height": 848.0,
+  "left": {
+   "x": 49.7,
+   "end": 109.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.5,
+      42.1,
+      55.7,
+      62.6,
+      69.4,
+      76.3,
+      83.1,
+      89.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.3,
+   "end": 588.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.7,
+      55.6,
+      62.2,
+      69.2,
+      75.9,
+      82.6,
+      89.2,
+      96.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      120.2,
+      130.6,
+      137.5,
+      144.3,
+      151.1,
+      158.0,
+      164.8,
+      171.7,
+      178.5,
+      185.5,
+      192.4,
+      199.2,
+      206.0,
+      212.9,
+      219.7,
+      226.6,
+      233.4,
+      240.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 1:11",
+   "anchors": [
+    "Bava Batra 113a:6"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 113a:6",
+    "Bava Batra 113a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 90",
+   "anchors": [
+    "Bava Batra 113a:6"
+   ],
+   "label": "טור, אבן העזר צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:1",
+   "anchors": [
+    "Bava Batra 113a:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:א"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:3",
+   "anchors": [
+    "Bava Batra 113a:9"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:ג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 276",
+   "anchors": [
+    "Bava Batra 113a:9"
+   ],
+   "label": "טור, חושן משפט רעו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 276:1",
+   "anchors": [
+    "Bava Batra 113a:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעו:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 36:9",
+   "anchors": [
+    "Bava Batra 113a:1",
+    "Bava Batra 113a:2"
+   ],
+   "text": "ולא תסב נחלה ממטה למטה אחר כי איש בנחלתו ידבקו מטות בני ישראל",
+   "label": "במדבר לו:ט"
+  },
+  {
+   "ref": "Numbers 36:7",
+   "anchors": [
+    "Bava Batra 113a:2"
+   ],
+   "text": "ולא תסב נחלה לבני ישראל ממטה אל מטה כי איש בנחלת מטה אבתיו ידבקו בני ישראל",
+   "label": "במדבר לו:ז"
+  },
+  {
+   "ref": "Ruth 1:3",
+   "anchors": [
+    "Bava Batra 113a:3"
+   ],
+   "text": "וימת אלימלך איש נעמי ותשאר היא ושני בניה",
+   "label": "רות א:ג"
+  },
+  {
+   "ref": "Genesis 2:24",
+   "anchors": [
+    "Bava Batra 113a:4"
+   ],
+   "text": "על כן יעזב איש את אביו ואת אמו ודבק באשתו והיו לבשר אחד",
+   "label": "בראשית ב:כד"
+  },
+  {
+   "ref": "I Chronicles 2:22",
+   "anchors": [
+    "Bava Batra 113a:6"
+   ],
+   "text": "ושגוב הוליד את יאיר ויהי לו עשרים ושלוש ערים בארץ הגלעד",
+   "label": "דברי הימים א ב:כב"
+  },
+  {
+   "ref": "Joshua 24:33",
+   "anchors": [
+    "Bava Batra 113a:7",
+    "Bava Batra 113a:8"
+   ],
+   "text": "ואלעזר בן אהרן מת ויקברו אתו בגבעת פינחס בנו אשר נתן לו בהר אפרים",
+   "label": "יהושע כד:לג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 20,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 11,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 2,
+   "word": 27,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 6,
+   "word": 25,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 7,
+   "word": 1,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 8,
+   "word": 12,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  }
+ ]
+}

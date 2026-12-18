@@ -1,0 +1,120 @@
+{
+ "ref": "Bava Batra 116b",
+ "scan": {
+  "width": 619.7,
+  "height": 851.0,
+  "left": {
+   "x": 34.9,
+   "end": 90.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.9,
+      51.4,
+      58.3,
+      65.1,
+      71.9,
+      78.8,
+      85.6,
+      92.5,
+      99.3,
+      106.1,
+      113.0,
+      119.8,
+      126.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.0,
+   "end": 573.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.8,
+      37.4,
+      51.6,
+      58.4,
+      65.3,
+      72.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 1:2",
+   "anchors": [
+    "Bava Batra 116b:2"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 116b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 276",
+   "anchors": [
+    "Bava Batra 116b:2"
+   ],
+   "label": "טור, חושן משפט רעו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 276:1",
+   "anchors": [
+    "Bava Batra 116b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעו:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bamidbar Rabbah 21:12",
+   "anchors": [
+    "Bava Batra 116b:4"
+   ],
+   "label": "במדבר רבה כא:יב"
+  },
+  {
+   "ref": "Bava Batra 122b:6",
+   "anchors": [
+    "Bava Batra 116b:4"
+   ],
+   "label": "בבא בתרא קכב:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 17,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

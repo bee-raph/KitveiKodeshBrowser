@@ -1,0 +1,168 @@
+{
+ "ref": "Nazir 35b",
+ "scan": {
+  "width": 634.0,
+  "height": 850.5,
+  "left": {
+   "x": 52.8,
+   "end": 112.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.7,
+      52.1,
+      59.4,
+      66.8,
+      74.2,
+      82.8,
+      109.6,
+      119.8,
+      127.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.6,
+   "end": 592.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.8,
+      36.4,
+      52.3,
+      59.6,
+      67.0,
+      74.4,
+      81.7,
+      89.1,
+      96.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      125.4,
+      135.2,
+      142.6,
+      149.9,
+      157.3,
+      164.7,
+      172.0,
+      179.4,
+      186.8,
+      194.1,
+      201.5,
+      208.8,
+      216.2,
+      225.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 7:3",
+   "anchors": [
+    "Nazir 35b:7"
+   ],
+   "label": "משנה תורה, הלכות מעשר שני ונטע רבעי ז:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 136",
+   "anchors": [
+    "Nazir 35b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין קלו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Eruvin 27b:15",
+   "anchors": [
+    "Nazir 35b:4"
+   ],
+   "label": "עירובין כז:"
+  },
+  {
+   "ref": "Yoma 76a:14",
+   "anchors": [
+    "Nazir 35b:4"
+   ],
+   "label": "יומא עו."
+  },
+  {
+   "ref": "Pesachim 43b:12-44a:3",
+   "anchors": [
+    "Nazir 35b:12-36a:3"
+   ],
+   "label": "פסחים מג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 14:26",
+   "anchors": [
+    "Nazir 35b:4",
+    "Nazir 35b:3"
+   ],
+   "text": "ונתתה הכסף בכל אשר תאוה נפשך בבקר ובצאן וביין ובשכר ובכל אשר תשאלך נפשך ואכלת שם לפני יהוה אלהיך ושמחת אתה וביתך",
+   "label": "דברים יד:כו"
+  },
+  {
+   "ref": "Numbers 6:3",
+   "anchors": [
+    "Nazir 35b:12"
+   ],
+   "text": "מיין ושכר יזיר חמץ יין וחמץ שכר לא ישתה וכל משרת ענבים לא ישתה וענבים לחים ויבשים לא יאכל",
+   "label": "במדבר ו:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

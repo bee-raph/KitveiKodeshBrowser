@@ -1,0 +1,277 @@
+{
+ "ref": "Keritot 20b",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 50.2,
+   "end": 115.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.9,
+      57.3,
+      63.4,
+      69.6,
+      75.7,
+      81.8,
+      87.9,
+      94.1,
+      100.2,
+      106.3,
+      112.4,
+      118.5,
+      124.6,
+      130.8,
+      136.9,
+      143.0,
+      149.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      170.1,
+      179.7,
+      185.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 489.4,
+   "end": 551.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.1,
+      44.3,
+      57.3,
+      63.4,
+      69.6,
+      75.7,
+      81.8,
+      87.9,
+      94.1,
+      100.2,
+      106.3,
+      112.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Shabbat 50a:17-18",
+   "anchors": [
+    "Keritot 20b:4"
+   ],
+   "label": "שבת נ."
+  },
+  {
+   "ref": "Shabbat 105b:7",
+   "anchors": [
+    "Keritot 20b:5"
+   ],
+   "label": "שבת קה:"
+  },
+  {
+   "ref": "Tosefta Keritot 2:12",
+   "anchors": [
+    "Keritot 20b:7-8"
+   ],
+   "label": "תוספתא כריתות ב:יב"
+  },
+  {
+   "ref": "Sifra, Tzav, Section 10 11",
+   "anchors": [
+    "Keritot 20b:9-10"
+   ],
+   "label": "ספרא יא"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbath 1:8",
+   "anchors": [
+    "Keritot 20b:4"
+   ],
+   "label": "משנה תורה, הלכות שבת א:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 7:12",
+   "anchors": [
+    "Keritot 20b:5"
+   ],
+   "label": "משנה תורה, הלכות שגגות ז:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 1:7",
+   "anchors": [
+    "Keritot 20b:5"
+   ],
+   "label": "משנה תורה, הלכות שבת א:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 6:3",
+   "anchors": [
+    "Keritot 20b:7"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ו:ג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 67",
+   "anchors": [
+    "Keritot 20b:7"
+   ],
+   "label": "טור, יורה דעה סז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 67:1",
+   "anchors": [
+    "Keritot 20b:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה סז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 6:4",
+   "anchors": [
+    "Keritot 20b:8"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ו:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 6:1",
+   "anchors": [
+    "Keritot 20b:11"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ו:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 35:3",
+   "anchors": [
+    "Keritot 20b:1"
+   ],
+   "text": "לא תבערו אש בכל משבתיכם ביום השבת",
+   "label": "שמות לה:ג"
+  },
+  {
+   "ref": "Leviticus 7:26",
+   "anchors": [
+    "Keritot 20b:9"
+   ],
+   "text": "וכל דם לא תאכלו בכל מושבתיכם לעוף ולבהמה",
+   "label": "ויקרא ז:כו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

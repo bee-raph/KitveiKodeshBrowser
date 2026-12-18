@@ -1,0 +1,128 @@
+{
+ "ref": "Tamid 31a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": null,
+  "right": {
+   "x": 537.7,
+   "end": 600.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      58.3,
+      68.0,
+      79.3,
+      141.9,
+      236.1,
+      260.0,
+      303.4,
+      309.3,
+      332.3,
+      392.9,
+      403.5,
+      418.9,
+      447.8,
+      466.3,
+      508.0,
+      654.5,
+      664.3,
+      685.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 6:6",
+   "anchors": [
+    "Tamid 31a:4"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ו:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 6:7",
+   "anchors": [
+    "Tamid 31a:5"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 6:8",
+   "anchors": [
+    "Tamid 31a:7"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ו:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 6:9",
+   "anchors": [
+    "Tamid 31a:9"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ו:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Middot 3:5",
+   "anchors": [
+    "Tamid 31a:4"
+   ],
+   "label": "משנה מדות ג:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "ref": "Bava Batra 154b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 33.7,
+   "end": 98.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      55.2,
+      61.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 507.2,
+   "end": 575.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.1,
+      40.9,
+      54.9,
+      61.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Choshen Mishpat 140",
+   "anchors": [
+    "Bava Batra 154b:5"
+   ],
+   "label": "טור, חושן משפט קמ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 140:3",
+   "anchors": [
+    "Bava Batra 154b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמ:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 18b:7",
+   "anchors": [
+    "Bava Batra 154b:12"
+   ],
+   "label": "כתובות יח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 48,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

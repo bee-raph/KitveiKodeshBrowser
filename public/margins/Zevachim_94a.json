@@ -1,0 +1,286 @@
+{
+ "ref": "Zevachim 94a",
+ "scan": {
+  "width": 618.5,
+  "height": 853.0,
+  "left": {
+   "x": 45.0,
+   "end": 113.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.7,
+      39.8,
+      54.6,
+      61.6,
+      68.6,
+      75.6,
+      81.0,
+      89.5,
+      96.3,
+      103.2,
+      110.0,
+      116.8,
+      123.7,
+      130.5,
+      137.4,
+      150.7,
+      157.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      180.9,
+      191.5,
+      198.4,
+      205.2,
+      212.1,
+      219.1,
+      225.9,
+      232.8,
+      239.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.1,
+   "end": 587.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      54.4,
+      61.2,
+      68.1,
+      74.9,
+      81.7,
+      88.6,
+      95.4,
+      102.3,
+      109.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vessels 22:21",
+   "anchors": [
+    "Zevachim 94a:2"
+   ],
+   "label": "משנה תורה, הלכות כלים כב:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 24:6",
+   "anchors": [
+    "Zevachim 94a:4"
+   ],
+   "label": "משנה תורה, הלכות כלים כד:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 8:4",
+   "anchors": [
+    "Zevachim 94a:5",
+    "Zevachim 94a:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ח:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 22:18",
+   "anchors": [
+    "Zevachim 94a:8"
+   ],
+   "label": "משנה תורה, הלכות שבת כב:יח"
+  },
+  {
+   "ref": "Tur, Orach Chayim 302",
+   "anchors": [
+    "Zevachim 94a:8"
+   ],
+   "label": "טור, אורח חיים שב"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 302:9",
+   "anchors": [
+    "Zevachim 94a:8"
+   ],
+   "label": "שולחן ערוך, אורח חיים שב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 8:2",
+   "anchors": [
+    "Zevachim 94a:11"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ח:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 13:1",
+   "anchors": [
+    "Zevachim 94a:14"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת יג:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Tzav, Chapter 6 3",
+   "anchors": [
+    "Zevachim 94a:5"
+   ],
+   "label": "ספרא ג"
+  },
+  {
+   "ref": "Mishnah Shabbat 21:2",
+   "anchors": [
+    "Zevachim 94a:8"
+   ],
+   "label": "משנה שבת כא:ב"
+  },
+  {
+   "ref": "Shabbat 142b:4",
+   "anchors": [
+    "Zevachim 94a:8"
+   ],
+   "label": "שבת קמב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 6:20",
+   "anchors": [
+    "Zevachim 94a:1",
+    "Zevachim 94a:5"
+   ],
+   "text": "כל אשר יגע בבשרה יקדש ואשר יזה מדמה על הבגד אשר יזה עליה תכבס במקום קדש",
+   "label": "ויקרא ו:כ"
+  },
+  {
+   "ref": "Leviticus 13:58",
+   "anchors": [
+    "Zevachim 94a:11"
+   ],
+   "text": "והבגד או השתי או הערב או כל כלי העור אשר תכבס וסר מהם הנגע וכבס שנית וטהר",
+   "label": "ויקרא יג:נח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 11,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 11,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

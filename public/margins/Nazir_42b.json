@@ -1,0 +1,196 @@
+{
+ "ref": "Nazir 42b",
+ "scan": {
+  "width": 630.6,
+  "height": 849.8,
+  "left": {
+   "x": 51.2,
+   "end": 113.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.9,
+      56.5,
+      64.1,
+      71.6,
+      99.2,
+      108.9,
+      116.5,
+      124.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.5,
+   "end": 592.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.8,
+      41.2,
+      56.9,
+      64.4,
+      71.8,
+      79.1,
+      86.5,
+      93.9,
+      101.2,
+      108.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      137.1,
+      147.0,
+      154.5,
+      162.1,
+      169.6,
+      177.2,
+      184.7,
+      192.4,
+      200.0,
+      207.5,
+      215.1,
+      222.6,
+      230.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Mourning 2:7",
+   "anchors": [
+    "Nazir 42b:1"
+   ],
+   "label": "משנה תורה, הלכות אבל ב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 5:17",
+   "anchors": [
+    "Nazir 42b:2",
+    "Nazir 42b:5"
+   ],
+   "label": "משנה תורה, הלכות נזירות ה:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Mourning 3:4",
+   "anchors": [
+    "Nazir 42b:2",
+    "Nazir 42b:5"
+   ],
+   "label": "משנה תורה, הלכות אבל ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 5:2",
+   "anchors": [
+    "Nazir 42b:6",
+    "Nazir 42b:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ה:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 231",
+   "anchors": [
+    "Nazir 42b:6",
+    "Nazir 42b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין רלא"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:7",
+   "anchors": [
+    "Nazir 42b:1"
+   ],
+   "text": "לאביו ולאמו לאחיו ולאחתו לא יטמא להם במתם כי נזר אלהיו על ראשו",
+   "label": "במדבר ו:ז"
+  },
+  {
+   "ref": "Numbers 6:6",
+   "anchors": [
+    "Nazir 42b:1"
+   ],
+   "text": "כל ימי הזירו ליהוה על נפש מת לא יבא",
+   "label": "במדבר ו:ו"
+  },
+  {
+   "ref": "Leviticus 21:6",
+   "anchors": [
+    "Nazir 42b:3"
+   ],
+   "text": "קדשים יהיו לאלהיהם ולא יחללו שם אלהיהם כי את אשי יהוה לחם אלהיהם הם מקריבם והיו קדש",
+   "label": "ויקרא כא:ו"
+  },
+  {
+   "ref": "Leviticus 21:12",
+   "anchors": [
+    "Nazir 42b:3"
+   ],
+   "text": "ומן המקדש לא יצא ולא יחלל את מקדש אלהיו כי נזר שמן משחת אלהיו עליו אני יהוה",
+   "label": "ויקרא כא:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "ref": "Avodah Zarah 68a",
+ "scan": {
+  "width": 630.4,
+  "height": 856.4,
+  "left": {
+   "x": 65.0,
+   "end": 109.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      50.8,
+      60.9,
+      73.8,
+      81.2,
+      88.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 548.5,
+   "end": 604.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      73.2,
+      80.4,
+      87.6,
+      94.8,
+      102.0,
+      109.2,
+      116.4,
+      123.6,
+      130.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 16:16",
+   "anchors": [
+    "Avodah Zarah 68a:9"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טז:טז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Niddah 25a:8",
+   "anchors": [
+    "Avodah Zarah 68a:7"
+   ],
+   "label": "נדה כה."
+  },
+  {
+   "ref": "Sukkah 4b:8",
+   "anchors": [
+    "Avodah Zarah 68a:7"
+   ],
+   "label": "סוכה ד:"
+  },
+  {
+   "ref": "Zevachim 58a:12-13",
+   "anchors": [
+    "Avodah Zarah 68a:8-9"
+   ],
+   "label": "זבחים נח."
+  },
+  {
+   "ref": "Mishnah Orlah 2:6",
+   "anchors": [
+    "Avodah Zarah 68a:9"
+   ],
+   "label": "משנה ערלה ב:ו"
+  },
+  {
+   "ref": "Mishnah Orlah 2:8",
+   "anchors": [
+    "Avodah Zarah 68a:9"
+   ],
+   "label": "משנה ערלה ב:ח"
+  },
+  {
+   "ref": "Mishnah Orlah 2:9",
+   "anchors": [
+    "Avodah Zarah 68a:9"
+   ],
+   "label": "משנה ערלה ב:ט"
+  },
+  {
+   "ref": "Temurah 12a:13",
+   "anchors": [
+    "Avodah Zarah 68a:12"
+   ],
+   "label": "תמורה יב."
+  },
+  {
+   "ref": "Mishnah Orlah 2:14",
+   "anchors": [
+    "Avodah Zarah 68a:12"
+   ],
+   "label": "משנה ערלה ב:יד"
+  },
+  {
+   "ref": "Pesachim 26b:12",
+   "anchors": [
+    "Avodah Zarah 68a:12"
+   ],
+   "label": "פסחים כו:"
+  },
+  {
+   "ref": "Tosefta Terumot 8:9",
+   "anchors": [
+    "Avodah Zarah 68a:12"
+   ],
+   "label": "תוספתא תרומות ח:ט"
+  },
+  {
+   "ref": "Mishnah Orlah 2:11",
+   "anchors": [
+    "Avodah Zarah 68a:12"
+   ],
+   "label": "משנה ערלה ב:יא"
+  },
+  {
+   "ref": "Avodah Zarah 49a:5",
+   "anchors": [
+    "Avodah Zarah 68a:12"
+   ],
+   "label": "עבודה זרה מט."
+  },
+  {
+   "ref": "Avodah Zarah 73b:4",
+   "anchors": [
+    "Avodah Zarah 68a:12"
+   ],
+   "label": "עבודה זרה עג:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  }
+ ]
+}

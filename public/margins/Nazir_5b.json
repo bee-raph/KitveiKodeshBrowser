@@ -1,0 +1,72 @@
+{
+ "ref": "Nazir 5b",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": null,
+  "right": null
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Nazir 2:10-3:1",
+   "anchors": [
+    "Nazir 5b:3-4"
+   ],
+   "label": "משנה נזיר ב:י-ג:א"
+  },
+  {
+   "ref": "Tosefta Nazir 2:7",
+   "anchors": [
+    "Nazir 5b:7-8"
+   ],
+   "label": "תוספתא נזיר ב:ז"
+  },
+  {
+   "ref": "Nazir 16a:4-5",
+   "anchors": [
+    "Nazir 5b:7-8"
+   ],
+   "label": "נזיר טז."
+  },
+  {
+   "ref": "Mishnah Eduyot 7:5",
+   "anchors": [
+    "Nazir 5b:8"
+   ],
+   "label": "משנה עדיות ז:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

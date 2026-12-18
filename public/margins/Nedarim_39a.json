@@ -1,0 +1,107 @@
+{
+ "ref": "Nedarim 39a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 44.3,
+   "end": 100.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      40.5,
+      53.5,
+      61.0,
+      68.6,
+      76.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.3,
+   "end": 585.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.2,
+      53.3,
+      60.7,
+      68.1,
+      75.4,
+      82.8,
+      90.2,
+      97.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 6:8",
+   "anchors": [
+    "Nedarim 39a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ו:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 39a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 221",
+   "anchors": [
+    "Nedarim 39a:1"
+   ],
+   "label": "טור, יורה דעה רכא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 221:4",
+   "anchors": [
+    "Nedarim 39a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכא:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 36b:9-37a:1",
+   "anchors": [
+    "Nedarim 39a:1-2"
+   ],
+   "label": "נדרים לו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 24,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

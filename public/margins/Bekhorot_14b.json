@@ -1,0 +1,384 @@
+{
+ "ref": "Bekhorot 14b",
+ "scan": {
+  "width": 632.5,
+  "height": 855.0,
+  "left": {
+   "x": 54.2,
+   "end": 139.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      52.1,
+      58.8,
+      65.1,
+      71.4,
+      77.7,
+      84.0,
+      90.3,
+      96.6,
+      102.9,
+      109.2,
+      115.5,
+      121.8,
+      128.1,
+      135.7,
+      144.9,
+      154.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      157.9,
+      163.2,
+      167.9,
+      174.2,
+      180.5,
+      193.6,
+      199.9,
+      206.2,
+      212.5,
+      218.3,
+      225.8,
+      232.1,
+      237.6,
+      244.9,
+      251.2,
+      257.5,
+      264.0,
+      270.5,
+      276.8,
+      283.1,
+      291.8,
+      296.4,
+      302.9,
+      309.4,
+      322.0,
+      328.3,
+      334.6,
+      337.7,
+      340.9,
+      346.8,
+      354.2,
+      360.5,
+      366.8,
+      374.4,
+      383.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.2,
+   "end": 594.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.4,
+      38.7,
+      51.8,
+      58.4,
+      64.9,
+      71.4,
+      77.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 49a:1-2",
+   "anchors": [
+    "Bekhorot 14b:13"
+   ],
+   "label": "כתובות מט."
+  },
+  {
+   "ref": "Shevuot 11b:5-6",
+   "anchors": [
+    "Bekhorot 14b:15-16"
+   ],
+   "label": "שבועות יא:"
+  },
+  {
+   "ref": "Temurah 33b:8-9",
+   "anchors": [
+    "Bekhorot 14b:15"
+   ],
+   "label": "תמורה לג:"
+  },
+  {
+   "ref": "Temurah 32b:11-12",
+   "anchors": [
+    "Bekhorot 14b:15"
+   ],
+   "label": "תמורה לב:"
+  },
+  {
+   "ref": "Bekhorot 32b:5",
+   "anchors": [
+    "Bekhorot 14b:15"
+   ],
+   "label": "בכורות לב:"
+  },
+  {
+   "ref": "Bekhorot 31b:3",
+   "anchors": [
+    "Bekhorot 14b:15"
+   ],
+   "label": "בכורות לא:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 1:11",
+   "anchors": [
+    "Bekhorot 14b:2"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח א:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:14",
+   "anchors": [
+    "Bekhorot 14b:3"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:12",
+   "anchors": [
+    "Bekhorot 14b:17"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 17:1",
+   "anchors": [
+    "Bekhorot 14b:5",
+    "Bekhorot 14b:8",
+    "Bekhorot 14b:10",
+    "Bekhorot 14b:13",
+    "Bekhorot 14b:12"
+   ],
+   "text": "לא תזבח ליהוה אלהיך שור ושה אשר יהיה בו מום כל דבר רע כי תועבת יהוה אלהיך הוא",
+   "label": "דברים יז:א"
+  },
+  {
+   "ref": "Leviticus 22:22",
+   "anchors": [
+    "Bekhorot 14b:5"
+   ],
+   "text": "עורת או שבור או חרוץ או יבלת או גרב או ילפת לא תקריבו אלה ליהוה ואשה לא תתנו מהם על המזבח ליהוה",
+   "label": "ויקרא כב:כב"
+  },
+  {
+   "ref": "Deuteronomy 15:21",
+   "anchors": [
+    "Bekhorot 14b:7"
+   ],
+   "text": "וכי יהיה בו מום פסח או עור כל מום רע לא תזבחנו ליהוה אלהיך",
+   "label": "דברים טו:כא"
+  },
+  {
+   "ref": "Leviticus 27:33",
+   "anchors": [
+    "Bekhorot 14b:8"
+   ],
+   "text": "לא יבקר בין טוב לרע ולא ימירנו ואם המר ימירנו והיה הוא ותמורתו יהיה קדש לא יגאל",
+   "label": "ויקרא כז:לג"
+  },
+  {
+   "ref": "Leviticus 27:32",
+   "anchors": [
+    "Bekhorot 14b:9"
+   ],
+   "text": "וכל מעשר בקר וצאן כל אשר יעבר תחת השבט העשירי יהיה קדש ליהוה",
+   "label": "ויקרא כז:לב"
+  },
+  {
+   "ref": "Exodus 13:12",
+   "anchors": [
+    "Bekhorot 14b:9"
+   ],
+   "text": "והעברת כל פטר רחם ליהוה וכל פטר שגר בהמה אשר יהיה לך הזכרים ליהוה",
+   "label": "שמות יג:יב"
+  },
+  {
+   "ref": "Leviticus 27:10",
+   "anchors": [
+    "Bekhorot 14b:10",
+    "Bekhorot 14b:11",
+    "Bekhorot 14b:14"
+   ],
+   "text": "לא יחליפנו ולא ימיר אתו טוב ברע או רע בטוב ואם המר ימיר בהמה בבהמה והיה הוא ותמורתו יהיה קדש",
+   "label": "ויקרא כז:י"
+  },
+  {
+   "ref": "Deuteronomy 12:26",
+   "anchors": [
+    "Bekhorot 14b:13"
+   ],
+   "text": "רק קדשיך אשר יהיו לך ונדריך תשא ובאת אל המקום אשר יבחר יהוה",
+   "label": "דברים יב:כו"
+  },
+  {
+   "ref": "Leviticus 27:11-12",
+   "anchors": [
+    "Bekhorot 14b:16"
+   ],
+   "text": "ואם כל בהמה טמאה אשר לא יקריבו ממנה קרבן ליהוה והעמיד את הבהמה לפני הכהן והעריך הכהן אתה בין טוב ובין רע כערכך הכהן כן יהיה",
+   "label": "ויקרא כז:יא-יב"
+  },
+  {
+   "ref": "Leviticus 27:12",
+   "anchors": [
+    "Bekhorot 14b:16"
+   ],
+   "text": "והעריך הכהן אתה בין טוב ובין רע כערכך הכהן כן יהיה",
+   "label": "ויקרא כז:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 20,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 29,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 7,
+   "word": 5,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 8,
+   "word": 15,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 10,
+   "word": 14,
+   "items": [
+    6
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 11,
+   "word": 2,
+   "items": [
+    6
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "7",
+   "segment": 13,
+   "word": 12,
+   "items": [
+    7
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "8",
+   "segment": 14,
+   "word": 7,
+   "items": [
+    6
+   ],
+   "method": "quotation"
+  }
+ ]
+}

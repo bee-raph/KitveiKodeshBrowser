@@ -1,0 +1,151 @@
+{
+ "ref": "Nedarim 30a",
+ "scan": {
+  "width": 627.1,
+  "height": 852.1,
+  "left": {
+   "x": 44.5,
+   "end": 100.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.1,
+      44.1,
+      57.6,
+      65.1,
+      72.7,
+      80.4,
+      88.0,
+      95.5,
+      103.1,
+      110.7,
+      118.2,
+      125.8,
+      133.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.5,
+   "end": 585.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.6,
+      57.7,
+      65.3,
+      72.9,
+      80.4,
+      88.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 7:14",
+   "anchors": [
+    "Nedarim 30a:1"
+   ],
+   "label": "משנה תורה, הלכות אישות ז:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Nedarim 30a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 40",
+   "anchors": [
+    "Nedarim 30a:1"
+   ],
+   "label": "טור, אבן העזר מ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 40:7",
+   "anchors": [
+    "Nedarim 30a:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר מ:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 4:11",
+   "anchors": [
+    "Nedarim 30a:2"
+   ],
+   "label": "משנה תורה, הלכות מעילה ד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 9:19",
+   "anchors": [
+    "Nedarim 30a:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:יט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Nedarim 30a:4"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:33",
+   "anchors": [
+    "Nedarim 30a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:לג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:34",
+   "anchors": [
+    "Nedarim 30a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:לד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "ref": "Yevamot 81b",
+ "scan": {
+  "width": 626.8,
+  "height": 851.8,
+  "left": {
+   "x": 41.6,
+   "end": 100.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.7,
+      61.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.9,
+   "end": 583.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      40.5,
+      53.9,
+      61.4,
+      69.0,
+      76.5,
+      84.1,
+      91.7,
+      99.2,
+      106.8,
+      114.3,
+      121.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 15:14",
+   "anchors": [
+    "Yevamot 81b:1"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טו:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 16:9",
+   "anchors": [
+    "Yevamot 81b:1"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טז:ט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 110",
+   "anchors": [
+    "Yevamot 81b:1"
+   ],
+   "label": "טור, יורה דעה קי"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 110:1",
+   "anchors": [
+    "Yevamot 81b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה קי:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 6:23",
+   "anchors": [
+    "Yevamot 81b:4"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ו:כג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 6:24",
+   "anchors": [
+    "Yevamot 81b:4"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ו:כד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Terumot 8:14",
+   "anchors": [
+    "Yevamot 81b:4"
+   ],
+   "label": "תוספתא תרומות ח:יד"
+  },
+  {
+   "ref": "Tosefta Terumot 5:17",
+   "anchors": [
+    "Yevamot 81b:4"
+   ],
+   "label": "תוספתא תרומות ה:יז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 25:30",
+   "anchors": [
+    "Yevamot 81b:4"
+   ],
+   "text": "ונתת על השלחן לחם פנים לפני תמיד",
+   "label": "שמות כה:ל"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

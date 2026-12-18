@@ -1,0 +1,180 @@
+{
+ "ref": "Yevamot 6a",
+ "scan": {
+  "width": 631.8,
+  "height": 850.7,
+  "left": {
+   "x": 40.6,
+   "end": 99.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.2,
+      41.2,
+      53.6,
+      61.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.5,
+   "end": 581.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.9,
+      53.7,
+      61.3,
+      68.8,
+      76.4,
+      83.9,
+      91.5,
+      99.0,
+      106.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      134.3,
+      144.1,
+      151.5,
+      158.8,
+      167.2,
+      174.3,
+      181.8,
+      189.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 1:12",
+   "anchors": [
+    "Yevamot 6a:7"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה א:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 32a:5",
+   "anchors": [
+    "Yevamot 6a:4"
+   ],
+   "label": "בבא מציעא לב."
+  },
+  {
+   "ref": "Mishnah Bava Metzia 2:10",
+   "anchors": [
+    "Yevamot 6a:4"
+   ],
+   "label": "משנה בבא מציעא ב:י"
+  },
+  {
+   "ref": "Sifra, Kedoshim, Chapter 7 7",
+   "anchors": [
+    "Yevamot 6a:7"
+   ],
+   "label": "ספרא ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 19:3",
+   "anchors": [
+    "Yevamot 6a:4",
+    "Yevamot 6a:10"
+   ],
+   "text": "איש אמו ואביו תיראו ואת שבתתי תשמרו אני יהוה אלהיכם",
+   "label": "ויקרא יט:ג"
+  },
+  {
+   "ref": "Leviticus 19:30",
+   "anchors": [
+    "Yevamot 6a:7",
+    "Yevamot 6a:12"
+   ],
+   "text": "את שבתתי תשמרו ומקדשי תיראו אני יהוה",
+   "label": "ויקרא יט:ל"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 16,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 18,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 29,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 12,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

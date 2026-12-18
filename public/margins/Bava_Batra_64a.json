@@ -1,0 +1,218 @@
+{
+ "ref": "Bava Batra 64a",
+ "scan": {
+  "width": 618.1,
+  "height": 849.8,
+  "left": {
+   "x": 52.7,
+   "end": 109.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.2,
+      53.0,
+      59.8,
+      67.0,
+      73.9,
+      80.7,
+      87.6,
+      94.4,
+      101.2,
+      108.1,
+      114.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.1,
+   "end": 591.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      52.8,
+      59.5,
+      66.1,
+      72.8,
+      79.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 24:16",
+   "anchors": [
+    "Bava Batra 64a:3"
+   ],
+   "label": "משנה תורה, הלכות מכירה כד:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 64a:3",
+    "Bava Batra 64a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 214",
+   "anchors": [
+    "Bava Batra 64a:3",
+    "Bava Batra 64a:4",
+    "Bava Batra 64a:5",
+    "Bava Batra 64a:6"
+   ],
+   "label": "טור, חושן משפט ריד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:8",
+   "anchors": [
+    "Bava Batra 64a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 24:15",
+   "anchors": [
+    "Bava Batra 64a:4"
+   ],
+   "label": "משנה תורה, הלכות מכירה כד:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 25:2",
+   "anchors": [
+    "Bava Batra 64a:4"
+   ],
+   "label": "משנה תורה, הלכות מכירה כה:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:2",
+   "anchors": [
+    "Bava Batra 64a:4",
+    "Bava Batra 64a:5",
+    "Bava Batra 64a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:3",
+   "anchors": [
+    "Bava Batra 64a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 25:3",
+   "anchors": [
+    "Bava Batra 64a:4",
+    "Bava Batra 64a:5",
+    "Bava Batra 64a:6"
+   ],
+   "label": "משנה תורה, הלכות מכירה כה:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Bava Batra 4:9",
+   "anchors": [
+    "Bava Batra 64a:4-6"
+   ],
+   "label": "משנה בבא בתרא ד:ט"
+  },
+  {
+   "ref": "Bava Batra 71a:2-3",
+   "anchors": [
+    "Bava Batra 64a:4-6"
+   ],
+   "label": "בבא בתרא עא."
+  },
+  {
+   "ref": "Bava Batra 61a:5",
+   "anchors": [
+    "Bava Batra 64a:4"
+   ],
+   "label": "בבא בתרא סא."
+  },
+  {
+   "ref": "Arakhin 19a:12",
+   "anchors": [
+    "Bava Batra 64a:4"
+   ],
+   "label": "ערכין יט."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    6,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    6,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

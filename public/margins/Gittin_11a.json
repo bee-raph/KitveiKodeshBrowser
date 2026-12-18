@@ -1,0 +1,138 @@
+{
+ "ref": "Gittin 11a",
+ "scan": {
+  "width": 640.6,
+  "height": 857.4,
+  "left": {
+   "x": 49.7,
+   "end": 111.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.9,
+      38.8,
+      52.1,
+      59.6,
+      67.1,
+      74.7,
+      82.2,
+      89.8,
+      97.3,
+      104.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.1,
+   "end": 593.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.2,
+      52.2,
+      59.8,
+      67.3,
+      74.9,
+      82.4,
+      90.0,
+      97.5,
+      105.0,
+      112.6,
+      120.1,
+      147.8,
+      157.2,
+      165.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 68:1",
+   "anchors": [
+    "Gittin 11a:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט סח:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 68",
+   "anchors": [
+    "Gittin 11a:10",
+    "Gittin 11a:9"
+   ],
+   "label": "טור, חושן משפט סח"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:1",
+   "anchors": [
+    "Gittin 11a:9",
+    "Gittin 11a:10"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Gittin 11a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 68:2",
+   "anchors": [
+    "Gittin 11a:10"
+   ],
+   "label": "שולחן ערוך, חושן משפט סח:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 19b:9-10",
+   "anchors": [
+    "Gittin 11a:10-12"
+   ],
+   "label": "גיטין יט:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 2,
+   "items": [
+    1,
+    2,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

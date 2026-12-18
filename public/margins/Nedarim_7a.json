@@ -1,0 +1,234 @@
+{
+ "ref": "Nedarim 7a",
+ "scan": {
+  "width": 632.2,
+  "height": 852.0,
+  "left": {
+   "x": 43.3,
+   "end": 106.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.3,
+      36.1,
+      49.8,
+      57.3,
+      64.9,
+      72.4,
+      80.0,
+      87.5,
+      95.0,
+      102.6,
+      110.1,
+      117.7,
+      125.2,
+      132.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.8,
+   "end": 582.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.6,
+      49.6,
+      57.1,
+      64.7,
+      72.2,
+      80.0,
+      87.5,
+      95.0,
+      102.6,
+      110.1,
+      117.7,
+      125.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      152.8,
+      162.9,
+      170.3,
+      177.6,
+      185.0,
+      192.4,
+      199.7,
+      207.1,
+      214.4,
+      221.8,
+      230.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Gifts to the Poor 8:2",
+   "anchors": [
+    "Nedarim 7a:3"
+   ],
+   "label": "משנה תורה, הלכות מתנות עניים ח:ב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 258",
+   "anchors": [
+    "Nedarim 7a:3"
+   ],
+   "label": "טור, יורה דעה רנח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 258:2",
+   "anchors": [
+    "Nedarim 7a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רנח:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:16",
+   "anchors": [
+    "Nedarim 7a:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:טז"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 273",
+   "anchors": [
+    "Nedarim 7a:4"
+   ],
+   "label": "טור, חושן משפט רעג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 273:8",
+   "anchors": [
+    "Nedarim 7a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעג:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Reading the Shema 3:3",
+   "anchors": [
+    "Nedarim 7a:7",
+    "Nedarim 7a:8"
+   ],
+   "label": "משנה תורה, הלכות קריאת שמע ג:ג"
+  },
+  {
+   "ref": "Tur, Orach Chayim 83",
+   "anchors": [
+    "Nedarim 7a:7",
+    "Nedarim 7a:8"
+   ],
+   "label": "טור, אורח חיים פג"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 83:3",
+   "anchors": [
+    "Nedarim 7a:7",
+    "Nedarim 7a:8"
+   ],
+   "label": "שולחן ערוך, אורח חיים פג:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Berakhot 26a:5",
+   "anchors": [
+    "Nedarim 7a:7"
+   ],
+   "label": "ברכות כו."
+  },
+  {
+   "ref": "Shabbat 10a:13",
+   "anchors": [
+    "Nedarim 7a:7"
+   ],
+   "label": "שבת י."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 23:22",
+   "anchors": [
+    "Nedarim 7a:1"
+   ],
+   "text": "כי תדר נדר ליהוה אלהיך לא תאחר לשלמו כי דרש ידרשנו יהוה אלהיך מעמך והיה בך חטא",
+   "label": "דברים כג:כב"
+  },
+  {
+   "ref": "Deuteronomy 23:24",
+   "anchors": [
+    "Nedarim 7a:3"
+   ],
+   "text": "מוצא שפתיך תשמר ועשית כאשר נדרת ליהוה אלהיך נדבה אשר דברת בפיך",
+   "label": "דברים כג:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 14,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

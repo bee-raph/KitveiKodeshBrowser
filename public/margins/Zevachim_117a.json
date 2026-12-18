@@ -1,0 +1,230 @@
+{
+ "ref": "Zevachim 117a",
+ "scan": {
+  "width": 625.5,
+  "height": 853.7,
+  "left": {
+   "x": 44.3,
+   "end": 109.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.1,
+      41.3,
+      54.8,
+      61.6,
+      68.4,
+      75.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      99.6,
+      109.7,
+      116.5,
+      123.3,
+      130.2,
+      137.0,
+      143.9,
+      150.7,
+      157.5,
+      164.4,
+      171.2,
+      178.1,
+      184.9,
+      191.7,
+      198.6,
+      205.4,
+      212.3,
+      219.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.3,
+   "end": 583.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.1,
+      54.4,
+      61.2,
+      68.1,
+      74.9,
+      81.8,
+      88.6,
+      95.4,
+      102.3,
+      109.1,
+      116.0,
+      122.8,
+      129.6,
+      136.5,
+      143.3,
+      150.2,
+      157.0,
+      163.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 7:5",
+   "anchors": [
+    "Zevachim 117a:6"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ז:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Pesachim 67a:11",
+   "anchors": [
+    "Zevachim 117a:1-2"
+   ],
+   "label": "פסחים סז."
+  },
+  {
+   "ref": "Makkot 12b:8-9",
+   "anchors": [
+    "Zevachim 117a:5-7"
+   ],
+   "label": "מכות יב:"
+  },
+  {
+   "ref": "Tosefta Zevachim 13:5",
+   "anchors": [
+    "Zevachim 117a:8"
+   ],
+   "label": "תוספתא זבחים יג:ה"
+  },
+  {
+   "ref": "Megillah 9b:15",
+   "anchors": [
+    "Zevachim 117a:8"
+   ],
+   "label": "מגילה ט:"
+  },
+  {
+   "ref": "Mishnah Megillah 1:10",
+   "anchors": [
+    "Zevachim 117a:8"
+   ],
+   "label": "משנה מגילה א:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:3",
+   "anchors": [
+    "Zevachim 117a:1"
+   ],
+   "text": "מזכר עד נקבה תשלחו אל מחוץ למחנה תשלחום ולא יטמאו את מחניהם אשר אני שכן בתוכם",
+   "label": "במדבר ה:ג"
+  },
+  {
+   "ref": "Leviticus 13:46",
+   "anchors": [
+    "Zevachim 117a:3"
+   ],
+   "text": "כל ימי אשר הנגע בו יטמא טמא הוא בדד ישב מחוץ למחנה מושבו",
+   "label": "ויקרא יג:מו"
+  },
+  {
+   "ref": "Exodus 21:13",
+   "anchors": [
+    "Zevachim 117a:5"
+   ],
+   "text": "ואשר לא צדה והאלהים אנה לידו ושמתי לך מקום אשר ינוס שמה",
+   "label": "שמות כא:יג"
+  },
+  {
+   "ref": "Numbers 35:28",
+   "anchors": [
+    "Zevachim 117a:7"
+   ],
+   "text": "כי בעיר מקלטו ישב עד מות הכהן הגדל ואחרי מות הכהן הגדל ישוב הרצח אל ארץ אחזתו",
+   "label": "במדבר לה:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 3,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 7,
+   "word": 8,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

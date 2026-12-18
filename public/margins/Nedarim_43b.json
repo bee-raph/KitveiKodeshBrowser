@@ -1,0 +1,89 @@
+{
+ "ref": "Nedarim 43b",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 37.6,
+   "end": 104.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.7,
+      56.8,
+      64.3,
+      71.9,
+      79.4,
+      87.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.9,
+   "end": 582.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.6,
+      43.4,
+      56.8,
+      64.3,
+      71.9,
+      79.4,
+      87.0,
+      94.6,
+      102.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 2:17",
+   "anchors": [
+    "Nedarim 43b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 43b:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 273",
+   "anchors": [
+    "Nedarim 43b:6"
+   ],
+   "label": "טור, חושן משפט רעג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 273:9",
+   "anchors": [
+    "Nedarim 43b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעג:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

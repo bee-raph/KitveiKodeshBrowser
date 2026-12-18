@@ -1,0 +1,227 @@
+{
+ "ref": "Yevamot 107a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": null,
+  "right": {
+   "x": 563.4,
+   "end": 607.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      51.3,
+      59.0,
+      66.8,
+      82.2,
+      90.0,
+      144.0,
+      159.4,
+      174.8,
+      198.0,
+      468.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 11:3",
+   "anchors": [
+    "Yevamot 107a:1",
+    "Yevamot 107a:2",
+    "Yevamot 107a:3",
+    "Yevamot 107a:4"
+   ],
+   "label": "משנה תורה, הלכות גירושין יא:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Yevamot 107a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 155",
+   "anchors": [
+    "Yevamot 107a:1",
+    "Yevamot 107a:2",
+    "Yevamot 107a:3"
+   ],
+   "label": "טור, אבן העזר קנה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 155:4",
+   "anchors": [
+    "Yevamot 107a:1",
+    "Yevamot 107a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנה:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 155:5",
+   "anchors": [
+    "Yevamot 107a:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנה:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 7:23",
+   "anchors": [
+    "Yevamot 107a:5",
+    "Yevamot 107a:6",
+    "Yevamot 107a:8"
+   ],
+   "label": "משנה תורה, הלכות אישות ז:כג"
+  },
+  {
+   "ref": "Tur, Even HaEzer 38",
+   "anchors": [
+    "Yevamot 107a:5",
+    "Yevamot 107a:6"
+   ],
+   "label": "טור, אבן העזר לח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 38:35",
+   "anchors": [
+    "Yevamot 107a:5",
+    "Yevamot 107a:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר לח:לה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 38:36",
+   "anchors": [
+    "Yevamot 107a:5",
+    "Yevamot 107a:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר לח:לו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 41b:12-13",
+   "anchors": [
+    "Yevamot 107a:2-3"
+   ],
+   "label": "מנחות מא:"
+  },
+  {
+   "ref": "Yevamot 101b:9",
+   "anchors": [
+    "Yevamot 107a:3"
+   ],
+   "label": "יבמות קא:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

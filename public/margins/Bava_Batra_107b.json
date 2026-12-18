@@ -1,0 +1,155 @@
+{
+ "ref": "Bava Batra 107b",
+ "scan": {
+  "width": 619.7,
+  "height": 850.0,
+  "left": {
+   "x": 37.6,
+   "end": 95.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      53.9,
+      60.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.6,
+   "end": 576.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      40.1,
+      53.9,
+      60.9,
+      67.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 21:22",
+   "anchors": [
+    "Bava Batra 107b:6",
+    "Bava Batra 107b:7",
+    "Bava Batra 107b:8",
+    "Bava Batra 107b:9"
+   ],
+   "label": "משנה תורה, הלכות מכירה כא:כב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 218",
+   "anchors": [
+    "Bava Batra 107b:6",
+    "Bava Batra 107b:7",
+    "Bava Batra 107b:8",
+    "Bava Batra 107b:9"
+   ],
+   "label": "טור, חושן משפט ריח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 218:20",
+   "anchors": [
+    "Bava Batra 107b:6",
+    "Bava Batra 107b:7",
+    "Bava Batra 107b:8",
+    "Bava Batra 107b:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריח:כ"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Batra 6:9",
+   "anchors": [
+    "Bava Batra 107b:6"
+   ],
+   "label": "תוספתא בבא בתרא ו:ט"
+  },
+  {
+   "ref": "Bekhorot 18a:8-9",
+   "anchors": [
+    "Bava Batra 107b:7-8"
+   ],
+   "label": "בכורות יח."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

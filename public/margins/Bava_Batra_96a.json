@@ -1,0 +1,201 @@
+{
+ "ref": "Bava Batra 96a",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 50.9,
+   "end": 108.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.7,
+      41.3,
+      53.6,
+      60.2,
+      66.9,
+      73.6,
+      80.2,
+      87.6,
+      94.4,
+      101.1,
+      108.1,
+      114.8,
+      121.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.7,
+   "end": 591.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.9,
+      53.6,
+      60.2,
+      66.9,
+      73.6,
+      80.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:24",
+   "anchors": [
+    "Bava Batra 96a:1",
+    "Bava Batra 96a:2"
+   ],
+   "label": "משנה תורה, הלכות תרומות ה:כד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 134",
+   "anchors": [
+    "Bava Batra 96a:1",
+    "Bava Batra 96a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין קלד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Bava Batra 96a:1",
+    "Bava Batra 96a:2"
+   ],
+   "label": "טור, יורה דעה שלא"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 204:4",
+   "anchors": [
+    "Bava Batra 96a:2"
+   ],
+   "label": "שולחן ערוך, אורח חיים רד:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 29:17",
+   "anchors": [
+    "Bava Batra 96a:3"
+   ],
+   "label": "משנה תורה, הלכות שבת כט:יז"
+  },
+  {
+   "ref": "Tur, Orach Chayim 204",
+   "anchors": [
+    "Bava Batra 96a:3"
+   ],
+   "label": "טור, אורח חיים רד"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 204:3",
+   "anchors": [
+    "Bava Batra 96a:3"
+   ],
+   "label": "שולחן ערוך, אורח חיים רד:ג"
+  },
+  {
+   "ref": "Tur, Orach Chayim 272",
+   "anchors": [
+    "Bava Batra 96a:3"
+   ],
+   "label": "טור, אורח חיים רעב"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 272:3",
+   "anchors": [
+    "Bava Batra 96a:3"
+   ],
+   "label": "שולחן ערוך, אורח חיים רעב:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 79a:12",
+   "anchors": [
+    "Bava Batra 96a:1"
+   ],
+   "label": "קידושין עט."
+  },
+  {
+   "ref": "Niddah 2b:9-10",
+   "anchors": [
+    "Bava Batra 96a:1"
+   ],
+   "label": "נדה ב:"
+  },
+  {
+   "ref": "Avodah Zarah 66b:2",
+   "anchors": [
+    "Bava Batra 96a:3"
+   ],
+   "label": "עבודה זרה סו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

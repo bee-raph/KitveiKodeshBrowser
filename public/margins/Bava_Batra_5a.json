@@ -1,0 +1,138 @@
+{
+ "ref": "Bava Batra 5a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 49.9,
+   "end": 108.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.0,
+      37.7,
+      50.8,
+      57.7,
+      64.5,
+      71.7,
+      78.5,
+      85.4,
+      92.2,
+      99.1,
+      105.9,
+      112.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.5,
+   "end": 591.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.1,
+      51.2,
+      58.0,
+      64.9,
+      71.7,
+      78.5,
+      85.4,
+      92.2,
+      99.1,
+      105.9,
+      112.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Neighbors 3:1",
+   "anchors": [
+    "Bava Batra 5a:5",
+    "Bava Batra 5a:6"
+   ],
+   "label": "משנה תורה, הלכות שכנים ג:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 5a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 157",
+   "anchors": [
+    "Bava Batra 5a:5",
+    "Bava Batra 5a:6"
+   ],
+   "label": "טור, חושן משפט קנז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 157:10",
+   "anchors": [
+    "Bava Batra 5a:5",
+    "Bava Batra 5a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 3:2",
+   "anchors": [
+    "Bava Batra 5a:5",
+    "Bava Batra 5a:6"
+   ],
+   "label": "משנה תורה, הלכות שכנים ג:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 157:8",
+   "anchors": [
+    "Bava Batra 5a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנז:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 157:11",
+   "anchors": [
+    "Bava Batra 5a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנז:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3,
+    4,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

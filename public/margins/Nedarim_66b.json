@@ -1,0 +1,158 @@
+{
+ "ref": "Nedarim 66b",
+ "scan": {
+  "width": 626.9,
+  "height": 850.9,
+  "left": {
+   "x": 41.0,
+   "end": 105.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.2,
+      53.3,
+      60.7,
+      68.1,
+      75.4,
+      82.8,
+      90.2,
+      97.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.0,
+   "end": 580.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.0,
+      41.0,
+      53.3,
+      60.9,
+      68.4,
+      76.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 53b:1",
+   "anchors": [
+    "Nedarim 66b",
+    "Nedarim 66b:2"
+   ],
+   "label": "סוכה נג:"
+  },
+  {
+   "ref": "Sifrei Bamidbar 16:1",
+   "anchors": [
+    "Nedarim 66b:2"
+   ],
+   "label": "ספרי במדבר טז:א"
+  },
+  {
+   "ref": "Chullin 141a:14-15",
+   "anchors": [
+    "Nedarim 66b:2"
+   ],
+   "label": "חולין קמא."
+  },
+  {
+   "ref": "Bamidbar Rabbah 9:36",
+   "anchors": [
+    "Nedarim 66b:2"
+   ],
+   "label": "במדבר רבה ט:לו"
+  },
+  {
+   "ref": "Shabbat 116a:9",
+   "anchors": [
+    "Nedarim 66b:2"
+   ],
+   "label": "שבת קטז."
+  },
+  {
+   "ref": "Makkot 11a:19",
+   "anchors": [
+    "Nedarim 66b:2"
+   ],
+   "label": "מכות יא."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 11:9",
+   "anchors": [
+    "Nedarim 66b:10"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 66b:10"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 66b:10"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:5",
+   "anchors": [
+    "Nedarim 66b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:23",
+   "anchors": [
+    "Nedarim 66b:2"
+   ],
+   "text": "וכתב את האלת האלה הכהן בספר ומחה אל מי המרים",
+   "label": "במדבר ה:כג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 22,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  }
+ ]
+}

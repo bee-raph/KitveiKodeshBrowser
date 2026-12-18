@@ -1,0 +1,288 @@
+{
+ "ref": "Gittin 8b",
+ "scan": {
+  "width": 631.5,
+  "height": 850.5,
+  "left": {
+   "x": 39.7,
+   "end": 106.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.8,
+      51.8,
+      59.3,
+      66.9,
+      74.4,
+      81.9,
+      89.5,
+      97.0,
+      104.6,
+      112.1,
+      119.6,
+      127.2,
+      134.7,
+      142.3,
+      149.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.9,
+   "end": 594.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.7,
+      38.6,
+      51.8,
+      59.3,
+      66.9,
+      74.4,
+      81.9,
+      89.5,
+      97.0,
+      104.6,
+      112.5,
+      120.0,
+      127.5,
+      135.1,
+      142.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 11:6",
+   "anchors": [
+    "Gittin 8b:2"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת יא:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 11:5",
+   "anchors": [
+    "Gittin 8b:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת יא:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 6:11",
+   "anchors": [
+    "Gittin 8b:5"
+   ],
+   "label": "משנה תורה, הלכות שבת ו:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 7:2",
+   "anchors": [
+    "Gittin 8b:6",
+    "Gittin 8b:11",
+    "Gittin 8b:10"
+   ],
+   "label": "משנה תורה, הלכות עבדים ז:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 87",
+   "anchors": [
+    "Gittin 8b:6",
+    "Gittin 8b:10",
+    "Gittin 8b:11"
+   ],
+   "label": "ספר מצוות גדול, עשין פז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 267",
+   "anchors": [
+    "Gittin 8b:6",
+    "Gittin 8b:10",
+    "Gittin 8b:11"
+   ],
+   "label": "טור, יורה דעה רסז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:56",
+   "anchors": [
+    "Gittin 8b:6",
+    "Gittin 8b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:נו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:57",
+   "anchors": [
+    "Gittin 8b:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:נז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chagigah 25a:4",
+   "anchors": [
+    "Gittin 8b:3"
+   ],
+   "label": "חגיגה כה."
+  },
+  {
+   "ref": "Eruvin 30b:17",
+   "anchors": [
+    "Gittin 8b:3"
+   ],
+   "label": "עירובין ל:"
+  },
+  {
+   "ref": "Nazir 55a:1",
+   "anchors": [
+    "Gittin 8b:3"
+   ],
+   "label": "נזיר נה."
+  },
+  {
+   "ref": "Bava Kamma 80b:14-15",
+   "anchors": [
+    "Gittin 8b:4-5"
+   ],
+   "label": "בבא קמא פ:"
+  },
+  {
+   "ref": "Tosefta Peah 1:16",
+   "anchors": [
+    "Gittin 8b:11"
+   ],
+   "label": "תוספתא פאה א:טז"
+  },
+  {
+   "ref": "Bava Batra 149b:4-150a:1",
+   "anchors": [
+    "Gittin 8b:11-9a:2"
+   ],
+   "label": "בבא בתרא קמט:"
+  },
+  {
+   "ref": "Gittin 42a:14",
+   "anchors": [
+    "Gittin 8b:11-9a:1"
+   ],
+   "label": "גיטין מב."
+  },
+  {
+   "ref": "Mishnah Peah 3:7-8",
+   "anchors": [
+    "Gittin 8b:11-9a:1"
+   ],
+   "label": "משנה פאה ג:ז-ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 3,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

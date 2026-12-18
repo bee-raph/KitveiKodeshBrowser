@@ -1,0 +1,157 @@
+{
+ "ref": "Bava Kamma 71b",
+ "scan": {
+  "width": 631.1,
+  "height": 851.3,
+  "left": {
+   "x": 45.4,
+   "end": 101.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.9,
+      52.7,
+      61.0,
+      68.5,
+      76.1,
+      83.6,
+      91.2,
+      98.7,
+      106.2,
+      113.8,
+      121.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      147.7,
+      158.3,
+      165.8,
+      173.4,
+      180.9,
+      188.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.5,
+   "end": 583.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.2,
+      38.0,
+      52.4,
+      60.1,
+      67.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Theft 3:10",
+   "anchors": [
+    "Bava Kamma 71b:19"
+   ],
+   "label": "משנה תורה, הלכות גניבה ג:י"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 350",
+   "anchors": [
+    "Bava Kamma 71b:19"
+   ],
+   "label": "טור, חושן משפט שנ"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Bava Kamma 7:2",
+   "anchors": [
+    "Bava Kamma 71b:15"
+   ],
+   "label": "משנה בבא קמא ז:ב"
+  },
+  {
+   "ref": "Bava Kamma 74b:14",
+   "anchors": [
+    "Bava Kamma 71b:17"
+   ],
+   "label": "בבא קמא עד:"
+  },
+  {
+   "ref": "Gittin 55b:6",
+   "anchors": [
+    "Bava Kamma 71b:17"
+   ],
+   "label": "גיטין נה:"
+  },
+  {
+   "ref": "Mishnah Bava Kamma 7:4",
+   "anchors": [
+    "Bava Kamma 71b:17"
+   ],
+   "label": "משנה בבא קמא ז:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:37",
+   "anchors": [
+    "Bava Kamma 71b:14"
+   ],
+   "text": "כי יגנב איש שור או שה וטבחו או מכרו חמשה בקר ישלם תחת השור וארבע צאן תחת השה",
+   "label": "שמות כא:לז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "ref": "Chullin 61a",
+ "scan": {
+  "width": 621.0,
+  "height": 847.8,
+  "left": {
+   "x": 44.5,
+   "end": 104.2,
+   "regions": []
+  },
+  "right": {
+   "x": 528.7,
+   "end": 587.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.6,
+      47.8,
+      55.3,
+      62.9,
+      70.4,
+      78.0,
+      85.6,
+      93.1,
+      100.7,
+      108.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Shemini, Chapter 5 6",
+   "anchors": [
+    "Chullin 61a:1"
+   ],
+   "label": "ספרא, שמיני, פרק ה ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 1:14",
+   "anchors": [
+    "Chullin 61a:1"
+   ],
+   "text": "ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו",
+   "label": "ויקרא א:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

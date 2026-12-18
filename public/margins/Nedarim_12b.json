@@ -1,0 +1,224 @@
+{
+ "ref": "Nedarim 12b",
+ "scan": {
+  "width": 635.6,
+  "height": 855.6,
+  "left": {
+   "x": 52.6,
+   "end": 115.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.5,
+      57.7,
+      65.2,
+      72.7,
+      80.3,
+      87.8,
+      95.4,
+      102.9,
+      110.4,
+      118.0,
+      125.5,
+      133.1,
+      140.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.2,
+   "end": 592.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.4,
+      44.5,
+      57.8,
+      65.2,
+      72.6,
+      79.9,
+      87.3,
+      94.6,
+      102.0,
+      109.4,
+      116.7,
+      124.1,
+      131.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      160.9,
+      170.6,
+      178.1,
+      185.7,
+      193.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:11",
+   "anchors": [
+    "Nedarim 12b:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 12b:2",
+    "Nedarim 12b:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 9:22",
+   "anchors": [
+    "Nedarim 12b:5",
+    "Nedarim 12b:6",
+    "Nedarim 12b:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ט:כב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 182",
+   "anchors": [
+    "Nedarim 12b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין קפב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 9:21",
+   "anchors": [
+    "Nedarim 12b:6"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ט:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:13",
+   "anchors": [
+    "Nedarim 12b:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Niddah 6b:7-8",
+   "anchors": [
+    "Nedarim 12b:4-6"
+   ],
+   "label": "נדה ו:"
+  },
+  {
+   "ref": "Menachot 76a:20-21",
+   "anchors": [
+    "Nedarim 12b:5-6"
+   ],
+   "label": "מנחות עו."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 7:14",
+   "anchors": [
+    "Nedarim 12b:6"
+   ],
+   "text": "והקריב ממנו אחד מכל קרבן תרומה ליהוה לכהן הזרק את דם השלמים לו יהיה",
+   "label": "ויקרא ז:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 2,
+   "items": [
+    1,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "ref": "Yoma 4a",
+ "scan": {
+  "width": 626.8,
+  "height": 848.7,
+  "left": {
+   "x": 45.2,
+   "end": 101.2,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      31.7,
+      47.3,
+      54.7,
+      62.1,
+      70.0,
+      77.4,
+      84.7,
+      92.1,
+      99.9,
+      107.4,
+      115.0,
+      122.5,
+      130.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.4,
+   "end": 587.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.0,
+      47.5,
+      54.9,
+      62.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Yoma 8a:6",
+   "anchors": [
+    "Yoma 4a:2"
+   ],
+   "label": "יומא ח."
+  },
+  {
+   "ref": "Pesachim 78a:12",
+   "anchors": [
+    "Yoma 4a:2"
+   ],
+   "label": "פסחים עח."
+  },
+  {
+   "ref": "Yoma 2a:1",
+   "anchors": [
+    "Yoma 4a:6"
+   ],
+   "label": "יומא ב."
+  },
+  {
+   "ref": "Mishnah Yoma 1:1",
+   "anchors": [
+    "Yoma 4a:6"
+   ],
+   "label": "משנה יומא א:א"
+  },
+  {
+   "ref": "Sifra, Tzav, Mekhilta DeMiluim I 37",
+   "anchors": [
+    "Yoma 4a:6"
+   ],
+   "label": "ספרא לז"
+  },
+  {
+   "ref": "Yoma 2a:8",
+   "anchors": [
+    "Yoma 4a:7"
+   ],
+   "label": "יומא ב."
+  },
+  {
+   "ref": "Avot DeRabbi Natan 1:1",
+   "anchors": [
+    "Yoma 4a:10"
+   ],
+   "label": "אבות דרבי נתן א:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 16:3",
+   "anchors": [
+    "Yoma 4a:4"
+   ],
+   "text": "בזאת יבא אהרן אל הקדש בפר בן בקר לחטאת ואיל לעלה",
+   "label": "ויקרא טז:ג"
+  },
+  {
+   "ref": "Leviticus 8:34",
+   "anchors": [
+    "Yoma 4a:7"
+   ],
+   "text": "כאשר עשה ביום הזה צוה יהוה לעשת לכפר עליכם",
+   "label": "ויקרא ח:לד"
+  },
+  {
+   "ref": "Exodus 24:16",
+   "anchors": [
+    "Yoma 4a:10"
+   ],
+   "text": "וישכן כבוד יהוה על הר סיני ויכסהו הענן ששת ימים ויקרא אל משה ביום השביעי מתוך הענן",
+   "label": "שמות כד:טז"
+  },
+  {
+   "ref": "Exodus 24:18",
+   "anchors": [
+    "Yoma 4a:10"
+   ],
+   "text": "ויבא משה בתוך הענן ויעל אל ההר ויהי משה בהר ארבעים יום וארבעים לילה",
+   "label": "שמות כד:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 11,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 20,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

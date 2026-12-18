@@ -1,0 +1,52 @@
+{
+ "ref": "Nedarim 74b",
+ "scan": {
+  "width": 624.1,
+  "height": 848.7,
+  "left": {
+   "x": 40.7,
+   "end": 96.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.1,
+      60.6,
+      68.2,
+      75.8,
+      83.3,
+      90.9,
+      98.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.8,
+   "end": 579.6,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Kamma 109b:8",
+   "anchors": [
+    "Nedarim 74b:5"
+   ],
+   "label": "בבא קמא קט:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

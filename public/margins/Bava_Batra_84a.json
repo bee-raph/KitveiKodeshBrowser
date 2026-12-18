@@ -1,0 +1,243 @@
+{
+ "ref": "Bava Batra 84a",
+ "scan": {
+  "width": 622.3,
+  "height": 852.8,
+  "left": {
+   "x": 52.2,
+   "end": 114.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.5,
+      36.3,
+      48.6,
+      55.4,
+      62.4,
+      69.3,
+      76.1,
+      83.0,
+      89.8,
+      96.8,
+      103.7,
+      110.5,
+      117.3,
+      124.2,
+      131.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.6,
+   "end": 592.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.8,
+      48.4,
+      55.2,
+      62.1,
+      68.9,
+      75.8,
+      82.6,
+      89.4,
+      96.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      120.3,
+      130.7,
+      137.3,
+      144.2,
+      151.0,
+      157.8,
+      164.7,
+      171.5,
+      178.4,
+      185.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 12:14",
+   "anchors": [
+    "Bava Batra 84a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה יב:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 170",
+   "anchors": [
+    "Bava Batra 84a:2",
+    "Bava Batra 84a:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין קע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 227",
+   "anchors": [
+    "Bava Batra 84a:2"
+   ],
+   "label": "טור, חושן משפט רכז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 227:11",
+   "anchors": [
+    "Bava Batra 84a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 17:2",
+   "anchors": [
+    "Bava Batra 84a:5",
+    "Bava Batra 84a:8"
+   ],
+   "label": "משנה תורה, הלכות מכירה יז:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 170",
+   "anchors": [
+    "Bava Batra 84a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין קע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 233",
+   "anchors": [
+    "Bava Batra 84a:5",
+    "Bava Batra 84a:8"
+   ],
+   "label": "טור, חושן משפט רלג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 233:1",
+   "anchors": [
+    "Bava Batra 84a:5",
+    "Bava Batra 84a:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 11:10",
+   "anchors": [
+    "Bava Batra 84a:6"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת יא:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 234",
+   "anchors": [
+    "Bava Batra 84a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין רלד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Proverbs 20:14",
+   "anchors": [
+    "Bava Batra 84a:4"
+   ],
+   "text": "רע רע יאמר הקונה ואזל לו אז יתהלל",
+   "label": "משלי כ:יד"
+  },
+  {
+   "ref": "Leviticus 13:25",
+   "anchors": [
+    "Bava Batra 84a:6"
+   ],
+   "text": "וראה אתה הכהן והנה נהפך שער לבן בבהרת ומראה עמק מן העור צרעת הוא במכוה פרחה וטמא אתו הכהן נגע צרעת הוא",
+   "label": "ויקרא יג:כה"
+  },
+  {
+   "ref": "Leviticus 13:30",
+   "anchors": [
+    "Bava Batra 84a:6"
+   ],
+   "text": "וראה הכהן את הנגע והנה מראהו עמק מן העור ובו שער צהב דק וטמא אתו הכהן נתק הוא צרעת הראש או הזקן הוא",
+   "label": "ויקרא יג:ל"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 1,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

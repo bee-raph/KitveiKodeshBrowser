@@ -1,0 +1,274 @@
+{
+ "ref": "Chullin 57b",
+ "scan": {
+  "width": 620.8,
+  "height": 852.7,
+  "left": {
+   "x": 41.2,
+   "end": 97.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      55.6,
+      63.1,
+      70.7,
+      78.3,
+      85.8,
+      93.4,
+      100.9,
+      108.5,
+      116.2,
+      123.6,
+      131.0,
+      138.4,
+      145.8,
+      153.1,
+      161.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      188.7,
+      198.9,
+      206.2,
+      213.8,
+      221.4,
+      228.9,
+      236.5,
+      244.2,
+      272.5,
+      281.8,
+      289.2,
+      296.6,
+      304.0,
+      311.4,
+      318.7,
+      326.1,
+      333.5,
+      340.9,
+      348.3,
+      355.6,
+      363.0,
+      370.4,
+      377.8,
+      385.2,
+      392.5,
+      399.9,
+      407.3,
+      414.7,
+      422.1,
+      429.4,
+      436.8,
+      444.2,
+      451.6,
+      459.0,
+      466.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 579.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.3,
+      42.3,
+      55.2,
+      62.8,
+      70.3,
+      77.9,
+      85.5,
+      93.0,
+      100.6,
+      108.1,
+      115.7,
+      123.3,
+      151.9,
+      161.1,
+      168.6,
+      176.2,
+      183.7,
+      191.3,
+      198.9,
+      206.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Chullin 4:6",
+   "anchors": [
+    "Chullin 57b:2"
+   ],
+   "label": "משנה חולין ד:ו"
+  },
+  {
+   "ref": "Chullin 76a:1",
+   "anchors": [
+    "Chullin 57b:2"
+   ],
+   "label": "חולין עו."
+  },
+  {
+   "ref": "Mishnah Chullin 3:4",
+   "anchors": [
+    "Chullin 57b:8"
+   ],
+   "label": "משנה חולין ג:ד"
+  },
+  {
+   "ref": "Devarim Rabbah 5:2",
+   "anchors": [
+    "Chullin 57b:10"
+   ],
+   "label": "דברים רבה ה:ב"
+  },
+  {
+   "ref": "Chullin 45a:3",
+   "anchors": [
+    "Chullin 57b:14"
+   ],
+   "label": "חולין מה."
+  },
+  {
+   "ref": "Tosefta Oholot 2:4",
+   "anchors": [
+    "Chullin 57b:14"
+   ],
+   "label": "תוספתא אהלות ב:ד"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 3:11",
+   "anchors": [
+    "Chullin 57b:15"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ג:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 132",
+   "anchors": [
+    "Chullin 57b:15"
+   ],
+   "label": "ספר מצוות גדול, עשין קלב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 86",
+   "anchors": [
+    "Chullin 57b:15"
+   ],
+   "label": "טור, יורה דעה פו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 86:9",
+   "anchors": [
+    "Chullin 57b:15"
+   ],
+   "label": "שולחן ערוך, יורה דעה פו:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Proverbs 6:6",
+   "anchors": [
+    "Chullin 57b:10"
+   ],
+   "text": "לך אל נמלה עצל ראה דרכיה וחכם",
+   "label": "משלי ו:ו"
+  },
+  {
+   "ref": "Judges 17:6",
+   "anchors": [
+    "Chullin 57b:12"
+   ],
+   "text": "בימים ההם אין מלך בישראל איש הישר בעיניו יעשה",
+   "label": "שופטים יז:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 12,
+   "word": 25,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

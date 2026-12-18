@@ -1,0 +1,285 @@
+{
+ "ref": "Arakhin 26a",
+ "scan": {
+  "width": 624.4,
+  "height": 852.8,
+  "left": {
+   "x": 41.8,
+   "end": 116.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      43.2,
+      53.3,
+      67.1,
+      74.1,
+      81.0,
+      87.8,
+      112.3,
+      122.2,
+      128.8,
+      135.5,
+      142.2,
+      148.8,
+      155.5,
+      162.1,
+      168.8,
+      175.5,
+      182.1,
+      188.8,
+      195.4,
+      202.1,
+      208.8,
+      215.4,
+      222.1,
+      228.7,
+      235.4,
+      242.1,
+      248.7,
+      255.4,
+      262.0,
+      268.7,
+      275.4,
+      282.0,
+      288.7,
+      295.3,
+      302.0,
+      308.7,
+      315.3,
+      322.0,
+      328.6,
+      335.3,
+      342.0,
+      348.6,
+      355.3,
+      361.9,
+      368.6,
+      375.3,
+      381.9,
+      388.6,
+      395.2,
+      401.9,
+      408.6,
+      415.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.2,
+   "end": 600.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      50.1,
+      66.7,
+      73.6,
+      80.4,
+      87.3,
+      94.1,
+      100.9,
+      107.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      131.6,
+      142.2,
+      149.0,
+      155.8,
+      162.7,
+      169.5,
+      176.4,
+      183.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifrei Bamidbar 118:1",
+   "anchors": [
+    "Arakhin 26a:2"
+   ],
+   "label": "ספרי במדבר קיח:א"
+  },
+  {
+   "ref": "Sifra, Behar, Chapter 6 5",
+   "anchors": [
+    "Arakhin 26a:4"
+   ],
+   "label": "ספרא ה"
+  },
+  {
+   "ref": "Sifra, Bechukotai, Chapter 11 7",
+   "anchors": [
+    "Arakhin 26a:10-11"
+   ],
+   "label": "ספרא ז"
+  },
+  {
+   "ref": "Yevamot 49a:10",
+   "anchors": [
+    "Arakhin 26a:14-15"
+   ],
+   "label": "יבמות מט."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 4:26",
+   "anchors": [
+    "Arakhin 26a:10"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ד:כו"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:7",
+   "anchors": [
+    "Arakhin 26a:11"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:20",
+   "anchors": [
+    "Arakhin 26a:4"
+   ],
+   "text": "ואם לא יגאל את השדה ואם מכר את השדה לאיש אחר לא יגאל עוד",
+   "label": "ויקרא כז:כ"
+  },
+  {
+   "ref": "Leviticus 27:21",
+   "anchors": [
+    "Arakhin 26a:16",
+    "Arakhin 26a:4"
+   ],
+   "text": "והיה השדה בצאתו ביבל קדש ליהוה כשדה החרם לכהן תהיה אחזתו",
+   "label": "ויקרא כז:כא"
+  },
+  {
+   "ref": "Leviticus 27:24",
+   "anchors": [
+    "Arakhin 26a:10"
+   ],
+   "text": "בשנת היובל ישוב השדה לאשר קנהו מאתו לאשר לו אחזת הארץ",
+   "label": "ויקרא כז:כד"
+  },
+  {
+   "ref": "Leviticus 27:22",
+   "anchors": [
+    "Arakhin 26a:16"
+   ],
+   "text": "ואם את שדה מקנתו אשר לא משדה אחזתו יקדיש ליהוה",
+   "label": "ויקרא כז:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 20,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 1,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 16,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "ref": "Chullin 22b",
+ "scan": {
+  "width": 624.1,
+  "height": 850.0,
+  "left": {
+   "x": 46.8,
+   "end": 102.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.0,
+      55.2,
+      62.6,
+      70.0,
+      77.7,
+      85.1,
+      92.5,
+      99.9,
+      108.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      135.7,
+      145.4,
+      152.8,
+      160.2,
+      167.5,
+      175.6,
+      183.0,
+      190.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.5,
+   "end": 585.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.6,
+      41.6,
+      55.0,
+      62.4,
+      69.8,
+      77.2,
+      84.6,
+      91.9,
+      120.6,
+      130.3,
+      137.7,
+      145.0,
+      152.8,
+      160.2,
+      167.7,
+      175.1,
+      182.5,
+      189.9,
+      197.2,
+      204.6,
+      212.0,
+      219.4,
+      228.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Chapter 8 5",
+   "anchors": [
+    "Chullin 22b:5"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרק ח ה"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:2",
+   "anchors": [
+    "Chullin 22b:5",
+    "Chullin 22b:6"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 16:2",
+   "anchors": [
+    "Chullin 22b:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טז:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 1:14",
+   "anchors": [
+    "Chullin 22b:1"
+   ],
+   "text": "ואם מן העוף עלה קרבנו ליהוה והקריב מן התרים או מן בני היונה את קרבנו",
+   "label": "ויקרא א:יד"
+  },
+  {
+   "ref": "Job 39:30",
+   "anchors": [
+    "Chullin 22b:6"
+   ],
+   "text": "ואפרחו [ואפרחיו] יעלעו דם ובאשר חללים שם הוא",
+   "label": "איוב לט:ל"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 19,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 14,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

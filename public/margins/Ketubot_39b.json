@@ -1,0 +1,260 @@
+{
+ "ref": "Ketubot 39b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 38.5,
+   "end": 95.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.8,
+      47.9,
+      55.8,
+      63.0,
+      70.2,
+      77.4,
+      84.6,
+      91.8,
+      99.0,
+      106.2,
+      113.4,
+      120.6,
+      127.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      154.7,
+      165.0,
+      172.2,
+      179.4,
+      186.6,
+      193.8,
+      201.0,
+      208.2,
+      215.4,
+      223.0,
+      230.6,
+      237.8,
+      245.0,
+      252.2,
+      259.4,
+      266.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.5,
+   "end": 578.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.8,
+      36.6,
+      48.2,
+      55.4,
+      62.6,
+      69.8,
+      77.4,
+      84.9,
+      92.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 2:7",
+   "anchors": [
+    "Ketubot 39b:4"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה ב:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 54",
+   "anchors": [
+    "Ketubot 39b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין נד"
+  },
+  {
+   "ref": "Tur, Even HaEzer 177",
+   "anchors": [
+    "Ketubot 39b:4"
+   ],
+   "label": "טור, אבן העזר קעז"
+  },
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 1:3",
+   "anchors": [
+    "Ketubot 39b:4"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה א:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 177:4",
+   "anchors": [
+    "Ketubot 39b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 1:4",
+   "anchors": [
+    "Ketubot 39b:9",
+    "Ketubot 39b:10"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה א:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Ketubot 3:9",
+   "anchors": [
+    "Ketubot 39b:4-5"
+   ],
+   "label": "תוספתא כתובות ג:ט"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Section 12 4",
+   "anchors": [
+    "Ketubot 39b:5"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרשה יב ד"
+  },
+  {
+   "ref": "Yevamot 89a:3",
+   "anchors": [
+    "Ketubot 39b:10"
+   ],
+   "label": "יבמות פט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ezekiel 16:25",
+   "anchors": [
+    "Ketubot 39b:1"
+   ],
+   "text": "אל כל ראש דרך בנית רמתך ותתעבי את יפיך ותפשקי את רגליך לכל עובר ותרבי את תזנתך [תזנותיך]",
+   "label": "יחזקאל טז:כה"
+  },
+  {
+   "ref": "Exodus 22:16",
+   "anchors": [
+    "Ketubot 39b:5"
+   ],
+   "text": "אם מאן ימאן אביה לתתה לו כסף ישקל כמהר הבתולת",
+   "label": "שמות כב:טז"
+  },
+  {
+   "ref": "Deuteronomy 22:29",
+   "anchors": [
+    "Ketubot 39b:6"
+   ],
+   "text": "ונתן האיש השכב עמה לאבי הנער [הנערה] חמשים כסף ולו תהיה לאשה תחת אשר ענה לא יוכל שלחה כל ימיו",
+   "label": "דברים כב:כט"
+  },
+  {
+   "ref": "Deuteronomy 2:29",
+   "anchors": [
+    "Ketubot 39b:6"
+   ],
+   "text": "כאשר עשו לי בני עשו הישבים בשעיר והמואבים הישבים בער עד אשר אעבר את הירדן אל הארץ אשר יהוה אלהינו נתן לנו",
+   "label": "דברים ב:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 27,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

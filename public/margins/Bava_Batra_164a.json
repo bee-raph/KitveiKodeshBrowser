@@ -1,0 +1,212 @@
+{
+ "ref": "Bava Batra 164a",
+ "scan": {
+  "width": 625.0,
+  "height": 849.4,
+  "left": {
+   "x": 50.0,
+   "end": 114.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.8,
+      38.4,
+      51.2,
+      58.1,
+      64.9,
+      71.9,
+      78.8,
+      85.8,
+      92.6,
+      99.5,
+      106.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.9,
+   "end": 590.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.6,
+      51.1,
+      57.9,
+      64.7,
+      71.6,
+      78.4,
+      85.3,
+      92.1,
+      98.9,
+      105.8,
+      112.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:9",
+   "anchors": [
+    "Bava Batra 164a:1",
+    "Bava Batra 164a:3"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 164a:1",
+    "Bava Batra 164a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 45",
+   "anchors": [
+    "Bava Batra 164a:1",
+    "Bava Batra 164a:3",
+    "Bava Batra 164a:4",
+    "Bava Batra 164a:5",
+    "Bava Batra 164a:6",
+    "Bava Batra 164a:7",
+    "Bava Batra 164a:8"
+   ],
+   "label": "טור, חושן משפט מה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 45:20",
+   "anchors": [
+    "Bava Batra 164a:1",
+    "Bava Batra 164a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט מה:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:11",
+   "anchors": [
+    "Bava Batra 164a:4",
+    "Bava Batra 164a:5"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:יא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 45:21",
+   "anchors": [
+    "Bava Batra 164a:4",
+    "Bava Batra 164a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט מה:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:12",
+   "anchors": [
+    "Bava Batra 164a:6",
+    "Bava Batra 164a:7",
+    "Bava Batra 164a:8"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 45:22",
+   "anchors": [
+    "Bava Batra 164a:6",
+    "Bava Batra 164a:7",
+    "Bava Batra 164a:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט מה:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "ref": "Gittin 83a",
+ "scan": {
+  "width": 631.8,
+  "height": 851.8,
+  "left": {
+   "x": 52.1,
+   "end": 108.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.8,
+      44.7,
+      57.9,
+      65.5,
+      73.2,
+      80.7,
+      88.3,
+      95.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.9,
+   "end": 593.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.2,
+      58.6,
+      66.2,
+      73.7,
+      81.3,
+      88.8,
+      96.3,
+      103.9,
+      111.4,
+      119.0,
+      126.5,
+      134.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 5:8",
+   "anchors": [
+    "Gittin 83a:2",
+    "Gittin 83a:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין ה:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 83a:2",
+    "Gittin 83a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 137",
+   "anchors": [
+    "Gittin 83a:2",
+    "Gittin 83a:3"
+   ],
+   "label": "טור, אבן העזר קלז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 137:4",
+   "anchors": [
+    "Gittin 83a:2",
+    "Gittin 83a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קלז:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 7:3",
+   "anchors": [
+    "Gittin 83a:9"
+   ],
+   "label": "תוספתא גיטין ז:ג"
+  },
+  {
+   "ref": "Tosefta Gittin 7:1",
+   "anchors": [
+    "Gittin 83a:17"
+   ],
+   "label": "תוספתא גיטין ז:א"
+  },
+  {
+   "ref": "Mishnah Gittin 9:1",
+   "anchors": [
+    "Gittin 83a:17"
+   ],
+   "label": "משנה גיטין ט:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 24:1",
+   "anchors": [
+    "Gittin 83a:7"
+   ],
+   "text": "כי יקח איש אשה ובעלה והיה אם לא תמצא חן בעיניו כי מצא בה ערות דבר וכתב לה ספר כריתת ונתן בידה ושלחה מביתו",
+   "label": "דברים כד:א"
+  },
+  {
+   "ref": "Leviticus 21:14",
+   "anchors": [
+    "Gittin 83a:10"
+   ],
+   "text": "אלמנה וגרושה וחללה זנה את אלה לא יקח כי אם בתולה מעמיו יקח אשה",
+   "label": "ויקרא כא:יד"
+  },
+  {
+   "ref": "Leviticus 22:10",
+   "anchors": [
+    "Gittin 83a:19"
+   ],
+   "text": "וכל זר לא יאכל קדש תושב כהן ושכיר לא יאכל קדש",
+   "label": "ויקרא כב:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

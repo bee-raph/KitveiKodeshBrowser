@@ -1,0 +1,166 @@
+{
+ "ref": "Bava Metzia 85b",
+ "scan": {
+  "width": 617.0,
+  "height": 853.9,
+  "left": {
+   "x": 37.8,
+   "end": 99.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.9,
+      60.0,
+      67.4,
+      74.7,
+      82.1,
+      89.5,
+      96.9,
+      104.3,
+      111.6,
+      119.0,
+      126.4,
+      133.8,
+      141.2,
+      148.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.1,
+   "end": 581.5,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      44.6,
+      60.2,
+      67.7,
+      75.3,
+      82.8,
+      90.4,
+      98.0,
+      105.5,
+      113.1,
+      120.6,
+      128.2,
+      135.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Nedarim 81a:4-5",
+   "anchors": [
+    "Bava Metzia 85b:1"
+   ],
+   "label": "נדרים פא."
+  },
+  {
+   "ref": "Ketubot 103b:18-19",
+   "anchors": [
+    "Bava Metzia 85b:5"
+   ],
+   "label": "כתובות קג:"
+  },
+  {
+   "ref": "Kohelet Rabbah 9:10:2",
+   "anchors": [
+    "Bava Metzia 85b:8"
+   ],
+   "label": "קוהלת רבה ט:י:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Jeremiah 9:12",
+   "anchors": [
+    "Bava Metzia 85b:1"
+   ],
+   "text": "ויאמר יהוה על עזבם את תורתי אשר נתתי לפניהם ולא שמעו בקולי ולא הלכו בה",
+   "label": "ירמיהו ט:יב"
+  },
+  {
+   "ref": "Proverbs 14:33",
+   "anchors": [
+    "Bava Metzia 85b:2"
+   ],
+   "text": "בלב נבון תנוח חכמה ובקרב כסילים תודע",
+   "label": "משלי יד:לג"
+  },
+  {
+   "ref": "Job 3:19",
+   "anchors": [
+    "Bava Metzia 85b:3"
+   ],
+   "text": "קטן וגדול שם הוא ועבד חפשי מאדניו",
+   "label": "איוב ג:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 8,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

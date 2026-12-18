@@ -1,0 +1,83 @@
+{
+ "ref": "Ketubot 92b",
+ "scan": {
+  "width": 627.3,
+  "height": 853.0,
+  "left": {
+   "x": 37.3,
+   "end": 93.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.9,
+      50.7,
+      58.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 576.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.7,
+      38.4,
+      50.5,
+      57.9,
+      65.3,
+      72.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 19:9",
+   "anchors": [
+    "Ketubot 92b:3"
+   ],
+   "label": "משנה תורה, הלכות מכירה יט:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 62",
+   "anchors": [
+    "Ketubot 92b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין סב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 226",
+   "anchors": [
+    "Ketubot 92b:3"
+   ],
+   "label": "טור, חושן משפט רכו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 226:1",
+   "anchors": [
+    "Ketubot 92b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכו:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

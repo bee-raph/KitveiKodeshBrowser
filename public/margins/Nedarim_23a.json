@@ -1,0 +1,203 @@
+{
+ "ref": "Nedarim 23a",
+ "scan": {
+  "width": 628.1,
+  "height": 848.9,
+  "left": {
+   "x": 43.5,
+   "end": 101.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.1,
+      38.1,
+      51.4,
+      59.0,
+      66.5,
+      74.0,
+      81.6,
+      89.3,
+      96.8,
+      104.4,
+      111.9,
+      119.5,
+      127.2,
+      154.8,
+      164.5,
+      171.9,
+      179.3,
+      186.6,
+      194.0,
+      201.3,
+      208.7,
+      216.1,
+      223.4,
+      230.8,
+      238.1,
+      245.5,
+      252.9,
+      260.2,
+      267.6,
+      275.0,
+      282.3,
+      289.7,
+      297.0,
+      304.4,
+      311.8,
+      319.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.4,
+   "end": 585.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.8,
+      50.9,
+      58.4,
+      66.0,
+      73.5,
+      81.0,
+      88.6,
+      96.1,
+      103.7,
+      111.2,
+      118.7,
+      126.3,
+      133.8,
+      141.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Oaths 6:12",
+   "anchors": [
+    "Nedarim 23a:5"
+   ],
+   "label": "משנה תורה, הלכות שבועות ו:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 241",
+   "anchors": [
+    "Nedarim 23a:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 228",
+   "anchors": [
+    "Nedarim 23a:5",
+    "Nedarim 23a:7"
+   ],
+   "label": "טור, יורה דעה רכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:12",
+   "anchors": [
+    "Nedarim 23a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:7",
+   "anchors": [
+    "Nedarim 23a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:4",
+   "anchors": [
+    "Nedarim 23a:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 23a:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 211",
+   "anchors": [
+    "Nedarim 23a:8"
+   ],
+   "label": "טור, יורה דעה ריא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 211:1",
+   "anchors": [
+    "Nedarim 23a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריא:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tractate Kallah Rabbati 9:4",
+   "anchors": [
+    "Nedarim 23a:8"
+   ],
+   "label": "מסכת כלה רבתי ט:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

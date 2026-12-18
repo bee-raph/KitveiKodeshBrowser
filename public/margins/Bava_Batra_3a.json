@@ -1,0 +1,277 @@
+{
+ "ref": "Bava Batra 3a",
+ "scan": {
+  "width": 626.6,
+  "height": 852.7,
+  "left": {
+   "x": 51.1,
+   "end": 122.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.8,
+      41.3,
+      54.1,
+      60.9,
+      67.7,
+      74.6,
+      81.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.5,
+   "end": 604.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.0,
+      53.5,
+      60.4,
+      67.2,
+      74.0,
+      80.9,
+      87.7,
+      94.6,
+      101.4,
+      108.2,
+      115.1,
+      121.9,
+      128.8,
+      135.6,
+      142.4,
+      149.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      173.0,
+      183.7,
+      190.5,
+      197.3,
+      204.2,
+      211.0,
+      217.9,
+      224.7,
+      231.5,
+      238.4,
+      245.2,
+      252.1,
+      258.9,
+      265.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Neighbors 2:14",
+   "anchors": [
+    "Bava Batra 3a:2",
+    "Bava Batra 3a:6"
+   ],
+   "label": "משנה תורה, הלכות שכנים ב:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 3a:2",
+    "Bava Batra 3a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 157",
+   "anchors": [
+    "Bava Batra 3a:2",
+    "Bava Batra 3a:6",
+    "Bava Batra 3a:14"
+   ],
+   "label": "טור, חושן משפט קנז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 157:1",
+   "anchors": [
+    "Bava Batra 3a:2",
+    "Bava Batra 3a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 2:10",
+   "anchors": [
+    "Bava Batra 3a:14"
+   ],
+   "label": "משנה תורה, הלכות שכנים ב:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 157:2",
+   "anchors": [
+    "Bava Batra 3a:14"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנז:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 11a:9",
+   "anchors": [
+    "Bava Batra 3a:7"
+   ],
+   "label": "בבא בתרא יא."
+  },
+  {
+   "ref": "Eruvin 45a:27-45b:1",
+   "anchors": [
+    "Bava Batra 3a:14"
+   ],
+   "label": "עירובין מה."
+  },
+  {
+   "ref": "Mishnah Eruvin 4:6",
+   "anchors": [
+    "Bava Batra 3a:14"
+   ],
+   "label": "משנה עירובין ד:ו"
+  },
+  {
+   "ref": "Zevachim 18b:19",
+   "anchors": [
+    "Bava Batra 3a:20"
+   ],
+   "label": "זבחים יח:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 31:43",
+   "anchors": [
+    "Bava Batra 3a:2"
+   ],
+   "text": "ותהי מחצת העדה מן הצאן שלש מאות אלף ושלשים אלף שבעת אלפים וחמש מאות",
+   "label": "במדבר לא:מג"
+  },
+  {
+   "ref": "I Kings 7:9",
+   "anchors": [
+    "Bava Batra 3a:15"
+   ],
+   "text": "כל אלה אבנים יקרת כמדת גזית מגררות במגרה מבית ומחוץ וממסד עד הטפחות ומחוץ עד החצר הגדולה",
+   "label": "מלכים א ז:ט"
+  },
+  {
+   "ref": "Haggai 2:9",
+   "anchors": [
+    "Bava Batra 3a:24"
+   ],
+   "text": "גדול יהיה כבוד הבית הזה האחרון מן הראשון אמר יהוה צבאות ובמקום הזה אתן שלום נאם יהוה צבאות",
+   "label": "חגי ב:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 12,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 15,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 24,
+   "word": 5,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

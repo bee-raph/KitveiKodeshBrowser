@@ -1,0 +1,200 @@
+{
+ "ref": "Kiddushin 72a",
+ "scan": {
+  "width": 630.0,
+  "height": 851.4,
+  "left": {
+   "x": 47.4,
+   "end": 103.2,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      39.7,
+      56.3,
+      63.7,
+      71.0,
+      78.4,
+      86.3,
+      93.7,
+      101.0,
+      108.4,
+      115.7,
+      123.1,
+      130.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.6,
+   "end": 584.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.5,
+      56.1,
+      63.7,
+      71.2,
+      78.8,
+      86.3,
+      93.8,
+      101.4,
+      108.9,
+      116.5,
+      124.0,
+      131.5,
+      139.1,
+      146.4,
+      153.8,
+      161.2,
+      168.7,
+      176.1,
+      183.4,
+      190.8,
+      198.2,
+      205.5,
+      212.9,
+      220.2,
+      227.6,
+      235.0,
+      242.3,
+      249.7,
+      257.0,
+      264.4,
+      271.8,
+      279.1,
+      286.5,
+      293.9,
+      301.2,
+      308.6,
+      315.9,
+      323.3,
+      333.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Gittin 6a:13",
+   "anchors": [
+    "Kiddushin 72a:2"
+   ],
+   "label": "גיטין ו."
+  },
+  {
+   "ref": "Yevamot 16b:10-17a:1",
+   "anchors": [
+    "Kiddushin 72a:6-7"
+   ],
+   "label": "יבמות טז:"
+  },
+  {
+   "ref": "Avodah Zarah 2b:7",
+   "anchors": [
+    "Kiddushin 72a:9"
+   ],
+   "label": "עבודה זרה ב:"
+  },
+  {
+   "ref": "Megillah 11a:4",
+   "anchors": [
+    "Kiddushin 72a:9"
+   ],
+   "label": "מגילה יא."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Zephaniah 2:5",
+   "anchors": [
+    "Kiddushin 72a:3"
+   ],
+   "text": "הוי ישבי חבל הים גוי כרתים דבר יהוה עליכם כנען ארץ פלשתים והאבדתיך מאין יושב",
+   "label": "צפניה ב:ה"
+  },
+  {
+   "ref": "II Kings 18:11",
+   "anchors": [
+    "Kiddushin 72a:6"
+   ],
+   "text": "ויגל מלך אשור את ישראל אשורה וינחם בחלח ובחבור נהר גוזן וערי מדי",
+   "label": "מלכים ב יח:יא"
+  },
+  {
+   "ref": "Daniel 7:5",
+   "anchors": [
+    "Kiddushin 72a:8",
+    "Kiddushin 72a:9"
+   ],
+   "text": "וארו חיוה אחרי תנינה דמיה לדב ולשטר חד הקמת ותלת עלעין בפמה בין שניה [שנה] וכן אמרין לה קומי אכלי בשר שגיא",
+   "label": "דניאל ז:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

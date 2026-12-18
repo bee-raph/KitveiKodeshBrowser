@@ -1,0 +1,158 @@
+{
+ "ref": "Menachot 64b",
+ "scan": {
+  "width": 623.0,
+  "height": 853.0,
+  "left": {
+   "x": 42.7,
+   "end": 103.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.8,
+      53.0,
+      60.1,
+      67.1,
+      74.1,
+      81.1,
+      88.1,
+      95.2,
+      102.2,
+      109.2,
+      116.2,
+      123.2,
+      130.3,
+      137.3,
+      144.3,
+      151.3,
+      158.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.2,
+   "end": 582.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.5,
+      38.1,
+      52.1,
+      59.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 7:5",
+   "anchors": [
+    "Menachot 64b:2"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ז:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sotah 49b:10",
+   "anchors": [
+    "Menachot 64b:2"
+   ],
+   "label": "סוטה מט:"
+  },
+  {
+   "ref": "Bava Kamma 82b:18",
+   "anchors": [
+    "Menachot 64b:2"
+   ],
+   "label": "בבא קמא פב:"
+  },
+  {
+   "ref": "Bava Kamma 82b:16",
+   "anchors": [
+    "Menachot 64b:5"
+   ],
+   "label": "בבא קמא פב:"
+  },
+  {
+   "ref": "Megillah 3a:4",
+   "anchors": [
+    "Menachot 64b:6-7"
+   ],
+   "label": "מגילה ג."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 2:14",
+   "anchors": [
+    "Menachot 64b:3"
+   ],
+   "text": "ואם תקריב מנחת בכורים ליהוה אביב קלוי באש גרש כרמל תקריב את מנחת בכוריך",
+   "label": "ויקרא ב:יד"
+  },
+  {
+   "ref": "Leviticus 23:14",
+   "anchors": [
+    "Menachot 64b:3"
+   ],
+   "text": "ולחם וקלי וכרמל לא תאכלו עד עצם היום הזה עד הביאכם את קרבן אלהיכם חקת עולם לדרתיכם בכל משבתיכם",
+   "label": "ויקרא כג:יד"
+  },
+  {
+   "ref": "Leviticus 15:29",
+   "anchors": [
+    "Menachot 64b:10"
+   ],
+   "text": "וביום השמיני תקח לה שתי תרים או שני בני יונה והביאה אותם אל הכהן אל פתח אהל מועד",
+   "label": "ויקרא טו:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

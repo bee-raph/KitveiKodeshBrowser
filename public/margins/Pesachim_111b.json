@@ -1,0 +1,97 @@
+{
+ "ref": "Pesachim 111b",
+ "scan": {
+  "width": 627.5,
+  "height": 851.2,
+  "left": {
+   "x": 52.4,
+   "end": 108.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.4,
+      50.4,
+      57.8,
+      65.2,
+      72.6,
+      79.9,
+      87.3,
+      94.7,
+      102.1,
+      109.5
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      606.3,
+      616.3,
+      623.9,
+      631.5,
+      639.0,
+      646.6,
+      654.1,
+      661.7,
+      669.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.4,
+   "end": 591.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.1,
+      51.3,
+      58.7,
+      66.1
+     ]
+    }
+   ]
+  }
+ },
+ "verses": [
+  {
+   "ref": "Psalms 91:6",
+   "anchors": [
+    "Pesachim 111b:8"
+   ],
+   "text": "מדבר באפל יהלך מקטב ישוד צהרים",
+   "label": "תהילים צא:ו"
+  },
+  {
+   "ref": "Deuteronomy 32:24",
+   "anchors": [
+    "Pesachim 111b:8"
+   ],
+   "text": "מזי רעב ולחמי רשף וקטב מרירי ושן בהמות אשלח בם עם חמת זחלי עפר",
+   "label": "דברים לב:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 26,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

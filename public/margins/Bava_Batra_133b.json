@@ -1,0 +1,223 @@
+{
+ "ref": "Bava Batra 133b",
+ "scan": {
+  "width": 624.1,
+  "height": 853.2,
+  "left": {
+   "x": 37.4,
+   "end": 95.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.2,
+      55.7,
+      62.5,
+      69.3,
+      76.2,
+      83.0,
+      89.9,
+      96.7,
+      103.5,
+      110.4,
+      117.2,
+      124.1,
+      130.9,
+      137.7,
+      144.6,
+      151.4,
+      158.3,
+      165.1,
+      171.9,
+      178.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      202.8,
+      213.0,
+      219.8,
+      226.7,
+      233.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.1,
+   "end": 578.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.1,
+      41.9,
+      55.8,
+      62.3,
+      69.0,
+      75.6,
+      83.0,
+      89.7,
+      96.3,
+      103.0,
+      110.2,
+      116.9,
+      123.5,
+      130.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 6:11",
+   "anchors": [
+    "Bava Batra 133b:4",
+    "Bava Batra 133b:11"
+   ],
+   "label": "משנה תורה, הלכות נחלות ו:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 133b:4",
+    "Bava Batra 133b:11"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 282",
+   "anchors": [
+    "Bava Batra 133b:4",
+    "Bava Batra 133b:11"
+   ],
+   "label": "טור, חושן משפט רפב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 282:1",
+   "anchors": [
+    "Bava Batra 133b:4",
+    "Bava Batra 133b:11"
+   ],
+   "label": "שולחן ערוך, חושן משפט רפב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 9:1",
+   "anchors": [
+    "Bava Batra 133b:7"
+   ],
+   "label": "משנה תורה, הלכות מכירה ט:א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 258",
+   "anchors": [
+    "Bava Batra 133b:7"
+   ],
+   "label": "טור, יורה דעה רנח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 258:13",
+   "anchors": [
+    "Bava Batra 133b:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רנח:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 136a:10",
+   "anchors": [
+    "Bava Batra 133b:5"
+   ],
+   "label": "שבת קלו."
+  },
+  {
+   "ref": "Eruvin 30a:5",
+   "anchors": [
+    "Bava Batra 133b:5"
+   ],
+   "label": "עירובין ל."
+  },
+  {
+   "ref": "Niddah 59a:13-14",
+   "anchors": [
+    "Bava Batra 133b:5-6"
+   ],
+   "label": "נדה נט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Isaiah 60:22",
+   "anchors": [
+    "Bava Batra 133b:3"
+   ],
+   "text": "הקטן יהיה לאלף והצעיר לגוי עצום אני יהוה בעתה אחישנה",
+   "label": "ישעיהו ס:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 14,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 11,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

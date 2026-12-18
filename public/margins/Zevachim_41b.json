@@ -1,0 +1,258 @@
+{
+ "ref": "Zevachim 41b",
+ "scan": {
+  "width": 626.4,
+  "height": 854.5,
+  "left": {
+   "x": 45.9,
+   "end": 110.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.9,
+      49.3,
+      56.2,
+      63.0,
+      69.8,
+      76.7,
+      83.5,
+      90.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.7,
+   "end": 587.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.0,
+      35.1,
+      49.1,
+      56.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      79.7,
+      90.2,
+      96.8,
+      103.5,
+      110.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 16:7",
+   "anchors": [
+    "Zevachim 41b:6"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טז:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 13a:7",
+   "anchors": [
+    "Zevachim 41b:5-6"
+   ],
+   "label": "מנחות יג."
+  },
+  {
+   "ref": "Mishnah Menachot 2:1",
+   "anchors": [
+    "Zevachim 41b:5-6"
+   ],
+   "label": "משנה מנחות ב:א"
+  },
+  {
+   "ref": "Mishnah Menachot 2:4-5",
+   "anchors": [
+    "Zevachim 41b:5-6"
+   ],
+   "label": "משנה מנחות ב:ד-ה"
+  },
+  {
+   "ref": "Tosefta Menachot 3:11",
+   "anchors": [
+    "Zevachim 41b:5-6"
+   ],
+   "label": "תוספתא מנחות ג:יא"
+  },
+  {
+   "ref": "Menachot 16a:1",
+   "anchors": [
+    "Zevachim 41b:5-6"
+   ],
+   "label": "מנחות טז."
+  },
+  {
+   "ref": "Menachot 14b:12",
+   "anchors": [
+    "Zevachim 41b:5-6"
+   ],
+   "label": "מנחות יד:"
+  },
+  {
+   "ref": "Mishnah Zevachim 4:2",
+   "anchors": [
+    "Zevachim 41b:8"
+   ],
+   "label": "משנה זבחים ד:ב"
+  },
+  {
+   "ref": "Zevachim 36b:19",
+   "anchors": [
+    "Zevachim 41b:8"
+   ],
+   "label": "זבחים לו:"
+  },
+  {
+   "ref": "Tosefta Zevachim 1:4",
+   "anchors": [
+    "Zevachim 41b:15"
+   ],
+   "label": "תוספתא זבחים א:ד"
+  },
+  {
+   "ref": "Tosefta Zevachim 2:2",
+   "anchors": [
+    "Zevachim 41b:15"
+   ],
+   "label": "תוספתא זבחים ב:ב"
+  },
+  {
+   "ref": "Menachot 13b:15",
+   "anchors": [
+    "Zevachim 41b:15"
+   ],
+   "label": "מנחות יג:"
+  },
+  {
+   "ref": "Tosefta Zevachim 2:3",
+   "anchors": [
+    "Zevachim 41b:15"
+   ],
+   "label": "תוספתא זבחים ב:ג"
+  },
+  {
+   "ref": "Tosefta Menachot 2:6",
+   "anchors": [
+    "Zevachim 41b:15"
+   ],
+   "label": "תוספתא מנחות ב:ו"
+  },
+  {
+   "ref": "Tosefta Zevachim 4:4",
+   "anchors": [
+    "Zevachim 41b:15-16"
+   ],
+   "label": "תוספתא זבחים ד:ד"
+  },
+  {
+   "ref": "Menachot 16a:12-14",
+   "anchors": [
+    "Zevachim 41b:16-42a:2"
+   ],
+   "label": "מנחות טז."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 4:6",
+   "anchors": [
+    "Zevachim 41b:4"
+   ],
+   "text": "וטבל הכהן את אצבעו בדם והזה מן הדם שבע פעמים לפני יהוה את פני פרכת הקדש",
+   "label": "ויקרא ד:ו"
+  },
+  {
+   "ref": "Leviticus 4:17",
+   "anchors": [
+    "Zevachim 41b:4"
+   ],
+   "text": "וטבל הכהן אצבעו מן הדם והזה שבע פעמים לפני יהוה את פני הפרכת",
+   "label": "ויקרא ד:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    14
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

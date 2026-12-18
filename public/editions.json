@@ -1,0 +1,984 @@
+{
+  "source": "Sefaria",
+  "generation": "1797558557113787",
+  "md5": "92af77ae570516b792d5e8c511eec488",
+  "archive": "https://storage.googleapis.com/sefaria-mongo-backup/dump_small.tar.gz",
+  "changes": "Hebrew editions split by amud, HTML retained. Optional removal of vowel marks and reflow in the reader.",
+  "editions": {
+    "Berakhot": {
+      "language": "he",
+      "title": "Berakhot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "5dda6f807277ee6f63ac1a8b"
+    },
+    "Rashi on Berakhot": {
+      "language": "he",
+      "title": "Rashi on Berakhot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "545bb3bcfbfba27d426dd489"
+    },
+    "Tosafot on Berakhot": {
+      "language": "he",
+      "title": "Tosafot on Berakhot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "546c34defbfba255a2cf7ac3"
+    },
+    "Shabbat": {
+      "language": "he",
+      "title": "Shabbat",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "5e5c0959725050347efe57df"
+    },
+    "Rashi on Shabbat": {
+      "language": "he",
+      "title": "Rashi on Shabbat",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "555aa16afbfba210ee3ab89f"
+    },
+    "Tosafot on Shabbat": {
+      "language": "he",
+      "title": "Tosafot on Shabbat",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "555aa640fbfba210ee3ae0bf"
+    },
+    "Eruvin": {
+      "language": "he",
+      "title": "Eruvin",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "5f296fb55ad454eae7c3b004"
+    },
+    "Rashi on Eruvin": {
+      "language": "he",
+      "title": "Rashi on Eruvin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5541ad40fbfba2689eabc396"
+    },
+    "Tosafot on Eruvin": {
+      "language": "he",
+      "title": "Tosafot on Eruvin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5541aa55fbfba2689eabbbcc"
+    },
+    "Pesachim": {
+      "language": "he",
+      "title": "Pesachim",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "5fa29064a617f1f9a38bd8a3"
+    },
+    "Rashi on Pesachim": {
+      "language": "he",
+      "title": "Rashi on Pesachim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55a2c9eefbfba277e996af85"
+    },
+    "Tosafot on Pesachim": {
+      "language": "he",
+      "title": "Tosafot on Pesachim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55a36342fbfba277e996cca2"
+    },
+    "Rashbam on Pesachim": {
+      "language": "he",
+      "title": "Rashbam on Pesachim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55090a79fbfba232c78a12ae"
+    },
+    "Beitzah": {
+      "language": "he",
+      "title": "Beitzah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "60294a9577b650647e98e27e"
+    },
+    "Rashi on Beitzah": {
+      "language": "he",
+      "title": "Rashi on Beitzah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55594a07fbfba248853ecc0d"
+    },
+    "Tosafot on Beitzah": {
+      "language": "he",
+      "title": "Tosafot on Beitzah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55594b79fbfba248853ed5ce"
+    },
+    "Rosh Hashanah": {
+      "language": "he",
+      "title": "Rosh Hashanah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6029380677b650647e98d1ca"
+    },
+    "Rashi on Rosh Hashanah": {
+      "language": "he",
+      "title": "Rashi on Rosh Hashanah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "56272ac8fbfba235873075c7"
+    },
+    "Tosafot on Rosh Hashanah": {
+      "language": "he",
+      "title": "Tosafot on Rosh Hashanah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "56041821fbfba216f99e295a"
+    },
+    "Yoma": {
+      "language": "he",
+      "title": "Yoma",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "602950e977b650647e98e6fe"
+    },
+    "Rashi on Yoma": {
+      "language": "he",
+      "title": "Rashi on Yoma",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "556caad1fbfba23818c89b00"
+    },
+    "Tosafot on Yoma": {
+      "language": "he",
+      "title": "Tosafot on Yoma",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "556cad9ffbfba23818c8ae97"
+    },
+    "Sukkah": {
+      "language": "he",
+      "title": "Sukkah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "60295c5877b650647e98efde"
+    },
+    "Rashi on Sukkah": {
+      "language": "he",
+      "title": "Rashi on Sukkah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "52b9a8819b63071073ca03e6"
+    },
+    "Tosafot on Sukkah": {
+      "language": "he",
+      "title": "Tosafot on Sukkah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "52bce1959b63071073ca03f8"
+    },
+    "Megillah": {
+      "language": "he",
+      "title": "Megillah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "602944d077b650647e98ddc0"
+    },
+    "Rashi on Megillah": {
+      "language": "he",
+      "title": "Rashi on Megillah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5337b5b2adefb197f0d02b9b"
+    },
+    "Tosafot on Megillah": {
+      "language": "he",
+      "title": "Tosafot on Megillah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "545fd7a2fbfba26d6460e271"
+    },
+    "Moed Katan": {
+      "language": "he",
+      "title": "Moed Katan",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6029679b77b650647e98f734"
+    },
+    "Rashi on Moed Katan": {
+      "language": "he",
+      "title": "Rashi on Moed Katan",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "554a6a0efbfba21b48f5247c"
+    },
+    "Tosafot on Moed Katan": {
+      "language": "he",
+      "title": "Tosafot on Moed Katan",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "554a6ad5fbfba21b48f52ad1"
+    },
+    "Chagigah": {
+      "language": "he",
+      "title": "Chagigah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "602941d077b650647e98dae0"
+    },
+    "Rashi on Chagigah": {
+      "language": "he",
+      "title": "Rashi on Chagigah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55425972fbfba27b5902e1c6"
+    },
+    "Tosafot on Chagigah": {
+      "language": "he",
+      "title": "Tosafot on Chagigah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55425ab2fbfba27b5902e6b9"
+    },
+    "Taanit": {
+      "language": "he",
+      "title": "Taanit",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6029217277b650647e98bf6d"
+    },
+    "Rashi on Taanit": {
+      "language": "he",
+      "title": "Rashi on Taanit",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "533a0821adefb197f0d02bbb"
+    },
+    "Tosafot on Taanit": {
+      "language": "he",
+      "title": "Tosafot on Taanit",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "54520c48fbfba20d3c324481"
+    },
+    "Yevamot": {
+      "language": "he",
+      "title": "Yevamot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 4,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6151bdbb897419a768671e50"
+    },
+    "Rashi on Yevamot": {
+      "language": "he",
+      "title": "Rashi on Yevamot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5600401cfbfba2301c1aa82a"
+    },
+    "Tosafot on Yevamot": {
+      "language": "he",
+      "title": "Tosafot on Yevamot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562d402bfbfba20244ab5195"
+    },
+    "Ketubot": {
+      "language": "he",
+      "title": "Ketubot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 4,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6159a9ce764365768f7e2a83"
+    },
+    "Rashi on Ketubot": {
+      "language": "he",
+      "title": "Rashi on Ketubot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "54484f84fbfba2043fac261b"
+    },
+    "Tosafot on Ketubot": {
+      "language": "he",
+      "title": "Tosafot on Ketubot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "544859a7fbfba2043fac5824"
+    },
+    "Nedarim": {
+      "language": "he",
+      "title": "Nedarim",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "60291c5177b650647e98b987"
+    },
+    "Rashi on Nedarim": {
+      "language": "he",
+      "title": "Rashi on Nedarim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "555ed56ffbfba22817d3fe1a"
+    },
+    "Tosafot on Nedarim": {
+      "language": "he",
+      "title": "Tosafot on Nedarim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "555ed048fbfba22817d3f7b5"
+    },
+    "Ran on Nedarim": {
+      "language": "he",
+      "title": "Ran on Nedarim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5564991efbfba26f8232aaa8"
+    },
+    "Nazir": {
+      "language": "he",
+      "title": "Nazir",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "60293c1d77b650647e98d5cc"
+    },
+    "Rashi on Nazir": {
+      "language": "he",
+      "title": "Rashi on Nazir",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55dc9968fbfba249bbe6e273"
+    },
+    "Tosafot on Nazir": {
+      "language": "he",
+      "title": "Tosafot on Nazir",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55dcac32fbfba279f18984af"
+    },
+    "Gittin": {
+      "language": "he",
+      "title": "Gittin",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 4,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis. Punctuation: Rabbi Shimon Maryles\n ",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6175a7bcf2372a503b00d5c0"
+    },
+    "Rashi on Gittin": {
+      "language": "he",
+      "title": "Rashi on Gittin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55e86338fbfba27a82e6049d"
+    },
+    "Tosafot on Gittin": {
+      "language": "he",
+      "title": "Tosafot on Gittin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55e88b92fbfba27a82e683a4"
+    },
+    "Kiddushin": {
+      "language": "he",
+      "title": "Kiddushin",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 4,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6178ff07a67e3a71595e9c2a"
+    },
+    "Rashi on Kiddushin": {
+      "language": "he",
+      "title": "Rashi on Kiddushin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "559ce2f9fbfba22d0838f193"
+    },
+    "Tosafot on Kiddushin": {
+      "language": "he",
+      "title": "Tosafot on Kiddushin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "559ceac6fbfba22d0839081c"
+    },
+    "Sotah": {
+      "language": "he",
+      "title": "Sotah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 4,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "616e89b9158fb165c16dc9ba"
+    },
+    "Rashi on Sotah": {
+      "language": "he",
+      "title": "Rashi on Sotah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55d088affbfba246500b2a2b"
+    },
+    "Tosafot on Sotah": {
+      "language": "he",
+      "title": "Tosafot on Sotah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55d07bc6fbfba246500b2572"
+    },
+    "Bava Kamma": {
+      "language": "he",
+      "title": "Bava Kamma",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis. Punctuation: Rabbi Shimon Maryles",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afde943aa5fb0d7bd89230"
+    },
+    "Rashi on Bava Kamma": {
+      "language": "he",
+      "title": "Rashi on Bava Kamma",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5593ff93fbfba23ee615e6f9"
+    },
+    "Tosafot on Bava Kamma": {
+      "language": "he",
+      "title": "Tosafot on Bava Kamma",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5593dccffbfba23ee615dffd"
+    },
+    "Bava Metzia": {
+      "language": "he",
+      "title": "Bava Metzia",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis.",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64e60371709f0893d65c45a0"
+    },
+    "Rashi on Bava Metzia": {
+      "language": "he",
+      "title": "Rashi on Bava Metzia",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55eee824fbfba21238306797"
+    },
+    "Tosafot on Bava Metzia": {
+      "language": "he",
+      "title": "Tosafot on Bava Metzia",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55a38302fbfba277e996f591"
+    },
+    "Bava Batra": {
+      "language": "he",
+      "title": "Bava Batra",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis. Punctuation: Rabbi Shimon Maryles",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "6029248c77b650647e98c2ed"
+    },
+    "Rashi on Bava Batra": {
+      "language": "he",
+      "title": "Rashi on Bava Batra",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionNotes": "Rashi's commentary on Bava Batra ends on daf 29a. From there onwards it was finished by his grandson Rashbam.",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55f1abc2fbfba219b1b72378"
+    },
+    "Tosafot on Bava Batra": {
+      "language": "he",
+      "title": "Tosafot on Bava Batra",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55f2411ffbfba209f3456fce"
+    },
+    "Rashbam on Bava Batra": {
+      "language": "he",
+      "title": "Rashbam on Bava Batra",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionNotes": "Rashi's commentary on Bava Batra ends on daf 29a. From that point onwards it was completed by his grandson Rashbam.",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "561a213ffbfba20d797a70fe"
+    },
+    "Sanhedrin": {
+      "language": "he",
+      "title": "Sanhedrin",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 6,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afdb1d21fe5e8bcddb77fd"
+    },
+    "Rashi on Sanhedrin": {
+      "language": "he",
+      "title": "Rashi on Sanhedrin",
+      "versionTitle": "Vilna Edition",
+      "license": "CC-BY-SA",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5598c62afbfba258aa52c68c"
+    },
+    "Tosafot on Sanhedrin": {
+      "language": "he",
+      "title": "Tosafot on Sanhedrin",
+      "versionTitle": "Vilna Edition",
+      "license": "CC-BY-SA",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5598cd0bfbfba258aa52efcd"
+    },
+    "Shevuot": {
+      "language": "he",
+      "title": "Shevuot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 6,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afde273aa5fb0d7bd8922d"
+    },
+    "Rashi on Shevuot": {
+      "language": "he",
+      "title": "Rashi on Shevuot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "56044196fbfba216f99e5217"
+    },
+    "Tosafot on Shevuot": {
+      "language": "he",
+      "title": "Tosafot on Shevuot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "56045c75fbfba215aca1ac61"
+    },
+    "Avodah Zarah": {
+      "language": "he",
+      "title": "Avodah Zarah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afde603aa5fb0d7bd8922f"
+    },
+    "Rashi on Avodah Zarah": {
+      "language": "he",
+      "title": "Rashi on Avodah Zarah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562910defbfba23d624b5aea"
+    },
+    "Tosafot on Avodah Zarah": {
+      "language": "he",
+      "title": "Tosafot on Avodah Zarah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562944c0fbfba23d624b88b4"
+    },
+    "Horayot": {
+      "language": "he",
+      "title": "Horayot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afde113aa5fb0d7bd8922b"
+    },
+    "Rashi on Horayot": {
+      "language": "he",
+      "title": "Rashi on Horayot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "56042425fbfba216f99e3a5f"
+    },
+    "Tosafot on Horayot": {
+      "language": "he",
+      "title": "Tosafot on Horayot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55fed70efbfba2301c19cc8d"
+    },
+    "Makkot": {
+      "language": "he",
+      "title": "Makkot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "id": "64afdbfd21fe5e8bcddb77ff"
+    },
+    "Rashi on Makkot": {
+      "language": "he",
+      "title": "Rashi on Makkot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionNotes": "Rashi's commentary on Makkot ends of daf 24a. The remainder is written by Rabbeinu Gershom.",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5378b86ef0c90b50488adc5f"
+    },
+    "Tosafot on Makkot": {
+      "language": "he",
+      "title": "Tosafot on Makkot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55d02dc1fbfba253f8318964"
+    },
+    "Zevachim": {
+      "language": "he",
+      "title": "Zevachim",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis. Punctuation: Rabbi Shimon Maryles",
+      "id": "64afdda73aa5fb0d7bd8922a"
+    },
+    "Rashi on Zevachim": {
+      "language": "he",
+      "title": "Rashi on Zevachim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "545193d5fbfba20d3c31ef87"
+    },
+    "Tosafot on Zevachim": {
+      "language": "he",
+      "title": "Tosafot on Zevachim",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "560d0c07fbfba27853672516"
+    },
+    "Menachot": {
+      "language": "he",
+      "title": "Menachot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 7,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "id": "64afdb9421fe5e8bcddb77fe"
+    },
+    "Rashi on Menachot": {
+      "language": "he",
+      "title": "Rashi on Menachot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "560bd7bbfbfba25e369f8bc5"
+    },
+    "Tosafot on Menachot": {
+      "language": "he",
+      "title": "Tosafot on Menachot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "560ce39dfbfba278536714ab"
+    },
+    "Chullin": {
+      "language": "he",
+      "title": "Chullin",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 4,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "id": "64afdc7321fe5e8bcddb7802"
+    },
+    "Rashi on Chullin": {
+      "language": "he",
+      "title": "Rashi on Chullin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5452dcb3fbfba20c39b1b994"
+    },
+    "Tosafot on Chullin": {
+      "language": "he",
+      "title": "Tosafot on Chullin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "561ca05efbfba264af282150"
+    },
+    "Bekhorot": {
+      "language": "he",
+      "title": "Bekhorot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afdae221fe5e8bcddb77fb"
+    },
+    "Rashi on Bekhorot": {
+      "language": "he",
+      "title": "Rashi on Bekhorot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "56389965fbfba20b2cda0b4b"
+    },
+    "Tosafot on Bekhorot": {
+      "language": "he",
+      "title": "Tosafot on Bekhorot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "563609e0fbfba2249decc553"
+    },
+    "Arakhin": {
+      "language": "he",
+      "title": "Arakhin",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afdb0721fe5e8bcddb77fc"
+    },
+    "Rashi on Arakhin": {
+      "language": "he",
+      "title": "Rashi on Arakhin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "56388b29fbfba20b2cda010f"
+    },
+    "Tosafot on Arakhin": {
+      "language": "he",
+      "title": "Tosafot on Arakhin",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "5635fec0fbfba2249decc167"
+    },
+    "Temurah": {
+      "language": "he",
+      "title": "Temurah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "64afde163aa5fb0d7bd8922c"
+    },
+    "Rashi on Temurah": {
+      "language": "he",
+      "title": "Rashi on Temurah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562e4102fbfba20244ab6177"
+    },
+    "Tosafot on Temurah": {
+      "language": "he",
+      "title": "Tosafot on Temurah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562e4c71fbfba20244ab797b"
+    },
+    "Keritot": {
+      "language": "he",
+      "title": "Keritot",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 2,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "id": "64afde473aa5fb0d7bd8922e"
+    },
+    "Rashi on Keritot": {
+      "language": "he",
+      "title": "Rashi on Keritot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562e6517fbfba21174bef66b"
+    },
+    "Tosafot on Keritot": {
+      "language": "he",
+      "title": "Tosafot on Keritot",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562e7bb0fbfba2213d747688"
+    },
+    "Meilah": {
+      "language": "he",
+      "title": "Meilah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz\nNikud (vocalization) by Dicta - the Israel Center for Text Analysis",
+      "versionTitleInHebrew": "מהדורת וויליאם דייוידסון - ארמית המנוקד",
+      "id": "602964ed77b650647e98f530"
+    },
+    "Rashi on Meilah": {
+      "language": "he",
+      "title": "Rashi on Meilah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562e82d3fbfba2213d747f28"
+    },
+    "Tosafot on Meilah": {
+      "language": "he",
+      "title": "Tosafot on Meilah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "562e7fabfbfba2213d747a4f"
+    },
+    "Tamid": {
+      "language": "he",
+      "title": "Tamid",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "id": "64afdc0821fe5e8bcddb7800"
+    },
+    "Mefaresh on Tamid": {
+      "language": "he",
+      "title": "Mefaresh on Tamid",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionNotes": "Although printed in the Vilna edition without attribution, The commentary on Tamid has been identified as having been written by Rabbi Baruch bar Rabbi Yitzchak (the author of the Sefer ha-Terumah).",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "552c03a7fbfba226454e7290"
+    },
+    "Niddah": {
+      "language": "he",
+      "title": "Niddah",
+      "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+      "priority": 3,
+      "license": "CC-BY-NC",
+      "versionNotes": "Aramaic from The William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz. Nikud (vocalization) by Dicta - the Israeli Center for Text Analysis",
+      "id": "64afda6db50a8e7b9453e45d"
+    },
+    "Rashi on Niddah": {
+      "language": "he",
+      "title": "Rashi on Niddah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "55201f39fbfba2147ba4617e"
+    },
+    "Tosafot on Niddah": {
+      "language": "he",
+      "title": "Tosafot on Niddah",
+      "versionTitle": "Vilna Edition",
+      "license": "Public Domain",
+      "versionTitleInHebrew": "מהדורת וילנא",
+      "id": "551dba14fbfba2147ba4574c"
+    }
+  }
+}

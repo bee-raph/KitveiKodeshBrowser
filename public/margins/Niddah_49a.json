@@ -1,0 +1,184 @@
+{
+ "ref": "Niddah 49a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": null,
+  "right": {
+   "x": 540.6,
+   "end": 572.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      72.1,
+      79.3,
+      86.5,
+      93.7,
+      101.0,
+      122.6,
+      173.3,
+      180.5,
+      441.1,
+      513.3,
+      527.7,
+      563.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 20a:9",
+   "anchors": [
+    "Niddah 49a:2"
+   ],
+   "label": "סוכה כ."
+  },
+  {
+   "ref": "Niddah 30b:16-17",
+   "anchors": [
+    "Niddah 49a:3-4"
+   ],
+   "label": "נדה ל:"
+  },
+  {
+   "ref": "Tosefta Kelim Kamma 7:3",
+   "anchors": [
+    "Niddah 49a:10"
+   ],
+   "label": "תוספתא כלים קמא ז:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vessels 23:1",
+   "anchors": [
+    "Niddah 49a:7"
+   ],
+   "label": "משנה תורה, הלכות כלים כג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 27:16",
+   "anchors": [
+    "Niddah 49a:7"
+   ],
+   "label": "משנה תורה, הלכות כלים כז:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Red Heifer 6:6",
+   "anchors": [
+    "Niddah 49a:8",
+    "Niddah 49a:9"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה ו:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 19:1",
+   "anchors": [
+    "Niddah 49a:8",
+    "Niddah 49a:9",
+    "Niddah 49a:10"
+   ],
+   "label": "משנה תורה, הלכות כלים יט:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 19:2",
+   "anchors": [
+    "Niddah 49a:8",
+    "Niddah 49a:9"
+   ],
+   "label": "משנה תורה, הלכות כלים יט:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 19:17",
+   "anchors": [
+    "Niddah 49a:8"
+   ],
+   "text": "ולקחו לטמא מעפר שרפת החטאת ונתן עליו מים חיים אל כלי",
+   "label": "במדבר יט:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

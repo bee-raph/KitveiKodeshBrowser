@@ -1,0 +1,164 @@
+{
+ "ref": "Nedarim 47b",
+ "scan": {
+  "width": 625.5,
+  "height": 849.8,
+  "left": {
+   "x": 46.6,
+   "end": 117.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.2,
+      60.7,
+      68.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.0,
+   "end": 588.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.0,
+      40.9,
+      53.4,
+      61.1,
+      68.7,
+      76.2,
+      83.8,
+      91.3,
+      98.9,
+      106.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 5:1",
+   "anchors": [
+    "Nedarim 47b:4"
+   ],
+   "label": "משנה תורה, הלכות אישות ה:א"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 5:2",
+   "anchors": [
+    "Nedarim 47b:4"
+   ],
+   "label": "משנה תורה, הלכות אישות ה:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Nedarim 47b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 28",
+   "anchors": [
+    "Nedarim 47b:4"
+   ],
+   "label": "טור, אבן העזר כח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 28:21",
+   "anchors": [
+    "Nedarim 47b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר כח:כא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 28:22",
+   "anchors": [
+    "Nedarim 47b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר כח:כב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 5:1",
+   "anchors": [
+    "Nedarim 47b:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 47b:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 224",
+   "anchors": [
+    "Nedarim 47b:5"
+   ],
+   "label": "טור, יורה דעה רכד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 224:1",
+   "anchors": [
+    "Nedarim 47b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Beitzah 39a:16-39b:1",
+   "anchors": [
+    "Nedarim 47b:5"
+   ],
+   "label": "ביצה לט."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

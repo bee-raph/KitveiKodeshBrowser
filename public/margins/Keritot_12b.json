@@ -1,0 +1,253 @@
+{
+ "ref": "Keritot 12b",
+ "scan": {
+  "width": 617.0,
+  "height": 851.9,
+  "left": {
+   "x": 50.8,
+   "end": 109.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.6,
+      57.0,
+      63.1,
+      69.2,
+      75.3,
+      81.4,
+      87.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 493.4,
+   "end": 551.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.1,
+      44.3,
+      57.1,
+      63.4,
+      69.6,
+      75.7,
+      81.8,
+      87.9,
+      94.1,
+      100.2,
+      106.3,
+      112.4,
+      118.5,
+      124.6,
+      130.9,
+      137.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Keritot 17b:3",
+   "anchors": [
+    "Keritot 12b:8"
+   ],
+   "label": "כריתות יז:"
+  },
+  {
+   "ref": "Shabbat 71a:6",
+   "anchors": [
+    "Keritot 12b:12-13"
+   ],
+   "label": "שבת עא."
+  },
+  {
+   "ref": "Shabbat 71a:7-71b:1",
+   "anchors": [
+    "Keritot 12b:16-17"
+   ],
+   "label": "שבת עא."
+  },
+  {
+   "ref": "Shabbat 105a:7",
+   "anchors": [
+    "Keritot 12b:20"
+   ],
+   "label": "שבת קה."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 9:4",
+   "anchors": [
+    "Keritot 12b:5"
+   ],
+   "label": "משנה תורה, הלכות שגגות ט:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 9:17",
+   "anchors": [
+    "Keritot 12b:6"
+   ],
+   "label": "משנה תורה, הלכות נזירות ט:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 6:8",
+   "anchors": [
+    "Keritot 12b:20"
+   ],
+   "label": "משנה תורה, הלכות שגגות ו:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 6:1",
+   "anchors": [
+    "Keritot 12b:21"
+   ],
+   "label": "משנה תורה, הלכות שגגות ו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 10:3",
+   "anchors": [
+    "Keritot 12b:21"
+   ],
+   "label": "משנה תורה, הלכות תרומות י:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 4:1",
+   "anchors": [
+    "Keritot 12b:22"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 4:2",
+   "anchors": [
+    "Keritot 12b:22"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ד:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 1:1",
+   "anchors": [
+    "Keritot 12b:22"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש א:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:1",
+   "anchors": [
+    "Keritot 12b:7"
+   ],
+   "text": "ונפש כי תחטא ושמעה קול אלה והוא עד או ראה או ידע אם לוא יגיד ונשא עונו",
+   "label": "ויקרא ה:א"
+  },
+  {
+   "ref": "Leviticus 4:28",
+   "anchors": [
+    "Keritot 12b:9"
+   ],
+   "text": "או הודע אליו חטאתו אשר חטא והביא קרבנו שעירת עזים תמימה נקבה על חטאתו אשר חטא",
+   "label": "ויקרא ד:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 22,
+   "word": 16,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

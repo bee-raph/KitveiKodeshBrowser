@@ -1,0 +1,269 @@
+{
+ "ref": "Zevachim 24b",
+ "scan": {
+  "width": 630.0,
+  "height": 857.0,
+  "left": {
+   "x": 59.0,
+   "end": 127.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.7,
+      56.4,
+      63.0,
+      69.7,
+      76.4,
+      83.0,
+      89.7,
+      96.3,
+      103.0,
+      109.7,
+      116.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.4,
+   "end": 598.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.6,
+      41.7,
+      55.5,
+      62.3,
+      69.4,
+      76.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      100.2,
+      110.6,
+      117.4,
+      124.2,
+      131.1,
+      137.9,
+      144.8,
+      151.6,
+      158.4,
+      165.3,
+      172.1,
+      179.0,
+      185.8,
+      192.6,
+      199.5,
+      206.3,
+      213.2,
+      220.0,
+      226.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 11:2",
+   "anchors": [
+    "Zevachim 24b:5"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יא:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 6:11",
+   "anchors": [
+    "Zevachim 24b:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ו:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 10a:11-15",
+   "anchors": [
+    "Zevachim 24b:4-8"
+   ],
+   "label": "מנחות י."
+  },
+  {
+   "ref": "Chagigah 11a:10",
+   "anchors": [
+    "Zevachim 24b:7"
+   ],
+   "label": "חגיגה יא."
+  },
+  {
+   "ref": "Zevachim 14b:10",
+   "anchors": [
+    "Zevachim 24b:7"
+   ],
+   "label": "זבחים יד:"
+  },
+  {
+   "ref": "Menachot 10a:6-8",
+   "anchors": [
+    "Zevachim 24b:16"
+   ],
+   "label": "מנחות י."
+  },
+  {
+   "ref": "Menachot 10b:3-7",
+   "anchors": [
+    "Zevachim 24b:17-25a:4"
+   ],
+   "label": "מנחות י:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 29:12",
+   "anchors": [
+    "Zevachim 24b:3"
+   ],
+   "text": "ולקחת מדם הפר ונתתה על קרנת המזבח באצבעך ואת כל הדם תשפך אל יסוד המזבח",
+   "label": "שמות כט:יב"
+  },
+  {
+   "ref": "Leviticus 4:25",
+   "anchors": [
+    "Zevachim 24b:5"
+   ],
+   "text": "ולקח הכהן מדם החטאת באצבעו ונתן על קרנת מזבח העלה ואת דמו ישפך אל יסוד מזבח העלה",
+   "label": "ויקרא ד:כה"
+  },
+  {
+   "ref": "Leviticus 14:16",
+   "anchors": [
+    "Zevachim 24b:5",
+    "Zevachim 24b:8"
+   ],
+   "text": "וטבל הכהן את אצבעו הימנית מן השמן אשר על כפו השמאלית והזה מן השמן באצבעו שבע פעמים לפני יהוה",
+   "label": "ויקרא יד:טז"
+  },
+  {
+   "ref": "Leviticus 1:13",
+   "anchors": [
+    "Zevachim 24b:7"
+   ],
+   "text": "והקרב והכרעים ירחץ במים והקריב הכהן את הכל והקטיר המזבחה עלה הוא אשה ריח ניחח ליהוה",
+   "label": "ויקרא א:יג"
+  },
+  {
+   "ref": "Exodus 21:6",
+   "anchors": [
+    "Zevachim 24b:16"
+   ],
+   "text": "והגישו אדניו אל האלהים והגישו אל הדלת או אל המזוזה ורצע אדניו את אזנו במרצע ועבדו לעלם",
+   "label": "שמות כא:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 27,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 24,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 6,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 5,
+   "word": 14,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 7,
+   "word": 11,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

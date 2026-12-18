@@ -1,0 +1,286 @@
+{
+ "ref": "Menachot 109a",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 40.3,
+   "end": 104.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.0,
+      37.4,
+      52.2,
+      59.3,
+      66.3,
+      73.5,
+      80.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.4,
+   "end": 579.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.6,
+      52.4,
+      59.4,
+      66.5,
+      73.5,
+      80.5,
+      87.5,
+      94.5,
+      101.6,
+      108.6,
+      115.6,
+      122.6,
+      129.6,
+      136.7,
+      143.7,
+      150.7,
+      157.7,
+      164.7,
+      171.8,
+      178.8,
+      185.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      211.3,
+      221.8,
+      228.8,
+      235.8,
+      242.9,
+      249.9,
+      257.1,
+      264.1,
+      271.1,
+      278.1,
+      285.2,
+      292.2,
+      299.4,
+      306.4,
+      313.4,
+      320.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:7",
+   "anchors": [
+    "Menachot 109a:4",
+    "Menachot 109a:7",
+    "Menachot 109a:12"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 9:14",
+   "anchors": [
+    "Menachot 109a:14"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ט:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 9:13",
+   "anchors": [
+    "Menachot 109a:14",
+    "Menachot 109a:15",
+    "Menachot 109a:17"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ט:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Menachot 13:3",
+   "anchors": [
+    "Menachot 109a:4"
+   ],
+   "label": "תוספתא מנחות יג:ג"
+  },
+  {
+   "ref": "Avodah Zarah 52b:3",
+   "anchors": [
+    "Menachot 109a:14"
+   ],
+   "label": "עבודה זרה נב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:18",
+   "anchors": [
+    "Menachot 109a:4"
+   ],
+   "text": "וגלח הנזיר פתח אהל מועד את ראש נזרו ולקח את שער ראש נזרו ונתן על האש אשר תחת זבח השלמים",
+   "label": "במדבר ו:יח"
+  },
+  {
+   "ref": "II Kings 23:9",
+   "anchors": [
+    "Menachot 109a:14"
+   ],
+   "text": "אך לא יעלו כהני הבמות אל מזבח יהוה בירושלם כי אם אכלו מצות בתוך אחיהם",
+   "label": "מלכים ב כג:ט"
+  },
+  {
+   "ref": "Ezekiel 44:12",
+   "anchors": [
+    "Menachot 109a:16"
+   ],
+   "text": "יען אשר ישרתו אותם לפני גלוליהם והיו לבית ישראל למכשול עון על כן נשאתי ידי עליהם נאם אדני יהוה ונשאו עונם",
+   "label": "יחזקאל מד:יב"
+  },
+  {
+   "ref": "Ezekiel 44:13",
+   "anchors": [
+    "Menachot 109a:16"
+   ],
+   "text": "ולא יגשו אלי לכהן לי ולגשת על כל קדשי אל קדשי הקדשים ונשאו כלמתם ותועבותם אשר עשו",
+   "label": "יחזקאל מד:יג"
+  },
+  {
+   "ref": "Numbers 15:28",
+   "anchors": [
+    "Menachot 109a:20"
+   ],
+   "text": "וכפר הכהן על הנפש השגגת בחטאה בשגגה לפני יהוה לכפר עליו ונסלח לו",
+   "label": "במדבר טו:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 14,
+   "word": 15,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 16,
+   "word": 7,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 16,
+   "word": 30,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 20,
+   "word": 7,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "ref": "Bekhorot 61a",
+ "scan": {
+  "width": 629.6,
+  "height": 855.9,
+  "left": {
+   "x": 37.8,
+   "end": 104.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.6,
+      48.3,
+      61.5,
+      68.1,
+      74.8,
+      81.5,
+      88.1,
+      94.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.4,
+   "end": 596.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.2,
+      61.7,
+      68.1,
+      74.6,
+      81.1,
+      87.6,
+      94.1,
+      100.5,
+      107.0,
+      113.5,
+      120.0,
+      126.5,
+      132.9,
+      139.4,
+      145.9,
+      152.4,
+      158.9,
+      165.3,
+      171.8,
+      178.3,
+      184.8,
+      191.3,
+      197.7,
+      204.2,
+      210.7,
+      217.2,
+      223.7,
+      230.1,
+      236.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      263.8,
+      273.0,
+      279.5,
+      285.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Beitzah 8a:10-11",
+   "anchors": [
+    "Bekhorot 61a:9"
+   ],
+   "label": "ביצה ח."
+  },
+  {
+   "ref": "Mishnah Terumot 4:4",
+   "anchors": [
+    "Bekhorot 61a:11-12"
+   ],
+   "label": "משנה תרומות ד:ד"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Firstlings 8:2",
+   "anchors": [
+    "Bekhorot 61a:2",
+    "Bekhorot 61a:10"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:ב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Bekhorot 61a:10",
+    "Bekhorot 61a:11"
+   ],
+   "label": "טור, יורה דעה שלא"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 4:7",
+   "anchors": [
+    "Bekhorot 61a:11"
+   ],
+   "label": "משנה תורה, הלכות תרומות ד:ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:24",
+   "anchors": [
+    "Bekhorot 61a:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה שלא:כד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 3:1",
+   "anchors": [
+    "Bekhorot 61a:5"
+   ],
+   "text": "ואם זבח שלמים קרבנו אם מן הבקר הוא מקריב אם זכר אם נקבה תמים יקריבנו לפני יהוה",
+   "label": "ויקרא ג:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 4,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

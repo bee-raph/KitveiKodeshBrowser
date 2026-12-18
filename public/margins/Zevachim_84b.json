@@ -1,0 +1,176 @@
+{
+ "ref": "Zevachim 84b",
+ "scan": {
+  "width": 620.5,
+  "height": 854.3,
+  "left": {
+   "x": 36.0,
+   "end": 102.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.4,
+      53.8,
+      60.5,
+      67.2,
+      73.8,
+      80.5,
+      87.1,
+      93.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.4,
+   "end": 578.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      39.6,
+      53.7,
+      60.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 18:17",
+   "anchors": [
+    "Zevachim 84b:11"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יח:יז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Meilah 3a:7-8",
+   "anchors": [
+    "Zevachim 84b:1"
+   ],
+   "label": "מעילה ג."
+  },
+  {
+   "ref": "Zevachim 51a:5-12",
+   "anchors": [
+    "Zevachim 84b:2-10"
+   ],
+   "label": "זבחים נא."
+  },
+  {
+   "ref": "Zevachim 69a:20-21",
+   "anchors": [
+    "Zevachim 84b:9-10"
+   ],
+   "label": "זבחים סט."
+  },
+  {
+   "ref": "Menachot 48b:14",
+   "anchors": [
+    "Zevachim 84b:9"
+   ],
+   "label": "מנחות מח:"
+  },
+  {
+   "ref": "Zevachim 111b:10",
+   "anchors": [
+    "Zevachim 84b:11"
+   ],
+   "label": "זבחים קיא:"
+  },
+  {
+   "ref": "Mishnah Zevachim 13:1",
+   "anchors": [
+    "Zevachim 84b:11-85a:1"
+   ],
+   "label": "משנה זבחים יג:א"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 10 7",
+   "anchors": [
+    "Zevachim 84b:11-85a:1"
+   ],
+   "label": "ספרא, אחרי מות, פרק י ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 6:2",
+   "anchors": [
+    "Zevachim 84b:10"
+   ],
+   "text": "צו את אהרן ואת בניו לאמר זאת תורת העלה הוא העלה על מוקדה על המזבח כל הלילה עד הבקר ואש המזבח תוקד בו",
+   "label": "ויקרא ו:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

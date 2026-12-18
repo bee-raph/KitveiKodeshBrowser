@@ -1,0 +1,132 @@
+{
+ "ref": "Ketubot 83b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 36.9,
+   "end": 106.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.4,
+      49.9,
+      57.3,
+      64.7,
+      71.9,
+      79.1,
+      86.3,
+      93.5,
+      101.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.2,
+   "end": 576.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.8,
+      36.6,
+      49.2,
+      56.6,
+      63.9,
+      71.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 56b:1",
+   "anchors": [
+    "Ketubot 83b"
+   ],
+   "label": "סוכה נו:"
+  },
+  {
+   "ref": "Shabbat 111b:2-3",
+   "anchors": [
+    "Ketubot 83b:14-15"
+   ],
+   "label": "שבת קיא:"
+  },
+  {
+   "ref": "Eruvin 85b:6",
+   "anchors": [
+    "Ketubot 83b:15"
+   ],
+   "label": "עירובין פה:"
+  },
+  {
+   "ref": "Eruvin 77a:6",
+   "anchors": [
+    "Ketubot 83b:15"
+   ],
+   "label": "עירובין עז."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 12:9",
+   "anchors": [
+    "Ketubot 83b:15"
+   ],
+   "label": "משנה תורה, הלכות אישות יב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:8",
+   "anchors": [
+    "Ketubot 83b:15"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:ח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 69",
+   "anchors": [
+    "Ketubot 83b:15"
+   ],
+   "label": "טור, אבן העזר סט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

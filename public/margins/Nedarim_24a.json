@@ -1,0 +1,210 @@
+{
+ "ref": "Nedarim 24a",
+ "scan": {
+  "width": 632.6,
+  "height": 855.4,
+  "left": {
+   "x": 48.1,
+   "end": 107.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.2,
+      39.1,
+      52.3,
+      59.9,
+      67.6,
+      75.1,
+      82.7,
+      90.2,
+      98.1,
+      105.6,
+      113.2,
+      120.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.3,
+   "end": 590.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.0,
+      53.0,
+      60.6,
+      68.1,
+      75.7,
+      83.2,
+      90.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 8:14",
+   "anchors": [
+    "Nedarim 24a:1",
+    "Nedarim 24a:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ח:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 24a:1",
+    "Nedarim 24a:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 232",
+   "anchors": [
+    "Nedarim 24a:1",
+    "Nedarim 24a:4",
+    "Nedarim 24a:8",
+    "Nedarim 24a:9"
+   ],
+   "label": "טור, יורה דעה רלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:20",
+   "anchors": [
+    "Nedarim 24a:1",
+    "Nedarim 24a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלב:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 4:1",
+   "anchors": [
+    "Nedarim 24a:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 3:1",
+   "anchors": [
+    "Nedarim 24a:8"
+   ],
+   "label": "משנה תורה, הלכות שבועות ג:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:12",
+   "anchors": [
+    "Nedarim 24a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלב:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:3",
+   "anchors": [
+    "Nedarim 24a:8",
+    "Nedarim 24a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלב:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 74b:10",
+   "anchors": [
+    "Nedarim 24a:1"
+   ],
+   "label": "גיטין עד:"
+  },
+  {
+   "ref": "Nedarim 27a:5",
+   "anchors": [
+    "Nedarim 24a:7"
+   ],
+   "label": "נדרים כז."
+  },
+  {
+   "ref": "Mishnah Nedarim 3:3",
+   "anchors": [
+    "Nedarim 24a:7"
+   ],
+   "label": "משנה נדרים ג:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

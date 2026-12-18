@@ -1,0 +1,224 @@
+{
+ "ref": "Ketubot 66b",
+ "scan": {
+  "width": 626.8,
+  "height": 847.6,
+  "left": {
+   "x": 32.6,
+   "end": 100.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.2,
+      47.3,
+      54.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 508.9,
+   "end": 571.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      23.7,
+      34.3,
+      46.9,
+      54.1,
+      61.3,
+      69.1,
+      76.3,
+      83.5,
+      90.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 23:15",
+   "anchors": [
+    "Ketubot 66b:2"
+   ],
+   "label": "משנה תורה, הלכות אישות כג:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 66b:2",
+    "Ketubot 66b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 53",
+   "anchors": [
+    "Ketubot 66b:2"
+   ],
+   "label": "טור, אבן העזר נג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 53:1",
+   "anchors": [
+    "Ketubot 66b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר נג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 23:11",
+   "anchors": [
+    "Ketubot 66b:4"
+   ],
+   "label": "משנה תורה, הלכות אישות כג:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 23:12",
+   "anchors": [
+    "Ketubot 66b:4"
+   ],
+   "label": "משנה תורה, הלכות אישות כג:יב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 66",
+   "anchors": [
+    "Ketubot 66b:4"
+   ],
+   "label": "טור, אבן העזר סו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 66:11",
+   "anchors": [
+    "Ketubot 66b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר סו:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Ketubot 6:4",
+   "anchors": [
+    "Ketubot 66b:4"
+   ],
+   "label": "תוספתא כתובות ו:ד"
+  },
+  {
+   "ref": "Rosh Hashanah 31a:12",
+   "anchors": [
+    "Ketubot 66b:9"
+   ],
+   "label": "ראש השנה לא."
+  },
+  {
+   "ref": "Eikhah Rabbah 1:48",
+   "anchors": [
+    "Ketubot 66b:10"
+   ],
+   "label": "איכה רבה א:מח"
+  },
+  {
+   "ref": "Chagigah 14b:2",
+   "anchors": [
+    "Ketubot 66b:11"
+   ],
+   "label": "חגיגה יד:"
+  },
+  {
+   "ref": "Tosefta Chagigah 2:1",
+   "anchors": [
+    "Ketubot 66b:11"
+   ],
+   "label": "תוספתא חגיגה ב:א"
+  },
+  {
+   "ref": "Avot DeRabbi Natan 17:4",
+   "anchors": [
+    "Ketubot 66b:12"
+   ],
+   "label": "אבות דרבי נתן יז:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

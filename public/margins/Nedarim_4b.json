@@ -1,0 +1,218 @@
+{
+ "ref": "Nedarim 4b",
+ "scan": {
+  "width": 631.5,
+  "height": 854.5,
+  "left": {
+   "x": 51.2,
+   "end": 122.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      55.6,
+      63.2,
+      70.7,
+      78.2,
+      85.8,
+      93.3,
+      100.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.5,
+   "end": 591.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.1,
+      42.0,
+      55.4,
+      63.0,
+      70.5,
+      78.1,
+      85.6,
+      93.1,
+      100.7,
+      108.2,
+      115.8,
+      123.3,
+      130.8,
+      138.4,
+      145.9,
+      173.8,
+      183.5,
+      191.0,
+      198.5,
+      206.1,
+      213.6,
+      221.2,
+      229.4,
+      236.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:2",
+   "anchors": [
+    "Nedarim 4b:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 187",
+   "anchors": [
+    "Nedarim 4b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין קפז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:17",
+   "anchors": [
+    "Nedarim 4b:4"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 250",
+   "anchors": [
+    "Nedarim 4b:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין רנ"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:23",
+   "anchors": [
+    "Nedarim 4b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:כג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 4b:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 206",
+   "anchors": [
+    "Nedarim 4b:6"
+   ],
+   "label": "טור, יורה דעה רו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 206:1",
+   "anchors": [
+    "Nedarim 4b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רו:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifrei Bamidbar 22:1",
+   "anchors": [
+    "Nedarim 4b:4"
+   ],
+   "label": "ספרי במדבר כב:א"
+  },
+  {
+   "ref": "Bamidbar Rabbah 10:7",
+   "anchors": [
+    "Nedarim 4b:4"
+   ],
+   "label": "במדבר רבה י:ז"
+  },
+  {
+   "ref": "Mishnah Nedarim 1:1",
+   "anchors": [
+    "Nedarim 4b:7"
+   ],
+   "label": "משנה נדרים א:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 23:22",
+   "anchors": [
+    "Nedarim 4b:1"
+   ],
+   "text": "כי תדר נדר ליהוה אלהיך לא תאחר לשלמו כי דרש ידרשנו יהוה אלהיך מעמך והיה בך חטא",
+   "label": "דברים כג:כב"
+  },
+  {
+   "ref": "Numbers 6:14",
+   "anchors": [
+    "Nedarim 4b:1"
+   ],
+   "text": "והקריב את קרבנו ליהוה כבש בן שנתו תמים אחד לעלה וכבשה אחת בת שנתה תמימה לחטאת ואיל אחד תמים לשלמים",
+   "label": "במדבר ו:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 14,
+   "items": [
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

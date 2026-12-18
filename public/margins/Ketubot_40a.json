@@ -1,0 +1,311 @@
+{
+ "ref": "Ketubot 40a",
+ "scan": {
+  "width": 629.3,
+  "height": 849.6,
+  "left": {
+   "x": 55.4,
+   "end": 116.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.3,
+      35.9,
+      47.7,
+      55.1,
+      62.3,
+      69.5,
+      76.7,
+      83.9,
+      91.6,
+      99.2,
+      106.4,
+      113.6,
+      120.8,
+      128.0,
+      135.2,
+      142.4,
+      149.6,
+      156.8,
+      164.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.9,
+   "end": 600.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.8,
+      47.9,
+      55.2,
+      62.4,
+      69.6,
+      76.8,
+      84.0,
+      91.2,
+      98.4,
+      105.6,
+      112.8,
+      120.0,
+      127.2,
+      134.4,
+      141.6,
+      148.8,
+      156.0,
+      163.2,
+      172.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      198.8,
+      209.1,
+      216.3,
+      223.5,
+      230.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 38a:6",
+   "anchors": [
+    "Ketubot 40a"
+   ],
+   "label": "כתובות לח."
+  },
+  {
+   "ref": "Zevachim 97b:4",
+   "anchors": [
+    "Ketubot 40a:2-3"
+   ],
+   "label": "זבחים צז:"
+  },
+  {
+   "ref": "Gittin 26b:11",
+   "anchors": [
+    "Ketubot 40a:7"
+   ],
+   "label": "גיטין כו:"
+  },
+  {
+   "ref": "Arakhin 14b:23-15a:4",
+   "anchors": [
+    "Ketubot 40a:9-40b:3"
+   ],
+   "label": "ערכין יד:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Fringes 3:6",
+   "anchors": [
+    "Ketubot 40a:3"
+   ],
+   "label": "משנה תורה, הלכות ציצית ג:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 2:14",
+   "anchors": [
+    "Ketubot 40a:6"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה ב:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 54",
+   "anchors": [
+    "Ketubot 40a:6",
+    "Ketubot 40a:7",
+    "Ketubot 40a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין נד"
+  },
+  {
+   "ref": "Tur, Even HaEzer 177",
+   "anchors": [
+    "Ketubot 40a:6",
+    "Ketubot 40a:7",
+    "Ketubot 40a:8"
+   ],
+   "label": "טור, אבן העזר קעז"
+  },
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 1:9",
+   "anchors": [
+    "Ketubot 40a:7"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה א:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 177:4",
+   "anchors": [
+    "Ketubot 40a:7",
+    "Ketubot 40a:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 2:4",
+   "anchors": [
+    "Ketubot 40a:8"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה ב:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 70",
+   "anchors": [
+    "Ketubot 40a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין ע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 420",
+   "anchors": [
+    "Ketubot 40a:8"
+   ],
+   "label": "טור, חושן משפט תכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 420:24",
+   "anchors": [
+    "Ketubot 40a:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט תכ:כד"
+  },
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 2:3",
+   "anchors": [
+    "Ketubot 40a:8"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה ב:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:15",
+   "anchors": [
+    "Ketubot 40a:1"
+   ],
+   "text": "וכי יפתה איש בתולה אשר לא ארשה ושכב עמה מהר ימהרנה לו לאשה",
+   "label": "שמות כב:טו"
+  },
+  {
+   "ref": "Deuteronomy 22:29",
+   "anchors": [
+    "Ketubot 40a:2"
+   ],
+   "text": "ונתן האיש השכב עמה לאבי הנער [הנערה] חמשים כסף ולו תהיה לאשה תחת אשר ענה לא יוכל שלחה כל ימיו",
+   "label": "דברים כב:כט"
+  },
+  {
+   "ref": "Exodus 21:32",
+   "anchors": [
+    "Ketubot 40a:9"
+   ],
+   "text": "אם עבד יגח השור או אמה כסף שלשים שקלים יתן לאדניו והשור יסקל",
+   "label": "שמות כא:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

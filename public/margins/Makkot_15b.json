@@ -1,0 +1,220 @@
+{
+ "ref": "Makkot 15b",
+ "scan": {
+  "width": 625.7,
+  "height": 851.0,
+  "left": {
+   "x": 35.6,
+   "end": 91.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.9,
+      65.5,
+      72.7,
+      79.9,
+      87.1,
+      94.3,
+      101.5,
+      108.7
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      289.8,
+      299.6,
+      306.8,
+      314.0,
+      321.2,
+      328.4,
+      335.6,
+      342.8,
+      350.0,
+      357.2,
+      364.4,
+      371.6,
+      378.8,
+      386.0,
+      393.2,
+      400.4,
+      407.6,
+      414.8,
+      422.0,
+      429.2,
+      436.4,
+      443.6,
+      450.8,
+      458.0,
+      465.2,
+      472.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.1,
+   "end": 574.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      41.9,
+      52.6,
+      65.5,
+      72.7,
+      80.3,
+      87.5,
+      94.9,
+      102.1,
+      109.5,
+      116.7,
+      124.0,
+      131.2
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Makkot 15b:1",
+   "text": "וריש לקיש אמר בטלו ולא בטלו במאי פליגי בהתראת ספק כגון שלקח האם על הבנים ומתרין בו לא תקחנה ריש לקיש אמר כגון זו התראת ספק היא שיתכן לו אחרי שיקחנה ישלחנה והיכי היא התראת ודאי כגון שבא לשחטה והתרו בו אם תשחט אותה תלקה ושחטה ור' יוחנן אמר אפילו התראה בלקיחה שמה התראה.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Makkot 15b:2",
+   "text": "ואזדו לטעמייהו דאיתמר שבועה שאוכל ככר זה היום ועבר היום ולא אכלה ר' יוחנן ור' שמעון בן לקיש דאמרי תרוייהו אינו לוקה ר' יוחנן אמר אינו לוקה כו'.",
+   "anchors": [
+    "Makkot 15b:6"
+   ],
+   "inferred": true
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 16:4",
+   "anchors": [
+    "Makkot 15b:3",
+    "Makkot 15b:4"
+   ],
+   "label": "משנה תורה, הלכות סנהדרין והעונשין המסורין להם טז:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 105",
+   "anchors": [
+    "Makkot 15b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין קה"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 5:2",
+   "anchors": [
+    "Makkot 15b:4"
+   ],
+   "label": "משנה תורה, הלכות שבועות ה:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 4:20",
+   "anchors": [
+    "Makkot 15b:6"
+   ],
+   "label": "משנה תורה, הלכות שבועות ד:כ"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shevuot 21a:10",
+   "anchors": [
+    "Makkot 15b:4-5"
+   ],
+   "label": "שבועות כא."
+  },
+  {
+   "ref": "Shevuot 3b:8",
+   "anchors": [
+    "Makkot 15b:4-5"
+   ],
+   "label": "שבועות ג:"
+  },
+  {
+   "ref": "Pesachim 63b:6",
+   "anchors": [
+    "Makkot 15b:4-5"
+   ],
+   "label": "פסחים סג:"
+  },
+  {
+   "ref": "Pesachim 63b:5",
+   "anchors": [
+    "Makkot 15b:6-16a:1"
+   ],
+   "label": "פסחים סג:"
+  },
+  {
+   "ref": "Temurah 3b:4-5",
+   "anchors": [
+    "Makkot 15b:6-16a:1"
+   ],
+   "label": "תמורה ג:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 16,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

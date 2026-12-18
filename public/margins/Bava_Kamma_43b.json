@@ -1,0 +1,255 @@
+{
+ "ref": "Bava Kamma 43b",
+ "scan": {
+  "width": 629.5,
+  "height": 853.0,
+  "left": {
+   "x": 44.7,
+   "end": 100.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.3,
+      57.6,
+      65.1,
+      73.0,
+      80.6,
+      88.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      115.3,
+      126.0,
+      133.5,
+      141.1,
+      148.4,
+      155.8,
+      163.2,
+      170.5,
+      177.9,
+      185.6,
+      193.1,
+      200.7,
+      208.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.6,
+   "end": 582.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.9,
+      43.7,
+      57.8,
+      65.5,
+      73.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 54a:10",
+   "anchors": [
+    "Bava Kamma 43b"
+   ],
+   "label": "סוכה נד."
+  },
+  {
+   "ref": "Tosefta Bava Kamma 4:7",
+   "anchors": [
+    "Bava Kamma 43b:3"
+   ],
+   "label": "תוספתא בבא קמא ד:ז"
+  },
+  {
+   "ref": "Mishnah Bava Kamma 6:5",
+   "anchors": [
+    "Bava Kamma 43b:8"
+   ],
+   "label": "משנה בבא קמא ו:ה"
+  },
+  {
+   "ref": "Bava Kamma 61b:9",
+   "anchors": [
+    "Bava Kamma 43b:8"
+   ],
+   "label": "בבא קמא סא:"
+  },
+  {
+   "ref": "Bava Kamma 22b:2",
+   "anchors": [
+    "Bava Kamma 43b:8"
+   ],
+   "label": "בבא קמא כב:"
+  },
+  {
+   "ref": "Bava Kamma 10a:4",
+   "anchors": [
+    "Bava Kamma 43b:10"
+   ],
+   "label": "בבא קמא י."
+  },
+  {
+   "ref": "Tosefta Bava Kamma 6:14",
+   "anchors": [
+    "Bava Kamma 43b:10"
+   ],
+   "label": "תוספתא בבא קמא ו:יד"
+  },
+  {
+   "ref": "Bava Metzia 53a:1-2",
+   "anchors": [
+    "Bava Kamma 43b:10"
+   ],
+   "label": "בבא מציעא נג."
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 21:31",
+   "anchors": [
+    "Bava Kamma 43b:22-24"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כא:לא"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 10:13",
+   "anchors": [
+    "Bava Kamma 43b:15",
+    "Bava Kamma 43b:18"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון י:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 10:14",
+   "anchors": [
+    "Bava Kamma 43b:15",
+    "Bava Kamma 43b:18"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון י:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 47",
+   "anchors": [
+    "Bava Kamma 43b:15",
+    "Bava Kamma 43b:18"
+   ],
+   "label": "ספר מצוות גדול, עשין מז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:30",
+   "anchors": [
+    "Bava Kamma 43b:15"
+   ],
+   "text": "אם כפר יושת עליו ונתן פדין נפשו ככל אשר יושת עליו",
+   "label": "שמות כא:ל"
+  },
+  {
+   "ref": "Exodus 21:32",
+   "anchors": [
+    "Bava Kamma 43b:16"
+   ],
+   "text": "אם עבד יגח השור או אמה כסף שלשים שקלים יתן לאדניו והשור יסקל",
+   "label": "שמות כא:לב"
+  },
+  {
+   "ref": "Exodus 21:31",
+   "anchors": [
+    "Bava Kamma 43b:22"
+   ],
+   "text": "או בן יגח או בת יגח כמשפט הזה יעשה לו",
+   "label": "שמות כא:לא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 22,
+   "word": 6,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

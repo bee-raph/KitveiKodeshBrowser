@@ -1,0 +1,168 @@
+{
+ "ref": "Temurah 24b",
+ "scan": {
+  "width": 621.9,
+  "height": 854.6,
+  "left": {
+   "x": 36.7,
+   "end": 104.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.6,
+      59.0,
+      65.5,
+      71.9,
+      78.4,
+      84.9,
+      91.4,
+      97.9,
+      104.3,
+      110.8,
+      117.3,
+      123.8,
+      130.3,
+      136.7,
+      143.2,
+      149.7,
+      156.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.8,
+   "end": 594.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.9,
+      45.3,
+      58.6,
+      65.3,
+      71.8,
+      78.2,
+      84.7,
+      91.2,
+      97.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Temurah 10b:6",
+   "anchors": [
+    "Temurah 24b:1"
+   ],
+   "label": "תמורה י:"
+  },
+  {
+   "ref": "Bekhorot 3b:13",
+   "anchors": [
+    "Temurah 24b:4"
+   ],
+   "label": "בכורות ג:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Substitution 4:12",
+   "anchors": [
+    "Temurah 24b:1"
+   ],
+   "label": "משנה תורה, הלכות תמורה ד:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 15:8",
+   "anchors": [
+    "Temurah 24b:1"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טו:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 2:14",
+   "anchors": [
+    "Temurah 24b:4",
+    "Temurah 24b:5"
+   ],
+   "label": "משנה תורה, הלכות בכורות ב:יד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 313",
+   "anchors": [
+    "Temurah 24b:4",
+    "Temurah 24b:5"
+   ],
+   "label": "טור, יורה דעה שיג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 313:7",
+   "anchors": [
+    "Temurah 24b:4",
+    "Temurah 24b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה שיג:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

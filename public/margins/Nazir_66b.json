@@ -1,0 +1,220 @@
+{
+ "ref": "Nazir 66b",
+ "scan": {
+  "width": 629.9,
+  "height": 851.3,
+  "left": {
+   "x": 46.5,
+   "end": 117.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.3,
+      54.0,
+      61.7,
+      69.3,
+      76.8,
+      84.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      112.1,
+      122.0,
+      129.4,
+      157.7,
+      167.3,
+      174.8,
+      182.4,
+      190.1,
+      197.6,
+      205.2,
+      212.7,
+      220.3,
+      227.8,
+      235.3,
+      243.6,
+      251.1,
+      258.7,
+      266.2,
+      289.6,
+      297.1,
+      304.6,
+      325.7,
+      333.2,
+      385.7,
+      432.4,
+      447.9,
+      483.1,
+      498.5,
+      533.7,
+      549.3,
+      564.9,
+      599.8,
+      615.4,
+      631.0,
+      646.6,
+      666.2,
+      681.6,
+      697.1,
+      712.5,
+      728.0,
+      743.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 514.8,
+   "end": 585.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.4,
+      38.8,
+      54.7,
+      62.3,
+      69.8,
+      77.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Orach Chayim 201",
+   "anchors": [
+    "Nazir 66b:1"
+   ],
+   "label": "טור, אורח חיים רא"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 201:4",
+   "anchors": [
+    "Nazir 66b:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים רא:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Blessings 1:11",
+   "anchors": [
+    "Nazir 66b:3"
+   ],
+   "label": "משנה תורה, הלכות ברכות א:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Megillat Ta'anit, Adar 20",
+   "anchors": [
+    "Nazir 66b:4"
+   ],
+   "label": "מגילת תענית כ"
+  },
+  {
+   "ref": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Pirkei Derech Eretz 2",
+   "anchors": [
+    "Nazir 66b:4"
+   ],
+   "label": "תנא דבי אליהו זוטא, נספחים לסדר אליהו זוטא, פרקי דרך ארץ ב"
+  },
+  {
+   "ref": "Tamid 32b:6-7",
+   "anchors": [
+    "Nazir 66b:4-5"
+   ],
+   "label": "תמיד לב:"
+  },
+  {
+   "ref": "Yevamot 122b:11",
+   "anchors": [
+    "Nazir 66b:4"
+   ],
+   "label": "יבמות קכב:"
+  },
+  {
+   "ref": "Keritot 28b:8",
+   "anchors": [
+    "Nazir 66b:4"
+   ],
+   "label": "כריתות כח:"
+  },
+  {
+   "ref": "Berakhot 64a:13",
+   "anchors": [
+    "Nazir 66b:4"
+   ],
+   "label": "ברכות סד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Nehemiah 9:5",
+   "anchors": [
+    "Nazir 66b:3"
+   ],
+   "text": "ויאמרו הלוים ישוע וקדמיאל בני חשבניה שרביה הודיה שבניה פתחיה קומו ברכו את יהוה אלהיכם מן העולם עד העולם ויברכו שם כבודך ומרומם על כל ברכה ותהלה",
+   "label": "נחמיה ט:ה"
+  },
+  {
+   "ref": "Isaiah 54:13",
+   "anchors": [
+    "Nazir 66b:4"
+   ],
+   "text": "וכל בניך למודי יהוה ורב שלום בניך",
+   "label": "ישעיהו נד:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

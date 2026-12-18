@@ -1,0 +1,191 @@
+{
+ "ref": "Nazir 7b",
+ "scan": {
+  "width": 623.0,
+  "height": 849.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:4",
+   "anchors": [
+    "Nazir 7b:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:8",
+   "anchors": [
+    "Nazir 7b:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 25:3",
+   "anchors": [
+    "Nazir 7b:5",
+    "Nazir 7b:6"
+   ],
+   "label": "משנה תורה, הלכות מכירה כה:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Nazir 7b:5",
+    "Nazir 7b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 214",
+   "anchors": [
+    "Nazir 7b:5",
+    "Nazir 7b:6"
+   ],
+   "label": "טור, חושן משפט ריד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:2",
+   "anchors": [
+    "Nazir 7b:5",
+    "Nazir 7b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:11",
+   "anchors": [
+    "Nazir 7b:5",
+    "Nazir 7b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 138b:4-6",
+   "anchors": [
+    "Nazir 7b:4-6"
+   ],
+   "label": "בבא בתרא קלח:"
+  },
+  {
+   "ref": "Arakhin 19a:12",
+   "anchors": [
+    "Nazir 7b:4-5"
+   ],
+   "label": "ערכין יט."
+  },
+  {
+   "ref": "Bava Batra 61a:5",
+   "anchors": [
+    "Nazir 7b:5"
+   ],
+   "label": "בבא בתרא סא."
+  },
+  {
+   "ref": "Mishnah Bava Batra 4:9",
+   "anchors": [
+    "Nazir 7b:5-6"
+   ],
+   "label": "משנה בבא בתרא ד:ט"
+  },
+  {
+   "ref": "Bava Batra 71a:2-3",
+   "anchors": [
+    "Nazir 7b:5-6"
+   ],
+   "label": "בבא בתרא עא."
+  },
+  {
+   "ref": "Mishnah Bava Batra 4:2",
+   "anchors": [
+    "Nazir 7b:5-6"
+   ],
+   "label": "משנה בבא בתרא ד:ב"
+  },
+  {
+   "ref": "Bava Batra 63b:4",
+   "anchors": [
+    "Nazir 7b:5"
+   ],
+   "label": "בבא בתרא סג:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

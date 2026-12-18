@@ -1,0 +1,144 @@
+{
+ "ref": "Bava Batra 76a",
+ "scan": {
+  "width": 621.2,
+  "height": 851.0,
+  "left": {
+   "x": 45.4,
+   "end": 101.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.9,
+      35.5,
+      47.7,
+      54.5,
+      61.4,
+      68.7,
+      75.6,
+      82.4,
+      89.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.0,
+   "end": 587.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.1,
+      48.0,
+      54.7,
+      61.4,
+      68.0,
+      74.7,
+      81.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 6:10",
+   "anchors": [
+    "Bava Batra 76a:6"
+   ],
+   "label": "משנה תורה, הלכות מכירה ו:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 76a:6",
+    "Bava Batra 76a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 66",
+   "anchors": [
+    "Bava Batra 76a:6"
+   ],
+   "label": "טור, חושן משפט סו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 66:1",
+   "anchors": [
+    "Bava Batra 76a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט סו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 3:3",
+   "anchors": [
+    "Bava Batra 76a:7"
+   ],
+   "label": "משנה תורה, הלכות מכירה ג:ג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 198",
+   "anchors": [
+    "Bava Batra 76a:7"
+   ],
+   "label": "טור, חושן משפט קצח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 198:6",
+   "anchors": [
+    "Bava Batra 76a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט קצח:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 47b:12",
+   "anchors": [
+    "Bava Batra 76a:6"
+   ],
+   "label": "קידושין מז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

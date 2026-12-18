@@ -1,0 +1,273 @@
+{
+ "ref": "Menachot 31a",
+ "scan": {
+  "width": 635.0,
+  "height": 857.9,
+  "left": {
+   "x": 47.0,
+   "end": 102.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      20.1,
+      30.7,
+      45.8,
+      52.8,
+      59.8,
+      66.8,
+      73.8,
+      80.9,
+      87.9,
+      95.1,
+      102.1,
+      109.1,
+      116.1,
+      123.2,
+      148.4,
+      158.9,
+      165.9,
+      172.9,
+      179.9,
+      186.9,
+      193.9,
+      201.0,
+      208.0,
+      215.0,
+      222.0,
+      229.1,
+      236.1,
+      243.1,
+      250.1,
+      257.1,
+      264.2,
+      271.2,
+      278.4,
+      285.4,
+      292.4,
+      299.4,
+      306.4,
+      313.5,
+      320.5,
+      327.5,
+      334.5,
+      341.6,
+      348.6,
+      355.6,
+      362.6,
+      369.6,
+      376.7,
+      383.7,
+      390.7,
+      397.7,
+      404.7,
+      411.8,
+      418.8,
+      425.8,
+      432.8,
+      439.8,
+      446.9,
+      453.9,
+      460.9,
+      467.9,
+      475.3,
+      482.3,
+      489.3,
+      496.4,
+      503.4,
+      510.4,
+      517.4,
+      524.4,
+      531.5,
+      538.5,
+      545.5,
+      552.5,
+      559.5,
+      566.6,
+      573.6,
+      580.6,
+      587.6,
+      594.6,
+      601.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.6,
+   "end": 585.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      28.9,
+      45.9,
+      53.0,
+      60.0,
+      67.0,
+      74.0,
+      81.0,
+      88.1,
+      95.1,
+      102.1,
+      109.1,
+      116.1,
+      123.2,
+      130.2,
+      137.2,
+      144.2,
+      151.2,
+      158.3,
+      165.3,
+      172.3,
+      179.3,
+      186.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vessels 3:4",
+   "anchors": [
+    "Menachot 31a:1",
+    "Menachot 31a:2"
+   ],
+   "label": "משנה תורה, הלכות כלים ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 1:19",
+   "anchors": [
+    "Menachot 31a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים א:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 9:1",
+   "anchors": [
+    "Menachot 31a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ט:א"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:10",
+   "anchors": [
+    "Menachot 31a:6"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:י"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Menachot 31a:6"
+   ],
+   "label": "טור, יורה דעה שלא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:3",
+   "anchors": [
+    "Menachot 31a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה שלא:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Kelim 18:1",
+   "anchors": [
+    "Menachot 31a:1-2"
+   ],
+   "label": "משנה כלים יח:א"
+  },
+  {
+   "ref": "Mishnah Tahorot 3:2",
+   "anchors": [
+    "Menachot 31a:3"
+   ],
+   "label": "משנה טהרות ג:ב"
+  },
+  {
+   "ref": "Tosefta Demai 5:24",
+   "anchors": [
+    "Menachot 31a:4"
+   ],
+   "label": "תוספתא דמאי ה:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 10,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

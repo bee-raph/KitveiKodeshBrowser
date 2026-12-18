@@ -1,0 +1,203 @@
+{
+ "ref": "Menachot 10b",
+ "scan": {
+  "width": 633.6,
+  "height": 853.0,
+  "left": {
+   "x": 62.1,
+   "end": 122.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.2,
+      51.9,
+      58.5,
+      65.1,
+      71.8,
+      78.4,
+      85.1,
+      91.7,
+      98.4,
+      105.0,
+      111.6,
+      118.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      142.6,
+      153.1,
+      159.8,
+      166.4,
+      173.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.6,
+   "end": 589.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.8,
+      37.7,
+      51.9,
+      58.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 24b:17-25a:4",
+   "anchors": [
+    "Menachot 10b:3-7"
+   ],
+   "label": "זבחים כד:"
+  },
+  {
+   "ref": "Menachot 26a:14",
+   "anchors": [
+    "Menachot 10b:5-6"
+   ],
+   "label": "מנחות כו."
+  },
+  {
+   "ref": "Zevachim 11a:16",
+   "anchors": [
+    "Menachot 10b:5-6"
+   ],
+   "label": "זבחים יא."
+  },
+  {
+   "ref": "Sifra, Shemini, Mekhilta DeMiluim II 11",
+   "anchors": [
+    "Menachot 10b:7-11a:1"
+   ],
+   "label": "ספרא, שמיני, מכילתא דמילואים ב יא"
+  },
+  {
+   "ref": "Menachot 6b:1",
+   "anchors": [
+    "Menachot 10b:7"
+   ],
+   "label": "מנחות ו:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Section 9 10",
+   "anchors": [
+    "Menachot 10b:8-11a:1"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרשה ט י"
+  },
+  {
+   "ref": "Tosefta Menachot 5:9",
+   "anchors": [
+    "Menachot 10b:8-11a:1"
+   ],
+   "label": "תוספתא מנחות ה:ט"
+  },
+  {
+   "ref": "Sotah 14b:18",
+   "anchors": [
+    "Menachot 10b:8-11a:1"
+   ],
+   "label": "סוטה יד:"
+  },
+  {
+   "ref": "Menachot 6a:21",
+   "anchors": [
+    "Menachot 10b:8-11a:1"
+   ],
+   "label": "מנחות ו."
+  },
+  {
+   "ref": "Mishnah Menachot 1:2",
+   "anchors": [
+    "Menachot 10b:8-11a:1"
+   ],
+   "label": "משנה מנחות א:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:12",
+   "anchors": [
+    "Menachot 10b:2"
+   ],
+   "text": "והביאה אל הכהן וקמץ הכהן ממנה מלוא קמצו את אזכרתה והקטיר המזבחה על אשי יהוה חטאת הוא",
+   "label": "ויקרא ה:יב"
+  },
+  {
+   "ref": "Leviticus 6:10",
+   "anchors": [
+    "Menachot 10b:5"
+   ],
+   "text": "לא תאפה חמץ חלקם נתתי אתה מאשי קדש קדשים הוא כחטאת וכאשם",
+   "label": "ויקרא ו:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 24,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

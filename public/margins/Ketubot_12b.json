@@ -1,0 +1,297 @@
+{
+ "ref": "Ketubot 12b",
+ "scan": {
+  "width": 631.8,
+  "height": 850.9,
+  "left": {
+   "x": 35.6,
+   "end": 100.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.4,
+      47.6,
+      54.7,
+      62.1,
+      69.3,
+      77.4,
+      86.0,
+      93.3,
+      100.7,
+      108.1,
+      115.4,
+      128.0,
+      141.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.8,
+   "end": 588.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.5,
+      35.0,
+      47.6,
+      54.9,
+      62.1,
+      69.3,
+      76.5,
+      83.6,
+      90.8,
+      98.0,
+      105.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 36a:9",
+   "anchors": [
+    "Ketubot 12b"
+   ],
+   "label": "כתובות לו."
+  },
+  {
+   "ref": "Kiddushin 74a:6",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "קידושין עד."
+  },
+  {
+   "ref": "Ketubot 16a:11",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "כתובות טז."
+  },
+  {
+   "ref": "Mishnah Ketubot 1:7",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "משנה כתובות א:ז"
+  },
+  {
+   "ref": "Mishnah Ketubot 1:8",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "משנה כתובות א:ח"
+  },
+  {
+   "ref": "Mishnah Ketubot 1:9",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "משנה כתובות א:ט"
+  },
+  {
+   "ref": "Bava Kamma 118a:6-7",
+   "anchors": [
+    "Ketubot 12b:6"
+   ],
+   "label": "בבא קמא קיח."
+  },
+  {
+   "ref": "Bava Metzia 97b:6",
+   "anchors": [
+    "Ketubot 12b:6"
+   ],
+   "label": "בבא מציעא צז:"
+  },
+  {
+   "ref": "Bava Metzia 116b:7",
+   "anchors": [
+    "Ketubot 12b:6"
+   ],
+   "label": "בבא מציעא קטז:"
+  },
+  {
+   "ref": "Ketubot 16a:7",
+   "anchors": [
+    "Ketubot 12b:7"
+   ],
+   "label": "כתובות טז."
+  },
+  {
+   "ref": "Tosefta Ketubot 1:9",
+   "anchors": [
+    "Ketubot 12b:7"
+   ],
+   "label": "תוספתא כתובות א:ט"
+  },
+  {
+   "ref": "Eruvin 68b:9",
+   "anchors": [
+    "Ketubot 12b:10"
+   ],
+   "label": "עירובין סח:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Tur, Even HaEzer 66",
+   "anchors": [
+    "Ketubot 12b:2"
+   ],
+   "label": "טור, אבן העזר סו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 66:7",
+   "anchors": [
+    "Ketubot 12b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר סו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 11:11",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "משנה תורה, הלכות אישות יא:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 68",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "טור, אבן העזר סח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 68:9",
+   "anchors": [
+    "Ketubot 12b:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר סח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 1:9",
+   "anchors": [
+    "Ketubot 12b:6"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען א:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Ketubot 12b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 75",
+   "anchors": [
+    "Ketubot 12b:6"
+   ],
+   "label": "טור, חושן משפט עה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 75:9",
+   "anchors": [
+    "Ketubot 12b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט עה:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 10,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    11
+   ],
+   "method": "segment"
+  }
+ ]
+}

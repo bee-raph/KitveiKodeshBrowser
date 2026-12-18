@@ -1,0 +1,196 @@
+{
+ "ref": "Sanhedrin 75b",
+ "scan": {
+  "width": 623.0,
+  "height": 851.9,
+  "left": {
+   "x": 28.8,
+   "end": 90.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      50.4,
+      65.0,
+      72.3,
+      79.4,
+      86.6,
+      93.9,
+      101.1,
+      108.3,
+      115.4,
+      122.7,
+      129.8,
+      137.1,
+      144.3,
+      151.5,
+      158.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 512.6,
+   "end": 569.3,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      49.7,
+      64.5,
+      71.7,
+      79.0,
+      86.3,
+      93.7,
+      100.8,
+      108.1,
+      115.3,
+      122.4,
+      130.2,
+      137.6,
+      144.6,
+      151.8,
+      159.0,
+      167.0,
+      174.2,
+      181.4,
+      188.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chagigah 11b:2-3",
+   "anchors": [
+    "Sanhedrin 75b:2"
+   ],
+   "label": "חגיגה יא:"
+  },
+  {
+   "ref": "Yevamot 3a:2-3",
+   "anchors": [
+    "Sanhedrin 75b:2"
+   ],
+   "label": "יבמות ג."
+  },
+  {
+   "ref": "Sanhedrin 51a:11-12",
+   "anchors": [
+    "Sanhedrin 75b:2"
+   ],
+   "label": "סנהדרין נא."
+  },
+  {
+   "ref": "Keritot 5a:15-16",
+   "anchors": [
+    "Sanhedrin 75b:2"
+   ],
+   "label": "כריתות ה."
+  },
+  {
+   "ref": "Sanhedrin 87b:2-3",
+   "anchors": [
+    "Sanhedrin 75b:2"
+   ],
+   "label": "סנהדרין פז:"
+  },
+  {
+   "ref": "Sanhedrin 53b:7",
+   "anchors": [
+    "Sanhedrin 75b:10"
+   ],
+   "label": "סנהדרין נג:"
+  },
+  {
+   "ref": "Sifra, Kedoshim, Chapter 10 9",
+   "anchors": [
+    "Sanhedrin 75b:10"
+   ],
+   "label": "ספרא ט"
+  },
+  {
+   "ref": "Bava Kamma 25b:12",
+   "anchors": [
+    "Sanhedrin 75b:11-12"
+   ],
+   "label": "בבא קמא כה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 18:10",
+   "anchors": [
+    "Sanhedrin 75b:1",
+    "Sanhedrin 75b:2"
+   ],
+   "text": "ערות בת בנך או בת בתך לא תגלה ערותן כי ערותך הנה",
+   "label": "ויקרא יח:י"
+  },
+  {
+   "ref": "Leviticus 18:17",
+   "anchors": [
+    "Sanhedrin 75b:3",
+    "Sanhedrin 75b:2",
+    "Sanhedrin 75b:6"
+   ],
+   "text": "ערות אשה ובתה לא תגלה את בת בנה ואת בת בתה לא תקח לגלות ערותה שארה הנה זמה הוא",
+   "label": "ויקרא יח:יז"
+  },
+  {
+   "ref": "Leviticus 20:14",
+   "anchors": [
+    "Sanhedrin 75b:2",
+    "Sanhedrin 75b:6"
+   ],
+   "text": "ואיש אשר יקח את אשה ואת אמה זמה הוא באש ישרפו אתו ואתהן ולא תהיה זמה בתוככם",
+   "label": "ויקרא כ:יד"
+  },
+  {
+   "ref": "Leviticus 18:7",
+   "anchors": [
+    "Sanhedrin 75b:10"
+   ],
+   "text": "ערות אביך וערות אמך לא תגלה אמך הוא לא תגלה ערותה",
+   "label": "ויקרא יח:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

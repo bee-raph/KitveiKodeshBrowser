@@ -1,0 +1,240 @@
+{
+ "ref": "Chullin 73a",
+ "scan": {
+  "width": 621.9,
+  "height": 852.5,
+  "left": {
+   "x": 49.9,
+   "end": 106.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.8,
+      43.8,
+      56.6,
+      64.0,
+      71.3,
+      78.7,
+      86.1,
+      93.5,
+      109.3,
+      116.5,
+      152.7,
+      161.9,
+      169.4,
+      177.0,
+      184.6,
+      192.1,
+      199.7,
+      207.2,
+      214.8,
+      222.4,
+      229.9,
+      237.5,
+      245.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.0,
+   "end": 589.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.3,
+      56.6,
+      64.0,
+      71.3,
+      78.7,
+      86.1,
+      93.5,
+      100.9,
+      108.2,
+      115.6,
+      123.0,
+      130.4,
+      137.8,
+      145.1,
+      152.5,
+      159.9,
+      167.3,
+      174.7,
+      182.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Mikvaot 10:5",
+   "anchors": [
+    "Chullin 73a:2-3"
+   ],
+   "label": "משנה מקואות י:ה"
+  },
+  {
+   "ref": "Chullin 69a:23",
+   "anchors": [
+    "Chullin 73a:9"
+   ],
+   "label": "חולין סט."
+  },
+  {
+   "ref": "Mishnah Chullin 4:1",
+   "anchors": [
+    "Chullin 73a:9"
+   ],
+   "label": "משנה חולין ד:א"
+  },
+  {
+   "ref": "Chullin 68a:2",
+   "anchors": [
+    "Chullin 73a:9"
+   ],
+   "label": "חולין סח."
+  },
+  {
+   "ref": "Chullin 55a:8",
+   "anchors": [
+    "Chullin 73a:9"
+   ],
+   "label": "חולין נה."
+  },
+  {
+   "ref": "Rashi on Deuteronomy 14:6:4",
+   "anchors": [
+    "Chullin 73a:9"
+   ],
+   "label": "רש\"י על דברים יד:ו:ד"
+  },
+  {
+   "ref": "Mishnah Chullin 4:4",
+   "anchors": [
+    "Chullin 73a:11",
+    "Chullin 73a:18"
+   ],
+   "label": "משנה חולין ד:ד"
+  },
+  {
+   "ref": "Tosefta Chullin 4:1",
+   "anchors": [
+    "Chullin 73a:18",
+    "Chullin 73a:11"
+   ],
+   "label": "תוספתא חולין ד:א"
+  },
+  {
+   "ref": "Chullin 76b:13",
+   "anchors": [
+    "Chullin 73a:11"
+   ],
+   "label": "חולין עו:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Immersion Pools 3:25",
+   "anchors": [
+    "Chullin 73a:1"
+   ],
+   "label": "משנה תורה, הלכות מקואות ג:כה"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 6:14",
+   "anchors": [
+    "Chullin 73a:11"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ו:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 2:8",
+   "anchors": [
+    "Chullin 73a:12"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ב:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

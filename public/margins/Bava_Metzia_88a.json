@@ -1,0 +1,207 @@
+{
+ "ref": "Bava Metzia 88a",
+ "scan": {
+  "width": 617.0,
+  "height": 853.0,
+  "left": {
+   "x": 43.4,
+   "end": 99.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.0,
+      39.9,
+      53.4,
+      60.9,
+      68.5,
+      76.1,
+      84.0,
+      91.6,
+      99.1,
+      106.7,
+      114.2,
+      121.8,
+      129.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      156.8,
+      167.5,
+      174.9,
+      182.3,
+      189.6,
+      197.0,
+      204.4,
+      211.8,
+      219.5,
+      226.9,
+      234.3,
+      241.7,
+      249.0,
+      256.4,
+      264.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.5,
+   "end": 583.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.6,
+      60.9,
+      68.3,
+      75.7,
+      83.6,
+      91.2,
+      98.9,
+      106.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 4:1",
+   "anchors": [
+    "Bava Metzia 88a:1",
+    "Bava Metzia 88a:2",
+    "Bava Metzia 88a:4"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ד:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 135",
+   "anchors": [
+    "Bava Metzia 88a:1",
+    "Bava Metzia 88a:2",
+    "Bava Metzia 88a:3",
+    "Bava Metzia 88a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין קלה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Bava Metzia 88a:1",
+    "Bava Metzia 88a:2",
+    "Bava Metzia 88a:4"
+   ],
+   "label": "טור, יורה דעה שלא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:83",
+   "anchors": [
+    "Bava Metzia 88a:1",
+    "Bava Metzia 88a:2",
+    "Bava Metzia 88a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה שלא:פג"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 4:8",
+   "anchors": [
+    "Bava Metzia 88a:3"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ד:ח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 26:13",
+   "anchors": [
+    "Bava Metzia 88a:1"
+   ],
+   "text": "ואמרת לפני יהוה אלהיך בערתי הקדש מן הבית וגם נתתיו ללוי ולגר ליתום ולאלמנה ככל מצותך אשר צויתני לא עברתי ממצותיך ולא שכחתי",
+   "label": "דברים כו:יג"
+  },
+  {
+   "ref": "Deuteronomy 26:12",
+   "anchors": [
+    "Bava Metzia 88a:2"
+   ],
+   "text": "כי תכלה לעשר את כל מעשר תבואתך בשנה השלישת שנת המעשר ונתתה ללוי לגר ליתום ולאלמנה ואכלו בשעריך ושבעו",
+   "label": "דברים כו:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 15,
+   "items": [
+    1,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

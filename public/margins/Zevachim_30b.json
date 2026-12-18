@@ -1,0 +1,94 @@
+{
+ "ref": "Zevachim 30b",
+ "scan": {
+  "width": 624.4,
+  "height": 853.0,
+  "left": {
+   "x": 37.1,
+   "end": 101.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.6,
+      51.5,
+      58.3,
+      65.2,
+      72.0,
+      79.0,
+      85.9,
+      92.7,
+      99.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 514.1,
+   "end": 577.3,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Temurah 26a:1",
+   "anchors": [
+    "Zevachim 30b:3"
+   ],
+   "label": "תמורה כו."
+  },
+  {
+   "ref": "Nedarim 69b:2",
+   "anchors": [
+    "Zevachim 30b:3"
+   ],
+   "label": "נדרים סט:"
+  },
+  {
+   "ref": "Zevachim 65a:2",
+   "anchors": [
+    "Zevachim 30b:10"
+   ],
+   "label": "זבחים סה."
+  },
+  {
+   "ref": "Menachot 12a:6",
+   "anchors": [
+    "Zevachim 30b:10"
+   ],
+   "label": "מנחות יב."
+  },
+  {
+   "ref": "Menachot 12b:18",
+   "anchors": [
+    "Zevachim 30b:10"
+   ],
+   "label": "מנחות יב:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "ref": "Meilah 17a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 41.9,
+   "end": 107.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      159.2,
+      166.4,
+      180.3,
+      188.1,
+      209.8,
+      231.4,
+      253.2,
+      289.3,
+      296.5,
+      303.7,
+      332.6,
+      354.2,
+      361.5,
+      390.3,
+      404.8,
+      412.0,
+      419.2,
+      426.4,
+      433.8,
+      462.6,
+      469.8,
+      505.9,
+      539.2,
+      563.7,
+      578.1,
+      585.4,
+      599.8,
+      607.0,
+      614.2,
+      628.8,
+      636.0,
+      643.2,
+      650.4,
+      701.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 542.3,
+   "end": 578.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      86.5,
+      101.0,
+      122.6,
+      129.8,
+      151.5,
+      158.7,
+      165.9,
+      173.3,
+      180.5,
+      194.9,
+      202.1,
+      209.4,
+      238.2,
+      245.4,
+      259.9,
+      433.3,
+      592.7,
+      650.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Rosh Hashanah 19a:5",
+   "anchors": [
+    "Meilah 17a:11"
+   ],
+   "label": "ראש השנה יט."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 2:9",
+   "anchors": [
+    "Meilah 17a:2"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 4:11",
+   "anchors": [
+    "Meilah 17a:2"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 2:7",
+   "anchors": [
+    "Meilah 17a:5",
+    "Meilah 17a:6"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 4:7",
+   "anchors": [
+    "Meilah 17a:5",
+    "Meilah 17a:6"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ד:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 4:13",
+   "anchors": [
+    "Meilah 17a:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ד:יג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 20:25",
+   "anchors": [
+    "Meilah 17a:1"
+   ],
+   "text": "והבדלתם בין הבהמה הטהרה לטמאה ובין העוף הטמא לטהר ולא תשקצו את נפשתיכם בבהמה ובעוף ובכל אשר תרמש האדמה אשר הבדלתי לכם לטמא",
+   "label": "ויקרא כ:כה"
+  },
+  {
+   "ref": "Leviticus 11:31",
+   "anchors": [
+    "Meilah 17a:5",
+    "Meilah 17a:10"
+   ],
+   "text": "אלה הטמאים לכם בכל השרץ כל הנגע בהם במתם יטמא עד הערב",
+   "label": "ויקרא יא:לא"
+  },
+  {
+   "ref": "Leviticus 11:29",
+   "anchors": [
+    "Meilah 17a:10"
+   ],
+   "text": "וזה לכם הטמא בשרץ השרץ על הארץ החלד והעכבר והצב למינהו",
+   "label": "ויקרא יא:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 21,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

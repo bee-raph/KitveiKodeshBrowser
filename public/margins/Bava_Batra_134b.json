@@ -1,0 +1,223 @@
+{
+ "ref": "Bava Batra 134b",
+ "scan": {
+  "width": 625.5,
+  "height": 854.1,
+  "left": {
+   "x": 41.0,
+   "end": 97.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.2,
+      55.9,
+      62.6,
+      69.2,
+      75.9,
+      82.6,
+      89.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.2,
+   "end": 579.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.1,
+      41.6,
+      55.9,
+      62.8,
+      69.6,
+      76.4,
+      83.3,
+      90.1,
+      97.0,
+      103.8,
+      110.6,
+      117.5,
+      124.3,
+      131.2,
+      138.0,
+      144.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 3:2",
+   "anchors": [
+    "Bava Batra 134b:2",
+    "Bava Batra 134b:3"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ג:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Bava Batra 134b:2",
+    "Bava Batra 134b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 157",
+   "anchors": [
+    "Bava Batra 134b:2",
+    "Bava Batra 134b:3"
+   ],
+   "label": "טור, אבן העזר קנז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 157:6",
+   "anchors": [
+    "Bava Batra 134b:2",
+    "Bava Batra 134b:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 12:5",
+   "anchors": [
+    "Bava Batra 134b:8"
+   ],
+   "label": "משנה תורה, הלכות גירושין יב:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Bava Batra 134b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 152",
+   "anchors": [
+    "Bava Batra 134b:8"
+   ],
+   "label": "טור, אבן העזר קנב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 152:1",
+   "anchors": [
+    "Bava Batra 134b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 12:2",
+   "anchors": [
+    "Bava Batra 134b:14"
+   ],
+   "label": "משנה תורה, הלכות עדות יב:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 214",
+   "anchors": [
+    "Bava Batra 134b:14"
+   ],
+   "label": "ספר מצוות גדול, לאוין ריד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 34",
+   "anchors": [
+    "Bava Batra 134b:14"
+   ],
+   "label": "טור, חושן משפט לד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 34:26",
+   "anchors": [
+    "Bava Batra 134b:14"
+   ],
+   "label": "שולחן ערוך, חושן משפט לד:כו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Kiddushin 3:8",
+   "anchors": [
+    "Bava Batra 134b:2"
+   ],
+   "label": "משנה קידושין ג:ח"
+  },
+  {
+   "ref": "Kiddushin 64a:13",
+   "anchors": [
+    "Bava Batra 134b:2"
+   ],
+   "label": "קידושין סד."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 14,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "ref": "Yevamot 58a",
+ "scan": {
+  "width": 627.3,
+  "height": 852.1,
+  "left": {
+   "x": 49.0,
+   "end": 107.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.3,
+      37.3,
+      50.7,
+      58.3,
+      65.7,
+      73.1,
+      80.8,
+      88.4,
+      95.7,
+      103.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.2,
+   "end": 592.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.2,
+      50.9,
+      58.3,
+      65.7,
+      73.1,
+      80.4,
+      87.8,
+      95.2,
+      102.6,
+      110.0,
+      117.3,
+      124.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      153.2,
+      163.8,
+      171.3,
+      178.9,
+      186.5,
+      194.0,
+      201.6,
+      209.1,
+      216.7,
+      224.3,
+      231.8,
+      239.4,
+      246.9,
+      254.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 4:16",
+   "anchors": [
+    "Yevamot 58a:10"
+   ],
+   "label": "משנה תורה, הלכות סוטה ד:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 2:2",
+   "anchors": [
+    "Yevamot 58a:11"
+   ],
+   "label": "משנה תורה, הלכות סוטה ב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 2:8",
+   "anchors": [
+    "Yevamot 58a:12"
+   ],
+   "label": "משנה תורה, הלכות סוטה ב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 3:17",
+   "anchors": [
+    "Yevamot 58a:12"
+   ],
+   "label": "משנה תורה, הלכות סוטה ג:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 2:5",
+   "anchors": [
+    "Yevamot 58a:14"
+   ],
+   "label": "משנה תורה, הלכות סוטה ב:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 151a:1",
+   "anchors": [
+    "Yevamot 58a:9"
+   ],
+   "label": "שבת קנא."
+  },
+  {
+   "ref": "Kiddushin 27b:6-7",
+   "anchors": [
+    "Yevamot 58a:10-11"
+   ],
+   "label": "קידושין כז:"
+  },
+  {
+   "ref": "Sotah 28a:1-2",
+   "anchors": [
+    "Yevamot 58a:12-13"
+   ],
+   "label": "סוטה כח."
+  },
+  {
+   "ref": "Shevuot 5a:9-10",
+   "anchors": [
+    "Yevamot 58a:12"
+   ],
+   "label": "שבועות ה."
+  },
+  {
+   "ref": "Sotah 47b:13",
+   "anchors": [
+    "Yevamot 58a:12"
+   ],
+   "label": "סוטה מז:"
+  },
+  {
+   "ref": "Sotah 24b:2-5",
+   "anchors": [
+    "Yevamot 58a:14-58b:1"
+   ],
+   "label": "סוטה כד:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:31",
+   "anchors": [
+    "Yevamot 58a:12"
+   ],
+   "text": "ונקה האיש מעון והאשה ההוא תשא את עונה",
+   "label": "במדבר ה:לא"
+  },
+  {
+   "ref": "Numbers 5:20",
+   "anchors": [
+    "Yevamot 58a:14"
+   ],
+   "text": "ואת כי שטית תחת אישך וכי נטמאת ויתן איש בך את שכבתו מבלעדי אישך",
+   "label": "במדבר ה:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 18,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 12,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 14,
+   "word": 18,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

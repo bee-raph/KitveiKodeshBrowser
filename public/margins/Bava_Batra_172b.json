@@ -1,0 +1,232 @@
+{
+ "ref": "Bava Batra 172b",
+ "scan": {
+  "width": 629.1,
+  "height": 852.5,
+  "left": {
+   "x": 36.7,
+   "end": 98.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.7,
+      51.1,
+      57.9,
+      64.7,
+      71.6,
+      78.4,
+      85.3,
+      92.1,
+      98.8,
+      105.4,
+      112.1,
+      118.7,
+      125.4,
+      132.1,
+      138.7,
+      147.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.0,
+   "end": 582.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.5,
+      38.1,
+      50.9,
+      57.9,
+      64.7,
+      71.8,
+      78.6,
+      85.4,
+      92.3,
+      99.3,
+      106.1,
+      113.0,
+      119.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 1:26",
+   "anchors": [
+    "Bava Batra 172b:1"
+   ],
+   "label": "משנה תורה, הלכות גירושין א:כו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Bava Batra 172b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 127",
+   "anchors": [
+    "Bava Batra 172b:1"
+   ],
+   "label": "טור, אבן העזר קכז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 127:7",
+   "anchors": [
+    "Bava Batra 172b:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר קכז:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 24:9",
+   "anchors": [
+    "Bava Batra 172b:4",
+    "Bava Batra 172b:7"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כד:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 172b:4",
+    "Bava Batra 172b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 50",
+   "anchors": [
+    "Bava Batra 172b:4"
+   ],
+   "label": "טור, חושן משפט נ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 50:1",
+   "anchors": [
+    "Bava Batra 172b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט נ:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 61",
+   "anchors": [
+    "Bava Batra 172b:4"
+   ],
+   "label": "טור, חושן משפט סא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 61:10",
+   "anchors": [
+    "Bava Batra 172b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט סא:י"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 49",
+   "anchors": [
+    "Bava Batra 172b:7"
+   ],
+   "label": "טור, חושן משפט מט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 49:7",
+   "anchors": [
+    "Bava Batra 172b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט מט:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 27a:6",
+   "anchors": [
+    "Bava Batra 172b:2-3"
+   ],
+   "label": "גיטין כז."
+  },
+  {
+   "ref": "Yevamot 61b:3",
+   "anchors": [
+    "Bava Batra 172b:2"
+   ],
+   "label": "יבמות סא:"
+  },
+  {
+   "ref": "Bava Metzia 20b:1",
+   "anchors": [
+    "Bava Batra 172b:2-3"
+   ],
+   "label": "בבא מציעא כ:"
+  },
+  {
+   "ref": "Bava Metzia 18b:1",
+   "anchors": [
+    "Bava Batra 172b:2-3"
+   ],
+   "label": "בבא מציעא יח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

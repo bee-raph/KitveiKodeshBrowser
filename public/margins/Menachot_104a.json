@@ -1,0 +1,252 @@
+{
+ "ref": "Menachot 104a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 42.1,
+   "end": 105.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.5,
+      38.1,
+      52.8,
+      59.9,
+      67.1,
+      74.1,
+      81.1,
+      88.3,
+      95.3,
+      102.3,
+      109.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.4,
+   "end": 580.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.1,
+      52.1,
+      59.1,
+      66.1,
+      73.2,
+      80.2,
+      87.6,
+      94.6,
+      101.6,
+      108.6,
+      115.6,
+      122.9,
+      129.9,
+      136.9,
+      143.9,
+      150.9,
+      157.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      203.6,
+      213.6,
+      220.6,
+      227.6,
+      235.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:12",
+   "anchors": [
+    "Menachot 104a:4"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:14",
+   "anchors": [
+    "Menachot 104a:5"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 2:2",
+   "anchors": [
+    "Menachot 104a:7"
+   ],
+   "label": "משנה תורה, הלכות שקלים ב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:1",
+   "anchors": [
+    "Menachot 104a:10"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:13",
+   "anchors": [
+    "Menachot 104a:15"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 77a:4",
+   "anchors": [
+    "Menachot 104a:3"
+   ],
+   "label": "שבת עז."
+  },
+  {
+   "ref": "Shabbat 64a:5",
+   "anchors": [
+    "Menachot 104a:3"
+   ],
+   "label": "שבת סד."
+  },
+  {
+   "ref": "Mishnah Eduyot 5:1",
+   "anchors": [
+    "Menachot 104a:3"
+   ],
+   "label": "משנה עדיות ה:א"
+  },
+  {
+   "ref": "Menachot 108a:7",
+   "anchors": [
+    "Menachot 104a:7"
+   ],
+   "label": "מנחות קח."
+  },
+  {
+   "ref": "Menachot 107a:11-12",
+   "anchors": [
+    "Menachot 104a:10-11"
+   ],
+   "label": "מנחות קז."
+  },
+  {
+   "ref": "Sifrei Bamidbar 107:3",
+   "anchors": [
+    "Menachot 104a:10-11"
+   ],
+   "label": "ספרי במדבר קז:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 15:13",
+   "anchors": [
+    "Menachot 104a:10",
+    "Menachot 104a:11"
+   ],
+   "text": "כל האזרח יעשה ככה את אלה להקריב אשה ריח ניחח ליהוה",
+   "label": "במדבר טו:יג"
+  },
+  {
+   "ref": "Numbers 28:14",
+   "anchors": [
+    "Menachot 104a:11"
+   ],
+   "text": "ונסכיהם חצי ההין יהיה לפר ושלישת ההין לאיל ורביעת ההין לכבש יין זאת עלת חדש בחדשו לחדשי השנה",
+   "label": "במדבר כח:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

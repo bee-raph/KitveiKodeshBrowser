@@ -1,0 +1,127 @@
+{
+ "ref": "Yevamot 14b",
+ "scan": {
+  "width": 628.0,
+  "height": 852.8,
+  "left": {
+   "x": 51.1,
+   "end": 111.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.4,
+      53.6,
+      61.4,
+      68.8,
+      76.1,
+      83.5,
+      92.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      119.4,
+      129.6,
+      136.9,
+      144.3,
+      151.7,
+      159.1,
+      166.5,
+      173.8,
+      182.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.0,
+   "end": 595.2,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 89b:11",
+   "anchors": [
+    "Yevamot 14b:1"
+   ],
+   "label": "כתובות פט:"
+  },
+  {
+   "ref": "Shabbat 23a:1",
+   "anchors": [
+    "Yevamot 14b:11"
+   ],
+   "label": "שבת כג."
+  },
+  {
+   "ref": "Yevamot 27a:14",
+   "anchors": [
+    "Yevamot 14b:16-15a:1"
+   ],
+   "label": "יבמות כז."
+  },
+  {
+   "ref": "Tosefta Yevamot 1:2",
+   "anchors": [
+    "Yevamot 14b:16-15a:2"
+   ],
+   "label": "תוספתא יבמות א:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Zechariah 8:19",
+   "anchors": [
+    "Yevamot 14b:10"
+   ],
+   "text": "כה אמר יהוה צבאות צום הרביעי וצום החמישי וצום השביעי וצום העשירי יהיה לבית יהודה לששון ולשמחה ולמעדים טובים והאמת והשלום אהבו",
+   "label": "זכריה ח:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 22,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

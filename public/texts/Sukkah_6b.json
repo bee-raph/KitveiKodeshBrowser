@@ -1,0 +1,825 @@
+{
+  "ref": "Sukkah 6b",
+  "prev": "Sukkah 6a",
+  "next": "Sukkah 7a",
+  "he": [
+    "דְּבַר תּוֹרָה, רוּבּוֹ וּמַקְפִּיד עָלָיו — חוֹצֵץ, וְשֶׁאֵינוֹ מַקְפִּיד עָלָיו — אֵינוֹ חוֹצֵץ. וְגָזְרוּ עַל רוּבּוֹ שֶׁאֵינוֹ מַקְפִּיד מִשּׁוּם רוּבּוֹ הַמַּקְפִּיד, וְעַל מִיעוּטוֹ הַמַּקְפִּיד מִשּׁוּם רוּבּוֹ הַמַּקְפִּיד.",
+    "וְלִיגְזַר נָמֵי עַל מִיעוּטוֹ שֶׁאֵינוֹ מַקְפִּיד מִשּׁוּם מִיעוּטוֹ הַמַּקְפִּיד, אִי נָמֵי מִשּׁוּם רוּבּוֹ שֶׁאֵינוֹ מַקְפִּיד!",
+    "הִיא גּוּפָא גְּזֵירָה, וַאֲנַן נֵיקוּם וְנִגְזֹר גְּזֵירָה לִגְזֵירָה?!",
+    "מְחִיצִין — הָא דַּאֲמַרַן. הָנִיחָא לְרַבִּי יְהוּדָה, אֶלָּא לְרַבִּי מֵאִיר — מַאי אִיכָּא לְמֵימַר?",
+    "כִּי אֲתַאי הִלְכְתָא — לְגוּד, וְלָבוּד, וְדוֹפֶן עֲקוּמָּה.",
+    "וְשֶׁאֵין לָהּ שָׁלֹשׁ דְּפָנוֹת.",
+    "תָּנוּ רַבָּנַן: שְׁתַּיִם כְּהִלְכָתָן, וּשְׁלִישִׁית אֲפִילּוּ טֶפַח. רַבִּי שִׁמְעוֹן אוֹמֵר: שָׁלֹשׁ כְּהִלְכָתָן, וּרְבִיעִית אֲפִילּוּ טֶפַח.",
+    "בְּמַאי קָמִיפַּלְגִי? רַבָּנַן סָבְרִי: יֵשׁ אֵם לַמָּסוֹרֶת, וְרַבִּי שִׁמְעוֹן סָבַר: יֵשׁ אֵם לַמִּקְרָא.",
+    "רַבָּנַן סָבְרִי: יֵשׁ אֵם לַמָּסוֹרֶת, ״בְּסֻכַּת״ ״בְּסֻכַּת״ ״בַּסֻּכּוֹת״ — הֲרֵי כָּאן אַרְבַּע.",
+    "דַּל חַד לְגוּפֵיהּ, פָּשׁוּ לְהוּ תְּלָתָא. שְׁתַּיִם כְּהִלְכָתָן, וַאֲתַאי הִלְכְתָא וּגְרַעְתַּהּ לִשְׁלִישִׁית וְאוֹקֵמְתַּהּ אַטֶּפַח.",
+    "רַבִּי שִׁמְעוֹן סָבַר: יֵשׁ אֵם לַמִּקְרָא, ״בַּסֻּכּוֹת״ ״בַּסֻּכּוֹת״ ״בַּסֻּכּוֹת״ — הֲרֵי כָּאן שֵׁשׁ, דַּל חַד קְרָא לְגוּפֵיהּ, פָּשׁוּ לְהוּ אַרְבַּע. שָׁלֹשׁ כְּהִלְכָתָן, אֲתַאי הִלְכְתָא וּגְרַעְתַּהּ לִרְבִיעִית וְאוֹקֵמְתַּהּ אַטֶּפַח.",
+    "וְאִי בָּעֵית אֵימָא: דְּכוּלֵּי עָלְמָא יֵשׁ אֵם לַמִּקְרָא, וְהָכָא בְּהָא קָמִיפַּלְגִי: מָר סָבַר: סְכָכָה בָּעֲיָא קְרָא, וּמָר סָבַר: סְכָכָה לָא בָּעֲיָא קְרָא.",
+    "וְאִיבָּעֵית אֵימָא: דְּכוּלֵּי עָלְמָא יֵשׁ אֵם לַמָּסוֹרֶת, וְהָכָא בְּהָא קָמִיפַּלְגִי: מָר סָבַר: כִּי אֲתַאי הִלְכְתָא — לְגָרֵעַ. וּמָר סָבַר: כִּי אֲתַאי הִלְכְתָא — לְהוֹסִיף.",
+    "וְאִיבָּעֵית אֵימָא: דְּכוּלֵּי עָלְמָא, כִּי אֲתַאי הִלְכְתָא — לְגָרֵעַ, וְיֵשׁ אֵם לַמָּסוֹרֶת. וְהָכָא בְּדוֹרְשִׁין תְּחִילּוֹת קָמִיפַּלְגִי: מָר סָבַר: דּוֹרְשִׁין תְּחִילּוֹת, וּמַר סָבַר: אֵין דּוֹרְשִׁין תְּחִילּוֹת.",
+    "רַב מַתְנָה אָמַר: טַעְמֵיהּ דְּרַבִּי שִׁמְעוֹן מֵהָכָא: ״וְסוּכָּה תִּהְיֶה לְצֵל יוֹמָם מֵחוֹרֶב וּלְמַחְסֶה וּלְמִסְתּוֹר מִזֶּרֶם וּמִמָּטָר״.",
+    "וְאוֹתוֹ טֶפַח הֵיכָן מַעֲמִידוֹ? אָמַר רַב: מַעֲמִידוֹ כְּנֶגֶד הַיּוֹצֵא.",
+    "אָמְרִי לֵיהּ רַב כָּהֲנָא וְרַב אַסִּי לְרַב:"
+  ],
+  "commentary": [
+    {
+      "ref": "Rashi on Sukkah 6b:1:1",
+      "he": "דבר תורה - הלכה למשה מסיני:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:1:2",
+      "he": "רובו - רוב שערו מטונף בטיט או קשור אחת אחת ומקפיד עליו חוצץ:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:1:3",
+      "he": "אין מקפיד עליו - הוה ליה כגופיה הואיל ואין סופו ליטלו ובטיל לגביה ולא חייץ:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:1:4",
+      "he": "וגזרו על רובו שאינו מקפיד - הואיל והוי רוב ודמי במקצת לחציצה דאורייתא:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:1:5",
+      "he": "ועל מיעוטו המקפיד - הואיל ודמי ליה בהקפדה:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:3:1",
+      "he": "גזרה - לאו הלכה למשה מסיני הוא אלא גזירה מדרבנן ורובו המקפיד לחודיה הוא דהוי הלכה למשה מסיני:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:4:1",
+      "he": "הא דאמרן - לגובה עשרה:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:4:2",
+      "he": "הניחא לרבי יהודה - דלא נפקא ליה מקראי איצטריך הלכתא:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:5:1",
+      "he": "לגוד - להיכא דצריך למיגד או גוד אחית או אסיק כגון אכסדרה בבקעה דאמרינן בה פי תקרה יורד וסותם:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:5:2",
+      "he": "ולבוד - פחות מג':"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:5:3",
+      "he": "דופן עקומה - פחות מד' אמות:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:7:1",
+      "he": "שתים כהלכתן - מזרחית וצפונית כמין גאם או דרומית ומערבית: <img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHUAAAByCAYAAABtAZ4EAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEtSURBVHhe7dExCsNAEATB+/+nT7HxglJtUwWTTNrnkiNqkKhBogb9RT3n/Ix9RA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUIFGDRA0SNUjUoNeo9u1NRF2+iajLNxF1+Sbzy2qiBokaJGqQqEGi5tz7ADEf7ORpp/m7AAAAAElFTkSuQmCC\">"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:7:2",
+      "he": "כהלכתן - כשיעור משך סוכה:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:8:1",
+      "he": "יש אם למסורת - כמה שכתב משה ומסר בספר תורה לישראל היא האם והעיקר ולא כמו שהוא נקרא:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:9:1",
+      "he": "בסכת תשבו ישבו בסכת כי בסכות הושבתי חד מלא ותרין חסרין:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:9:2",
+      "he": "בסכת - משמע חדא:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:10:1",
+      "he": "לגופיה - דאין דורשין תחילות פסוק הנאמר ראשון אינו לדרשה אלא למשמעי אתא:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:10:2",
+      "he": "הילכתא - הא דאמרינן לעיל הלכה למשה מסיני להכי נמי אתמר ליה הלכתא למחיצות למיגרעיה לשלישית דופן סוכה ולמיסגי ליה בטפח:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:12:1",
+      "he": "סככה לא בעי קרא - דממשמעותא דגופיה נפקא דסוכה בלא סכך לא מקרייא:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:14:1",
+      "he": "דורשין תחילות - לדרשה הוו להו ארבעה:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:15:1",
+      "he": "למחסה ולמסתור וגו' - ובלא ארבע מחיצות לאו מחסה מזרם הוא שהרוח משיב את הזרם דרך דופן הפרוץ:"
+    },
+    {
+      "ref": "Rashi on Sukkah 6b:16:1",
+      "he": "כנגד היוצא - מקום שהמחיצה כלה באיזה שירצה אם השתים מזרחית צפונית יעשה הטפח בסוף הצפונית במקצועו לצד מערב <img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAH0AAAB5CAYAAAAUES4zAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFCSURBVHhe7dHBCcAwEANB99+0A8EFHPnFOwMqQOza5IgeJHqQ6EGiB4keJHrQKPpay36wKdEv2pToF21K9Is29Sk6/yZ6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHiR6kOhBogeJHvQp+o0rEf2sRPSzEtHPSlpveYkeJHqQ6EGiB4keJHqQ6EGi5+z9AA8MUO4mDfC+AAAAAElFTkSuQmCC\"> או במזרחית לצד דרום: <img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHQAAAByCAYAAACCw/U6AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFuSURBVHhe7dHBacAAEMRA99+08zeEyzMrRqAK5nmVCmgsoLGAxvoV9HkeD/wN6PjfgI7/Dej43/4Mqv/R5QJ0rMsF6FiXC9CxLhegY10uQMe6XICOdbkAHetyATrW5QJ0rMsF6FiXC9CxLhegY10uQMe6XICOdbkAHetyATrW5QJ0rMsF6FiXC9CxLhegY10uQMe6XICOdbkAHetyATrW5QJ0rMsF6FiXC9CxLhegY10uQMe6XICOdbkAHetyATrW5QJ0rMsF6FiXC9CxLhegsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsYDGAhoLaCygsUjFAhoLaCygsYCmet8fh46EI6+5nD8AAAAASUVORK5CYII=\">"
+    },
+    {
+      "ref": "Tosafot on Sukkah 6b:1:1",
+      "he": "דבר תורה רובו ומקפיד עליו חוצץ. י\"מ דהכא איירי בשער אבל בבשר חוצץ אפילו מיעוטו שאינו מקפיד וקשה לר\"ת מהא דאמרינן פרק הערל (יבמות דף עח. שם) נכרית מעוברת שנתגיירה בנה אין צריך טבילה ופריך אמאי וכי תימא משום דרבי יצחק האמר רב כהנא לא שנו אלא רובו אבל כולו חוצץ והשתא דעדיפא הוה ליה לאקשויי דבבשר אפילו משהו ואפילו אינו מקפיד חוצץ ועוד מדקיהיב שיעורא בחציצה במסכת מקואות (פ\"ט מ\"ה) ומייתי לה בסוף אלו קשרים (שבת דף קיד.) על המרדעת רשב\"ג אומר עד כאיסר האיטלקי עוד מייתי התם של בנאים של תלמידי חכמים מצד אחד חוצץ ושל בור משני צדדין ובזבחים בסוף דם חטאת (זבחים דף צח:) דם על בגדו חוצץ ואם טבח הוא אינו חוצץ רבב על בגדו חוצץ ואם מוכר רבב הוא אינו חוצץ וא\"ת כיון דאתא הלכתא לרובו ולא למעוטו א\"כ קרא למאי אתא דדרשינן בשרו שלא יהא דבר חוצץ בינו לבין המים וי\"ל דאצטריך לבית הסתרים כדאיתא בפרק קמא דקדושין (דף כה.):"
+    },
+    {
+      "ref": "Tosafot on Sukkah 6b:8:1",
+      "he": "ורבי שמעון סבר יש אם למקרא. כולהו מודו דדרשינן מקרא ומסורת דלא על חנם נכתב כן אלא במילתא דמיכחשי אהדדי פליגי דמר סבר מקרא עיקר כדאשכחן ר\"ע בריש סנהדרין (דף ד.) דסבר יש אם למקרא ובפ' כל שעה (פסחים דף לו.) גבי לחם עוני דדריש מקרא ומסורת ובפ' לולב הגזול (לקמן סוכה דף לד:) תנן ר\"ע אומר כשם שלולב אחד ואתרוג אחד כך כו' ודרשינן בגמרא [דף לב.] לולב אחד מדכתיב כפת חסר וי\"ו וכן ר\"ש דסבר הכא יש אם למקרא ובפ' קמא דקדושין (דף יח:) גבי בבגדו בה דריש מקרא ומסורת ומיהו קשה דלרבי עקיבא דלא דריש התם אלא מקרא לחוד ואמאי לא דריש תרוייהו כר' שמעון כדאמרינן גבי לחם עוני ועוד אשכחן ר\"ע דסבר יש אם למקרא ולקמן בסמוך [סוכה דף ז:] מכשיר ר\"ע סוכה בראש הספינה ומוכח שמעתא משום דקסבר סוכה דירת עראי בעינן אלמא לא בעי ג' כהלכתן דחד טעמא הוא כדקאמרי' בההוא שמעתא (דרשב\"ג) דפליג אדר ע שוין בסוכה דדירת קבע בעינן א\"כ סבר ר\"ע יש אם למסורת ומיהו בזה יש לומר כמו שאפרש לקמן דהאי דקאמר כולהו סבירא להו סוכה דירת קבע בעינן לא בשביל שיהו שוין אבל עוד קשה דהא ר\"ע ור\"ש דסברי יש אם למקרא ומחייבי אחתיכה אחת בפרק דם שחיטה (בכריתות דף כב:) גבי חתיכה של חולין וחתיכה של קדש בא אחד ואכל את הראשונה ובא אחר ואכל את השניה זה מביא אשם תלוי וזה מביא אשם תלוי דברי ר\"ע ר\"ש אומר שניהם מביאין אשם אחד וכן גבי חלב ושומן אלמא לא בעינן חתיכה משתי חתיכות ומאן דבעי חתיכה משתי חתיכות אמרינן בפרק ספק אכל (שם דף יז:) משום דמצות קרינא ביה ומאן דמחייב סבר יש אם למסורת מצת כתיב ואין לפרש ההיא דדם שחיטה בשתי חתיכות גדולות שאכל זה מזו כזית וזה מזו כזית דתרווייהו שתי מצות דעל כרחך טעמא משום דלא בעי חתיכה משתי חתיכות כדמוכח התם בשילהי פירקין בגמרא גבי ר' יוסי דקאמר חתיכה משתי חתיכות איכא בינייהו ואין לומר דכיון דהוו לכתחילה שנים חשוב מצות משום דאיקבע איסורא דהא רב נחמן הוא דקאמר הכי בריש פרק ספק אכל (שם יח.) אבל רבה דמפרש טעמא משום דמצות קרינן בה לית ליה כלל כדמוכח התם ועוד קשיא מדר' שמעון להאי לישנא דאמרינן הכא דכולי עלמא יש אם למסורת ובסוף פרק כיצד צולין (פסחים דף פו:) גבי בבית אחד יאכל קסבר יש אם למקרא ועוד קשה דלקמן (סוכה דף ט:) פסלינן לכ\"ע סוכה תחת סוכה מדכתיב בסכת ולא אמרינן יש אם למקרא: [וע\"ע תוס' לקמן (סוכה לב.) ד\"ה כפת ותוס' סנהדרין ד. ד\"ה כולהו ותוס' זבחים מ. ד\"ה לא נצרכה ותוס' נדה טו. ד\"ה לא ותוס' פסחים לו. ד\"ה עוני]"
+    },
+    {
+      "ref": "Tosafot on Sukkah 6b:14:1",
+      "he": "בדורשין תחילות קמיפלגי. ומשמע דלכולי עלמא סככה לא בעי קרא ואפילו הכי דל חד לגופיה ולא מוקמינן ליה למנינא למאן דלא דריש תחילות ולא כמו שפי' הקונטרס בריש סנהדרין (דף ג:) גבי תלתא אלהים כתיבי בפרשה דפי' אין דורשין תחילות משום דאצטריך למומחה ועוד קשיא לפי' למאי דמסיק התם דלכולי עלמא אין דורשין תחילות ואמר ליה ר' יאשיה א\"כ נכתוב קרא אל השופט דאי משופט לא הוה ידעינן מומחה כמו שפי' שם בקונטרס עצמו ור' (יוחנן) (עצמו) לישנא דעלמא נקט כדאמרי אינשי מאן דאית ליה דינא ליקרב לגבי דיינא הרגיל ולא לגבי הדיוט וכיון דמשופט לא ממעט הדיוט א\"כ הוי אתי למניינא אלא ודאי אפילו לא איצטריך למומחה אפילו הכי דל חד לגופיה דאין דורשין תחילות וכל הני דבריש סנהדרין (דף ד:) דקרנות קרנת לטוטפות לטטפת ועשרה כהנים דסוף פרק קמא דסנהדרין (דף יד:) צריך לדקדק דדרשינן כולהו למניינא ולא אמרינן דאין דורשין תחילות:"
+    },
+    {
+      "ref": "Tosafot on Sukkah 6b:15:1",
+      "he": "וסוכה תהיה לצל. בירושלמי אמרינן טעמא דר\"ש מן הדא קרייה וסוכה תהיה לצל יומם מחורב הרי אחת למחסה ולמסתור הרי שנים מזרם וממטר שנים ורבנן אמרי מזרם וממטר אחת:"
+    }
+  ],
+  "links": [
+    {
+      "refs": [
+        "Sukkah 2a:1",
+        "Sukkah 6b"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 3a:7",
+        "Sukkah 6b"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 5b:11",
+        "Sukkah 6b:4"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Eruvin 4b:3",
+        "Sukkah 6b:1"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:1",
+        "Yevamot 78a"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Niddah 67b",
+        "Sukkah 6b:1"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Beitzah 3a:1",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Shabbat 11b",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Shabbat 21a:8",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Eruvin 4b",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Eruvin 99a:4",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:3",
+        "Yoma 11a"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:3",
+        "Yoma 44b"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:3",
+        "Yevamot 109a"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Avodah Zarah 21a:2",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Chullin 85b",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Chullin 104a:3",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Niddah 67b",
+        "Sukkah 6b:3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Shabbat 97a",
+        "Sukkah 6b:5"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:7",
+        "Sukkah 7b:14"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sanhedrin 4a",
+        "Sukkah 6b:7"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Niddah 26a",
+        "Sukkah 6b:7"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 18b:1",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sanhedrin 4a",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Pesachim 86b",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bekhorot 34a",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Keritot 17b",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Makkot 7b",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sanhedrin 4b",
+        "Sukkah 6b:12"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sanhedrin 3b",
+        "Sukkah 6b:14"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:1:1",
+        "Sukkah 6b:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:1:2",
+        "Sukkah 6b:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:1:3",
+        "Sukkah 6b:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:1:4",
+        "Sukkah 6b:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:1:5",
+        "Sukkah 6b:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:3:1",
+        "Sukkah 6b:3"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:4:1",
+        "Sukkah 6b:4"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:4:2",
+        "Sukkah 6b:4"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:5:1",
+        "Sukkah 6b:5"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:5:2",
+        "Sukkah 6b:5"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:5:3",
+        "Sukkah 6b:5"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:7:1",
+        "Sukkah 6b:7"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:7:2",
+        "Sukkah 6b:7"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:8:1",
+        "Sukkah 6b:8"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:9:1",
+        "Sukkah 6b:9"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:9:2",
+        "Sukkah 6b:9"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:10:1",
+        "Sukkah 6b:10"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:10:2",
+        "Sukkah 6b:10"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:12:1",
+        "Sukkah 6b:12"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:14:1",
+        "Sukkah 6b:14"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:15:1",
+        "Sukkah 6b:15"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Rashi on Sukkah 6b:16:1",
+        "Sukkah 6b:16"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:1",
+        "Tosafot on Sukkah 6b:1:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:8",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:14",
+        "Tosafot on Sukkah 6b:14:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:15",
+        "Tosafot on Sukkah 6b:15:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:12",
+        "Yevamot 53a:4"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Shabbat 125b:6",
+        "Sukkah 6b:12"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Batra 62a:2-3",
+        "Sukkah 6b:16-7a:1"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Pesachim 86b:2",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Eruvin 4b:11-13",
+        "Sukkah 6b:2-4"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 48a:2",
+        "Sukkah 6b:12"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 69b:4",
+        "Sukkah 6b:12"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Makkot 7b:19",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Ketubot 84b:6",
+        "Sukkah 6b:12"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Metzia 57a:8",
+        "Sukkah 6b:12"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sanhedrin 3b:4",
+        "Sukkah 6b:14"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:2-3",
+        "Yevamot 21b:5-6"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sukkah 6b:12",
+        "Yoma 59a:2"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Sanhedrin 4a:11-13",
+        "Sukkah 6b:7-11"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 18b:2",
+        "Sukkah 6b:8"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Pesachim 36a:4",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Pesachim 86b:1",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Keritot 22b:25",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 34b:2",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 9b:8",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 6b:7",
+        "Tosafot on Sukkah 16b:12:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Sukkah 6b:1:1",
+        "Yevamot 78a:19"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Shabbat 114a:5",
+        "Tosafot on Sukkah 6b:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Sukkah 6b:1:1",
+        "Zevachim 98b:3"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 32a",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 25a:13",
+        "Tosafot on Sukkah 6b:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 18b:2",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sanhedrin 14b:11",
+        "Tosafot on Sukkah 6b:14:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Pesachim 36a:7:1",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sanhedrin 4b",
+        "Tosafot on Sukkah 6b:14:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Niddah 15a:2:1",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Sanhedrin 4a:2:1",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sanhedrin 4a:2",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 6b:9",
+        "Tosafot on Shabbat 7b:4:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 6b",
+        "Tosafot on Sanhedrin 4a:2:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 6b",
+        "Tosafot on Sanhedrin 3b:3:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Sukkah 6b:9",
+        "Tosafot on Zevachim 37b:16:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Pesachim 36a:7",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Keritot 22b:26",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Pesachim 86b:2",
+        "Tosafot on Sukkah 6b:8:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Sukkah 6b:1:1",
+        "Yevamot 78a:20"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Sukkah 6b:8:1",
+        "Tosafot on Zevachim 40a:3:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Tosafot on Sukkah 6b:1:1",
+        "Yevamot 78b:1"
+      ],
+      "type": ""
+    }
+  ]
+}

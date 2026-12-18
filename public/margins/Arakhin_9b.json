@@ -1,0 +1,253 @@
+{
+ "ref": "Arakhin 9b",
+ "scan": {
+  "width": 626.8,
+  "height": 851.8,
+  "left": {
+   "x": 42.7,
+   "end": 110.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.0,
+      61.8,
+      68.4,
+      75.3,
+      82.1,
+      89.0,
+      95.8,
+      102.6,
+      109.5,
+      116.3,
+      123.2,
+      130.0,
+      137.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.3,
+   "end": 586.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.8,
+      48.1,
+      61.6,
+      68.4,
+      75.3,
+      82.1,
+      89.0,
+      95.8,
+      102.8,
+      109.7,
+      116.5,
+      123.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Arakhin 1:4",
+   "anchors": [
+    "Arakhin 9b:2"
+   ],
+   "label": "תוספתא ערכין א:ד"
+  },
+  {
+   "ref": "Shabbat 87b:7",
+   "anchors": [
+    "Arakhin 9b:7-8"
+   ],
+   "label": "שבת פז:"
+  },
+  {
+   "ref": "Sukkah 54b:10",
+   "anchors": [
+    "Arakhin 9b:7-8"
+   ],
+   "label": "סוכה נד:"
+  },
+  {
+   "ref": "Rosh Hashanah 6b:11",
+   "anchors": [
+    "Arakhin 9b:7-8"
+   ],
+   "label": "ראש השנה ו:"
+  },
+  {
+   "ref": "Rosh Hashanah 20a:19",
+   "anchors": [
+    "Arakhin 9b:7-8"
+   ],
+   "label": "ראש השנה כ."
+  },
+  {
+   "ref": "Rosh Hashanah 6b:10",
+   "anchors": [
+    "Arakhin 9b:12-13"
+   ],
+   "label": "ראש השנה ו:"
+  },
+  {
+   "ref": "Rosh Hashanah 19b:14",
+   "anchors": [
+    "Arakhin 9b:13"
+   ],
+   "label": "ראש השנה יט:"
+  },
+  {
+   "ref": "Nazir 8b:6",
+   "anchors": [
+    "Arakhin 9b:14"
+   ],
+   "label": "נזיר ח:"
+  },
+  {
+   "ref": "Tosefta Nazir 1:3",
+   "anchors": [
+    "Arakhin 9b:14"
+   ],
+   "label": "תוספתא נזיר א:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sanctification of the New Month 4:17",
+   "anchors": [
+    "Arakhin 9b:1"
+   ],
+   "label": "משנה תורה, הלכות קידוש החודש ד:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Sanctification of the New Month 8:7",
+   "anchors": [
+    "Arakhin 9b:7"
+   ],
+   "label": "משנה תורה, הלכות קידוש החודש ח:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sanctification of the New Month 6:4",
+   "anchors": [
+    "Arakhin 9b:12"
+   ],
+   "label": "משנה תורה, הלכות קידוש החודש ו:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sanctification of the New Month 8:6",
+   "anchors": [
+    "Arakhin 9b:12"
+   ],
+   "label": "משנה תורה, הלכות קידוש החודש ח:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:7",
+   "anchors": [
+    "Arakhin 9b:14"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 8,
+   "items": [
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

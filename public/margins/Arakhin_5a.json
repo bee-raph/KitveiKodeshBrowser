@@ -1,0 +1,338 @@
+{
+ "ref": "Arakhin 5a",
+ "scan": {
+  "width": 624.1,
+  "height": 851.9,
+  "left": {
+   "x": 49.3,
+   "end": 111.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.8,
+      47.9,
+      61.2,
+      68.2,
+      75.0,
+      81.9,
+      88.7,
+      95.5,
+      102.4,
+      109.2,
+      116.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.0,
+   "end": 590.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.7,
+      60.8,
+      67.6,
+      74.8,
+      81.7,
+      88.5,
+      95.4,
+      102.2,
+      108.9,
+      115.5,
+      122.2,
+      128.8,
+      135.5,
+      142.2,
+      148.8,
+      155.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      180.7,
+      191.2,
+      198.0,
+      204.9,
+      211.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Bechukotai, Chapter 9 1",
+   "anchors": [
+    "Arakhin 5a:1"
+   ],
+   "label": "ספרא א"
+  },
+  {
+   "ref": "Chullin 135a:18",
+   "anchors": [
+    "Arakhin 5a:4"
+   ],
+   "label": "חולין קלה."
+  },
+  {
+   "ref": "Temurah 11b:8",
+   "anchors": [
+    "Arakhin 5a:4"
+   ],
+   "label": "תמורה יא:"
+  },
+  {
+   "ref": "Shevuot 11a:9",
+   "anchors": [
+    "Arakhin 5a:6-7"
+   ],
+   "label": "שבועות יא."
+  },
+  {
+   "ref": "Sanhedrin 88a:3-4",
+   "anchors": [
+    "Arakhin 5a:17-18"
+   ],
+   "label": "סנהדרין פח."
+  },
+  {
+   "ref": "Sanhedrin 15a:1",
+   "anchors": [
+    "Arakhin 5a:21"
+   ],
+   "label": "סנהדרין טו."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 15:2",
+   "anchors": [
+    "Arakhin 5a:2",
+    "Arakhin 5a:4"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טו:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:14",
+   "anchors": [
+    "Arakhin 5a:7"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:17",
+   "anchors": [
+    "Arakhin 5a:10"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:19",
+   "anchors": [
+    "Arakhin 5a:13",
+    "Arakhin 5a:15"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:9",
+   "anchors": [
+    "Arakhin 5a:16"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין א:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:3",
+   "anchors": [
+    "Arakhin 5a:21"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין א:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:9",
+   "anchors": [
+    "Arakhin 5a:1",
+    "Arakhin 5a:3"
+   ],
+   "text": "ואם בהמה אשר יקריבו ממנה קרבן ליהוה כל אשר יתן ממנו ליהוה יהיה קדש",
+   "label": "ויקרא כז:ט"
+  },
+  {
+   "ref": "Leviticus 27:16",
+   "anchors": [
+    "Arakhin 5a:15"
+   ],
+   "text": "ואם משדה אחזתו יקדיש איש ליהוה והיה ערכך לפי זרעו זרע חמר שערים בחמשים שקל כסף",
+   "label": "ויקרא כז:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 13,
+   "word": 2,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 15,
+   "word": 18,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

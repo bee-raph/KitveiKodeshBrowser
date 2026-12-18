@@ -1,0 +1,282 @@
+{
+ "ref": "Bava Metzia 82a",
+ "scan": {
+  "width": 622.6,
+  "height": 854.1,
+  "left": {
+   "x": 57.6,
+   "end": 113.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.4,
+      49.2,
+      62.4,
+      69.6,
+      76.8,
+      84.0,
+      91.2,
+      98.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      126.1,
+      136.0,
+      143.2,
+      150.4,
+      157.6,
+      164.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 540.9,
+   "end": 598.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.1,
+      61.9,
+      69.1,
+      76.3,
+      83.5,
+      90.7,
+      97.9,
+      105.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Hiring 10:1",
+   "anchors": [
+    "Bava Metzia 82a:6",
+    "Bava Metzia 82a:7"
+   ],
+   "label": "משנה תורה, הלכות שכירות י:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 89",
+   "anchors": [
+    "Bava Metzia 82a:6",
+    "Bava Metzia 82a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין פט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 72",
+   "anchors": [
+    "Bava Metzia 82a:6",
+    "Bava Metzia 82a:7"
+   ],
+   "label": "טור, חושן משפט עב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:2",
+   "anchors": [
+    "Bava Metzia 82a:6",
+    "Bava Metzia 82a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט עב:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Bava Metzia 6:7",
+   "anchors": [
+    "Bava Metzia 82a:2"
+   ],
+   "label": "משנה בבא מציעא ו:ז"
+  },
+  {
+   "ref": "Shevuot 43b:5",
+   "anchors": [
+    "Bava Metzia 82a:5"
+   ],
+   "label": "שבועות מג:"
+  },
+  {
+   "ref": "Pesachim 31b:1",
+   "anchors": [
+    "Bava Metzia 82a:6-7"
+   ],
+   "label": "פסחים לא:"
+  },
+  {
+   "ref": "Shevuot 44a:2-44b:2",
+   "anchors": [
+    "Bava Metzia 82a:6-82b:1"
+   ],
+   "label": "שבועות מד."
+  },
+  {
+   "ref": "Bava Metzia 114b:7",
+   "anchors": [
+    "Bava Metzia 82a:8"
+   ],
+   "label": "בבא מציעא קיד:"
+  },
+  {
+   "ref": "Bava Metzia 29a:2-3",
+   "anchors": [
+    "Bava Metzia 82a:9-10"
+   ],
+   "label": "בבא מציעא כט."
+  },
+  {
+   "ref": "Sotah 8b:3",
+   "anchors": [
+    "Bava Metzia 82a:10"
+   ],
+   "label": "סוטה ח:"
+  },
+  {
+   "ref": "Sanhedrin 45a:9",
+   "anchors": [
+    "Bava Metzia 82a:10"
+   ],
+   "label": "סנהדרין מה."
+  },
+  {
+   "ref": "Yevamot 67b:3",
+   "anchors": [
+    "Bava Metzia 82a:10"
+   ],
+   "label": "יבמות סז:"
+  },
+  {
+   "ref": "Bava Kamma 90a:2",
+   "anchors": [
+    "Bava Metzia 82a:10"
+   ],
+   "label": "בבא קמא צ."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 24:13",
+   "anchors": [
+    "Bava Metzia 82a:7"
+   ],
+   "text": "השב תשיב לו את העבוט כבא השמש ושכב בשלמתו וברכך ולך תהיה צדקה לפני יהוה אלהיך",
+   "label": "דברים כד:יג"
+  },
+  {
+   "ref": "Exodus 24:13",
+   "anchors": [
+    "Bava Metzia 82a:7"
+   ],
+   "text": "ויקם משה ויהושע משרתו ויעל משה אל הר האלהים",
+   "label": "שמות כד:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

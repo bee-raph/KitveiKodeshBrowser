@@ -1,0 +1,207 @@
+{
+ "ref": "Menachot 85a",
+ "scan": {
+  "width": 624.4,
+  "height": 853.0,
+  "left": {
+   "x": 40.3,
+   "end": 98.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      39.8,
+      54.3,
+      61.3,
+      68.3,
+      75.4,
+      82.4,
+      89.4,
+      96.4,
+      121.7,
+      131.5,
+      138.5,
+      145.6,
+      152.6,
+      159.6,
+      166.6,
+      173.6,
+      180.7,
+      187.7,
+      194.7,
+      201.7,
+      208.7,
+      215.8,
+      222.8,
+      229.8,
+      236.8,
+      243.8,
+      250.9,
+      257.9,
+      264.9,
+      271.9,
+      278.9,
+      286.0,
+      293.0,
+      300.0,
+      314.8,
+      321.8,
+      328.8,
+      335.8,
+      342.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.9,
+   "end": 580.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      54.1,
+      61.1,
+      68.2,
+      75.2,
+      82.2,
+      89.2,
+      96.2,
+      103.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 2:9",
+   "anchors": [
+    "Menachot 85a:2"
+   ],
+   "label": "משנה תורה, הלכות ביכורים ושאר מתנות כהונה שבגבולין ב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 6:12",
+   "anchors": [
+    "Menachot 85a:4",
+    "Menachot 85a:6"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ו:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 7:4",
+   "anchors": [
+    "Menachot 85a:5"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 6:11",
+   "anchors": [
+    "Menachot 85a:7"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ו:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shemot Rabbah 9:7",
+   "anchors": [
+    "Menachot 85a:3"
+   ],
+   "label": "שמות רבה ט:ז"
+  },
+  {
+   "ref": "Tosefta Menachot 9:1",
+   "anchors": [
+    "Menachot 85a:5"
+   ],
+   "label": "תוספתא מנחות ט:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 7:10-12",
+   "anchors": [
+    "Menachot 85a:3"
+   ],
+   "text": "ויבא משה ואהרן אל פרעה ויעשו כן כאשר צוה יהוה וישלך אהרן את מטהו לפני פרעה ולפני עבדיו ויהי לתנין ויקרא גם פרעה לחכמים ולמכשפים ויעשו גם הם חרטמי מצרים בלהטיהם כן וישליכו איש מטהו ויהיו לתנינם ויבלע מטה אהרן את מטתם",
+   "label": "שמות ז:י-יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

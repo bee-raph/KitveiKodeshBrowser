@@ -1,0 +1,91 @@
+{
+ "ref": "Nedarim 52a",
+ "scan": {
+  "width": 629.3,
+  "height": 852.7,
+  "left": {
+   "x": 46.6,
+   "end": 103.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.9,
+      39.9,
+      52.2,
+      59.9,
+      67.7,
+      75.4,
+      102.5,
+      113.2,
+      120.8,
+      128.3,
+      142.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.6,
+   "end": 586.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.2,
+      59.9,
+      67.5,
+      75.0,
+      82.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 5:11",
+   "anchors": [
+    "Nedarim 52a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 52a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 216",
+   "anchors": [
+    "Nedarim 52a:2"
+   ],
+   "label": "טור, יורה דעה רטז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 216:9",
+   "anchors": [
+    "Nedarim 52a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטז:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

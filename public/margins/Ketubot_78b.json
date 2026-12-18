@@ -1,0 +1,197 @@
+{
+ "ref": "Ketubot 78b",
+ "scan": {
+  "width": 630.0,
+  "height": 851.2,
+  "left": {
+   "x": 41.9,
+   "end": 97.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      52.1,
+      59.3,
+      66.5,
+      73.7,
+      80.9,
+      88.1,
+      95.3,
+      122.5,
+      132.2,
+      139.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.1,
+   "end": 581.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      38.6,
+      51.7,
+      58.9,
+      66.1,
+      73.3,
+      80.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 22:7",
+   "anchors": [
+    "Ketubot 78b:9"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 22:8",
+   "anchors": [
+    "Ketubot 78b:9",
+    "Ketubot 78b:10"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:ח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 90",
+   "anchors": [
+    "Ketubot 78b:9",
+    "Ketubot 78b:10"
+   ],
+   "label": "טור, אבן העזר צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:9",
+   "anchors": [
+    "Ketubot 78b:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:11",
+   "anchors": [
+    "Ketubot 78b:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 108a:11",
+   "anchors": [
+    "Ketubot 78b:2"
+   ],
+   "label": "יבמות קח."
+  },
+  {
+   "ref": "Ketubot 101a:4",
+   "anchors": [
+    "Ketubot 78b:2"
+   ],
+   "label": "כתובות קא."
+  },
+  {
+   "ref": "Bava Batra 139b:2",
+   "anchors": [
+    "Ketubot 78b:8"
+   ],
+   "label": "בבא בתרא קלט:"
+  },
+  {
+   "ref": "Bava Kamma 88b:1",
+   "anchors": [
+    "Ketubot 78b:8"
+   ],
+   "label": "בבא קמא פח:"
+  },
+  {
+   "ref": "Ketubot 50a:11",
+   "anchors": [
+    "Ketubot 78b:8"
+   ],
+   "label": "כתובות נ."
+  },
+  {
+   "ref": "Bava Batra 50a:4",
+   "anchors": [
+    "Ketubot 78b:8"
+   ],
+   "label": "בבא בתרא נ."
+  },
+  {
+   "ref": "Bava Metzia 96b:9",
+   "anchors": [
+    "Ketubot 78b:8"
+   ],
+   "label": "בבא מציעא צו:"
+  },
+  {
+   "ref": "Bava Metzia 35a:15",
+   "anchors": [
+    "Ketubot 78b:8"
+   ],
+   "label": "בבא מציעא לה."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "ref": "Nedarim 82b",
+ "scan": {
+  "width": 629.1,
+  "height": 850.5,
+  "left": {
+   "x": 41.2,
+   "end": 104.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.0,
+      53.1,
+      60.5,
+      67.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.9,
+   "end": 581.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.6,
+      53.3,
+      60.6,
+      68.0,
+      75.4,
+      82.8,
+      90.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 12:6",
+   "anchors": [
+    "Nedarim 82b:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:ו"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 82b:2"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:63",
+   "anchors": [
+    "Nedarim 82b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:סג"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 12:19",
+   "anchors": [
+    "Nedarim 82b:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 82b:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nazir 21b:10",
+   "anchors": [
+    "Nedarim 82b:4-83a:1"
+   ],
+   "label": "נזיר כא:"
+  },
+  {
+   "ref": "Mishnah Nazir 4:3",
+   "anchors": [
+    "Nedarim 82b:4-83a:1"
+   ],
+   "label": "משנה נזיר ד:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

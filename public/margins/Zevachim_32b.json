@@ -1,0 +1,253 @@
+{
+ "ref": "Zevachim 32b",
+ "scan": {
+  "width": 625.7,
+  "height": 853.0,
+  "left": {
+   "x": 49.5,
+   "end": 113.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.4,
+      54.8,
+      61.4,
+      68.1,
+      74.7,
+      81.4,
+      88.1,
+      94.7,
+      101.4,
+      108.0,
+      114.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.5,
+   "end": 589.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      40.6,
+      54.8,
+      61.8,
+      68.6,
+      75.5,
+      82.3,
+      89.1,
+      96.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      119.6,
+      129.8,
+      136.5,
+      143.1,
+      149.8,
+      157.0,
+      163.7,
+      170.3,
+      177.0,
+      184.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 3:18",
+   "anchors": [
+    "Zevachim 32b:3"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ג:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Paschal Offering 6:5",
+   "anchors": [
+    "Zevachim 32b:4"
+   ],
+   "label": "משנה תורה, הלכות קרבן פסח ו:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 3:6",
+   "anchors": [
+    "Zevachim 32b:6"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ג:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Section 4 3",
+   "anchors": [
+    "Zevachim 32b:2"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרשה ד ג"
+  },
+  {
+   "ref": "Yevamot 7b:5-7",
+   "anchors": [
+    "Zevachim 32b:4-6"
+   ],
+   "label": "יבמות ז:"
+  },
+  {
+   "ref": "Pesachim 92a:14-16",
+   "anchors": [
+    "Zevachim 32b:4-6"
+   ],
+   "label": "פסחים צב."
+  },
+  {
+   "ref": "Pesachim 59a:12",
+   "anchors": [
+    "Zevachim 32b:5"
+   ],
+   "label": "פסחים נט."
+  },
+  {
+   "ref": "Horayot 5b:14",
+   "anchors": [
+    "Zevachim 32b:6"
+   ],
+   "label": "הוריות ה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 1:5",
+   "anchors": [
+    "Zevachim 32b:2"
+   ],
+   "text": "ושחט את בן הבקר לפני יהוה והקריבו בני אהרן הכהנים את הדם וזרקו את הדם על המזבח סביב אשר פתח אהל מועד",
+   "label": "ויקרא א:ה"
+  },
+  {
+   "ref": "Leviticus 12:4",
+   "anchors": [
+    "Zevachim 32b:3"
+   ],
+   "text": "ושלשים יום ושלשת ימים תשב בדמי טהרה בכל קדש לא תגע ואל המקדש לא תבא עד מלאת ימי טהרה",
+   "label": "ויקרא יב:ד"
+  },
+  {
+   "ref": "II Chronicles 20:5",
+   "anchors": [
+    "Zevachim 32b:6"
+   ],
+   "text": "ויעמד יהושפט בקהל יהודה וירושלם בבית יהוה לפני החצר החדשה",
+   "label": "דברי הימים ב כ:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 31,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 11,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 10,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

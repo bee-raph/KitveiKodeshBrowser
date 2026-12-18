@@ -1,0 +1,116 @@
+{
+ "ref": "Nedarim 48b",
+ "scan": {
+  "width": 629.5,
+  "height": 855.7,
+  "left": {
+   "x": 43.9,
+   "end": 107.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.0,
+      60.1,
+      67.5,
+      74.9,
+      82.2,
+      89.6,
+      97.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.1,
+   "end": 584.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.9,
+      39.9,
+      51.8,
+      59.4,
+      66.9,
+      74.5,
+      82.1,
+      89.6,
+      97.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:7",
+   "anchors": [
+    "Nedarim 48b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 48b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 223",
+   "anchors": [
+    "Nedarim 48b:3"
+   ],
+   "label": "טור, יורה דעה רכג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 223:3",
+   "anchors": [
+    "Nedarim 48b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכג:ג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 195",
+   "anchors": [
+    "Nedarim 48b:4"
+   ],
+   "label": "טור, חושן משפט קצה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 195:5",
+   "anchors": [
+    "Nedarim 48b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט קצה:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

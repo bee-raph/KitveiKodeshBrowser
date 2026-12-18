@@ -1,0 +1,450 @@
+{
+ "ref": "Beitzah 8a",
+ "scan": {
+  "width": 632.7,
+  "height": 849.6,
+  "left": {
+   "x": 47.0,
+   "end": 107.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.9,
+      35.5,
+      51.0,
+      58.5,
+      66.0,
+      73.8,
+      81.3,
+      88.9,
+      96.4,
+      103.9,
+      111.5,
+      119.0,
+      126.6,
+      134.1,
+      141.6,
+      149.2,
+      156.9,
+      164.4,
+      172.0,
+      179.5,
+      187.1,
+      194.6,
+      202.1
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      229.7,
+      239.5,
+      247.4,
+      254.8,
+      262.2,
+      269.5,
+      276.9,
+      284.3,
+      291.6,
+      299.0,
+      306.3,
+      313.7,
+      320.8,
+      328.4,
+      335.8,
+      343.1,
+      350.5,
+      357.9,
+      365.2,
+      372.6,
+      380.0,
+      387.3,
+      394.7,
+      402.0,
+      409.4,
+      416.8,
+      424.1,
+      431.5,
+      438.8,
+      458.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.4,
+   "end": 591.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.3,
+      51.1,
+      58.7,
+      66.2,
+      73.8,
+      81.3,
+      88.9,
+      96.4,
+      103.9,
+      111.5,
+      119.0,
+      126.6,
+      134.1,
+      141.6,
+      149.2,
+      156.7
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:1",
+   "text": "ואמר רב בעפר תיחוח כלומר עפר מת שאינו מכתש.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:2",
+   "text": "והא עביד גומא. כלומר משיתלוש הדקר נעשית גומא. ופרקינן מתני' כר' אבא דאמר בחגיגה פרק ראשון החופר גומא ואין צריך אלא לעפרה פטור עליה:",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:3",
+   "text": "פיסקא ואפר הכירה מוכן הוא.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:4",
+   "text": "תניא כשאמרו אפר כירה מוכן לא אמרו אלא שהוסק מעיו\"ט אבל אם הוסק ביו\"ט אסור. ואם ראוי לצלות בו ביצה מותר.",
+   "anchors": [
+    "Beitzah 8a:5"
+   ],
+   "inferred": true
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:5",
+   "text": "הכניס עפר לגנתו ולחורבתו מותר לכסות בו אמר רב יהודה מכניס אדם מלא קופתו עפר ועושה בו כל צרכיו.",
+   "anchors": [
+    "Beitzah 8a:6"
+   ],
+   "inferred": true
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:6",
+   "text": "ואסיקנא והוא שייחד לו קרן זוית ואותבינן עליה מיהא כוי אין שוחטין אותו ביו\"ט ואם שחט אין מכסין את דמו.",
+   "anchors": [
+    "Beitzah 8a:7"
+   ],
+   "inferred": true
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:7",
+   "text": "ואם איתא ליכסייה כדרב יהודה כלומר בעפר שהכניס.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 8a:8",
+   "text": "ודחינן ולטעמיך ליכסייה בדקר נעוץ או באפר הכירה אלא דלית ליה אחד מהן לא עפר ולא דקר נעוץ ולא אפר הכירה.",
+   "anchors": []
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 2:18",
+   "anchors": [
+    "Beitzah 8a:1",
+    "Beitzah 8a:4",
+    "Beitzah 8a:6",
+    "Beitzah 8a:7"
+   ],
+   "label": "משנה תורה, הלכות שביתת יום טוב ב:יח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 75",
+   "anchors": [
+    "Beitzah 8a:1",
+    "Beitzah 8a:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין עה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 498",
+   "anchors": [
+    "Beitzah 8a:1",
+    "Beitzah 8a:4",
+    "Beitzah 8a:6",
+    "Beitzah 8a:7",
+    "Beitzah 8a:8"
+   ],
+   "label": "טור, אורח חיים תצח"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 498:14",
+   "anchors": [
+    "Beitzah 8a:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים תצח:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 1:17",
+   "anchors": [
+    "Beitzah 8a:2"
+   ],
+   "label": "משנה תורה, הלכות שבת א:יז"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 498:15",
+   "anchors": [
+    "Beitzah 8a:4"
+   ],
+   "label": "שולחן ערוך, אורח חיים תצח:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 498:16",
+   "anchors": [
+    "Beitzah 8a:6"
+   ],
+   "label": "שולחן ערוך, אורח חיים תצח:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 25:22",
+   "anchors": [
+    "Beitzah 8a:6",
+    "Beitzah 8a:7"
+   ],
+   "label": "משנה תורה, הלכות שבת כה:כב"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 498:17",
+   "anchors": [
+    "Beitzah 8a:6",
+    "Beitzah 8a:7"
+   ],
+   "label": "שולחן ערוך, אורח חיים תצח:יז"
+  },
+  {
+   "ref": "Tur, Orach Chayim 308",
+   "anchors": [
+    "Beitzah 8a:6",
+    "Beitzah 8a:7"
+   ],
+   "label": "טור, אורח חיים שח"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 308:38",
+   "anchors": [
+    "Beitzah 8a:6",
+    "Beitzah 8a:7"
+   ],
+   "label": "שולחן ערוך, אורח חיים שח:לח"
+  },
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 3:1",
+   "anchors": [
+    "Beitzah 8a:8"
+   ],
+   "label": "משנה תורה, הלכות שביתת יום טוב ג:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 498:18",
+   "anchors": [
+    "Beitzah 8a:8"
+   ],
+   "label": "שולחן ערוך, אורח חיים תצח:יח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chagigah 10a:14",
+   "anchors": [
+    "Beitzah 8a:2"
+   ],
+   "label": "חגיגה י."
+  },
+  {
+   "ref": "Shabbat 73b:6",
+   "anchors": [
+    "Beitzah 8a:2"
+   ],
+   "label": "שבת עג:"
+  },
+  {
+   "ref": "Shabbat 50a:12",
+   "anchors": [
+    "Beitzah 8a:6-7"
+   ],
+   "label": "שבת נ."
+  },
+  {
+   "ref": "Mishnah Bikkurim 2:9",
+   "anchors": [
+    "Beitzah 8a:8"
+   ],
+   "label": "משנה ביכורים ב:ט"
+  },
+  {
+   "ref": "Chullin 84b:5",
+   "anchors": [
+    "Beitzah 8a:8"
+   ],
+   "label": "חולין פד:"
+  },
+  {
+   "ref": "Mishnah Chullin 6:1",
+   "anchors": [
+    "Beitzah 8a:8"
+   ],
+   "label": "משנה חולין ו:א"
+  },
+  {
+   "ref": "Chullin 79b:9",
+   "anchors": [
+    "Beitzah 8a:8"
+   ],
+   "label": "חולין עט:"
+  },
+  {
+   "ref": "Tosefta Beitzah 1:5",
+   "anchors": [
+    "Beitzah 8a:8"
+   ],
+   "label": "תוספתא ביצה א:ה"
+  },
+  {
+   "ref": "Bekhorot 61a:9",
+   "anchors": [
+    "Beitzah 8a:10-11"
+   ],
+   "label": "בכורות סא."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    11,
+    12
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

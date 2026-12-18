@@ -1,0 +1,254 @@
+{
+ "ref": "Sanhedrin 61a",
+ "scan": {
+  "width": 625.5,
+  "height": 851.9,
+  "left": {
+   "x": 51.1,
+   "end": 106.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      41.4,
+      52.1,
+      64.6,
+      71.8,
+      79.2,
+      86.3,
+      93.6,
+      100.7,
+      108.0,
+      115.1,
+      122.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.2,
+   "end": 591.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.7,
+      64.6,
+      71.8,
+      78.9,
+      86.1,
+      93.3,
+      100.5,
+      107.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      158.3,
+      166.7,
+      174.0,
+      181.2,
+      188.4,
+      195.6,
+      202.8,
+      210.0,
+      218.3,
+      225.5,
+      232.7,
+      239.9,
+      247.1,
+      255.0,
+      262.2,
+      269.4,
+      276.6,
+      283.8,
+      291.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 3:2",
+   "anchors": [
+    "Sanhedrin 61a:7"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ג:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 17",
+   "anchors": [
+    "Sanhedrin 61a:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין יז"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 3:3",
+   "anchors": [
+    "Sanhedrin 61a:8"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ג:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 5:5",
+   "anchors": [
+    "Sanhedrin 61a:14",
+    "Sanhedrin 61a:15"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ה:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 106a:15",
+   "anchors": [
+    "Sanhedrin 61a:8-9"
+   ],
+   "label": "זבחים קו."
+  },
+  {
+   "ref": "Avodah Zarah 51a:22",
+   "anchors": [
+    "Sanhedrin 61a:8-9"
+   ],
+   "label": "עבודה זרה נא."
+  },
+  {
+   "ref": "Eruvin 44b:13",
+   "anchors": [
+    "Sanhedrin 61a:15"
+   ],
+   "label": "עירובין מד:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 12:30",
+   "anchors": [
+    "Sanhedrin 61a:5"
+   ],
+   "text": "השמר לך פן תנקש אחריהם אחרי השמדם מפניך ופן תדרש לאלהיהם לאמר איכה יעבדו הגוים האלה את אלהיהם ואעשה כן גם אני",
+   "label": "דברים יב:ל"
+  },
+  {
+   "ref": "Leviticus 17:7",
+   "anchors": [
+    "Sanhedrin 61a:8"
+   ],
+   "text": "ולא יזבחו עוד את זבחיהם לשעירם אשר הם זנים אחריהם חקת עולם תהיה זאת להם לדרתם",
+   "label": "ויקרא יז:ז"
+  },
+  {
+   "ref": "Exodus 20:3",
+   "anchors": [
+    "Sanhedrin 61a:15"
+   ],
+   "text": "לא יהיה לך אלהים אחרים על פני",
+   "label": "שמות כ:ג"
+  },
+  {
+   "ref": "Exodus 20:4",
+   "anchors": [
+    "Sanhedrin 61a:15"
+   ],
+   "text": "לא תעשה לך פסל וכל תמונה אשר בשמים ממעל ואשר בארץ מתחת ואשר במים מתחת לארץ",
+   "label": "שמות כ:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 21,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 15,
+   "word": 7,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

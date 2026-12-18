@@ -1,0 +1,143 @@
+{
+ "ref": "Ketubot 50b",
+ "scan": {
+  "width": 624.8,
+  "height": 850.5,
+  "left": {
+   "x": 31.7,
+   "end": 87.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.6,
+      47.5,
+      54.7,
+      61.9,
+      69.1,
+      76.3,
+      83.5,
+      90.7,
+      97.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.2,
+   "end": 570.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.4,
+      35.0,
+      47.3,
+      54.5,
+      61.7,
+      68.9,
+      76.1,
+      83.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 16:7",
+   "anchors": [
+    "Ketubot 50b:2"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:ז"
+  },
+  {
+   "ref": "Tur, Even HaEzer 111",
+   "anchors": [
+    "Ketubot 50b:2"
+   ],
+   "label": "טור, אבן העזר קיא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 111:14",
+   "anchors": [
+    "Ketubot 50b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיא:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 20:3",
+   "anchors": [
+    "Ketubot 50b:6"
+   ],
+   "label": "משנה תורה, הלכות אישות כ:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 71",
+   "anchors": [
+    "Ketubot 50b:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין עא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 113",
+   "anchors": [
+    "Ketubot 50b:6"
+   ],
+   "label": "טור, אבן העזר קיג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 113:1",
+   "anchors": [
+    "Ketubot 50b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיג:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 12a:2",
+   "anchors": [
+    "Ketubot 50b:7"
+   ],
+   "label": "בבא קמא יב."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

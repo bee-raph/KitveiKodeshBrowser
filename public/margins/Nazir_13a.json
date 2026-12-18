@@ -1,0 +1,133 @@
+{
+ "ref": "Nazir 13a",
+ "scan": {
+  "width": 628.0,
+  "height": 850.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:17",
+   "anchors": [
+    "Nazir 13a:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 9:13",
+   "anchors": [
+    "Nazir 13a:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ט:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:5",
+   "anchors": [
+    "Nazir 13a:10"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Nazir 5:6",
+   "anchors": [
+    "Nazir 13a:1"
+   ],
+   "label": "משנה נזיר ה:ו"
+  },
+  {
+   "ref": "Tosefta Nazir 2:4",
+   "anchors": [
+    "Nazir 13a:1"
+   ],
+   "label": "תוספתא נזיר ב:ד"
+  },
+  {
+   "ref": "Nazir 32b:9",
+   "anchors": [
+    "Nazir 13a:1"
+   ],
+   "label": "נזיר לב:"
+  },
+  {
+   "ref": "Nazir 60b:1",
+   "anchors": [
+    "Nazir 13a:2"
+   ],
+   "label": "נזיר ס:"
+  },
+  {
+   "ref": "Nazir 8a:8-9",
+   "anchors": [
+    "Nazir 13a:7"
+   ],
+   "label": "נזיר ח."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "ref": "Chullin 26a",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 54.7,
+   "end": 111.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.6,
+      41.6,
+      54.7,
+      62.0,
+      69.4,
+      77.0,
+      84.4,
+      92.3,
+      99.8,
+      107.2,
+      114.8,
+      122.2,
+      129.5,
+      158.4,
+      167.5,
+      174.9,
+      182.3,
+      189.7,
+      197.0,
+      204.4,
+      211.8,
+      219.2,
+      226.6,
+      233.9,
+      241.3,
+      248.7,
+      256.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.7,
+   "end": 595.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      54.3,
+      61.9,
+      69.4,
+      77.0,
+      84.5,
+      92.1,
+      99.7,
+      107.2,
+      114.8,
+      122.3,
+      129.9,
+      137.5,
+      145.0,
+      152.6,
+      160.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Makkot 3b:16",
+   "anchors": [
+    "Chullin 26a:4"
+   ],
+   "label": "מכות ג:"
+  },
+  {
+   "ref": "Mishnah Mikvaot 7:5",
+   "anchors": [
+    "Chullin 26a:4"
+   ],
+   "label": "משנה מקואות ז:ה"
+  },
+  {
+   "ref": "Bava Metzia 56a:6",
+   "anchors": [
+    "Chullin 26a:9"
+   ],
+   "label": "בבא מציעא נו."
+  },
+  {
+   "ref": "Bekhorot 26b:20",
+   "anchors": [
+    "Chullin 26a:9"
+   ],
+   "label": "בכורות כו:"
+  },
+  {
+   "ref": "Pesachim 51a:2",
+   "anchors": [
+    "Chullin 26a:9"
+   ],
+   "label": "פסחים נא."
+  },
+  {
+   "ref": "Yoma 10b:1",
+   "anchors": [
+    "Chullin 26a:9"
+   ],
+   "label": "יומא י:"
+  },
+  {
+   "ref": "Nedarim 44b:1",
+   "anchors": [
+    "Chullin 26a:9"
+   ],
+   "label": "נדרים מד:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 7:6",
+   "anchors": [
+    "Chullin 26a:2"
+   ],
+   "label": "משנה תורה, הלכות מעשר שני ונטע רבעי ז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Immersion Pools 7:10",
+   "anchors": [
+    "Chullin 26a:4",
+    "Chullin 26a:5"
+   ],
+   "label": "משנה תורה, הלכות מקואות ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Immersion Pools 7:11",
+   "anchors": [
+    "Chullin 26a:4",
+    "Chullin 26a:5"
+   ],
+   "label": "משנה תורה, הלכות מקואות ז:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 248",
+   "anchors": [
+    "Chullin 26a:4",
+    "Chullin 26a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין רמח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 201",
+   "anchors": [
+    "Chullin 26a:4",
+    "Chullin 26a:5"
+   ],
+   "label": "טור, יורה דעה רא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 201:23",
+   "anchors": [
+    "Chullin 26a:4",
+    "Chullin 26a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רא:כג"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:24",
+   "anchors": [
+    "Chullin 26a:10"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

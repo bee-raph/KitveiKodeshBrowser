@@ -1,0 +1,170 @@
+{
+ "ref": "Yevamot 51a",
+ "scan": {
+  "width": 625.7,
+  "height": 851.0,
+  "left": {
+   "x": 43.2,
+   "end": 100.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.9,
+      40.9,
+      53.0,
+      60.6,
+      68.1,
+      75.7,
+      83.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.6,
+   "end": 583.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      52.6,
+      60.2,
+      67.8,
+      75.3,
+      82.9,
+      90.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 5:15",
+   "anchors": [
+    "Yevamot 51a:9",
+    "Yevamot 51a:10"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ה:טו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 170",
+   "anchors": [
+    "Yevamot 51a:9",
+    "Yevamot 51a:10"
+   ],
+   "label": "טור, אבן העזר קע"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 170:3",
+   "anchors": [
+    "Yevamot 51a:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר קע:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 170:4",
+   "anchors": [
+    "Yevamot 51a:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר קע:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 170:6",
+   "anchors": [
+    "Yevamot 51a:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר קע:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 27b:2-3",
+   "anchors": [
+    "Yevamot 51a:3"
+   ],
+   "label": "יבמות כז:"
+  },
+  {
+   "ref": "Mishnah Yevamot 5:1",
+   "anchors": [
+    "Yevamot 51a:5"
+   ],
+   "label": "משנה יבמות ה:א"
+  },
+  {
+   "ref": "Yevamot 53a:6",
+   "anchors": [
+    "Yevamot 51a:9-10"
+   ],
+   "label": "יבמות נג."
+  },
+  {
+   "ref": "Yevamot 96b:3-4",
+   "anchors": [
+    "Yevamot 51a:9-10"
+   ],
+   "label": "יבמות צו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

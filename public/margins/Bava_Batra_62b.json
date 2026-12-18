@@ -1,0 +1,188 @@
+{
+ "ref": "Bava Batra 62b",
+ "scan": {
+  "width": 623.2,
+  "height": 854.5,
+  "left": {
+   "x": 37.1,
+   "end": 95.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      51.5,
+      58.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.6,
+   "end": 577.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      38.8,
+      51.3,
+      57.9,
+      64.6,
+      71.3,
+      78.5,
+      85.1,
+      91.8,
+      98.4,
+      105.1,
+      111.8,
+      118.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 21:16",
+   "anchors": [
+    "Bava Batra 62b:1"
+   ],
+   "label": "משנה תורה, הלכות מכירה כא:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 62b:1",
+    "Bava Batra 62b:2",
+    "Bava Batra 62b:8",
+    "Bava Batra 62b:9",
+    "Bava Batra 62b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 219",
+   "anchors": [
+    "Bava Batra 62b:1",
+    "Bava Batra 62b:2",
+    "Bava Batra 62b:8",
+    "Bava Batra 62b:9"
+   ],
+   "label": "טור, חושן משפט ריט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 219:4",
+   "anchors": [
+    "Bava Batra 62b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריט:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 21:15",
+   "anchors": [
+    "Bava Batra 62b:2",
+    "Bava Batra 62b:8",
+    "Bava Batra 62b:9"
+   ],
+   "label": "משנה תורה, הלכות מכירה כא:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 219:2",
+   "anchors": [
+    "Bava Batra 62b:2",
+    "Bava Batra 62b:8",
+    "Bava Batra 62b:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 21:23",
+   "anchors": [
+    "Bava Batra 62b:10"
+   ],
+   "label": "משנה תורה, הלכות מכירה כא:כג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 218",
+   "anchors": [
+    "Bava Batra 62b:10"
+   ],
+   "label": "טור, חושן משפט ריח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 218:21",
+   "anchors": [
+    "Bava Batra 62b:10"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריח:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

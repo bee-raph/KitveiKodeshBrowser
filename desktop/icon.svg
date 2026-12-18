@@ -1,0 +1,15 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+  <linearGradient id="bg" x2="0.25" y2="1"><stop stop-color="#226859"/><stop offset="1" stop-color="#09332f"/></linearGradient>
+  <linearGradient id="paper"><stop stop-color="#fffdf2"/><stop offset="0.48" stop-color="#f7eac8"/><stop offset="0.5" stop-color="#c6a878"/><stop offset="0.52" stop-color="#ffefc8"/><stop offset="1" stop-color="#fffdf2"/></linearGradient>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="186" fill="url(#bg)"/>
+<path d="M540 570h63v237l-31-25-32 25Z" fill="#d7a54c"/>
+<path d="M191 344q155-76 321 18 166-94 321-18v407q-151-77-321 8-170-85-321-8Z" fill="#dab263" stroke="#edcc88" stroke-width="10"/>
+<path d="M207 291q136-66 305 22 169-88 305-22v415q-136-62-305 23-169-85-305-23Z" fill="url(#paper)" stroke="#10423b" stroke-width="13"/>
+<g id="leaf" fill="none" stroke="#295349" stroke-width="14" stroke-linecap="round">
+<path d="M254 353q88-32 204 13M254 395q88-32 204 13M254 437l27-7m144 9 33 11M254 479l27-7m144 9 33 11M254 521l27-7m144 9 33 11M254 563q88-32 204 13M254 605q88-32 204 13M254 647q88-32 204 13"/>
+<path d="M318 432q31-3 72 3m-72 41 72 3m-72 41 72 3" stroke="#bb8733" stroke-width="22"/>
+</g>
+<use xlink:href="#leaf" transform="translate(1024 0) scale(-1 1)"/>
+</svg>

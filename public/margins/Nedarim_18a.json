@@ -1,0 +1,206 @@
+{
+ "ref": "Nedarim 18a",
+ "scan": {
+  "width": 631.3,
+  "height": 852.5,
+  "left": {
+   "x": 46.3,
+   "end": 102.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.0,
+      40.9,
+      54.6,
+      62.2,
+      69.7,
+      77.3,
+      84.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.0,
+   "end": 586.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      54.5,
+      62.0,
+      69.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      97.5,
+      107.8,
+      115.2,
+      122.6,
+      129.9,
+      137.8,
+      145.2,
+      152.5,
+      159.9,
+      167.3,
+      175.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Oaths 6:17",
+   "anchors": [
+    "Nedarim 18a:7"
+   ],
+   "label": "משנה תורה, הלכות שבועות ו:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 241",
+   "anchors": [
+    "Nedarim 18a:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 238",
+   "anchors": [
+    "Nedarim 18a:7"
+   ],
+   "label": "טור, יורה דעה רלח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 238:21",
+   "anchors": [
+    "Nedarim 18a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלח:כא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 239",
+   "anchors": [
+    "Nedarim 18a:7"
+   ],
+   "label": "טור, יורה דעה רלט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 239:13",
+   "anchors": [
+    "Nedarim 18a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלט:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nazir 16b:5",
+   "anchors": [
+    "Nedarim 18a:4"
+   ],
+   "label": "נזיר טז:"
+  },
+  {
+   "ref": "Shevuot 28b:10-11",
+   "anchors": [
+    "Nedarim 18a:6-7"
+   ],
+   "label": "שבועות כח:"
+  },
+  {
+   "ref": "Shevuot 27b:14-16",
+   "anchors": [
+    "Nedarim 18a:8-9"
+   ],
+   "label": "שבועות כז:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:2",
+   "anchors": [
+    "Nedarim 18a:3"
+   ],
+   "text": "דבר אל בני ישראל ואמרת אלהם איש או אשה כי יפלא לנדר נדר נזיר להזיר ליהוה",
+   "label": "במדבר ו:ב"
+  },
+  {
+   "ref": "Exodus 20:6",
+   "anchors": [
+    "Nedarim 18a:6"
+   ],
+   "text": "ועשה חסד לאלפים לאהבי ולשמרי מצותי",
+   "label": "שמות כ:ו"
+  },
+  {
+   "ref": "Exodus 20:7",
+   "anchors": [
+    "Nedarim 18a:6"
+   ],
+   "text": "לא תשא את שם יהוה אלהיך לשוא כי לא ינקה יהוה את אשר ישא את שמו לשוא",
+   "label": "שמות כ:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 13,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

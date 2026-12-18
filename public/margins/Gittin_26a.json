@@ -1,0 +1,238 @@
+{
+ "ref": "Gittin 26a",
+ "scan": {
+  "width": 633.1,
+  "height": 852.7,
+  "left": {
+   "x": 52.4,
+   "end": 109.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.1,
+      44.9,
+      58.4,
+      66.0,
+      73.5,
+      81.0,
+      88.6,
+      96.1,
+      103.7,
+      111.2,
+      118.7,
+      126.3,
+      133.8,
+      141.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.0,
+   "end": 591.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.4,
+      58.8,
+      66.3,
+      73.9,
+      81.4,
+      88.9,
+      96.5,
+      104.0,
+      111.6,
+      119.1,
+      126.6,
+      134.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      162.1,
+      171.7,
+      179.1,
+      186.4,
+      193.8,
+      201.2,
+      208.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 24a:6",
+   "anchors": [
+    "Gittin 26a:1"
+   ],
+   "label": "סוכה כד."
+  },
+  {
+   "ref": "Eruvin 37b:19",
+   "anchors": [
+    "Gittin 26a:3"
+   ],
+   "label": "עירובין לז:"
+  },
+  {
+   "ref": "Chullin 14b:1",
+   "anchors": [
+    "Gittin 26a:3"
+   ],
+   "label": "חולין יד:"
+  },
+  {
+   "ref": "Zevachim 3a:7",
+   "anchors": [
+    "Gittin 26a:4"
+   ],
+   "label": "זבחים ג."
+  },
+  {
+   "ref": "Tosefta Gittin 2:11",
+   "anchors": [
+    "Gittin 26a:7"
+   ],
+   "label": "תוספתא גיטין ב:יא"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 3:7",
+   "anchors": [
+    "Gittin 26a:4",
+    "Gittin 26a:7",
+    "Gittin 26a:8",
+    "Gittin 26a:13"
+   ],
+   "label": "משנה תורה, הלכות גירושין ג:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 26a:4",
+    "Gittin 26a:8",
+    "Gittin 26a:13"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 48",
+   "anchors": [
+    "Gittin 26a:7"
+   ],
+   "label": "טור, חושן משפט מח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 48:1",
+   "anchors": [
+    "Gittin 26a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט מח:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 24:1",
+   "anchors": [
+    "Gittin 26a:7",
+    "Gittin 26a:16"
+   ],
+   "text": "כי יקח איש אשה ובעלה והיה אם לא תמצא חן בעיניו כי מצא בה ערות דבר וכתב לה ספר כריתת ונתן בידה ושלחה מביתו",
+   "label": "דברים כד:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "ref": "Bekhorot 59a",
+ "scan": {
+  "width": 626.4,
+  "height": 851.6,
+  "left": {
+   "x": 56.9,
+   "end": 116.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.5,
+      49.6,
+      63.3,
+      70.1,
+      77.0,
+      83.8,
+      90.6,
+      97.5,
+      104.3,
+      111.2,
+      118.0,
+      124.8,
+      149.5,
+      159.2,
+      165.9,
+      172.6,
+      179.2,
+      185.9,
+      192.5,
+      199.2,
+      205.9,
+      212.5,
+      219.2,
+      225.8,
+      232.5,
+      239.2,
+      245.8,
+      252.5,
+      259.1,
+      265.8,
+      272.5,
+      279.1,
+      285.8,
+      292.4,
+      299.1,
+      305.8,
+      312.4,
+      319.1,
+      325.7,
+      332.4,
+      339.1,
+      345.7,
+      352.4,
+      359.0,
+      365.7,
+      372.4,
+      379.0,
+      385.7,
+      392.3,
+      399.0,
+      405.7,
+      412.3,
+      419.0,
+      425.6,
+      432.3,
+      439.0,
+      445.6,
+      452.3,
+      458.9,
+      465.6,
+      472.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 540.5,
+   "end": 599.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.1,
+      62.7,
+      69.6,
+      76.4,
+      83.3,
+      90.1,
+      96.9,
+      103.8,
+      110.6,
+      117.5,
+      124.3,
+      131.1,
+      138.0,
+      144.8,
+      151.7,
+      158.5,
+      165.3,
+      172.2,
+      179.0,
+      185.9,
+      192.7,
+      199.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      224.4,
+      234.1,
+      240.8,
+      247.4,
+      254.1,
+      260.8,
+      267.4,
+      275.0,
+      281.8,
+      288.7,
+      295.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Arakhin 2a:12-13",
+   "anchors": [
+    "Bekhorot 59a:8"
+   ],
+   "label": "ערכין ב."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 1:14",
+   "anchors": [
+    "Bekhorot 59a:1"
+   ],
+   "label": "משנה תורה, הלכות מעשרות א:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 3:10",
+   "anchors": [
+    "Bekhorot 59a:1"
+   ],
+   "label": "משנה תורה, הלכות תרומות ג:י"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Bekhorot 59a:1"
+   ],
+   "label": "טור, יורה דעה שלא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:24",
+   "anchors": [
+    "Bekhorot 59a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה שלא:כד"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:3",
+   "anchors": [
+    "Bekhorot 59a:2",
+    "Bekhorot 59a:3"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:10",
+   "anchors": [
+    "Bekhorot 59a:5",
+    "Bekhorot 59a:6"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 212",
+   "anchors": [
+    "Bekhorot 59a:5",
+    "Bekhorot 59a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין ריב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 18:24",
+   "anchors": [
+    "Bekhorot 59a:1"
+   ],
+   "text": "כי את מעשר בני ישראל אשר ירימו ליהוה תרומה נתתי ללוים לנחלה על כן אמרתי להם בתוך בני ישראל לא ינחלו נחלה",
+   "label": "במדבר יח:כד"
+  },
+  {
+   "ref": "Deuteronomy 14:22",
+   "anchors": [
+    "Bekhorot 59a:1"
+   ],
+   "text": "עשר תעשר את כל תבואת זרעך היצא השדה שנה שנה",
+   "label": "דברים יד:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

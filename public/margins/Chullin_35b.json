@@ -1,0 +1,241 @@
+{
+ "ref": "Chullin 35b",
+ "scan": {
+  "width": 620.6,
+  "height": 850.7,
+  "left": {
+   "x": 38.2,
+   "end": 94.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.4,
+      60.0,
+      67.5,
+      75.1,
+      82.6,
+      90.2,
+      97.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      124.9,
+      135.1,
+      142.7,
+      150.3,
+      157.8,
+      165.4,
+      172.8,
+      180.1,
+      187.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.9,
+   "end": 576.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.7,
+      38.7,
+      52.2,
+      59.8,
+      67.2,
+      74.5,
+      81.9,
+      89.8,
+      97.6,
+      105.0,
+      112.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Tahorot 2:6",
+   "anchors": [
+    "Chullin 35b:4"
+   ],
+   "label": "משנה טהרות ב:ו"
+  },
+  {
+   "ref": "Niddah 6b:12",
+   "anchors": [
+    "Chullin 35b:4"
+   ],
+   "label": "נדה ו:"
+  },
+  {
+   "ref": "Sotah 29b:14-15",
+   "anchors": [
+    "Chullin 35b:6-7"
+   ],
+   "label": "סוטה כט:"
+  },
+  {
+   "ref": "Mishnah Makhshirin 6:6",
+   "anchors": [
+    "Chullin 35b:10"
+   ],
+   "label": "משנה מכשירין ו:ו"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 11:4",
+   "anchors": [
+    "Chullin 35b:2"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב יא:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:7",
+   "anchors": [
+    "Chullin 35b:4"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:9",
+   "anchors": [
+    "Chullin 35b:5"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 12:16",
+   "anchors": [
+    "Chullin 35b:5"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יב:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 10:3",
+   "anchors": [
+    "Chullin 35b:10"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים י:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 23:24",
+   "anchors": [
+    "Chullin 35b:14"
+   ],
+   "text": "הן עם כלביא יקום וכארי יתנשא לא ישכב עד יאכל טרף ודם חללים ישתה",
+   "label": "במדבר כג:כד"
+  },
+  {
+   "ref": "Deuteronomy 12:16",
+   "anchors": [
+    "Chullin 35b:15"
+   ],
+   "text": "רק הדם לא תאכלו על הארץ תשפכנו כמים",
+   "label": "דברים יב:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 8,
+   "items": [
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 14,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 15,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

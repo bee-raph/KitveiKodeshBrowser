@@ -1,0 +1,140 @@
+{
+ "ref": "Sotah 6b",
+ "scan": {
+  "width": 630.2,
+  "height": 853.2,
+  "left": {
+   "x": 50.6,
+   "end": 107.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      54.2,
+      61.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.0,
+   "end": 589.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.1,
+      39.3,
+      54.5,
+      62.1,
+      69.5,
+      76.8,
+      84.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 4:14",
+   "anchors": [
+    "Sotah 6b:10"
+   ],
+   "label": "משנה תורה, הלכות סוטה ד:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 4:15",
+   "anchors": [
+    "Sotah 6b:12"
+   ],
+   "label": "משנה תורה, הלכות סוטה ד:טו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 79b:4",
+   "anchors": [
+    "Sotah 6b:8"
+   ],
+   "label": "מנחות עט:"
+  },
+  {
+   "ref": "Sotah 22b:8",
+   "anchors": [
+    "Sotah 6b:9"
+   ],
+   "label": "סוטה כב:"
+  },
+  {
+   "ref": "Tosefta Sotah 2:6",
+   "anchors": [
+    "Sotah 6b:9"
+   ],
+   "label": "תוספתא סוטה ב:ו"
+  },
+  {
+   "ref": "Tosefta Keritot 4:6",
+   "anchors": [
+    "Sotah 6b:9"
+   ],
+   "label": "תוספתא כריתות ד:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:28",
+   "anchors": [
+    "Sotah 6b:15",
+    "Sotah 6b:17"
+   ],
+   "text": "ואם לא נטמאה האשה וטהרה הוא ונקתה ונזרעה זרע",
+   "label": "במדבר ה:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

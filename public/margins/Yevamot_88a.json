@@ -1,0 +1,291 @@
+{
+ "ref": "Yevamot 88a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 44.1,
+   "end": 104.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.6,
+      43.4,
+      56.8,
+      64.2,
+      71.6,
+      79.0,
+      86.3,
+      94.6,
+      102.0,
+      109.7,
+      117.1,
+      124.9,
+      132.2,
+      139.6,
+      147.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      175.3,
+      185.0,
+      192.5,
+      200.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.9,
+   "end": 584.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.1,
+      56.3,
+      64.4,
+      71.8,
+      79.1,
+      86.5,
+      93.9,
+      101.3,
+      108.7,
+      117.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 3:2",
+   "anchors": [
+    "Yevamot 88a:2"
+   ],
+   "label": "משנה תורה, הלכות שגגות ג:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 11:7",
+   "anchors": [
+    "Yevamot 88a:2",
+    "Yevamot 88a:4",
+    "Yevamot 88a:5"
+   ],
+   "label": "משנה תורה, הלכות עדות יא:ז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 127",
+   "anchors": [
+    "Yevamot 88a:2",
+    "Yevamot 88a:4",
+    "Yevamot 88a:5"
+   ],
+   "label": "טור, יורה דעה קכז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 127:3",
+   "anchors": [
+    "Yevamot 88a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה קכז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 24:18",
+   "anchors": [
+    "Yevamot 88a:3"
+   ],
+   "label": "משנה תורה, הלכות אישות כד:יח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 11",
+   "anchors": [
+    "Yevamot 88a:3"
+   ],
+   "label": "טור, אבן העזר יא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 11:1",
+   "anchors": [
+    "Yevamot 88a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר יא:א"
+  },
+  {
+   "ref": "Tur, Even HaEzer 178",
+   "anchors": [
+    "Yevamot 88a:3"
+   ],
+   "label": "טור, אבן העזר קעח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 178:9",
+   "anchors": [
+    "Yevamot 88a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעח:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 127:2",
+   "anchors": [
+    "Yevamot 88a:4",
+    "Yevamot 88a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה קכז:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 13:29",
+   "anchors": [
+    "Yevamot 88a:11"
+   ],
+   "label": "משנה תורה, הלכות גירושין יג:כט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 2b:6-7",
+   "anchors": [
+    "Yevamot 88a:3"
+   ],
+   "label": "גיטין ב:"
+  },
+  {
+   "ref": "Bava Metzia 39b:8",
+   "anchors": [
+    "Yevamot 88a:13"
+   ],
+   "label": "בבא מציעא לט:"
+  },
+  {
+   "ref": "Ketubot 27b:11",
+   "anchors": [
+    "Yevamot 88a:13"
+   ],
+   "label": "כתובות כז:"
+  },
+  {
+   "ref": "Ketubot 22b:3",
+   "anchors": [
+    "Yevamot 88a:14-88b:2"
+   ],
+   "label": "כתובות כב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 42:8",
+   "anchors": [
+    "Yevamot 88a:13"
+   ],
+   "text": "ויכר יוסף את אחיו והם לא הכרהו",
+   "label": "בראשית מב:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 13,
+   "word": 27,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

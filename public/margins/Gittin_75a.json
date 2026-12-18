@@ -1,0 +1,279 @@
+{
+ "ref": "Gittin 75a",
+ "scan": {
+  "width": 637.6,
+  "height": 855.0,
+  "left": {
+   "x": 49.7,
+   "end": 107.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.1,
+      40.1,
+      53.8,
+      61.3,
+      68.9,
+      76.4,
+      84.0,
+      91.5,
+      99.0,
+      126.1,
+      136.6,
+      144.1,
+      151.6,
+      159.2,
+      166.7,
+      174.3,
+      181.8,
+      189.4,
+      196.9,
+      204.4,
+      212.0,
+      219.5,
+      227.1,
+      234.6,
+      242.1,
+      249.7,
+      257.2,
+      264.8,
+      272.3,
+      279.8,
+      287.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.3,
+   "end": 590.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      53.6,
+      61.2,
+      68.7,
+      76.2,
+      84.0,
+      91.5,
+      99.0,
+      106.6,
+      114.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Gittin 75a:10",
+    "Gittin 75a:12"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 38",
+   "anchors": [
+    "Gittin 75a:10",
+    "Gittin 75a:14",
+    "Gittin 75a:12"
+   ],
+   "label": "טור, אבן העזר לח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 38:2",
+   "anchors": [
+    "Gittin 75a:10",
+    "Gittin 75a:12"
+   ],
+   "label": "שולחן ערוך, אבן העזר לח:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 6:2",
+   "anchors": [
+    "Gittin 75a:10",
+    "Gittin 75a:12"
+   ],
+   "label": "משנה תורה, הלכות אישות ו:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 38:4",
+   "anchors": [
+    "Gittin 75a:14"
+   ],
+   "label": "שולחן ערוך, אבן העזר לח:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 21a:10",
+   "anchors": [
+    "Gittin 75a:2"
+   ],
+   "label": "גיטין כא."
+  },
+  {
+   "ref": "Sanhedrin 31a:23",
+   "anchors": [
+    "Gittin 75a:5-6"
+   ],
+   "label": "סנהדרין לא."
+  },
+  {
+   "ref": "Gittin 38a:6",
+   "anchors": [
+    "Gittin 75a:5-6"
+   ],
+   "label": "גיטין לח."
+  },
+  {
+   "ref": "Bava Batra 174a:2",
+   "anchors": [
+    "Gittin 75a:5-6"
+   ],
+   "label": "בבא בתרא קעד."
+  },
+  {
+   "ref": "Ketubot 77a:7",
+   "anchors": [
+    "Gittin 75a:5-6"
+   ],
+   "label": "כתובות עז."
+  },
+  {
+   "ref": "Bekhorot 24a:16",
+   "anchors": [
+    "Gittin 75a:5-6"
+   ],
+   "label": "בכורות כד."
+  },
+  {
+   "ref": "Bava Metzia 38b:5",
+   "anchors": [
+    "Gittin 75a:5-6"
+   ],
+   "label": "בבא מציעא לח:"
+  },
+  {
+   "ref": "Bava Kamma 69a:11",
+   "anchors": [
+    "Gittin 75a:5-6"
+   ],
+   "label": "בבא קמא סט."
+  },
+  {
+   "ref": "Gittin 20b:7",
+   "anchors": [
+    "Gittin 75a:7"
+   ],
+   "label": "גיטין כ:"
+  },
+  {
+   "ref": "Ketubot 74a:6",
+   "anchors": [
+    "Gittin 75a:11"
+   ],
+   "label": "כתובות עד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 32:29",
+   "anchors": [
+    "Gittin 75a:12"
+   ],
+   "text": "ויאמר משה אלהם אם יעברו בני גד ובני ראובן אתכם את הירדן כל חלוץ למלחמה לפני יהוה ונכבשה הארץ לפניכם ונתתם להם את ארץ הגלעד לאחזה",
+   "label": "במדבר לב:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 9,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 36,
+   "items": [
+    1,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

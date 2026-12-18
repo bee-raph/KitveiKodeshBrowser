@@ -1,0 +1,213 @@
+{
+ "ref": "Bava Batra 94a",
+ "scan": {
+  "width": 620.3,
+  "height": 850.3,
+  "left": {
+   "x": 53.1,
+   "end": 109.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.2,
+      39.1,
+      51.1,
+      57.9,
+      65.0,
+      71.8,
+      78.6,
+      85.5,
+      92.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.6,
+   "end": 592.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.4,
+      50.9,
+      57.8,
+      64.6,
+      71.4,
+      78.3,
+      85.1,
+      92.0,
+      98.8,
+      105.6,
+      112.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 18:11",
+   "anchors": [
+    "Bava Batra 94a:3",
+    "Bava Batra 94a:7"
+   ],
+   "label": "משנה תורה, הלכות מכירה יח:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 170",
+   "anchors": [
+    "Bava Batra 94a:3",
+    "Bava Batra 94a:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין קע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 229",
+   "anchors": [
+    "Bava Batra 94a:3",
+    "Bava Batra 94a:7"
+   ],
+   "label": "טור, חושן משפט רכט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 229:1",
+   "anchors": [
+    "Bava Batra 94a:3",
+    "Bava Batra 94a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכט:א"
+  },
+  {
+   "ref": "Mishneh Torah, Diverse Species 2:1",
+   "anchors": [
+    "Bava Batra 94a:11"
+   ],
+   "label": "משנה תורה, הלכות כלאים ב:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 280",
+   "anchors": [
+    "Bava Batra 94a:11"
+   ],
+   "label": "ספר מצוות גדול, לאוין רפ"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 296",
+   "anchors": [
+    "Bava Batra 94a:11"
+   ],
+   "label": "טור, יורה דעה רצו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 296:5",
+   "anchors": [
+    "Bava Batra 94a:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה רצו:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Arakhin 27b:7-8",
+   "anchors": [
+    "Bava Batra 94a:12-94b:1"
+   ],
+   "label": "ערכין כז:"
+  },
+  {
+   "ref": "Megillah 5b:14-15",
+   "anchors": [
+    "Bava Batra 94a:12-94b:1"
+   ],
+   "label": "מגילה ה:"
+  },
+  {
+   "ref": "Bava Kamma 28a:5-6",
+   "anchors": [
+    "Bava Batra 94a:12-94b:1"
+   ],
+   "label": "בבא קמא כח."
+  },
+  {
+   "ref": "Berakhot 45b:3-4",
+   "anchors": [
+    "Bava Batra 94a:12-94b:1"
+   ],
+   "label": "ברכות מה:"
+  },
+  {
+   "ref": "Bava Batra 23b:5-6",
+   "anchors": [
+    "Bava Batra 94a:12-94b:1"
+   ],
+   "label": "בבא בתרא כג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 19:19",
+   "anchors": [
+    "Bava Batra 94a:11"
+   ],
+   "text": "את חקתי תשמרו בהמתך לא תרביע כלאים שדך לא תזרע כלאים ובגד כלאים שעטנז לא יעלה עליך",
+   "label": "ויקרא יט:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

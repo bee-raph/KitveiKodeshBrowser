@@ -1,0 +1,268 @@
+{
+ "ref": "Bekhorot 10a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 45.7,
+   "end": 114.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.3,
+      49.0,
+      61.7,
+      68.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.5,
+   "end": 603.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.5,
+      62.3,
+      68.8,
+      75.2,
+      81.7,
+      88.2,
+      94.7,
+      101.2,
+      107.6,
+      114.1,
+      120.6,
+      127.1,
+      133.6,
+      140.0,
+      146.5,
+      153.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      175.9,
+      186.1,
+      192.6,
+      199.1,
+      205.6,
+      212.0,
+      218.9,
+      225.4,
+      231.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chullin 116a:7",
+   "anchors": [
+    "Bekhorot 10a:2"
+   ],
+   "label": "חולין קטז."
+  },
+  {
+   "ref": "Kiddushin 57b:10",
+   "anchors": [
+    "Bekhorot 10a:2"
+   ],
+   "label": "קידושין נז:"
+  },
+  {
+   "ref": "Niddah 50b:2",
+   "anchors": [
+    "Bekhorot 10a:7"
+   ],
+   "label": "נדה נ:"
+  },
+  {
+   "ref": "Mishnah Tahorot 1:1",
+   "anchors": [
+    "Bekhorot 10a:7"
+   ],
+   "label": "משנה טהרות א:א"
+  },
+  {
+   "ref": "Zevachim 105b:2",
+   "anchors": [
+    "Bekhorot 10a:7"
+   ],
+   "label": "זבחים קה:"
+  },
+  {
+   "ref": "Chullin 121a:19",
+   "anchors": [
+    "Bekhorot 10a:7"
+   ],
+   "label": "חולין קכא."
+  },
+  {
+   "ref": "Mishnah Oktzin 3:3",
+   "anchors": [
+    "Bekhorot 10a:9"
+   ],
+   "label": "משנה עוקצים ג:ג"
+  },
+  {
+   "ref": "Keritot 21a:21",
+   "anchors": [
+    "Bekhorot 10a:9"
+   ],
+   "label": "כריתות כא."
+  },
+  {
+   "ref": "Niddah 50b:12",
+   "anchors": [
+    "Bekhorot 10a:10"
+   ],
+   "label": "נדה נ:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 3:3",
+   "anchors": [
+    "Bekhorot 10a:9",
+    "Bekhorot 10a:10"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ג:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:30",
+   "anchors": [
+    "Bekhorot 10a:2"
+   ],
+   "text": "ואנשי קדש תהיון לי ובשר בשדה טרפה לא תאכלו לכלב תשלכון אתו",
+   "label": "שמות כב:ל"
+  },
+  {
+   "ref": "Deuteronomy 14:2",
+   "anchors": [
+    "Bekhorot 10a:2"
+   ],
+   "text": "כי עם קדוש אתה ליהוה אלהיך ובך בחר יהוה להיות לו לעם סגלה מכל העמים אשר על פני האדמה",
+   "label": "דברים יד:ב"
+  },
+  {
+   "ref": "Deuteronomy 14:21",
+   "anchors": [
+    "Bekhorot 10a:2"
+   ],
+   "text": "לא תאכלו כל נבלה לגר אשר בשעריך תתננה ואכלה או מכר לנכרי כי עם קדוש אתה ליהוה אלהיך לא תבשל גדי בחלב אמו",
+   "label": "דברים יד:כא"
+  },
+  {
+   "ref": "Leviticus 11:38",
+   "anchors": [
+    "Bekhorot 10a:7"
+   ],
+   "text": "וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם",
+   "label": "ויקרא יא:לח"
+  },
+  {
+   "ref": "Leviticus 11:4-7",
+   "anchors": [
+    "Bekhorot 10a:11"
+   ],
+   "text": "אך את זה לא תאכלו ממעלי הגרה וממפריסי הפרסה את הגמל כי מעלה גרה הוא ופרסה איננו מפריס טמא הוא לכם ואת השפן כי מעלה גרה הוא ופרסה לא יפריס טמא הוא לכם ואת הארנבת כי מעלת גרה הוא ופרסה לא הפריסה טמאה הוא לכם ואת החזיר כי מפריס פרסה הוא ושסע שסע פרסה והוא גרה לא יגר טמא הוא לכם",
+   "label": "ויקרא יא:ד-ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 16,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 25,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

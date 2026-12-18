@@ -1,0 +1,222 @@
+{
+ "ref": "Yevamot 34a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 45.4,
+   "end": 106.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.9,
+      37.7,
+      50.2,
+      57.8,
+      65.1,
+      72.5,
+      80.3,
+      88.0,
+      95.4,
+      102.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.4,
+   "end": 589.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.0,
+      50.6,
+      57.9,
+      65.7,
+      73.1,
+      80.8,
+      88.2,
+      95.6,
+      102.9,
+      110.3,
+      117.7,
+      125.1,
+      132.5,
+      141.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:1",
+   "anchors": [
+    "Yevamot 34a:1"
+   ],
+   "label": "משנה תורה, הלכות שגגות ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 6:4",
+   "anchors": [
+    "Yevamot 34a:2"
+   ],
+   "label": "משנה תורה, הלכות שגגות ו:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 2:8",
+   "anchors": [
+    "Yevamot 34a:5",
+    "Yevamot 34a:6"
+   ],
+   "label": "משנה תורה, הלכות שגגות ב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 10:12",
+   "anchors": [
+    "Yevamot 34a:7"
+   ],
+   "label": "משנה תורה, הלכות תרומות י:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Keritot 13b:21-22",
+   "anchors": [
+    "Yevamot 34a:2-4"
+   ],
+   "label": "כריתות יג:"
+  },
+  {
+   "ref": "Shevuot 24b:8-9",
+   "anchors": [
+    "Yevamot 34a:2-4"
+   ],
+   "label": "שבועות כד:"
+  },
+  {
+   "ref": "Shabbat 102a:11-12",
+   "anchors": [
+    "Yevamot 34a:2-4"
+   ],
+   "label": "שבת קב."
+  },
+  {
+   "ref": "Keritot 23a:12",
+   "anchors": [
+    "Yevamot 34a:2"
+   ],
+   "label": "כריתות כג."
+  },
+  {
+   "ref": "Mishnah Keritot 3:4",
+   "anchors": [
+    "Yevamot 34a:2-4"
+   ],
+   "label": "משנה כריתות ג:ד"
+  },
+  {
+   "ref": "Mishnah Terumot 8:1",
+   "anchors": [
+    "Yevamot 34a:7"
+   ],
+   "label": "משנה תרומות ח:א"
+  },
+  {
+   "ref": "Pesachim 72b:23-24",
+   "anchors": [
+    "Yevamot 34a:7-8"
+   ],
+   "label": "פסחים עב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:16",
+   "anchors": [
+    "Yevamot 34a:7"
+   ],
+   "text": "ואת אשר חטא מן הקדש ישלם ואת חמישתו יוסף עליו ונתן אתו לכהן והכהן יכפר עליו באיל האשם ונסלח לו",
+   "label": "ויקרא ה:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

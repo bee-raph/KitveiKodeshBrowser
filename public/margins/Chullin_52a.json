@@ -1,0 +1,269 @@
+{
+ "ref": "Chullin 52a",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 44.8,
+   "end": 101.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.2,
+      41.0,
+      54.0,
+      61.5,
+      69.1,
+      76.8,
+      84.4,
+      92.1,
+      99.7,
+      107.2,
+      114.8,
+      122.4,
+      129.9,
+      137.5,
+      145.0,
+      152.6,
+      179.6,
+      189.9,
+      197.2,
+      204.6,
+      212.0,
+      219.4,
+      227.5,
+      235.0,
+      242.6,
+      250.0,
+      257.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 584.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.8,
+      54.1,
+      61.7,
+      69.3,
+      76.8,
+      84.4,
+      91.9,
+      99.5,
+      107.1,
+      114.6,
+      122.2,
+      129.7,
+      137.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chullin 12a:13",
+   "anchors": [
+    "Chullin 52a:4"
+   ],
+   "label": "חולין יב."
+  },
+  {
+   "ref": "Chullin 42b:8",
+   "anchors": [
+    "Chullin 52a:20"
+   ],
+   "label": "חולין מב:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 9:15",
+   "anchors": [
+    "Chullin 52a:4"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ט:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 52a:4",
+    "Chullin 52a:5",
+    "Chullin 52a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 58",
+   "anchors": [
+    "Chullin 52a:4"
+   ],
+   "label": "טור, יורה דעה נח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 58:8",
+   "anchors": [
+    "Chullin 52a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה נח:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 10:1",
+   "anchors": [
+    "Chullin 52a:5",
+    "Chullin 52a:6"
+   ],
+   "label": "משנה תורה, הלכות שחיטה י:א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 54",
+   "anchors": [
+    "Chullin 52a:5",
+    "Chullin 52a:6",
+    "Chullin 52a:7",
+    "Chullin 52a:8",
+    "Chullin 52a:10"
+   ],
+   "label": "טור, יורה דעה נד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 54:1",
+   "anchors": [
+    "Chullin 52a:5",
+    "Chullin 52a:6",
+    "Chullin 52a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה נד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 10:2",
+   "anchors": [
+    "Chullin 52a:6",
+    "Chullin 52a:7",
+    "Chullin 52a:8",
+    "Chullin 52a:10"
+   ],
+   "label": "משנה תורה, הלכות שחיטה י:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 54:2",
+   "anchors": [
+    "Chullin 52a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה נד:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 54:3",
+   "anchors": [
+    "Chullin 52a:8",
+    "Chullin 52a:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה נד:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 5,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5,
+    7,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5,
+    7,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

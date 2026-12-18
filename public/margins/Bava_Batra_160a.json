@@ -1,0 +1,119 @@
+{
+ "ref": "Bava Batra 160a",
+ "scan": {
+  "width": 625.5,
+  "height": 848.0,
+  "left": {
+   "x": 57.4,
+   "end": 115.0,
+   "regions": []
+  },
+  "right": {
+   "x": 540.7,
+   "end": 599.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      29.9,
+      46.6,
+      53.6,
+      60.2,
+      66.9,
+      73.6,
+      80.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      159.5,
+      169.9,
+      176.5,
+      183.2,
+      189.8,
+      196.5,
+      203.2,
+      209.8,
+      217.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Kiddushin 49a:1",
+   "anchors": [
+    "Bava Batra 160a:1-2"
+   ],
+   "label": "קידושין מט."
+  },
+  {
+   "ref": "Tosefta Bava Batra 11:1",
+   "anchors": [
+    "Bava Batra 160a:2"
+   ],
+   "label": "תוספתא בבא בתרא יא:א"
+  },
+  {
+   "ref": "Bava Batra 165a:10",
+   "anchors": [
+    "Bava Batra 160a:3"
+   ],
+   "label": "בבא בתרא קסה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Jeremiah 32:44",
+   "anchors": [
+    "Bava Batra 160a:4"
+   ],
+   "text": "שדות בכסף יקנו וכתוב בספר וחתום והעד עדים בארץ בנימן ובסביבי ירושלם ובערי יהודה ובערי ההר ובערי השפלה ובערי הנגב כי אשיב את שבותם נאם יהוה",
+   "label": "ירמיהו לב:מד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

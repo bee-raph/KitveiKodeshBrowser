@@ -1,0 +1,215 @@
+{
+ "ref": "Nazir 48b",
+ "scan": {
+  "width": 633.5,
+  "height": 850.0,
+  "left": {
+   "x": 52.4,
+   "end": 108.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.5,
+      51.0,
+      58.4,
+      65.9,
+      73.3,
+      80.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.2,
+   "end": 591.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.4,
+      34.8,
+      50.8,
+      58.6,
+      66.3,
+      93.2,
+      103.6,
+      111.2,
+      118.7,
+      126.3,
+      133.8,
+      141.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Mourning 3:8",
+   "anchors": [
+    "Nazir 48b:8",
+    "Nazir 48b:10"
+   ],
+   "label": "משנה תורה, הלכות אבל ג:ח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 374",
+   "anchors": [
+    "Nazir 48b:8",
+    "Nazir 48b:10"
+   ],
+   "label": "טור, יורה דעה שעד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 374:1",
+   "anchors": [
+    "Nazir 48b:8",
+    "Nazir 48b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה שעד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 100a:6-7",
+   "anchors": [
+    "Nazir 48b:6-8"
+   ],
+   "label": "זבחים ק."
+  },
+  {
+   "ref": "Megillah 3b:7-9",
+   "anchors": [
+    "Nazir 48b:6-8"
+   ],
+   "label": "מגילה ג:"
+  },
+  {
+   "ref": "Sanhedrin 35a:13-35b:2",
+   "anchors": [
+    "Nazir 48b:7-8"
+   ],
+   "label": "סנהדרין לה."
+  },
+  {
+   "ref": "Berakhot 19b:16-17",
+   "anchors": [
+    "Nazir 48b:7-8"
+   ],
+   "label": "ברכות יט:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:7",
+   "anchors": [
+    "Nazir 48b:1",
+    "Nazir 48b:4"
+   ],
+   "text": "לאביו ולאמו לאחיו ולאחתו לא יטמא להם במתם כי נזר אלהיו על ראשו",
+   "label": "במדבר ו:ז"
+  },
+  {
+   "ref": "Leviticus 21:11",
+   "anchors": [
+    "Nazir 48b:2"
+   ],
+   "text": "ועל כל נפשת מת לא יבא לאביו ולאמו לא יטמא",
+   "label": "ויקרא כא:יא"
+  },
+  {
+   "ref": "Numbers 6:6",
+   "anchors": [
+    "Nazir 48b:2",
+    "Nazir 48b:9"
+   ],
+   "text": "כל ימי הזירו ליהוה על נפש מת לא יבא",
+   "label": "במדבר ו:ו"
+  },
+  {
+   "ref": "Leviticus 21:1",
+   "anchors": [
+    "Nazir 48b:3"
+   ],
+   "text": "ויאמר יהוה אל משה אמר אל הכהנים בני אהרן ואמרת אלהם לנפש לא יטמא בעמיו",
+   "label": "ויקרא כא:א"
+  },
+  {
+   "ref": "Leviticus 21:2",
+   "anchors": [
+    "Nazir 48b:3"
+   ],
+   "text": "כי אם לשארו הקרב אליו לאמו ולאביו ולבנו ולבתו ולאחיו",
+   "label": "ויקרא כא:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

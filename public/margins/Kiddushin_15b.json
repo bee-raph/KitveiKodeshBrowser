@@ -1,0 +1,231 @@
+{
+ "ref": "Kiddushin 15b",
+ "scan": {
+  "width": 635.3,
+  "height": 854.1,
+  "left": {
+   "x": 52.1,
+   "end": 109.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.2,
+      53.3,
+      60.7,
+      68.0,
+      75.4,
+      82.7,
+      90.1,
+      97.5,
+      104.8,
+      113.4,
+      120.8,
+      128.2,
+      135.9,
+      143.3,
+      150.6,
+      158.0,
+      165.3,
+      172.7,
+      180.1,
+      187.4,
+      194.8,
+      202.1,
+      209.5,
+      216.9,
+      226.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      253.4,
+      263.4,
+      270.7,
+      278.1,
+      285.5,
+      292.8,
+      300.2,
+      307.5,
+      315.6,
+      343.2,
+      353.3,
+      360.7,
+      368.1,
+      375.4,
+      382.8,
+      390.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.9,
+   "end": 588.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      40.4,
+      53.3,
+      60.7,
+      68.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Slaves 2:6",
+   "anchors": [
+    "Kiddushin 15b:1"
+   ],
+   "label": "משנה תורה, הלכות עבדים ב:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 2:7",
+   "anchors": [
+    "Kiddushin 15b:12"
+   ],
+   "label": "משנה תורה, הלכות עבדים ב:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Behar, Chapter 9 1",
+   "anchors": [
+    "Kiddushin 15b:5"
+   ],
+   "label": "ספרא א"
+  },
+  {
+   "ref": "Shabbat 86b:3",
+   "anchors": [
+    "Kiddushin 15b:12"
+   ],
+   "label": "שבת פו:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 25:54",
+   "anchors": [
+    "Kiddushin 15b:1",
+    "Kiddushin 15b:5",
+    "Kiddushin 15b:14"
+   ],
+   "text": "ואם לא יגאל באלה ויצא בשנת היבל הוא ובניו עמו",
+   "label": "ויקרא כה:נד"
+  },
+  {
+   "ref": "Leviticus 25:53",
+   "anchors": [
+    "Kiddushin 15b:3"
+   ],
+   "text": "כשכיר שנה בשנה יהיה עמו לא ירדנו בפרך לעיניך",
+   "label": "ויקרא כה:נג"
+  },
+  {
+   "ref": "Leviticus 25:49",
+   "anchors": [
+    "Kiddushin 15b:7",
+    "Kiddushin 15b:4"
+   ],
+   "text": "או דדו או בן דדו יגאלנו או משאר בשרו ממשפחתו יגאלנו או השיגה ידו ונגאל",
+   "label": "ויקרא כה:מט"
+  },
+  {
+   "ref": "Leviticus 25:48",
+   "anchors": [
+    "Kiddushin 15b:4"
+   ],
+   "text": "אחרי נמכר גאלה תהיה לו אחד מאחיו יגאלנו",
+   "label": "ויקרא כה:מח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 18,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 7,
+   "word": 4,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 14,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

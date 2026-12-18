@@ -1,0 +1,253 @@
+{
+ "ref": "Gittin 30b",
+ "scan": {
+  "width": 632.0,
+  "height": 851.8,
+  "left": {
+   "x": 45.6,
+   "end": 101.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.9,
+      52.1,
+      59.5,
+      66.9,
+      74.6,
+      82.1,
+      89.5,
+      96.8,
+      104.2,
+      111.6,
+      119.8,
+      127.4,
+      134.9,
+      142.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      170.6,
+      180.2,
+      187.7,
+      195.2,
+      203.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.8,
+   "end": 584.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      39.0,
+      52.3,
+      59.7,
+      67.4,
+      74.8,
+      82.1,
+      89.7,
+      106.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 7:7",
+   "anchors": [
+    "Gittin 30b:2",
+    "Gittin 30b:4",
+    "Gittin 30b:5"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ז:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 3:15",
+   "anchors": [
+    "Gittin 30b:12"
+   ],
+   "label": "משנה תורה, הלכות תרומות ג:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 3:12",
+   "anchors": [
+    "Gittin 30b:13"
+   ],
+   "label": "משנה תורה, הלכות תרומות ג:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 3:3",
+   "anchors": [
+    "Gittin 30b:7"
+   ],
+   "label": "תוספתא גיטין ג:ג"
+  },
+  {
+   "ref": "Bava Metzia 49a:12",
+   "anchors": [
+    "Gittin 30b:8"
+   ],
+   "label": "בבא מציעא מט."
+  },
+  {
+   "ref": "Chullin 7a:9",
+   "anchors": [
+    "Gittin 30b:10-11"
+   ],
+   "label": "חולין ז."
+  },
+  {
+   "ref": "Eruvin 30b:9",
+   "anchors": [
+    "Gittin 30b:10-11"
+   ],
+   "label": "עירובין ל:"
+  },
+  {
+   "ref": "Bekhorot 58b:11-59a:1",
+   "anchors": [
+    "Gittin 30b:13-31a:1"
+   ],
+   "label": "בכורות נח:"
+  },
+  {
+   "ref": "Menachot 54b:11-55a:1",
+   "anchors": [
+    "Gittin 30b:13-31a:1"
+   ],
+   "label": "מנחות נד:"
+  },
+  {
+   "ref": "Beitzah 13b:3",
+   "anchors": [
+    "Gittin 30b:13-31a:1"
+   ],
+   "label": "ביצה יג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 18:27",
+   "anchors": [
+    "Gittin 30b:13"
+   ],
+   "text": "ונחשב לכם תרומתכם כדגן מן הגרן וכמלאה מן היקב",
+   "label": "במדבר יח:כז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 13,
+   "word": 21,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

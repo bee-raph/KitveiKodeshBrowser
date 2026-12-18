@@ -1,0 +1,158 @@
+{
+ "ref": "Gittin 33b",
+ "scan": {
+  "width": 628.1,
+  "height": 848.0,
+  "left": {
+   "x": 37.9,
+   "end": 93.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.7,
+      60.1,
+      67.5,
+      74.8,
+      82.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.1,
+   "end": 576.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.5,
+      39.5,
+      52.9,
+      60.5,
+      68.2,
+      75.7,
+      83.3,
+      90.8,
+      98.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 6:18",
+   "anchors": [
+    "Gittin 33b:6",
+    "Gittin 33b:15"
+   ],
+   "label": "משנה תורה, הלכות גירושין ו:יח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 33b:6",
+    "Gittin 33b:15"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 141",
+   "anchors": [
+    "Gittin 33b:6",
+    "Gittin 33b:15"
+   ],
+   "label": "טור, אבן העזר קמא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:61",
+   "anchors": [
+    "Gittin 33b:6",
+    "Gittin 33b:15"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמא:סא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 100a:9",
+   "anchors": [
+    "Gittin 33b:10"
+   ],
+   "label": "כתובות ק."
+  },
+  {
+   "ref": "Yevamot 67b:2",
+   "anchors": [
+    "Gittin 33b:15-34a:1"
+   ],
+   "label": "יבמות סז:"
+  },
+  {
+   "ref": "Kiddushin 42a:9",
+   "anchors": [
+    "Gittin 33b:15-34a:1"
+   ],
+   "label": "קידושין מב."
+  },
+  {
+   "ref": "Ketubot 100a:6",
+   "anchors": [
+    "Gittin 33b:15-34a:1"
+   ],
+   "label": "כתובות ק."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

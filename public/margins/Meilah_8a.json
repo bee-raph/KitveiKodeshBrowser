@@ -1,0 +1,159 @@
+{
+ "ref": "Meilah 8a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 45.8,
+   "end": 100.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      159.2,
+      173.7,
+      180.9,
+      195.3,
+      202.5,
+      209.8,
+      217.0,
+      318.1,
+      361.5,
+      375.9,
+      426.4,
+      433.8,
+      448.2,
+      455.4,
+      469.8,
+      484.3,
+      505.9,
+      520.4,
+      534.8,
+      542.0,
+      556.5,
+      578.1,
+      592.6,
+      607.0,
+      628.8,
+      636.0,
+      643.2,
+      657.6,
+      664.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.0,
+   "end": 578.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      79.3,
+      115.4,
+      122.6,
+      129.8,
+      173.3,
+      180.5,
+      187.7,
+      194.9,
+      303.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Meilah 2:4",
+   "anchors": [
+    "Meilah 8a:3-4"
+   ],
+   "label": "משנה מעילה ב:ד"
+  },
+  {
+   "ref": "Mishnah Meilah 2:2",
+   "anchors": [
+    "Meilah 8a:3-4"
+   ],
+   "label": "משנה מעילה ב:ב"
+  },
+  {
+   "ref": "Mishnah Meilah 2:3",
+   "anchors": [
+    "Meilah 8a:3-4"
+   ],
+   "label": "משנה מעילה ב:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 2:6",
+   "anchors": [
+    "Meilah 8a:3",
+    "Meilah 8a:4"
+   ],
+   "label": "משנה תורה, הלכות מעילה ב:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:7",
+   "anchors": [
+    "Meilah 8a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 10:3",
+   "anchors": [
+    "Meilah 8a:3"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות י:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 1:37",
+   "anchors": [
+    "Meilah 8a:3"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין א:לז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

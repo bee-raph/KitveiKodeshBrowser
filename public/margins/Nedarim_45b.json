@@ -1,0 +1,139 @@
+{
+ "ref": "Nedarim 45b",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 37.1,
+   "end": 94.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.8,
+      51.0,
+      58.5,
+      66.1,
+      73.6,
+      81.2,
+      88.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 576.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.6,
+      37.5,
+      50.8,
+      58.3,
+      65.9,
+      73.5,
+      81.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 7:4",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 226",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "טור, יורה דעה רכו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 226:1",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכו:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 180",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "טור, חושן משפט קפ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 180:1",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט קפ:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Eruvin 45a:27-45b:1",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "עירובין מה."
+  },
+  {
+   "ref": "Bava Kamma 51b:19",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "בבא קמא נא:"
+  },
+  {
+   "ref": "Mishnah Eruvin 4:6",
+   "anchors": [
+    "Nedarim 45b:1"
+   ],
+   "label": "משנה עירובין ד:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 15,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

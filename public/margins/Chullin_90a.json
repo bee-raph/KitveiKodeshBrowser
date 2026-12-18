@@ -1,0 +1,251 @@
+{
+ "ref": "Chullin 90a",
+ "scan": {
+  "width": 624.4,
+  "height": 851.0,
+  "left": {
+   "x": 51.3,
+   "end": 107.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.9,
+      47.0,
+      59.3,
+      66.8,
+      74.4,
+      82.1,
+      89.7,
+      97.4,
+      105.0,
+      112.6,
+      120.1,
+      127.7,
+      163.3,
+      172.7,
+      180.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.5,
+   "end": 591.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.9,
+      59.6,
+      68.5,
+      76.0,
+      83.6,
+      91.1,
+      98.7,
+      106.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      132.7,
+      143.0,
+      150.4,
+      157.7,
+      165.1,
+      172.7,
+      180.4,
+      188.0,
+      195.5,
+      203.1,
+      210.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chullin 100b:13",
+   "anchors": [
+    "Chullin 90a:2"
+   ],
+   "label": "חולין ק:"
+  },
+  {
+   "ref": "Sifra, Emor, Chapter 12 5",
+   "anchors": [
+    "Chullin 90a:16"
+   ],
+   "label": "ספרא ה"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:1",
+   "anchors": [
+    "Chullin 90a:8"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 3:16",
+   "anchors": [
+    "Chullin 90a:11"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ג:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 6:2",
+   "anchors": [
+    "Chullin 90a:11"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ו:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 180",
+   "anchors": [
+    "Chullin 90a:11"
+   ],
+   "label": "ספר מצוות גדול, עשין קפ"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 6:3",
+   "anchors": [
+    "Chullin 90a:15"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ו:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 32:25-33",
+   "anchors": [
+    "Chullin 90a:2"
+   ],
+   "text": "ויותר יעקב לבדו ויאבק איש עמו עד עלות השחר וירא כי לא יכל לו ויגע בכף ירכו ותקע כף ירך יעקב בהאבקו עמו ויאמר שלחני כי עלה השחר ויאמר לא אשלחך כי אם ברכתני ויאמר אליו מה שמך ויאמר יעקב ויאמר לא יעקב יאמר עוד שמך כי אם ישראל כי שרית עם אלהים ועם אנשים ותוכל וישאל יעקב ויאמר הגידה נא שמך ויאמר למה זה תשאל לשמי ויברך אתו שם ויקרא יעקב שם המקום פניאל כי ראיתי אלהים פנים אל פנים ותנצל נפשי ויזרח לו השמש כאשר עבר את פנואל והוא צלע על ירכו על כן לא יאכלו בני ישראל את גיד הנשה אשר על כף הירך עד היום הזה כי נגע בכף ירך יעקב בגיד הנשה",
+   "label": "בראשית לב:כה-לג"
+  },
+  {
+   "ref": "Leviticus 1:9",
+   "anchors": [
+    "Chullin 90a:11",
+    "Chullin 90a:13"
+   ],
+   "text": "וקרבו וכרעיו ירחץ במים והקטיר הכהן את הכל המזבחה עלה אשה ריח ניחוח ליהוה",
+   "label": "ויקרא א:ט"
+  },
+  {
+   "ref": "Deuteronomy 12:27",
+   "anchors": [
+    "Chullin 90a:12",
+    "Chullin 90a:15"
+   ],
+   "text": "ועשית עלתיך הבשר והדם על מזבח יהוה אלהיך ודם זבחיך ישפך על מזבח יהוה אלהיך והבשר תאכל",
+   "label": "דברים יב:כז"
+  },
+  {
+   "ref": "Leviticus 1:8",
+   "anchors": [
+    "Chullin 90a:17"
+   ],
+   "text": "וערכו בני אהרן הכהנים את הנתחים את הראש ואת הפדר על העצים אשר על האש אשר על המזבח",
+   "label": "ויקרא א:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 22,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 13,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 15,
+   "word": 11,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 11,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 12,
+   "word": 5,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 13,
+   "word": 13,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 15,
+   "word": 4,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "ref": "Nazir 22a",
+ "scan": {
+  "width": 628.1,
+  "height": 846.0,
+  "left": {
+   "x": 45.2,
+   "end": 101.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.2,
+      36.8,
+      52.4,
+      60.0,
+      67.5,
+      75.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      102.9,
+      113.0,
+      120.5,
+      128.0,
+      135.6,
+      143.1,
+      150.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 586.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.5,
+      52.3,
+      60.0,
+      67.5,
+      75.1,
+      82.6,
+      90.2,
+      97.7,
+      105.2,
+      112.8,
+      140.8,
+      150.7,
+      158.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 13:15",
+   "anchors": [
+    "Nazir 22a:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים יג:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nazir 22a:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nazir 22a:5"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:51",
+   "anchors": [
+    "Nazir 22a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:נא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 83a:7",
+   "anchors": [
+    "Nazir 22a:2"
+   ],
+   "label": "נדרים פג."
+  },
+  {
+   "ref": "Nazir 19a:2",
+   "anchors": [
+    "Nazir 22a:2"
+   ],
+   "label": "נזיר יט."
+  },
+  {
+   "ref": "Bamidbar Rabbah 10:15",
+   "anchors": [
+    "Nazir 22a:4"
+   ],
+   "label": "במדבר רבה י:טו"
+  },
+  {
+   "ref": "Nedarim 10a:9",
+   "anchors": [
+    "Nazir 22a:4"
+   ],
+   "label": "נדרים י."
+  },
+  {
+   "ref": "Sifrei Bamidbar 30:1",
+   "anchors": [
+    "Nazir 22a:4"
+   ],
+   "label": "ספרי במדבר ל:א"
+  },
+  {
+   "ref": "Bava Kamma 91b:12",
+   "anchors": [
+    "Nazir 22a:4"
+   ],
+   "label": "בבא קמא צא:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:11",
+   "anchors": [
+    "Nazir 22a:4"
+   ],
+   "text": "ועשה הכהן אחד לחטאת ואחד לעלה וכפר עליו מאשר חטא על הנפש וקדש את ראשו ביום ההוא",
+   "label": "במדבר ו:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

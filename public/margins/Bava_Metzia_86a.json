@@ -1,0 +1,214 @@
+{
+ "ref": "Bava Metzia 86a",
+ "scan": {
+  "width": 623.7,
+  "height": 856.8,
+  "left": {
+   "x": 43.4,
+   "end": 99.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.2,
+      43.2,
+      56.9,
+      64.3,
+      71.7,
+      79.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.5,
+   "end": 585.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.7,
+      56.6,
+      63.9,
+      71.3,
+      78.7,
+      86.1,
+      93.5,
+      100.8,
+      108.2,
+      115.6,
+      123.0,
+      130.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      160.0,
+      170.5,
+      177.9,
+      185.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 2:6",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת ב:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 234",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין רלד"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 2:9",
+   "anchors": [
+    "Bava Metzia 86a:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת ב:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Berakhot 58a:13",
+   "anchors": [
+    "Bava Metzia 86a:3"
+   ],
+   "label": "ברכות נח."
+  },
+  {
+   "ref": "Tosefta Negaim 1:11",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "תוספתא נגעים א:יא"
+  },
+  {
+   "ref": "Sanhedrin 87b:14",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "סנהדרין פז:"
+  },
+  {
+   "ref": "Nazir 65b:6",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "נזיר סה:"
+  },
+  {
+   "ref": "Ketubot 75b:5",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "כתובות עה:"
+  },
+  {
+   "ref": "Mishnah Negaim 4:11",
+   "anchors": [
+    "Bava Metzia 86a:6-7"
+   ],
+   "label": "משנה נגעים ד:יא"
+  },
+  {
+   "ref": "Tosefta Negaim 2:4",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "תוספתא נגעים ב:ד"
+  },
+  {
+   "ref": "Sifra, Tazria Parashat Negaim, Chapter 2 2",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "label": "ספרא, תזריע פרשת נגעים, פרק ב ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Psalms 73:17",
+   "anchors": [
+    "Bava Metzia 86a:2"
+   ],
+   "text": "עד אבוא אל מקדשי אל אבינה לאחריתם",
+   "label": "תהילים עג:יז"
+  },
+  {
+   "ref": "Leviticus 13:2",
+   "anchors": [
+    "Bava Metzia 86a:6"
+   ],
+   "text": "אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או אל אחד מבניו הכהנים",
+   "label": "ויקרא יג:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 24,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 10,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

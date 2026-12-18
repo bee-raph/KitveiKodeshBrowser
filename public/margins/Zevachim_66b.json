@@ -1,0 +1,198 @@
+{
+ "ref": "Zevachim 66b",
+ "scan": {
+  "width": 620.5,
+  "height": 852.3,
+  "left": {
+   "x": 42.5,
+   "end": 105.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.3,
+      53.7,
+      60.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.1,
+   "end": 581.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      39.4,
+      53.9,
+      60.7,
+      67.5,
+      74.4,
+      81.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 7:6",
+   "anchors": [
+    "Zevachim 66b:12"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 7:7",
+   "anchors": [
+    "Zevachim 66b:12"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ז:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 7:1",
+   "anchors": [
+    "Zevachim 66b:13"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 7:9",
+   "anchors": [
+    "Zevachim 66b:13"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ז:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 3:7",
+   "anchors": [
+    "Zevachim 66b:13",
+    "Zevachim 66b:14"
+   ],
+   "label": "משנה תורה, הלכות מעילה ג:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bekhorot 42a:5-6",
+   "anchors": [
+    "Zevachim 66b:7"
+   ],
+   "label": "בכורות מב."
+  },
+  {
+   "ref": "Mishnah Zevachim 7:4",
+   "anchors": [
+    "Zevachim 66b:9"
+   ],
+   "label": "משנה זבחים ז:ד"
+  },
+  {
+   "ref": "Tosefta Zevachim 7:5",
+   "anchors": [
+    "Zevachim 66b:9"
+   ],
+   "label": "תוספתא זבחים ז:ה"
+  },
+  {
+   "ref": "Meilah 3a:4-6",
+   "anchors": [
+    "Zevachim 66b:13"
+   ],
+   "label": "מעילה ג."
+  },
+  {
+   "ref": "Pesachim 71b:9",
+   "anchors": [
+    "Zevachim 66b:15-16"
+   ],
+   "label": "פסחים עא:"
+  },
+  {
+   "ref": "Mishnah Pesachim 6:5",
+   "anchors": [
+    "Zevachim 66b:15-16"
+   ],
+   "label": "משנה פסחים ו:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

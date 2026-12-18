@@ -1,0 +1,72 @@
+{
+ "ref": "Nazir 13b",
+ "scan": {
+  "width": 628.0,
+  "height": 850.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:7",
+   "anchors": [
+    "Nazir 13b:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 4:3",
+   "anchors": [
+    "Nazir 13b:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ד:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 127",
+   "anchors": [
+    "Nazir 13b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין קכז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 4:6",
+   "anchors": [
+    "Nazir 13b:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ד:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

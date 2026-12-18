@@ -1,0 +1,137 @@
+{
+ "ref": "Bava Batra 28b",
+ "scan": {
+  "width": 628.9,
+  "height": 852.3,
+  "left": {
+   "x": 41.4,
+   "end": 106.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.8,
+      55.9,
+      62.7,
+      69.5,
+      76.4,
+      83.2,
+      90.1,
+      96.9,
+      103.7,
+      110.6,
+      117.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      140.6,
+      151.4,
+      158.3,
+      165.1,
+      172.0,
+      178.8,
+      185.6,
+      192.5,
+      199.3,
+      206.2,
+      213.0,
+      219.8,
+      226.7,
+      233.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.7,
+   "end": 580.6,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Shabbat 131a:3",
+   "anchors": [
+    "Bava Batra 28b:7"
+   ],
+   "label": "שבת קלא."
+  },
+  {
+   "ref": "Ketubot 81b:2",
+   "anchors": [
+    "Bava Batra 28b:14-29a:1"
+   ],
+   "label": "כתובות פא:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:29",
+   "anchors": [
+    "Bava Batra 28b:5"
+   ],
+   "text": "ואם שור נגח הוא מתמל שלשם והועד בבעליו ולא ישמרנו והמית איש או אשה השור יסקל וגם בעליו יומת",
+   "label": "שמות כא:כט"
+  },
+  {
+   "ref": "Exodus 21:19",
+   "anchors": [
+    "Bava Batra 28b:5"
+   ],
+   "text": "אם יקום והתהלך בחוץ על משענתו ונקה המכה רק שבתו יתן ורפא ירפא",
+   "label": "שמות כא:יט"
+  },
+  {
+   "ref": "Jeremiah 32:44",
+   "anchors": [
+    "Bava Batra 28b:13"
+   ],
+   "text": "שדות בכסף יקנו וכתוב בספר וחתום והעד עדים בארץ בנימן ובסביבי ירושלם ובערי יהודה ובערי ההר ובערי השפלה ובערי הנגב כי אשיב את שבותם נאם יהוה",
+   "label": "ירמיהו לב:מד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 13,
+   "word": 5,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

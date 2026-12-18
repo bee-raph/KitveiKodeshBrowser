@@ -1,0 +1,257 @@
+{
+ "ref": "Keritot 14b",
+ "scan": {
+  "width": 619.2,
+  "height": 851.6,
+  "left": {
+   "x": 55.4,
+   "end": 124.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.3,
+      57.8,
+      63.9,
+      70.0,
+      76.1,
+      82.2,
+      88.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 492.4,
+   "end": 557.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.2,
+      45.4,
+      57.9,
+      64.1,
+      70.5,
+      76.7,
+      82.8,
+      88.9,
+      95.0,
+      101.1,
+      107.3,
+      113.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Keritot 1:13",
+   "anchors": [
+    "Keritot 14b:4"
+   ],
+   "label": "תוספתא כריתות א:יג"
+  },
+  {
+   "ref": "Yevamot 21b:1",
+   "anchors": [
+    "Keritot 14b:8"
+   ],
+   "label": "יבמות כא:"
+  },
+  {
+   "ref": "Mishnah Sanhedrin 9:4",
+   "anchors": [
+    "Keritot 14b:9"
+   ],
+   "label": "משנה סנהדרין ט:ד"
+  },
+  {
+   "ref": "Sanhedrin 81a:2",
+   "anchors": [
+    "Keritot 14b:9"
+   ],
+   "label": "סנהדרין פא."
+  },
+  {
+   "ref": "Yevamot 32a:12-32b:1",
+   "anchors": [
+    "Keritot 14b:9-12"
+   ],
+   "label": "יבמות לב."
+  },
+  {
+   "ref": "Sanhedrin 81a:12",
+   "anchors": [
+    "Keritot 14b:10-11"
+   ],
+   "label": "סנהדרין פא."
+  },
+  {
+   "ref": "Tosefta Ketubot 3:6",
+   "anchors": [
+    "Keritot 14b:15"
+   ],
+   "label": "תוספתא כתובות ג:ו"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:2",
+   "anchors": [
+    "Keritot 14b:4"
+   ],
+   "label": "משנה תורה, הלכות שגגות ד:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 2:1",
+   "anchors": [
+    "Keritot 14b:8"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 1:6",
+   "anchors": [
+    "Keritot 14b:8"
+   ],
+   "label": "משנה תורה, הלכות אישות א:ו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 15",
+   "anchors": [
+    "Keritot 14b:8"
+   ],
+   "label": "טור, אבן העזר טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 15:19",
+   "anchors": [
+    "Keritot 14b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר טו:יט"
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 14:4",
+   "anchors": [
+    "Keritot 14b:9"
+   ],
+   "label": "משנה תורה, הלכות סנהדרין והעונשין המסורין להם יד:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:4",
+   "anchors": [
+    "Keritot 14b:14"
+   ],
+   "label": "משנה תורה, הלכות שגגות ד:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 18:17",
+   "anchors": [
+    "Keritot 14b:15"
+   ],
+   "text": "ערות אשה ובתה לא תגלה את בת בנה ואת בת בתה לא תקח לגלות ערותה שארה הנה זמה הוא",
+   "label": "ויקרא יח:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 1,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 11,
+   "items": [
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

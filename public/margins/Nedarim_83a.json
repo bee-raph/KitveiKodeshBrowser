@@ -1,0 +1,240 @@
+{
+ "ref": "Nedarim 83a",
+ "scan": {
+  "width": 626.0,
+  "height": 848.3,
+  "left": {
+   "x": 48.6,
+   "end": 111.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.8,
+      42.8,
+      55.4,
+      62.8,
+      70.2,
+      77.6,
+      84.9,
+      92.3,
+      99.7,
+      108.2,
+      115.9,
+      123.3,
+      130.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 588.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.8,
+      55.1,
+      62.4,
+      69.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 12:18",
+   "anchors": [
+    "Nedarim 83a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:יח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 83a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:9",
+   "anchors": [
+    "Nedarim 83a:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 126",
+   "anchors": [
+    "Nedarim 83a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין קכו"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:18",
+   "anchors": [
+    "Nedarim 83a:4"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 9:9",
+   "anchors": [
+    "Nedarim 83a:5",
+    "Nedarim 83a:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ט:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 81b:5",
+   "anchors": [
+    "Nedarim 83a:1"
+   ],
+   "label": "קידושין פא:"
+  },
+  {
+   "ref": "Tosefta Nazir 3:6",
+   "anchors": [
+    "Nedarim 83a:1"
+   ],
+   "label": "תוספתא נזיר ג:ו"
+  },
+  {
+   "ref": "Mishnah Nazir 4:4",
+   "anchors": [
+    "Nedarim 83a:5"
+   ],
+   "label": "משנה נזיר ד:ד"
+  },
+  {
+   "ref": "Nazir 21b:7",
+   "anchors": [
+    "Nedarim 83a:5"
+   ],
+   "label": "נזיר כא:"
+  },
+  {
+   "ref": "Nazir 19a:2",
+   "anchors": [
+    "Nedarim 83a:5"
+   ],
+   "label": "נזיר יט."
+  },
+  {
+   "ref": "Nazir 24a:2",
+   "anchors": [
+    "Nedarim 83a:5"
+   ],
+   "label": "נזיר כד."
+  },
+  {
+   "ref": "Nazir 22a:2",
+   "anchors": [
+    "Nedarim 83a:7"
+   ],
+   "label": "נזיר כב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:12",
+   "anchors": [
+    "Nedarim 83a:5"
+   ],
+   "text": "והזיר ליהוה את ימי נזרו והביא כבש בן שנתו לאשם והימים הראשנים יפלו כי טמא נזרו",
+   "label": "במדבר ו:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 5,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

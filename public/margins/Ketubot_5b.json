@@ -1,0 +1,94 @@
+{
+ "ref": "Ketubot 5b",
+ "scan": {
+  "width": 634.0,
+  "height": 849.5,
+  "left": {
+   "x": 46.3,
+   "end": 102.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.7,
+      46.8,
+      54.0,
+      61.2,
+      68.4,
+      75.6,
+      82.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.9,
+   "end": 585.3,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Menachot 11a:5-6",
+   "anchors": [
+    "Ketubot 5b:1"
+   ],
+   "label": "מנחות יא."
+  },
+  {
+   "ref": "Shabbat 133a:2-3",
+   "anchors": [
+    "Ketubot 5b:5"
+   ],
+   "label": "שבת קלג."
+  },
+  {
+   "ref": "Shabbat 50a:17-18",
+   "anchors": [
+    "Ketubot 5b:5"
+   ],
+   "label": "שבת נ."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 2:2",
+   "anchors": [
+    "Ketubot 5b:1"
+   ],
+   "text": "והביאה אל בני אהרן הכהנים וקמץ משם מלא קמצו מסלתה ומשמנה על כל לבנתה והקטיר הכהן את אזכרתה המזבחה אשה ריח ניחח ליהוה",
+   "label": "ויקרא ב:ב"
+  },
+  {
+   "ref": "Leviticus 14:25",
+   "anchors": [
+    "Ketubot 5b:1"
+   ],
+   "text": "ושחט את כבש האשם ולקח הכהן מדם האשם ונתן על תנוך אזן המטהר הימנית ועל בהן ידו הימנית ועל בהן רגלו הימנית",
+   "label": "ויקרא יד:כה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 26,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

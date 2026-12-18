@@ -1,0 +1,254 @@
+{
+ "ref": "Bekhorot 23b",
+ "scan": {
+  "width": 634.3,
+  "height": 856.3,
+  "left": {
+   "x": 45.2,
+   "end": 101.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.7,
+      62.2,
+      69.1,
+      75.9,
+      82.7,
+      89.6,
+      96.4,
+      103.3,
+      110.1,
+      116.9,
+      123.8,
+      130.6,
+      137.5,
+      144.3,
+      151.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.7,
+   "end": 584.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.5,
+      47.7,
+      61.7,
+      68.7,
+      75.5,
+      82.4,
+      89.2,
+      96.1,
+      102.9,
+      109.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      133.0,
+      143.4,
+      150.2,
+      157.1,
+      163.9,
+      170.8,
+      177.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Avodah Zarah 67b:8-68a:2",
+   "anchors": [
+    "Bekhorot 23b:2-3"
+   ],
+   "label": "עבודה זרה סז:"
+  },
+  {
+   "ref": "Niddah 27b:10-11",
+   "anchors": [
+    "Bekhorot 23b:4"
+   ],
+   "label": "נדה כז:"
+  },
+  {
+   "ref": "Mishnah Bekhorot 3:1",
+   "anchors": [
+    "Bekhorot 23b:4"
+   ],
+   "label": "משנה בכורות ג:א"
+  },
+  {
+   "ref": "Mishnah Makhshirin 6:3",
+   "anchors": [
+    "Bekhorot 23b:6"
+   ],
+   "label": "משנה מכשירין ו:ג"
+  },
+  {
+   "ref": "Tosefta Bekhorot 2:7",
+   "anchors": [
+    "Bekhorot 23b:8"
+   ],
+   "label": "תוספתא בכורות ב:ז"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Tur, Yoreh De'ah 316",
+   "anchors": [
+    "Bekhorot 23b:8",
+    "Bekhorot 23b:5"
+   ],
+   "label": "טור, יורה דעה שטז"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 5:4",
+   "anchors": [
+    "Bekhorot 23b:5"
+   ],
+   "label": "משנה תורה, הלכות בכורות ה:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 316:5",
+   "anchors": [
+    "Bekhorot 23b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה שטז:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 16:4",
+   "anchors": [
+    "Bekhorot 23b:6"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים טז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 4:8",
+   "anchors": [
+    "Bekhorot 23b:8"
+   ],
+   "label": "משנה תורה, הלכות בכורות ד:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 316:2",
+   "anchors": [
+    "Bekhorot 23b:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה שטז:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 14:21",
+   "anchors": [
+    "Bekhorot 23b:2"
+   ],
+   "text": "לא תאכלו כל נבלה לגר אשר בשעריך תתננה ואכלה או מכר לנכרי כי עם קדוש אתה ליהוה אלהיך לא תבשל גדי בחלב אמו",
+   "label": "דברים יד:כא"
+  },
+  {
+   "ref": "Deuteronomy 14:12",
+   "anchors": [
+    "Bekhorot 23b:2"
+   ],
+   "text": "וזה אשר לא תאכלו מהם הנשר והפרס והעזניה",
+   "label": "דברים יד:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 26,
+   "items": [
+    0,
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "ref": "Yevamot 82a",
+ "scan": {
+  "width": 624.2,
+  "height": 850.0,
+  "left": {
+   "x": 47.9,
+   "end": 103.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      40.3,
+      54.1,
+      61.7,
+      69.2,
+      77.0,
+      84.5,
+      92.1,
+      99.6,
+      107.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.9,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      54.1,
+      61.5,
+      68.9,
+      76.2,
+      83.6,
+      91.0,
+      98.4,
+      105.8,
+      113.1,
+      120.5,
+      127.9,
+      135.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 1:20",
+   "anchors": [
+    "Yevamot 82a:9"
+   ],
+   "label": "משנה תורה, הלכות שביתת יום טוב א:כ"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 75",
+   "anchors": [
+    "Yevamot 82a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין עה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 102",
+   "anchors": [
+    "Yevamot 82a:9"
+   ],
+   "label": "טור, יורה דעה קב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 102:1",
+   "anchors": [
+    "Yevamot 82a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה קב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 13:14",
+   "anchors": [
+    "Yevamot 82a:11",
+    "Yevamot 82a:12"
+   ],
+   "label": "משנה תורה, הלכות תרומות יג:יד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 111",
+   "anchors": [
+    "Yevamot 82a:11",
+    "Yevamot 82a:12"
+   ],
+   "label": "טור, יורה דעה קיא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 111:1",
+   "anchors": [
+    "Yevamot 82a:11",
+    "Yevamot 82a:12"
+   ],
+   "label": "שולחן ערוך, יורה דעה קיא:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Beitzah 39a:1",
+   "anchors": [
+    "Yevamot 82a:9"
+   ],
+   "label": "ביצה לט."
+  },
+  {
+   "ref": "Beitzah 3b:9",
+   "anchors": [
+    "Yevamot 82a:9"
+   ],
+   "label": "ביצה ג:"
+  },
+  {
+   "ref": "Bava Metzia 53a:2",
+   "anchors": [
+    "Yevamot 82a:9"
+   ],
+   "label": "בבא מציעא נג."
+  },
+  {
+   "ref": "Pesachim 44a:10",
+   "anchors": [
+    "Yevamot 82a:11"
+   ],
+   "label": "פסחים מד."
+  },
+  {
+   "ref": "Nazir 36b:4",
+   "anchors": [
+    "Yevamot 82a:11"
+   ],
+   "label": "נזיר לו:"
+  },
+  {
+   "ref": "Tosefta Terumot 8:13",
+   "anchors": [
+    "Yevamot 82a:11"
+   ],
+   "label": "תוספתא תרומות ח:יג"
+  },
+  {
+   "ref": "Tosefta Terumot 6:15",
+   "anchors": [
+    "Yevamot 82a:11"
+   ],
+   "label": "תוספתא תרומות ו:טו"
+  },
+  {
+   "ref": "Pesachim 9b:14",
+   "anchors": [
+    "Yevamot 82a:11"
+   ],
+   "label": "פסחים ט:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 11,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

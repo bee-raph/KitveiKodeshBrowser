@@ -1,0 +1,295 @@
+{
+ "ref": "Chullin 142a",
+ "scan": {
+  "width": 628.0,
+  "height": 849.6,
+  "left": {
+   "x": 43.2,
+   "end": 114.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.7,
+      41.7,
+      53.8,
+      61.2,
+      68.6,
+      76.0,
+      83.7,
+      91.1,
+      98.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      127.5,
+      138.1,
+      145.6,
+      153.2,
+      160.7,
+      168.3,
+      175.9,
+      183.4,
+      191.0,
+      198.5,
+      206.1,
+      213.7,
+      221.2,
+      228.8,
+      236.2,
+      243.5,
+      250.9,
+      258.3,
+      265.7,
+      273.1,
+      280.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.6,
+   "end": 591.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.0,
+      54.0,
+      61.4,
+      68.9,
+      76.3,
+      83.7,
+      91.1,
+      98.5,
+      105.8,
+      113.2,
+      120.6,
+      128.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Chullin 10:3",
+   "anchors": [
+    "Chullin 142a:3"
+   ],
+   "label": "תוספתא חולין י:ג"
+  },
+  {
+   "ref": "Otzar Midrashim, Pesikta, Pesikta Chadata 49",
+   "anchors": [
+    "Chullin 142a:4"
+   ],
+   "label": "אוצר מדרשים, פסיקתא, פסיקתא חדתא מט"
+  },
+  {
+   "ref": "Pesachim 8b:6",
+   "anchors": [
+    "Chullin 142a:7-8"
+   ],
+   "label": "פסחים ח:"
+  },
+  {
+   "ref": "Yoma 11a:6",
+   "anchors": [
+    "Chullin 142a:8"
+   ],
+   "label": "יומא יא."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 13:19",
+   "anchors": [
+    "Chullin 142a:2"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יג:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 65",
+   "anchors": [
+    "Chullin 142a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין סה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 292",
+   "anchors": [
+    "Chullin 142a:2"
+   ],
+   "label": "טור, יורה דעה רצב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 292:1",
+   "anchors": [
+    "Chullin 142a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רצב:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 22:7",
+   "anchors": [
+    "Chullin 142a:2",
+    "Chullin 142a:3"
+   ],
+   "text": "שלח תשלח את האם ואת הבנים תקח לך למען ייטב לך והארכת ימים",
+   "label": "דברים כב:ז"
+  },
+  {
+   "ref": "Deuteronomy 5:15",
+   "anchors": [
+    "Chullin 142a:3"
+   ],
+   "text": "וזכרת כי עבד היית בארץ מצרים ויצאך יהוה אלהיך משם ביד חזקה ובזרע נטויה על כן צוך יהוה אלהיך לעשות את יום השבת",
+   "label": "דברים ה:טו"
+  },
+  {
+   "ref": "Deuteronomy 5:16",
+   "anchors": [
+    "Chullin 142a:9",
+    "Chullin 142a:3"
+   ],
+   "text": "כבד את אביך ואת אמך כאשר צוך יהוה אלהיך למען יאריכן ימיך ולמען ייטב לך על האדמה אשר יהוה אלהיך נתן לך",
+   "label": "דברים ה:טז"
+  },
+  {
+   "ref": "Ezekiel 14:5",
+   "anchors": [
+    "Chullin 142a:6"
+   ],
+   "text": "למען תפש את בית ישראל בלבם אשר נזרו מעלי בגלוליהם כלם",
+   "label": "יחזקאל יד:ה"
+  },
+  {
+   "ref": "I Samuel 16:2",
+   "anchors": [
+    "Chullin 142a:8"
+   ],
+   "text": "ויאמר שמואל איך אלך ושמע שאול והרגני ויאמר יהוה עגלת בקר תקח בידך ואמרת לזבח ליהוה באתי",
+   "label": "שמואל א טז:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 19,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 23,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 32,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 6,
+   "word": 6,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 8,
+   "word": 19,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 9,
+   "word": 41,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

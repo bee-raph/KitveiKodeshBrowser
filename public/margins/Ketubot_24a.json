@@ -1,0 +1,198 @@
+{
+ "ref": "Ketubot 24a",
+ "scan": {
+  "width": 626.6,
+  "height": 848.7,
+  "left": {
+   "x": 49.1,
+   "end": 105.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.6,
+      35.2,
+      47.9,
+      55.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.8,
+   "end": 588.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.1,
+      47.0,
+      54.2,
+      61.4,
+      68.6,
+      75.8,
+      83.0,
+      90.2,
+      97.4,
+      104.6,
+      111.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 12:10",
+   "anchors": [
+    "Ketubot 24a:8"
+   ],
+   "label": "משנה תורה, הלכות מעשרות יב:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Ketubot 2:7",
+   "anchors": [
+    "Ketubot 24a:7"
+   ],
+   "label": "תוספתא כתובות ב:ז"
+  },
+  {
+   "ref": "Gittin 46b:7-8",
+   "anchors": [
+    "Ketubot 24a:8"
+   ],
+   "label": "גיטין מו:"
+  },
+  {
+   "ref": "Sotah 8a:11-12",
+   "anchors": [
+    "Ketubot 24a:8"
+   ],
+   "label": "סוטה ח."
+  },
+  {
+   "ref": "Berakhot 17b:7",
+   "anchors": [
+    "Ketubot 24a:8"
+   ],
+   "label": "ברכות יז:"
+  },
+  {
+   "ref": "Ketubot 56b:4",
+   "anchors": [
+    "Ketubot 24a:8"
+   ],
+   "label": "כתובות נו:"
+  },
+  {
+   "ref": "Mishnah Demai 4:7",
+   "anchors": [
+    "Ketubot 24a:8"
+   ],
+   "label": "משנה דמאי ד:ז"
+  },
+  {
+   "ref": "Pesachim 11a:5-6",
+   "anchors": [
+    "Ketubot 24a:10"
+   ],
+   "label": "פסחים יא."
+  },
+  {
+   "ref": "Bekhorot 34b:5-6",
+   "anchors": [
+    "Ketubot 24a:10"
+   ],
+   "label": "בכורות לד:"
+  },
+  {
+   "ref": "Sanhedrin 45a:6-7",
+   "anchors": [
+    "Ketubot 24a:10"
+   ],
+   "label": "סנהדרין מה."
+  },
+  {
+   "ref": "Beitzah 29a:5-6",
+   "anchors": [
+    "Ketubot 24a:10"
+   ],
+   "label": "ביצה כט."
+  },
+  {
+   "ref": "Eruvin 22a:25-26",
+   "anchors": [
+    "Ketubot 24a:10"
+   ],
+   "label": "עירובין כב."
+  },
+  {
+   "ref": "Bava Batra 30a:2-3",
+   "anchors": [
+    "Ketubot 24a:10"
+   ],
+   "label": "בבא בתרא ל."
+  },
+  {
+   "ref": "Menachot 68a:6-7",
+   "anchors": [
+    "Ketubot 24a:10"
+   ],
+   "label": "מנחות סח."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  }
+ ]
+}

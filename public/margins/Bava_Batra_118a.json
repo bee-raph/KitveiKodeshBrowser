@@ -1,0 +1,113 @@
+{
+ "ref": "Bava Batra 118a",
+ "scan": {
+  "width": 621.9,
+  "height": 853.6,
+  "left": {
+   "x": 52.6,
+   "end": 108.8,
+   "regions": []
+  },
+  "right": {
+   "x": 535.9,
+   "end": 591.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.2,
+      53.9,
+      60.8,
+      67.8,
+      74.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      98.4,
+      108.7,
+      115.5,
+      122.3,
+      129.2,
+      136.0,
+      142.9,
+      149.7,
+      156.5,
+      163.4,
+      170.2,
+      176.7,
+      183.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sotah 36b:5-7",
+   "anchors": [
+    "Bava Batra 118a:7-118b:2"
+   ],
+   "label": "סוטה לו:"
+  },
+  {
+   "ref": "Otzar Midrashim, Yaakov Our Father, Lekach Tov on the Blessings of Yaakov Our Father 24",
+   "anchors": [
+    "Bava Batra 118a:7-118b:1"
+   ],
+   "label": "אוצר מדרשים, יעקב אבינו, לקח טוב על ברכת יעקב אבינו ע״ה כד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Joshua 17:14",
+   "anchors": [
+    "Bava Batra 118a:4"
+   ],
+   "text": "וידברו בני יוסף את יהושע לאמר מדוע נתתה לי נחלה גורל אחד וחבל אחד ואני עם רב עד אשר עד כה ברכני יהוה",
+   "label": "יהושע יז:יד"
+  },
+  {
+   "ref": "Joshua 17:15",
+   "anchors": [
+    "Bava Batra 118a:7"
+   ],
+   "text": "ויאמר אליהם יהושע אם עם רב אתה עלה לך היערה ובראת לך שם בארץ הפרזי והרפאים כי אץ לך הר אפרים",
+   "label": "יהושע יז:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 17,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

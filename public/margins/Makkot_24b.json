@@ -1,0 +1,148 @@
+{
+ "ref": "Makkot 24b",
+ "scan": {
+  "width": 627.1,
+  "height": 851.0,
+  "left": {
+   "x": 34.2,
+   "end": 90.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.8,
+      60.6,
+      67.8,
+      75.0,
+      82.2,
+      89.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.7,
+   "end": 573.2,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      45.2,
+      60.3,
+      67.5,
+      74.7,
+      81.9,
+      89.1,
+      96.6,
+      103.8,
+      111.0,
+      118.2,
+      126.1,
+      133.3,
+      140.5,
+      147.7,
+      155.3,
+      162.5,
+      169.7,
+      176.9,
+      184.1
+     ]
+    }
+   ]
+  }
+ },
+ "verses": [
+  {
+   "ref": "Lamentations 5:18",
+   "anchors": [
+    "Makkot 24b:2"
+   ],
+   "text": "על הר ציון ששמם שועלים הלכו בו",
+   "label": "איכה ה:יח"
+  },
+  {
+   "ref": "Numbers 1:51",
+   "anchors": [
+    "Makkot 24b:2"
+   ],
+   "text": "ובנסע המשכן יורידו אתו הלוים ובחנת המשכן יקימו אתו הלוים והזר הקרב יומת",
+   "label": "במדבר א:נא"
+  },
+  {
+   "ref": "Isaiah 8:2",
+   "anchors": [
+    "Makkot 24b:3"
+   ],
+   "text": "ואעידה לי עדים נאמנים את אוריה הכהן ואת זכריהו בן יברכיהו",
+   "label": "ישעיהו ח:ב"
+  },
+  {
+   "ref": "Micah 3:12",
+   "anchors": [
+    "Makkot 24b:4"
+   ],
+   "text": "לכן בגללכם ציון שדה תחרש וירושלם עיין תהיה והר הבית לבמות יער",
+   "label": "מיכה ג:יב"
+  },
+  {
+   "ref": "Zechariah 8:4",
+   "anchors": [
+    "Makkot 24b:4"
+   ],
+   "text": "כה אמר יהוה צבאות עד ישבו זקנים וזקנות ברחבות ירושלם ואיש משענתו בידו מרב ימים",
+   "label": "זכריה ח:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 45,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 49,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 4,
+   "word": 2,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 4,
+   "word": 9,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  }
+ ]
+}

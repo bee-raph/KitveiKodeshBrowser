@@ -1,0 +1,266 @@
+{
+ "ref": "Bava Batra 141a",
+ "scan": {
+  "width": 624.6,
+  "height": 850.3,
+  "left": {
+   "x": 49.3,
+   "end": 106.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.5,
+      38.2,
+      52.1,
+      58.9,
+      65.7,
+      72.6,
+      79.4,
+      86.3,
+      93.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.0,
+   "end": 590.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.5,
+      52.1,
+      58.9,
+      65.7,
+      72.6,
+      79.4,
+      86.3,
+      93.1,
+      99.9,
+      106.8,
+      113.6,
+      120.5,
+      127.3,
+      134.1,
+      141.0,
+      147.8,
+      154.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      178.9,
+      188.9,
+      195.7,
+      202.5,
+      209.4,
+      216.4,
+      223.2,
+      230.1,
+      236.9,
+      243.8,
+      250.6,
+      257.4,
+      264.3
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      400.9,
+      407.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Gifts to the Poor 10:16",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "משנה תורה, הלכות מתנות עניים י:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 12:14",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "משנה תורה, הלכות אישות יב:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 12:15",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "משנה תורה, הלכות אישות יב:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 251",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "טור, יורה דעה רנא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 251:3",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רנא:ג"
+  },
+  {
+   "ref": "Tur, Even HaEzer 71",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "טור, אבן העזר עא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 71:1",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר עא:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 116a:4",
+   "anchors": [
+    "Bava Batra 141a:2"
+   ],
+   "label": "בבא בתרא קטז."
+  },
+  {
+   "ref": "Bava Batra 16b:10",
+   "anchors": [
+    "Bava Batra 141a:6"
+   ],
+   "label": "בבא בתרא טז:"
+  },
+  {
+   "ref": "Ketubot 49a:8",
+   "anchors": [
+    "Bava Batra 141a:7"
+   ],
+   "label": "כתובות מט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 27:8",
+   "anchors": [
+    "Bava Batra 141a:2"
+   ],
+   "text": "ואל בני ישראל תדבר לאמר איש כי ימות ובן אין לו והעברתם את נחלתו לבתו",
+   "label": "במדבר כז:ח"
+  },
+  {
+   "ref": "Zephaniah 1:15",
+   "anchors": [
+    "Bava Batra 141a:2"
+   ],
+   "text": "יום עברה היום ההוא יום צרה ומצוקה יום שאה ומשואה יום חשך ואפלה יום ענן וערפל",
+   "label": "צפניה א:טו"
+  },
+  {
+   "ref": "Genesis 24:1",
+   "anchors": [
+    "Bava Batra 141a:6"
+   ],
+   "text": "ואברהם זקן בא בימים ויהוה ברך את אברהם בכל",
+   "label": "בראשית כד:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 5,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 32,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 41,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 9,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

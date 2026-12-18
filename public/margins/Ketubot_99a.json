@@ -1,0 +1,234 @@
+{
+ "ref": "Ketubot 99a",
+ "scan": {
+  "width": 626.2,
+  "height": 851.4,
+  "left": {
+   "x": 52.2,
+   "end": 107.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      40.9,
+      53.1,
+      60.3,
+      67.5,
+      75.2,
+      82.4,
+      90.1,
+      97.3,
+      104.5,
+      111.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.3,
+   "end": 591.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      52.9,
+      60.3,
+      67.6,
+      74.8,
+      82.0,
+      89.2,
+      96.4,
+      103.6,
+      110.8,
+      118.0,
+      125.2,
+      132.4,
+      139.6,
+      146.8,
+      154.0,
+      161.2,
+      168.4,
+      175.6,
+      182.8,
+      190.0,
+      197.2,
+      204.4,
+      211.6,
+      218.8,
+      228.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Agents and Partners 1:4",
+   "anchors": [
+    "Ketubot 99a:5",
+    "Ketubot 99a:7"
+   ],
+   "label": "משנה תורה, הלכות שלוחין ושותפין א:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Ketubot 99a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 182",
+   "anchors": [
+    "Ketubot 99a:5",
+    "Ketubot 99a:7"
+   ],
+   "label": "טור, חושן משפט קפב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 182:8",
+   "anchors": [
+    "Ketubot 99a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט קפב:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 182:9",
+   "anchors": [
+    "Ketubot 99a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט קפב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 7:4",
+   "anchors": [
+    "Ketubot 99a:10"
+   ],
+   "label": "משנה תורה, הלכות מעילה ז:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 210",
+   "anchors": [
+    "Ketubot 99a:10"
+   ],
+   "label": "ספר מצוות גדול, עשין רי"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 30a:11",
+   "anchors": [
+    "Ketubot 99a:4"
+   ],
+   "label": "יבמות ל."
+  },
+  {
+   "ref": "Tosefta Meilah 2:4",
+   "anchors": [
+    "Ketubot 99a:8"
+   ],
+   "label": "תוספתא מעילה ב:ד"
+  },
+  {
+   "ref": "Tosefta Bava Batra 11:2",
+   "anchors": [
+    "Ketubot 99a:8"
+   ],
+   "label": "תוספתא בבא בתרא יא:ב"
+  },
+  {
+   "ref": "Mishnah Meilah 6:4",
+   "anchors": [
+    "Ketubot 99a:8"
+   ],
+   "label": "משנה מעילה ו:ד"
+  },
+  {
+   "ref": "Meilah 21a:16-21b:1",
+   "anchors": [
+    "Ketubot 99a:8"
+   ],
+   "label": "מעילה כא."
+  },
+  {
+   "ref": "Arakhin 27b:7-8",
+   "anchors": [
+    "Ketubot 99a:10-12"
+   ],
+   "label": "ערכין כז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 2,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

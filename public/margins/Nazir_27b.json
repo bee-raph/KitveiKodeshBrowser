@@ -1,0 +1,209 @@
+{
+ "ref": "Nazir 27b",
+ "scan": {
+  "width": 636.1,
+  "height": 849.6,
+  "left": {
+   "x": 52.9,
+   "end": 110.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.3,
+      53.1,
+      60.7,
+      68.2,
+      75.8,
+      83.4,
+      90.9,
+      98.5,
+      126.4,
+      136.1,
+      143.7,
+      151.2,
+      158.8,
+      166.3,
+      173.9,
+      181.5,
+      189.0,
+      196.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.3,
+   "end": 593.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.6,
+      38.0,
+      53.5,
+      61.0,
+      68.6,
+      76.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      104.2,
+      113.8,
+      121.2,
+      128.5,
+      135.9,
+      143.3,
+      150.7,
+      158.1,
+      165.4,
+      172.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 15:7",
+   "anchors": [
+    "Nazir 27b:7"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 3:3",
+   "anchors": [
+    "Nazir 27b:7"
+   ],
+   "label": "משנה תורה, הלכות שגגות ג:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 4:11",
+   "anchors": [
+    "Nazir 27b:7"
+   ],
+   "label": "משנה תורה, הלכות תמורה ד:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nazir 3:9",
+   "anchors": [
+    "Nazir 27b:2"
+   ],
+   "label": "תוספתא נזיר ג:ט"
+  },
+  {
+   "ref": "Mishnah Nazir 4:7",
+   "anchors": [
+    "Nazir 27b:2"
+   ],
+   "label": "משנה נזיר ד:ז"
+  },
+  {
+   "ref": "Nazir 30a:5",
+   "anchors": [
+    "Nazir 27b:2"
+   ],
+   "label": "נזיר ל."
+  },
+  {
+   "ref": "Mishnah Nazir 4:6",
+   "anchors": [
+    "Nazir 27b:3"
+   ],
+   "label": "משנה נזיר ד:ו"
+  },
+  {
+   "ref": "Keritot 27b:2-3",
+   "anchors": [
+    "Nazir 27b:6"
+   ],
+   "label": "כריתות כז:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Section 6 5",
+   "anchors": [
+    "Nazir 27b:6"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרשה ו ה"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Section 6 3-4",
+   "anchors": [
+    "Nazir 27b:6"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרשה ו ג-ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 4:23",
+   "anchors": [
+    "Nazir 27b:6",
+    "Nazir 27b:7"
+   ],
+   "text": "או הודע אליו חטאתו אשר חטא בה והביא את קרבנו שעיר עזים זכר תמים",
+   "label": "ויקרא ד:כג"
+  },
+  {
+   "ref": "Leviticus 4:28",
+   "anchors": [
+    "Nazir 27b:7"
+   ],
+   "text": "או הודע אליו חטאתו אשר חטא והביא קרבנו שעירת עזים תמימה נקבה על חטאתו אשר חטא",
+   "label": "ויקרא ד:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 18,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

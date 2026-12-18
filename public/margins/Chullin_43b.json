@@ -1,0 +1,290 @@
+{
+ "ref": "Chullin 43b",
+ "scan": {
+  "width": 617.0,
+  "height": 850.0,
+  "left": {
+   "x": 34.2,
+   "end": 90.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.6,
+      53.2,
+      60.6,
+      68.0,
+      75.4,
+      82.8,
+      90.1,
+      97.5,
+      104.9,
+      112.3,
+      119.7,
+      127.0,
+      134.4,
+      141.8,
+      149.2,
+      156.6,
+      163.9,
+      171.3,
+      178.7,
+      186.1,
+      193.5,
+      200.8,
+      208.2,
+      215.6,
+      223.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.1,
+   "end": 573.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.8,
+      53.6,
+      61.0,
+      69.1,
+      76.5,
+      83.8,
+      91.2,
+      98.6,
+      106.5,
+      113.9,
+      121.3,
+      129.0,
+      156.6,
+      166.6,
+      174.0,
+      181.4,
+      188.8,
+      196.2,
+      203.5,
+      210.9,
+      218.3,
+      225.7,
+      233.1,
+      240.4,
+      247.8,
+      255.2,
+      262.6,
+      270.0,
+      277.3,
+      284.7,
+      292.1,
+      299.5,
+      306.9,
+      314.2,
+      321.6,
+      329.0,
+      336.4,
+      343.8,
+      351.1,
+      358.5,
+      365.9,
+      373.3,
+      380.7,
+      388.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sotah 28b:4",
+   "anchors": [
+    "Chullin 43b:8"
+   ],
+   "label": "סוטה כח:"
+  },
+  {
+   "ref": "Sifrei Bamidbar 7:3",
+   "anchors": [
+    "Chullin 43b:8"
+   ],
+   "label": "ספרי במדבר ז:ג"
+  },
+  {
+   "ref": "Nazir 57a:7",
+   "anchors": [
+    "Chullin 43b:8"
+   ],
+   "label": "נזיר נז."
+  },
+  {
+   "ref": "Ketubot 15a:12",
+   "anchors": [
+    "Chullin 43b:8"
+   ],
+   "label": "כתובות טו."
+  },
+  {
+   "ref": "Sukkah 42a:12",
+   "anchors": [
+    "Chullin 43b:8"
+   ],
+   "label": "סוכה מב."
+  },
+  {
+   "ref": "Pesachim 19b:12",
+   "anchors": [
+    "Chullin 43b:8"
+   ],
+   "label": "פסחים יט:"
+  },
+  {
+   "ref": "Eruvin 6b:12-7a:1",
+   "anchors": [
+    "Chullin 43b:15-44a:4"
+   ],
+   "label": "עירובין ו:"
+  },
+  {
+   "ref": "Rosh Hashanah 14b:5",
+   "anchors": [
+    "Chullin 43b:15-44a:1"
+   ],
+   "label": "ראש השנה יד:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 3:21",
+   "anchors": [
+    "Chullin 43b:9"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ג:כא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 43b:9",
+    "Chullin 43b:11"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 33",
+   "anchors": [
+    "Chullin 43b:9",
+    "Chullin 43b:10"
+   ],
+   "label": "טור, יורה דעה לג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 33:9",
+   "anchors": [
+    "Chullin 43b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה לג:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 6:2",
+   "anchors": [
+    "Chullin 43b:10"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ו:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 33:3",
+   "anchors": [
+    "Chullin 43b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה לג:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:5",
+   "anchors": [
+    "Chullin 43b:11"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:ה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 20",
+   "anchors": [
+    "Chullin 43b:11"
+   ],
+   "label": "טור, יורה דעה כ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 20:2",
+   "anchors": [
+    "Chullin 43b:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה כ:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 38,
+   "items": [
+    1,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

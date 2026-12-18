@@ -1,0 +1,195 @@
+{
+ "ref": "Chullin 122a",
+ "scan": {
+  "width": 624.8,
+  "height": 849.2,
+  "left": {
+   "x": 43.0,
+   "end": 99.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.4,
+      43.4,
+      56.1,
+      63.5,
+      70.9,
+      78.2,
+      85.6,
+      93.0,
+      122.1,
+      132.8,
+      140.3,
+      147.9,
+      155.5,
+      163.0,
+      170.6,
+      198.8,
+      209.3,
+      216.7,
+      224.0,
+      231.4,
+      238.8,
+      246.2,
+      253.6,
+      260.9,
+      268.3,
+      275.7,
+      283.1,
+      290.5,
+      297.8,
+      305.2,
+      312.6,
+      320.0,
+      327.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.0,
+   "end": 584.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      55.6,
+      62.9,
+      70.3,
+      77.7,
+      85.1,
+      92.5,
+      99.8,
+      107.2,
+      114.6,
+      122.0,
+      129.4,
+      136.7,
+      144.1,
+      151.5,
+      158.9,
+      166.3,
+      173.6,
+      181.0,
+      188.4,
+      195.8,
+      203.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chullin 117b:9",
+   "anchors": [
+    "Chullin 122a:4"
+   ],
+   "label": "חולין קיז:"
+  },
+  {
+   "ref": "Mishnah Chullin 9:1",
+   "anchors": [
+    "Chullin 122a:4"
+   ],
+   "label": "משנה חולין ט:א"
+  },
+  {
+   "ref": "Pesachim 46a:11",
+   "anchors": [
+    "Chullin 122a:12"
+   ],
+   "label": "פסחים מו."
+  },
+  {
+   "ref": "Niddah 55a:13",
+   "anchors": [
+    "Chullin 122a:12"
+   ],
+   "label": "נדה נה."
+  },
+  {
+   "ref": "Niddah 55a:11",
+   "anchors": [
+    "Chullin 122a:13-14"
+   ],
+   "label": "נדה נה."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:9",
+   "anchors": [
+    "Chullin 122a:10",
+    "Chullin 122a:12"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 4:21",
+   "anchors": [
+    "Chullin 122a:10",
+    "Chullin 122a:12"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ד:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

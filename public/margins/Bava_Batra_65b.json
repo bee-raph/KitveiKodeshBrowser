@@ -1,0 +1,218 @@
+{
+ "ref": "Bava Batra 65b",
+ "scan": {
+  "width": 617.0,
+  "height": 851.0,
+  "left": {
+   "x": 31.7,
+   "end": 89.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      49.4,
+      56.3,
+      63.1,
+      70.0,
+      76.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 505.1,
+   "end": 572.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.1,
+      37.7,
+      50.3,
+      57.0,
+      63.7,
+      70.9,
+      77.5,
+      84.2,
+      90.8,
+      97.5,
+      104.2,
+      110.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 25:5",
+   "anchors": [
+    "Bava Batra 65b:4",
+    "Bava Batra 65b:5"
+   ],
+   "label": "משנה תורה, הלכות מכירה כה:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 65b:4",
+    "Bava Batra 65b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 214",
+   "anchors": [
+    "Bava Batra 65b:4",
+    "Bava Batra 65b:5"
+   ],
+   "label": "טור, חושן משפט ריד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 214:11",
+   "anchors": [
+    "Bava Batra 65b:4",
+    "Bava Batra 65b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Immersion Pools 6:6",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "משנה תורה, הלכות מקואות ו:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 248",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין רמח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 201",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "טור, יורה דעה רא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 201:34",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רא:לד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 201:36",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רא:לו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chullin 25b:9",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "חולין כה:"
+  },
+  {
+   "ref": "Bava Kamma 67a:3-4",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "בבא קמא סז."
+  },
+  {
+   "ref": "Mishnah Chullin 1:7",
+   "anchors": [
+    "Bava Batra 65b:6"
+   ],
+   "label": "משנה חולין א:ז"
+  },
+  {
+   "ref": "Mishnah Sheviit 10:7",
+   "anchors": [
+    "Bava Batra 65b:8-66a:2"
+   ],
+   "label": "משנה שביעית י:ז"
+  },
+  {
+   "ref": "Mishnah Oktzin 3:10",
+   "anchors": [
+    "Bava Batra 65b:8-66a:2"
+   ],
+   "label": "משנה עוקצים ג:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

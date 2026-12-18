@@ -1,0 +1,211 @@
+{
+ "ref": "Nedarim 33b",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 40.7,
+   "end": 96.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      56.4,
+      63.9,
+      71.7,
+      79.2,
+      87.0,
+      94.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.9,
+   "end": 579.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.9,
+      42.9,
+      56.4,
+      63.7,
+      71.1,
+      78.5,
+      85.9,
+      93.3,
+      101.7,
+      109.1,
+      116.5,
+      123.9,
+      131.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 12:19",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "משנה תורה, הלכות אישות יב:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:6",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 88",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין פח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 70",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "טור, אבן העזר ע"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 70:8",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר ע:ח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 128",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "טור, חושן משפט קכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 128:1",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט קכח:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:1",
+   "anchors": [
+    "Nedarim 33b:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 33b:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 221",
+   "anchors": [
+    "Nedarim 33b:7"
+   ],
+   "label": "טור, יורה דעה רכא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 221:3",
+   "anchors": [
+    "Nedarim 33b:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכא:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Ketubot 13:2",
+   "anchors": [
+    "Nedarim 33b:3-4"
+   ],
+   "label": "משנה כתובות יג:ב"
+  },
+  {
+   "ref": "Ketubot 107b:15-16",
+   "anchors": [
+    "Nedarim 33b:3-4"
+   ],
+   "label": "כתובות קז:"
+  },
+  {
+   "ref": "Ketubot 105a:1",
+   "anchors": [
+    "Nedarim 33b:4"
+   ],
+   "label": "כתובות קה."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

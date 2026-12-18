@@ -1,0 +1,197 @@
+{
+ "ref": "Nedarim 79b",
+ "scan": {
+  "width": 626.8,
+  "height": 852.7,
+  "left": {
+   "x": 42.7,
+   "end": 111.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      56.4,
+      63.9,
+      71.7,
+      79.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      106.5,
+      117.2,
+      124.8,
+      132.3,
+      139.9,
+      147.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.7,
+   "end": 582.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.2,
+      44.2,
+      56.6,
+      64.1,
+      71.7,
+      79.8,
+      87.3,
+      94.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 12:7",
+   "anchors": [
+    "Nedarim 79b:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 79b:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 79b:1",
+    "Nedarim 79b:3",
+    "Nedarim 79b:5"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:60",
+   "anchors": [
+    "Nedarim 79b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:ס"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 12:2",
+   "anchors": [
+    "Nedarim 79b:3",
+    "Nedarim 79b:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 12:3",
+   "anchors": [
+    "Nedarim 79b:3",
+    "Nedarim 79b:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:55",
+   "anchors": [
+    "Nedarim 79b:3",
+    "Nedarim 79b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:נה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifrei Bamidbar 155:1",
+   "anchors": [
+    "Nedarim 79b:1"
+   ],
+   "label": "ספרי במדבר קנה:א"
+  },
+  {
+   "ref": "Nedarim 82a:3-5",
+   "anchors": [
+    "Nedarim 79b:1"
+   ],
+   "label": "נדרים פב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:17",
+   "anchors": [
+    "Nedarim 79b:2"
+   ],
+   "text": "אלה החקים אשר צוה יהוה את משה בין איש לאשתו בין אב לבתו בנעריה בית אביה",
+   "label": "במדבר ל:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

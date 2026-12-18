@@ -1,0 +1,169 @@
+{
+ "ref": "Kiddushin 55a",
+ "scan": {
+  "width": 636.0,
+  "height": 854.8,
+  "left": {
+   "x": 48.5,
+   "end": 104.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.8,
+      37.7,
+      51.6,
+      59.0,
+      66.7,
+      74.1,
+      81.4,
+      88.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.7,
+   "end": 585.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.2,
+      52.0,
+      59.4,
+      66.9,
+      74.3,
+      81.6,
+      89.0,
+      96.3,
+      103.7,
+      111.1,
+      118.4,
+      125.8,
+      133.2,
+      140.5,
+      147.9,
+      155.2,
+      162.6,
+      170.0,
+      177.3,
+      184.7,
+      192.0,
+      199.4,
+      206.8,
+      214.1,
+      224.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 6:18",
+   "anchors": [
+    "Kiddushin 55a:1"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ו:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:3",
+   "anchors": [
+    "Kiddushin 55a:1"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 6:4",
+   "anchors": [
+    "Kiddushin 55a:3"
+   ],
+   "label": "משנה תורה, הלכות מעילה ו:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Shekalim 7:3-4",
+   "anchors": [
+    "Kiddushin 55a:1"
+   ],
+   "label": "משנה שקלים ז:ג-ד"
+  },
+  {
+   "ref": "Mishnah Meilah 5:3",
+   "anchors": [
+    "Kiddushin 55a:3-4"
+   ],
+   "label": "משנה מעילה ה:ג"
+  },
+  {
+   "ref": "Meilah 19b:2",
+   "anchors": [
+    "Kiddushin 55a:3-4"
+   ],
+   "label": "מעילה יט:"
+  },
+  {
+   "ref": "Zevachim 3b:4",
+   "anchors": [
+    "Kiddushin 55a:7"
+   ],
+   "label": "זבחים ג:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

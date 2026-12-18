@@ -1,0 +1,230 @@
+{
+ "ref": "Ketubot 38b",
+ "scan": {
+  "width": 631.6,
+  "height": 851.2,
+  "left": {
+   "x": 51.5,
+   "end": 107.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      56.7,
+      63.9,
+      71.1,
+      78.3,
+      85.5,
+      92.7,
+      99.9,
+      107.1,
+      114.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      141.6,
+      151.9,
+      159.1,
+      166.3,
+      173.5,
+      180.7,
+      187.9,
+      195.1,
+      202.3,
+      209.5,
+      216.7,
+      245.2,
+      255.6,
+      262.8,
+      270.0,
+      277.2,
+      284.4,
+      291.6,
+      298.8,
+      306.0,
+      313.2,
+      320.4,
+      327.6,
+      334.8,
+      342.3,
+      349.2,
+      356.4,
+      363.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.0,
+   "end": 590.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.9,
+      44.5,
+      56.7,
+      63.9,
+      71.1,
+      78.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 1:15",
+   "anchors": [
+    "Ketubot 38b:9"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה א:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 177",
+   "anchors": [
+    "Ketubot 38b:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 54",
+   "anchors": [
+    "Ketubot 38b:9"
+   ],
+   "label": "ספר מצוות גדול, עשין נד"
+  },
+  {
+   "ref": "Tur, Even HaEzer 177",
+   "anchors": [
+    "Ketubot 38b:9"
+   ],
+   "label": "טור, אבן העזר קעז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 29b:5",
+   "anchors": [
+    "Ketubot 38b:3-4"
+   ],
+   "label": "כתובות כט:"
+  },
+  {
+   "ref": "Ketubot 10a:4",
+   "anchors": [
+    "Ketubot 38b:3"
+   ],
+   "label": "כתובות י."
+  },
+  {
+   "ref": "Ketubot 34b:1",
+   "anchors": [
+    "Ketubot 38b:6-7"
+   ],
+   "label": "כתובות לד:"
+  },
+  {
+   "ref": "Ketubot 29b:4",
+   "anchors": [
+    "Ketubot 38b:9"
+   ],
+   "label": "כתובות כט:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:16",
+   "anchors": [
+    "Ketubot 38b:3"
+   ],
+   "text": "אם מאן ימאן אביה לתתה לו כסף ישקל כמהר הבתולת",
+   "label": "שמות כב:טז"
+  },
+  {
+   "ref": "Deuteronomy 22:19",
+   "anchors": [
+    "Ketubot 38b:9"
+   ],
+   "text": "וענשו אתו מאה כסף ונתנו לאבי הנערה כי הוציא שם רע על בתולת ישראל ולו תהיה לאשה לא יוכל לשלחה כל ימיו",
+   "label": "דברים כב:יט"
+  },
+  {
+   "ref": "Deuteronomy 22:29",
+   "anchors": [
+    "Ketubot 38b:9"
+   ],
+   "text": "ונתן האיש השכב עמה לאבי הנער [הנערה] חמשים כסף ולו תהיה לאשה תחת אשר ענה לא יוכל שלחה כל ימיו",
+   "label": "דברים כב:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

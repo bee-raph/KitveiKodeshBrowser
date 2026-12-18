@@ -1,0 +1,128 @@
+{
+ "ref": "Bava Batra 114a",
+ "scan": {
+  "width": 620.8,
+  "height": 852.7,
+  "left": {
+   "x": 54.4,
+   "end": 112.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.9,
+      46.5,
+      60.6,
+      67.4,
+      74.5,
+      81.3,
+      88.1,
+      95.0,
+      101.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.7,
+   "end": 593.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.1,
+      59.7,
+      66.5,
+      73.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Testimony 5:8",
+   "anchors": [
+    "Bava Batra 114a:1"
+   ],
+   "label": "משנה תורה, הלכות עדות ה:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 109",
+   "anchors": [
+    "Bava Batra 114a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין קט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 7",
+   "anchors": [
+    "Bava Batra 114a:1"
+   ],
+   "label": "טור, חושן משפט ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 7:5",
+   "anchors": [
+    "Bava Batra 114a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט ז:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 5:10",
+   "anchors": [
+    "Bava Batra 114a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה ה:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 83",
+   "anchors": [
+    "Bava Batra 114a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין פג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 125",
+   "anchors": [
+    "Bava Batra 114a:2"
+   ],
+   "label": "טור, חושן משפט קכה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 125:6",
+   "anchors": [
+    "Bava Batra 114a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט קכה:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 13,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 13,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  }
+ ]
+}

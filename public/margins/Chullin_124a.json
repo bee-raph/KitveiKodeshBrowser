@@ -1,0 +1,272 @@
+{
+ "ref": "Chullin 124a",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 47.9,
+   "end": 104.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.7,
+      41.7,
+      53.8,
+      61.1,
+      68.5,
+      75.9,
+      83.3,
+      91.6,
+      98.9,
+      127.2,
+      137.8,
+      145.4,
+      152.9,
+      181.2,
+      191.6,
+      199.0,
+      206.4,
+      213.8,
+      221.2,
+      228.5,
+      235.9,
+      243.3,
+      250.7,
+      258.1,
+      265.4,
+      272.8,
+      280.2,
+      287.6,
+      295.0,
+      302.3,
+      309.7,
+      317.1,
+      324.5,
+      331.9,
+      372.2,
+      395.6,
+      406.7,
+      414.3,
+      421.9,
+      429.4,
+      437.0,
+      444.5,
+      452.1,
+      459.7,
+      467.2,
+      474.8,
+      482.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.1,
+   "end": 590.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.9,
+      53.4,
+      60.8,
+      68.2,
+      75.5,
+      82.9,
+      90.3,
+      97.7,
+      105.1,
+      112.4,
+      119.8,
+      127.2,
+      134.6,
+      142.0,
+      149.3,
+      156.7,
+      164.1,
+      171.5,
+      178.9,
+      186.2,
+      193.6,
+      201.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Niddah 26b:1-3",
+   "anchors": [
+    "Chullin 124a:7-9"
+   ],
+   "label": "נדה כו:"
+  },
+  {
+   "ref": "Mishnah Kelim 5:1",
+   "anchors": [
+    "Chullin 124a:7-8"
+   ],
+   "label": "משנה כלים ה:א"
+  },
+  {
+   "ref": "Mishnah Kelim 26:9",
+   "anchors": [
+    "Chullin 124a:16"
+   ],
+   "label": "משנה כלים כו:ט"
+  },
+  {
+   "ref": "Chullin 119b:18",
+   "anchors": [
+    "Chullin 124a:18"
+   ],
+   "label": "חולין קיט:"
+  },
+  {
+   "ref": "Chullin 120a:6",
+   "anchors": [
+    "Chullin 124a:18"
+   ],
+   "label": "חולין קכ."
+  },
+  {
+   "ref": "Sifra, Shemini, Section 10 6",
+   "anchors": [
+    "Chullin 124a:19"
+   ],
+   "label": "ספרא, שמיני, פרשה י ו"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vessels 16:1",
+   "anchors": [
+    "Chullin 124a:7",
+    "Chullin 124a:8"
+   ],
+   "label": "משנה תורה, הלכות כלים טז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:11",
+   "anchors": [
+    "Chullin 124a:18",
+    "Chullin 124a:20",
+    "Chullin 124a:26"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:12",
+   "anchors": [
+    "Chullin 124a:19"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 26,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

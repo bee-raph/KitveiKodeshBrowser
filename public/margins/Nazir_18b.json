@@ -1,0 +1,240 @@
+{
+ "ref": "Nazir 18b",
+ "scan": {
+  "width": 630.9,
+  "height": 848.2,
+  "left": {
+   "x": 45.8,
+   "end": 105.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.2,
+      53.0,
+      60.4,
+      67.9,
+      75.5,
+      83.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.1,
+   "end": 587.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.3,
+      37.9,
+      53.2,
+      60.8,
+      68.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      96.4,
+      105.8,
+      113.4,
+      120.9,
+      128.4,
+      136.0,
+      143.5,
+      151.1,
+      158.6,
+      166.1,
+      173.7,
+      181.2,
+      209.6,
+      218.9,
+      226.5,
+      234.0,
+      241.6,
+      249.1,
+      256.6,
+      264.2,
+      271.7,
+      279.3,
+      286.8,
+      294.3,
+      301.9,
+      309.4,
+      317.0,
+      324.5,
+      332.1,
+      339.6,
+      347.1,
+      354.7,
+      362.2,
+      369.8,
+      377.3,
+      384.8,
+      392.4,
+      399.9,
+      407.5,
+      415.0,
+      422.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:15",
+   "anchors": [
+    "Nazir 18b:6"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:12",
+   "anchors": [
+    "Nazir 18b:6"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Keritot 1:7",
+   "anchors": [
+    "Nazir 18b:5-6"
+   ],
+   "label": "תוספתא כריתות א:ז"
+  },
+  {
+   "ref": "Tosefta Nazir 4:7",
+   "anchors": [
+    "Nazir 18b:6"
+   ],
+   "label": "תוספתא נזיר ד:ז"
+  },
+  {
+   "ref": "Tosefta Negaim 9:5",
+   "anchors": [
+    "Nazir 18b:6"
+   ],
+   "label": "תוספתא נגעים ט:ה"
+  },
+  {
+   "ref": "Sifra, Bechukotai, Chapter 13 1",
+   "anchors": [
+    "Nazir 18b:8"
+   ],
+   "label": "ספרא א"
+  },
+  {
+   "ref": "Sifra, Behar, Chapter 2 4",
+   "anchors": [
+    "Nazir 18b:8"
+   ],
+   "label": "ספרא ד"
+  },
+  {
+   "ref": "Bamidbar Rabbah 10:16",
+   "anchors": [
+    "Nazir 18b:10-19a:1"
+   ],
+   "label": "במדבר רבה י:טז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:11",
+   "anchors": [
+    "Nazir 18b:8",
+    "Nazir 18b:1"
+   ],
+   "text": "ועשה הכהן אחד לחטאת ואחד לעלה וכפר עליו מאשר חטא על הנפש וקדש את ראשו ביום ההוא",
+   "label": "במדבר ו:יא"
+  },
+  {
+   "ref": "Numbers 6:12",
+   "anchors": [
+    "Nazir 18b:10"
+   ],
+   "text": "והזיר ליהוה את ימי נזרו והביא כבש בן שנתו לאשם והימים הראשנים יפלו כי טמא נזרו",
+   "label": "במדבר ו:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 6,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

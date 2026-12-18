@@ -1,0 +1,122 @@
+{
+ "ref": "Chullin 94b",
+ "scan": {
+  "width": 626.4,
+  "height": 851.6,
+  "left": {
+   "x": 44.1,
+   "end": 99.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      53.7,
+      61.2,
+      68.8,
+      76.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.8,
+   "end": 583.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.9,
+      41.1,
+      53.5,
+      61.0,
+      69.0,
+      76.5,
+      84.1,
+      91.6,
+      99.2,
+      106.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:14",
+   "anchors": [
+    "Chullin 94b:9"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 139",
+   "anchors": [
+    "Chullin 94b:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין קלט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 141",
+   "anchors": [
+    "Chullin 94b:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 65",
+   "anchors": [
+    "Chullin 94b:9"
+   ],
+   "label": "טור, יורה דעה סה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 65:11",
+   "anchors": [
+    "Chullin 94b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה סה:יא"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 228",
+   "anchors": [
+    "Chullin 94b:12"
+   ],
+   "label": "טור, חושן משפט רכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 228:6",
+   "anchors": [
+    "Chullin 94b:12"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכח:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

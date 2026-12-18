@@ -1,0 +1,225 @@
+{
+ "ref": "Menachot 63b",
+ "scan": {
+  "width": 624.8,
+  "height": 852.3,
+  "left": {
+   "x": 41.8,
+   "end": 97.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      53.5,
+      60.3,
+      67.3,
+      74.2,
+      81.0,
+      87.9,
+      94.7,
+      101.5,
+      108.4,
+      115.2,
+      122.1,
+      128.9,
+      135.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.8,
+   "end": 579.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.1,
+      38.7,
+      53.1,
+      60.1,
+      67.2,
+      74.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      97.9,
+      109.1,
+      116.1,
+      123.1,
+      130.2,
+      137.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 7:11",
+   "anchors": [
+    "Menachot 63b:9",
+    "Menachot 63b:10"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Paschal Offering 1:16",
+   "anchors": [
+    "Menachot 63b:14"
+   ],
+   "label": "משנה תורה, הלכות קרבן פסח א:טז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Section 10 2",
+   "anchors": [
+    "Menachot 63b:1-2"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרשה י ב"
+  },
+  {
+   "ref": "Tosefta Menachot 10:5",
+   "anchors": [
+    "Menachot 63b:9"
+   ],
+   "label": "תוספתא מנחות י:ה"
+  },
+  {
+   "ref": "Shabbat 133b:3-4",
+   "anchors": [
+    "Menachot 63b:14-15"
+   ],
+   "label": "שבת קלג:"
+  },
+  {
+   "ref": "Shabbat 116b:7",
+   "anchors": [
+    "Menachot 63b:14-15"
+   ],
+   "label": "שבת קטז:"
+  },
+  {
+   "ref": "Beitzah 28a:9-10",
+   "anchors": [
+    "Menachot 63b:16-64a:2"
+   ],
+   "label": "ביצה כח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 2:4",
+   "anchors": [
+    "Menachot 63b:1",
+    "Menachot 63b:5"
+   ],
+   "text": "וכי תקרב קרבן מנחה מאפה תנור סלת חלות מצת בלולת בשמן ורקיקי מצות משחים בשמן",
+   "label": "ויקרא ב:ד"
+  },
+  {
+   "ref": "Leviticus 7:9",
+   "anchors": [
+    "Menachot 63b:3",
+    "Menachot 63b:4"
+   ],
+   "text": "וכל מנחה אשר תאפה בתנור וכל נעשה במרחשת ועל מחבת לכהן המקריב אתה לו תהיה",
+   "label": "ויקרא ז:ט"
+  },
+  {
+   "ref": "Leviticus 7:10",
+   "anchors": [
+    "Menachot 63b:4"
+   ],
+   "text": "וכל מנחה בלולה בשמן וחרבה לכל בני אהרן תהיה איש כאחיו",
+   "label": "ויקרא ז:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 18,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 20,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

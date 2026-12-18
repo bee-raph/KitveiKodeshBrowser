@@ -1,0 +1,214 @@
+{
+ "ref": "Chullin 62a",
+ "scan": {
+  "width": 618.1,
+  "height": 848.9,
+  "left": {
+   "x": 42.5,
+   "end": 98.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.9,
+      38.0,
+      50.9,
+      58.5,
+      66.0,
+      73.6,
+      81.1,
+      108.6,
+      118.8,
+      126.3,
+      133.9,
+      141.4,
+      149.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.0,
+   "end": 581.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.9,
+      51.4,
+      58.8,
+      66.2,
+      73.6,
+      81.0,
+      88.3,
+      95.7,
+      103.1,
+      110.5,
+      117.9,
+      125.2,
+      132.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Chullin 3:7",
+   "anchors": [
+    "Chullin 62a:2"
+   ],
+   "label": "תוספתא חולין ג:ז"
+  },
+  {
+   "ref": "Chullin 53b:2",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "חולין נג:"
+  },
+  {
+   "ref": "Bava Batra 13b:7",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "בבא בתרא יג:"
+  },
+  {
+   "ref": "Gittin 86b:16",
+   "anchors": [
+    "Chullin 62a:9-62b:1"
+   ],
+   "label": "גיטין פו:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 1:16",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות א:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 1:17",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות א:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 1:18",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות א:יח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 62",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין סב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 82",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "טור, יורה דעה פב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 82:2",
+   "anchors": [
+    "Chullin 62a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה פב:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:15",
+   "anchors": [
+    "Chullin 62a:2"
+   ],
+   "text": "את כל ערב למינו",
+   "label": "ויקרא יא:טו"
+  },
+  {
+   "ref": "Deuteronomy 14:14",
+   "anchors": [
+    "Chullin 62a:2"
+   ],
+   "text": "ואת כל ערב למינו",
+   "label": "דברים יד:יד"
+  },
+  {
+   "ref": "Leviticus 14:4",
+   "anchors": [
+    "Chullin 62a:5"
+   ],
+   "text": "וצוה הכהן ולקח למטהר שתי צפרים חיות טהרות ועץ ארז ושני תולעת ואזב",
+   "label": "ויקרא יד:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    0,
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

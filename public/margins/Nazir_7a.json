@@ -1,0 +1,208 @@
+{
+ "ref": "Nazir 7a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sanctification of the New Month 1:2",
+   "anchors": [
+    "Nazir 7a:1"
+   ],
+   "label": "משנה תורה, הלכות קידוש החודש א:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:1",
+   "anchors": [
+    "Nazir 7a:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 243",
+   "anchors": [
+    "Nazir 7a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמג"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:5",
+   "anchors": [
+    "Nazir 7a:4",
+    "Nazir 7a:5"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:11",
+   "anchors": [
+    "Nazir 7a:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:8",
+   "anchors": [
+    "Nazir 7a:13"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Nazir 1:6",
+   "anchors": [
+    "Nazir 7a:4"
+   ],
+   "label": "משנה נזיר א:ו"
+  },
+  {
+   "ref": "Tosefta Nazir 1:4",
+   "anchors": [
+    "Nazir 7a:8"
+   ],
+   "label": "תוספתא נזיר א:ד"
+  },
+  {
+   "ref": "Nazir 4a:10-11",
+   "anchors": [
+    "Nazir 7a:13-14"
+   ],
+   "label": "נזיר ד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 12:2",
+   "anchors": [
+    "Nazir 7a:1"
+   ],
+   "text": "החדש הזה לכם ראש חדשים ראשון הוא לכם לחדשי השנה",
+   "label": "שמות יב:ב"
+  },
+  {
+   "ref": "Genesis 1:5",
+   "anchors": [
+    "Nazir 7a:10"
+   ],
+   "text": "ויקרא אלהים לאור יום ולחשך קרא לילה ויהי ערב ויהי בקר יום אחד",
+   "label": "בראשית א:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

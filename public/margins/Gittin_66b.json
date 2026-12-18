@@ -1,0 +1,219 @@
+{
+ "ref": "Gittin 66b",
+ "scan": {
+  "width": 630.4,
+  "height": 851.8,
+  "left": {
+   "x": 38.1,
+   "end": 94.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.0,
+      60.5,
+      67.8,
+      75.2,
+      82.6,
+      89.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.5,
+   "end": 576.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.1,
+      46.9,
+      60.7,
+      68.2,
+      75.7,
+      83.5,
+      91.0,
+      98.5,
+      106.1,
+      113.6,
+      121.2,
+      128.7,
+      136.3,
+      143.8,
+      151.3,
+      158.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 2:6",
+   "anchors": [
+    "Gittin 66b:1",
+    "Gittin 66b:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין ב:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 66b:1",
+    "Gittin 66b:3",
+    "Gittin 66b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 120",
+   "anchors": [
+    "Gittin 66b:1",
+    "Gittin 66b:3",
+    "Gittin 66b:4"
+   ],
+   "label": "טור, אבן העזר קכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 120:4",
+   "anchors": [
+    "Gittin 66b:3",
+    "Gittin 66b:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר קכ:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 9:27",
+   "anchors": [
+    "Gittin 66b:4"
+   ],
+   "label": "משנה תורה, הלכות גירושין ט:כז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 120:8",
+   "anchors": [
+    "Gittin 66b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר קכ:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 120:9",
+   "anchors": [
+    "Gittin 66b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר קכ:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 77a:3-4",
+   "anchors": [
+    "Gittin 66b:3-4"
+   ],
+   "label": "גיטין עז."
+  },
+  {
+   "ref": "Gittin 18b:3",
+   "anchors": [
+    "Gittin 66b:3-4"
+   ],
+   "label": "גיטין יח:"
+  },
+  {
+   "ref": "Menachot 54b:5",
+   "anchors": [
+    "Gittin 66b:11"
+   ],
+   "label": "מנחות נד:"
+  },
+  {
+   "ref": "Gittin 88a:10-11",
+   "anchors": [
+    "Gittin 66b:13-14"
+   ],
+   "label": "גיטין פח."
+  },
+  {
+   "ref": "Gittin 71b:17-72a:2",
+   "anchors": [
+    "Gittin 66b:13-67a:1"
+   ],
+   "label": "גיטין עא:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

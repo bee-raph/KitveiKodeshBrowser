@@ -1,0 +1,74 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>בדיקת צורת הדף</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px Arial,sans-serif;color:#153f37;background:#e8eee9}header{background:#153f37;color:white;padding:16px 3vw;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1{font-size:23px;margin:0}main{display:grid;grid-template-columns:310px 1fr;height:calc(100dvh - 62px)}aside,article{overflow:auto}aside{background:white;padding:18px 14px}button,select,a{font:inherit;border:1px solid #d0dbd4;padding:7px 10px;border-radius:6px;background:white;color:inherit;cursor:pointer}a{color:#153f37;text-decoration:none}button:hover{background:#ecf6f3}#list button,.head{display:grid;grid-template-columns:1fr 65px 65px;align-items:center;gap:4px;text-align:right;width:100%;padding:10px 6px;border:none;border-bottom:1px solid #edf1ec;border-radius:0}#list button[aria-current=true]{background:#d7ede4;font-weight:bold;border-right:4px solid #147859}bdi{direction:ltr;text-align:center;font-variant-numeric:tabular-nums}.head{color:#56716b;font-size:13px}.head span{text-align:center}#bar{position:sticky;top:0;background:#f9fcfa;padding:11px 18px;z-index:2;box-shadow:0 1px 5px #1232;line-height:1.7}#opts{display:flex;align-items:center;flex-wrap:wrap;gap:12px}input{accent-color:#0576a9}#miss{accent-color:#ed2739}#meta,details{font-size:14px;color:#455d58}#frame{margin:18px auto;position:relative;width:94%;box-shadow:0 2px 18px #263a3130}img,svg{display:block;width:100%}svg,#red{position:absolute;inset:0;height:100%}#red{pointer-events:none}details{line-height:1.55;margin-bottom:15px}summary{cursor:pointer}label{white-space:nowrap}#holder{overflow:auto;direction:ltr;height:100%}article{display:grid;grid-template-rows:auto minmax(0,1fr)}
+@media(max-width:820px){main{display:block;height:auto}aside{max-height:220px}article{height:90dvh}header{font-size:14px}}
+</style>
+<header><h1>בדיקת צורת הדף</h1><span id="stats"></span><a href="results.csv" download>הורדת הנתונים</a></header>
+<main><aside>
+<details><summary>כיצד נמדדה ההתאמה?</summary>
+עמודי המקור נמדדו ברזולוציה של 288 נקודות לאינץ׳. הכיסוי הוא שיעור פיקסלי הדיו שנמצאים בתוך המלבנים השמורים. לבדיקת הגובה חילקנו את העמוד לרצועות ברוחב 24 נקודות ומדדנו בכל אחת את מרכזי שורות הדיו. ההתאמה היא שיעור המרכזים הנמצאים במרחק אנכי של עד שתי נקודות ממרכז מלבן חופף. המדידה כוללת גם כותרות והערות שוליים. היא אינה בודקת את זיהוי המילים או הפירושים.</details>
+<div id="legend" style="color:#56716b;font-size:14px;margin:8px 0">בטבלה מוצגות תוצאות המדידה לאחר התיקון</div>מיון <select id="sort"><option value="aligned_pct">לפי התאמה בגובה</option><option value="ink_coverage_pct">לפי כיסוי הדיו</option><option value="i">לפי סדר הדגימה</option></select>
+<div class="head">עמוד<span>כיסוי</span><span>גובה</span></div><div id="list"></div></aside>
+<article><div id="bar"><div id="opts"><strong id="name"></strong><select id="stage" aria-label="גרסת המדידה"><option value="new">אחרי התיקון</option><option value="old">לפני התיקון</option></select>
+<label style="color:#056695"><input id="boxes" type="checkbox" checked>מלבנים</label>
+<label id="columnLabel" style="color:#087054"><input id="columns" type="checkbox">גבולות טורים</label>
+<label style="color:#b92235"><input id="miss" type="checkbox" checked>דיו מחוץ למלבנים</label>
+<label><input id="scan" type="checkbox" checked>מקור</label>
+<select id="zoom"><option value="94">רוחב מלא</option><option value="145">×1.5</option><option value="200">×2</option><option value="300">×3</option></select>
+</div><div id="meta"></div></div>
+<div id="holder"><div id="frame"><img id="pdf" alt="סריקת המקור"><svg id="overlay"></svg><img id="red" alt=""></div></div>
+</article></main>
+<script>
+const data=__AUDIT__, $=id=>document.getElementById(id), pages=data.pages
+const sum=k=>pages.reduce((n,p)=>n+p[k],0), pct=(a,b)=>(100*sum(a)/sum(b)).toFixed(1)+'%'
+$('stats').textContent=pages.length+' עמודים   ·   כיסוי דיו '+pct('covered_pixels','ink_pixels')+'   ·   התאמה בגובה '+pct('within_2pt','strip_bands')
+$('stage').hidden=!pages[0].prior
+$('legend').hidden=!pages[0].prior
+$('columnLabel').hidden=!pages[0].columns?.length
+function columnOverlay(p){
+ const spans=new Map()
+ for(let i=0;i<p.columns.length;i++){
+   const [id,l,r]=p.columns[i], [,y,,b]=p.rects[i]
+   const span=spans.get(id)||{l,r,y,b,count:0}
+   span.y=Math.min(y,span.y);span.b=Math.max(b,span.b);span.count++
+   spans.set(id,span)
+ }
+ return Array.from(spans,([id,s])=>{
+  const color=['#c45104','#227a52','#8343a9','#0a7b8a','#af3870'][id%5]
+  return '<rect x="'+s.l+'" y="'+s.y+'" width="'+(s.r-s.l)+'" height="'+(s.b-s.y)+'" fill="'+color+'" fill-opacity=".12" stroke="'+color+'" stroke-width="3"><title>טור '+(id+1)+' · '+s.count+' שורות</title></rect>'
+ }).join('')
+}
+let current
+function show(p,keep=false){
+ current=p
+ const old=$('stage').value==='old' && p.prior
+ if(old)p={...p,...p.prior,i:p.i}
+
+ for(let b of $('list').children)b.setAttribute('aria-current',Number(b.value)===p.i)
+ $('name').textContent=p.label
+ $('meta').textContent='עמוד '+p.pdf_page+' בקובץ המקור   ·   '+p.boxes+' מלבנים   ·   כיסוי '+p.ink_coverage_pct+'%   ·   התאמה בגובה '+p.aligned_pct+'%   ·   חפיפה כפולה '+p.overlapping_ink_pct+'%'
+ if(!keep)$('pdf').src=p.i+'.jpg';$('red').src=(old?'old-':'')+p.i+'.png'
+ $('overlay').setAttribute('viewBox','0 0 '+p.w+' '+p.h)
+ $('overlay').innerHTML=$('boxes').checked?p.rects.map(([x,y,r,b])=>'<rect x="'+x+'" y="'+y+'" width="'+(r-x)+'" height="'+(b-y)+'" fill="#038cc0" fill-opacity=".08" stroke="#0073b7" stroke-width="1.6"/>').join(''):''
+ $('columns').disabled=!!old
+ if(!old&&$('columns').checked)$('overlay').innerHTML+=columnOverlay(p)
+ if(!keep)$('holder').scrollTop=0;location.hash=p.i
+}
+function list(){
+ let sorted=[...pages].sort((a,b)=>a[$('sort').value]-b[$('sort').value])
+ $('list').replaceChildren()
+ for(let p of sorted){
+ let b=document.createElement('button');b.value=p.i;b.innerHTML='<span>'+p.label+'</span><bdi>'+p.ink_coverage_pct.toFixed(1)+'%</bdi><bdi>'+p.aligned_pct.toFixed(1)+'%</bdi>'
+ b.onclick=()=>show(p);$('list').append(b)}
+ show((location.hash&&pages[location.hash.slice(1)])||sorted[0])
+}
+$('boxes').onchange=$('columns').onchange=()=>show(current,true)
+$('stage').onchange=()=>show(current,true)
+$('sort').onchange=list
+$('zoom').onchange=()=>$('frame').style.width=$('zoom').value+'%'
+for(const [input,layer] of [['scan','pdf'],['miss','red']])$(input).onchange=()=>$(layer).style.visibility=$(input).checked?'visible':'hidden'
+window.onhashchange=()=>{const p=pages[location.hash.slice(1)];if(p&&$('name').textContent!==p.label)show(p)}
+list()
+</script></html>

@@ -1,0 +1,197 @@
+{
+ "ref": "Nedarim 18b",
+ "scan": {
+  "width": 633.8,
+  "height": 854.3,
+  "left": {
+   "x": 46.9,
+   "end": 111.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.4,
+      53.2,
+      60.6,
+      67.9,
+      75.3,
+      82.7,
+      90.0,
+      97.4,
+      104.7,
+      112.1,
+      119.5,
+      126.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.2,
+   "end": 587.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.8,
+      40.6,
+      53.7,
+      61.1,
+      68.5,
+      75.8,
+      83.2,
+      90.6,
+      97.9,
+      106.9,
+      114.3,
+      121.6,
+      129.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 2:7",
+   "anchors": [
+    "Nedarim 18b:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:ז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 208",
+   "anchors": [
+    "Nedarim 18b:1",
+    "Nedarim 18b:6"
+   ],
+   "label": "טור, יורה דעה רח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 208:1",
+   "anchors": [
+    "Nedarim 18b:1",
+    "Nedarim 18b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רח:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:8",
+   "anchors": [
+    "Nedarim 18b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:9",
+   "anchors": [
+    "Nedarim 18b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:10",
+   "anchors": [
+    "Nedarim 18b:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:14",
+   "anchors": [
+    "Nedarim 18b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:8",
+   "anchors": [
+    "Nedarim 18b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:9",
+   "anchors": [
+    "Nedarim 18b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 2:13",
+   "anchors": [
+    "Nedarim 18b:1"
+   ],
+   "text": "וכל קרבן מנחתך במלח תמלח ולא תשבית מלח ברית אלהיך מעל מנחתך על כל קרבנך תקריב מלח",
+   "label": "ויקרא ב:יג"
+  },
+  {
+   "ref": "Leviticus 27:32",
+   "anchors": [
+    "Nedarim 18b:4"
+   ],
+   "text": "וכל מעשר בקר וצאן כל אשר יעבר תחת השבט העשירי יהיה קדש ליהוה",
+   "label": "ויקרא כז:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

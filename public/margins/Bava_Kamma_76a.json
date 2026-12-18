@@ -1,0 +1,208 @@
+{
+ "ref": "Bava Kamma 76a",
+ "scan": {
+  "width": 631.5,
+  "height": 853.6,
+  "left": {
+   "x": 48.8,
+   "end": 109.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.7,
+      42.6,
+      56.7,
+      64.0,
+      71.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      99.5,
+      110.0,
+      117.4,
+      124.7,
+      132.1,
+      139.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.7,
+   "end": 589.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.5,
+      56.7,
+      64.2,
+      71.8,
+      79.3,
+      86.8,
+      94.4,
+      101.9,
+      109.5,
+      117.0,
+      124.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Theft 2:1",
+   "anchors": [
+    "Bava Kamma 76a:14"
+   ],
+   "label": "משנה תורה, הלכות גניבה ב:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 71",
+   "anchors": [
+    "Bava Kamma 76a:14"
+   ],
+   "label": "ספר מצוות גדול, עשין עא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 21:37",
+   "anchors": [
+    "Bava Kamma 76a:2"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כא:לז"
+  },
+  {
+   "ref": "Bava Kamma 79a:4",
+   "anchors": [
+    "Bava Kamma 76a:3"
+   ],
+   "label": "בבא קמא עט."
+  },
+  {
+   "ref": "Zevachim 114a:2",
+   "anchors": [
+    "Bava Kamma 76a:6"
+   ],
+   "label": "זבחים קיד."
+  },
+  {
+   "ref": "Pesachim 90a:1",
+   "anchors": [
+    "Bava Kamma 76a:6"
+   ],
+   "label": "פסחים צ."
+  },
+  {
+   "ref": "Bava Kamma 68b:9",
+   "anchors": [
+    "Bava Kamma 76a:7"
+   ],
+   "label": "בבא קמא סח:"
+  },
+  {
+   "ref": "Chullin 81a:4",
+   "anchors": [
+    "Bava Kamma 76a:17"
+   ],
+   "label": "חולין פא."
+  },
+  {
+   "ref": "Chullin 80b:4",
+   "anchors": [
+    "Bava Kamma 76a:17"
+   ],
+   "label": "חולין פ:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:6",
+   "anchors": [
+    "Bava Kamma 76a:15"
+   ],
+   "text": "כי יתן איש אל רעהו כסף או כלים לשמר וגנב מבית האיש אם ימצא הגנב ישלם שנים",
+   "label": "שמות כב:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 15,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

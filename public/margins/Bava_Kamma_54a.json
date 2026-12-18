@@ -1,0 +1,197 @@
+{
+ "ref": "Bava Kamma 54a",
+ "scan": {
+  "width": 632.6,
+  "height": 852.3,
+  "left": {
+   "x": 49.2,
+   "end": 105.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.9,
+      41.9,
+      56.4,
+      63.9,
+      71.6,
+      79.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.7,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.5,
+      56.7,
+      64.1,
+      71.4,
+      78.8,
+      86.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      129.2,
+      139.6,
+      147.0,
+      154.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 12:1",
+   "anchors": [
+    "Bava Kamma 54a:10"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יב:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 68",
+   "anchors": [
+    "Bava Kamma 54a:10"
+   ],
+   "label": "ספר מצוות גדול, עשין סח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 410",
+   "anchors": [
+    "Bava Kamma 54a:10"
+   ],
+   "label": "טור, חושן משפט תי"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 410:1",
+   "anchors": [
+    "Bava Kamma 54a:10"
+   ],
+   "label": "שולחן ערוך, חושן משפט תי:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bekhorot 6a:6",
+   "anchors": [
+    "Bava Kamma 54a:2"
+   ],
+   "label": "בכורות ו."
+  },
+  {
+   "ref": "Bava Kamma 62b:16",
+   "anchors": [
+    "Bava Kamma 54a:4"
+   ],
+   "label": "בבא קמא סב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 36:1",
+   "anchors": [
+    "Bava Kamma 54a:1"
+   ],
+   "text": "ועשה בצלאל ואהליאב וכל איש חכם לב אשר נתן יהוה חכמה ותבונה בהמה לדעת לעשת את כל מלאכת עבדת הקדש לכל אשר צוה יהוה",
+   "label": "שמות לו:א"
+  },
+  {
+   "ref": "Exodus 21:34",
+   "anchors": [
+    "Bava Kamma 54a:6",
+    "Bava Kamma 54a:10",
+    "Bava Kamma 54a:3"
+   ],
+   "text": "בעל הבור ישלם כסף ישיב לבעליו והמת יהיה לו",
+   "label": "שמות כא:לד"
+  },
+  {
+   "ref": "Exodus 13:13",
+   "anchors": [
+    "Bava Kamma 54a:5"
+   ],
+   "text": "וכל פטר חמר תפדה בשה ואם לא תפדה וערפתו וכל בכור אדם בבניך תפדה",
+   "label": "שמות יג:יג"
+  },
+  {
+   "ref": "Deuteronomy 22:1",
+   "anchors": [
+    "Bava Kamma 54a:12"
+   ],
+   "text": "לא תראה את שור אחיך או את שיו נדחים והתעלמת מהם השב תשיבם לאחיך",
+   "label": "דברים כב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 7,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 1,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

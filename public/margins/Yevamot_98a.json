@@ -1,0 +1,247 @@
+{
+ "ref": "Yevamot 98a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 58.1,
+   "end": 100.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      144.5,
+      175.3,
+      198.5,
+      214.0,
+      229.4,
+      244.8,
+      252.6,
+      283.4,
+      329.8,
+      522.8,
+      584.5,
+      623.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 579.8,
+   "end": 607.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      51.3,
+      59.0,
+      66.8,
+      74.5,
+      82.2,
+      321.6,
+      344.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 14:13",
+   "anchors": [
+    "Yevamot 98a:1",
+    "Yevamot 98a:5",
+    "Yevamot 98a:12"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יד:יג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 269",
+   "anchors": [
+    "Yevamot 98a:1",
+    "Yevamot 98a:5",
+    "Yevamot 98a:12"
+   ],
+   "label": "טור, יורה דעה רסט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 269:3",
+   "anchors": [
+    "Yevamot 98a:1",
+    "Yevamot 98a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסט:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 269:2",
+   "anchors": [
+    "Yevamot 98a:12"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסט:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sukkah 24b:12-13",
+   "anchors": [
+    "Yevamot 98a:5-6"
+   ],
+   "label": "סוכה כד:"
+  },
+  {
+   "ref": "Kiddushin 70b:6",
+   "anchors": [
+    "Yevamot 98a:8"
+   ],
+   "label": "קידושין ע:"
+  },
+  {
+   "ref": "Bekhorot 38b:7",
+   "anchors": [
+    "Yevamot 98a:8"
+   ],
+   "label": "בכורות לח:"
+  },
+  {
+   "ref": "Yevamot 77a:2",
+   "anchors": [
+    "Yevamot 98a:8"
+   ],
+   "label": "יבמות עז."
+  },
+  {
+   "ref": "Sanhedrin 58a:1-5",
+   "anchors": [
+    "Yevamot 98a:12-98b:3"
+   ],
+   "label": "סנהדרין נח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ezekiel 23:20",
+   "anchors": [
+    "Yevamot 98a:3"
+   ],
+   "text": "ותעגבה על פלגשיהם אשר בשר חמורים בשרם וזרמת סוסים זרמתם",
+   "label": "יחזקאל כג:כ"
+  },
+  {
+   "ref": "Jonah 3:1",
+   "anchors": [
+    "Yevamot 98a:6"
+   ],
+   "text": "ויהי דבר יהוה אל יונה שנית לאמר",
+   "label": "יונה ג:א"
+  },
+  {
+   "ref": "II Kings 14:25",
+   "anchors": [
+    "Yevamot 98a:10"
+   ],
+   "text": "הוא השיב את גבול ישראל מלבוא חמת עד ים הערבה כדבר יהוה אלהי ישראל אשר דבר ביד עבדו יונה בן אמתי הנביא אשר מגת החפר",
+   "label": "מלכים ב יד:כה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 22,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 44,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 19,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

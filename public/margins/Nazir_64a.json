@@ -1,0 +1,254 @@
+{
+ "ref": "Nazir 64a",
+ "scan": {
+  "width": 631.7,
+  "height": 851.6,
+  "left": {
+   "x": 46.0,
+   "end": 103.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.3,
+      34.8,
+      50.7,
+      58.2,
+      65.6,
+      74.2,
+      81.0,
+      88.9,
+      96.4,
+      104.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.1,
+   "end": 587.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.2,
+      50.1,
+      57.5,
+      64.8,
+      72.2,
+      79.6,
+      86.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      115.7,
+      125.7,
+      133.2,
+      140.8,
+      148.3,
+      155.9,
+      163.4,
+      171.0,
+      178.5,
+      186.0,
+      193.6,
+      201.1,
+      208.7,
+      236.8,
+      246.5,
+      254.1,
+      261.6,
+      269.2,
+      276.7,
+      284.2,
+      291.8,
+      299.3,
+      306.9,
+      314.4,
+      322.0,
+      329.5,
+      337.0,
+      344.6,
+      352.1,
+      359.7,
+      367.2,
+      374.7,
+      382.3,
+      389.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 14:3",
+   "anchors": [
+    "Nazir 64a:3"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 15:6",
+   "anchors": [
+    "Nazir 64a:3"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות טו:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 17:1",
+   "anchors": [
+    "Nazir 64a:4"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 14:4",
+   "anchors": [
+    "Nazir 64a:6",
+    "Nazir 64a:7",
+    "Nazir 64a:9",
+    "Nazir 64a:10"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יד:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Tahorot 3:8",
+   "anchors": [
+    "Nazir 64a:3-4"
+   ],
+   "label": "תוספתא טהרות ג:ח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:43",
+   "anchors": [
+    "Nazir 64a:1"
+   ],
+   "text": "אל תשקצו את נפשתיכם בכל השרץ השרץ ולא תטמאו בהם ונטמתם בם",
+   "label": "ויקרא יא:מג"
+  },
+  {
+   "ref": "Leviticus 11:42",
+   "anchors": [
+    "Nazir 64a:1"
+   ],
+   "text": "כל הולך על גחון וכל הולך על ארבע עד כל מרבה רגלים לכל השרץ השרץ על הארץ לא תאכלום כי שקץ הם",
+   "label": "ויקרא יא:מב"
+  },
+  {
+   "ref": "Leviticus 11:36",
+   "anchors": [
+    "Nazir 64a:2"
+   ],
+   "text": "אך מעין ובור מקוה מים יהיה טהור ונגע בנבלתם יטמא",
+   "label": "ויקרא יא:לו"
+  },
+  {
+   "ref": "Numbers 19:10",
+   "anchors": [
+    "Nazir 64a:10"
+   ],
+   "text": "וכבס האסף את אפר הפרה את בגדיו וטמא עד הערב והיתה לבני ישראל ולגר הגר בתוכם לחקת עולם",
+   "label": "במדבר יט:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 1,
+   "word": 11,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

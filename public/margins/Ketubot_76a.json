@@ -1,0 +1,154 @@
+{
+ "ref": "Ketubot 76a",
+ "scan": {
+  "width": 628.4,
+  "height": 851.9,
+  "left": {
+   "x": 54.9,
+   "end": 111.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.3,
+      37.9,
+      50.9,
+      58.1,
+      65.3,
+      72.5,
+      79.3,
+      86.9,
+      94.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 542.7,
+   "end": 594.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.5,
+      51.1,
+      58.3,
+      65.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 25:4",
+   "anchors": [
+    "Ketubot 76a:3",
+    "Ketubot 76a:4"
+   ],
+   "label": "משנה תורה, הלכות אישות כה:ד"
+  },
+  {
+   "ref": "Tur, Even HaEzer 117",
+   "anchors": [
+    "Ketubot 76a:3",
+    "Ketubot 76a:4"
+   ],
+   "label": "טור, אבן העזר קיז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 117:7",
+   "anchors": [
+    "Ketubot 76a:3",
+    "Ketubot 76a:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיז:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 20:14",
+   "anchors": [
+    "Ketubot 76a:5"
+   ],
+   "label": "משנה תורה, הלכות מכירה כ:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Ketubot 76a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 224",
+   "anchors": [
+    "Ketubot 76a:5"
+   ],
+   "label": "טור, חושן משפט רכד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 224:1",
+   "anchors": [
+    "Ketubot 76a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 47a:5",
+   "anchors": [
+    "Ketubot 76a:5"
+   ],
+   "label": "בבא מציעא מז."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

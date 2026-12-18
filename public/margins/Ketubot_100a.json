@@ -1,0 +1,271 @@
+{
+ "ref": "Ketubot 100a",
+ "scan": {
+  "width": 629.1,
+  "height": 850.5,
+  "left": {
+   "x": 52.7,
+   "end": 111.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.6,
+      36.4,
+      48.7,
+      55.9,
+      63.1,
+      70.3,
+      77.5,
+      84.7,
+      93.0,
+      100.2,
+      107.4,
+      114.6,
+      121.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.3,
+   "end": 594.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.1,
+      48.9,
+      56.1,
+      63.3,
+      70.7,
+      77.9,
+      85.1,
+      92.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 13:9",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "משנה תורה, הלכות מכירה יג:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 1:2",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "משנה תורה, הלכות שלוחין ושותפין א:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 170",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קע"
+  },
+  {
+   "ref": "Tur, Even HaEzer 104",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "טור, אבן העזר קד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 104:6",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קד:ו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 109",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "טור, חושן משפט קט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 109:6",
+   "anchors": [
+    "Ketubot 100a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט קט:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 10:4",
+   "anchors": [
+    "Ketubot 100a:6",
+    "Ketubot 100a:7"
+   ],
+   "label": "משנה תורה, הלכות נחלות י:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Ketubot 100a:6",
+    "Ketubot 100a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 289",
+   "anchors": [
+    "Ketubot 100a:6",
+    "Ketubot 100a:7"
+   ],
+   "label": "טור, חושן משפט רפט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 289:1",
+   "anchors": [
+    "Ketubot 100a:6",
+    "Ketubot 100a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט רפט:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 67b:2",
+   "anchors": [
+    "Ketubot 100a:6"
+   ],
+   "label": "יבמות סז:"
+  },
+  {
+   "ref": "Kiddushin 42a:9",
+   "anchors": [
+    "Ketubot 100a:6"
+   ],
+   "label": "קידושין מב."
+  },
+  {
+   "ref": "Gittin 33b:15-34a:1",
+   "anchors": [
+    "Ketubot 100a:6"
+   ],
+   "label": "גיטין לג:"
+  },
+  {
+   "ref": "Gittin 33b:10",
+   "anchors": [
+    "Ketubot 100a:9"
+   ],
+   "label": "גיטין לג:"
+  },
+  {
+   "ref": "Ketubot 84b:4-5",
+   "anchors": [
+    "Ketubot 100a:11-12"
+   ],
+   "label": "כתובות פד:"
+  },
+  {
+   "ref": "Ketubot 97a:6",
+   "anchors": [
+    "Ketubot 100a:13"
+   ],
+   "label": "כתובות צז."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 19,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

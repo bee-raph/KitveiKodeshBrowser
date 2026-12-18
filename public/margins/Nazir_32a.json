@@ -1,0 +1,243 @@
+{
+ "ref": "Nazir 32a",
+ "scan": {
+  "width": 629.3,
+  "height": 847.1,
+  "left": {
+   "x": 41.8,
+   "end": 104.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.5,
+      33.0,
+      48.9,
+      56.4,
+      63.9,
+      71.5,
+      79.0,
+      86.6,
+      94.1,
+      101.6,
+      109.2,
+      136.9,
+      146.9,
+      154.4,
+      162.0,
+      169.5,
+      177.1,
+      184.6,
+      192.1,
+      199.7,
+      207.2,
+      214.8,
+      222.3,
+      229.8,
+      237.4,
+      244.9,
+      252.5,
+      260.0,
+      267.5,
+      275.1,
+      282.6,
+      290.2,
+      297.7,
+      305.3,
+      312.8,
+      320.3,
+      327.9,
+      335.4,
+      343.0,
+      350.5,
+      358.0,
+      365.6,
+      373.1,
+      380.7,
+      388.2,
+      395.7,
+      403.3,
+      410.8,
+      418.4,
+      425.9,
+      433.5,
+      441.0,
+      448.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.0,
+   "end": 582.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.3,
+      48.5,
+      56.0,
+      63.6,
+      71.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 4:14",
+   "anchors": [
+    "Nazir 32a:3",
+    "Nazir 32a:6"
+   ],
+   "label": "משנה תורה, הלכות נזירות ד:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 4:15",
+   "anchors": [
+    "Nazir 32a:3",
+    "Nazir 32a:6"
+   ],
+   "label": "משנה תורה, הלכות נזירות ד:טו"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 208",
+   "anchors": [
+    "Nazir 32a:3",
+    "Nazir 32a:6"
+   ],
+   "label": "טור, יורה דעה רח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 208:2",
+   "anchors": [
+    "Nazir 32a:3",
+    "Nazir 32a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רח:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:1",
+   "anchors": [
+    "Nazir 32a:9"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 212",
+   "anchors": [
+    "Nazir 32a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין ריב"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:2",
+   "anchors": [
+    "Nazir 32a:14"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 20a:8",
+   "anchors": [
+    "Nazir 32a:3"
+   ],
+   "label": "נדרים כ."
+  },
+  {
+   "ref": "Bekhorot 60b:1",
+   "anchors": [
+    "Nazir 32a:10"
+   ],
+   "label": "בכורות ס:"
+  },
+  {
+   "ref": "Sifra, Bechukotai, Chapter 13 2",
+   "anchors": [
+    "Nazir 32a:10"
+   ],
+   "label": "ספרא ב"
+  },
+  {
+   "ref": "Sifra, Bechukotai, Chapter 13 3",
+   "anchors": [
+    "Nazir 32a:10"
+   ],
+   "label": "ספרא ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "ref": "Bava Batra 105a",
+ "scan": {
+  "width": 618.7,
+  "height": 850.1,
+  "left": {
+   "x": 56.7,
+   "end": 114.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.4,
+      42.0,
+      54.7,
+      61.5,
+      68.4,
+      75.2,
+      82.1,
+      88.9,
+      95.7,
+      102.6,
+      109.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 540.0,
+   "end": 597.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      54.0,
+      60.8,
+      67.7,
+      74.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Hiring 7:2",
+   "anchors": [
+    "Bava Batra 105a:2"
+   ],
+   "label": "משנה תורה, הלכות שכירות ז:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 89",
+   "anchors": [
+    "Bava Batra 105a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין פט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 312",
+   "anchors": [
+    "Bava Batra 105a:2"
+   ],
+   "label": "טור, חושן משפט שיב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 312:15",
+   "anchors": [
+    "Bava Batra 105a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט שיב:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 28:11",
+   "anchors": [
+    "Bava Batra 105a:5"
+   ],
+   "label": "משנה תורה, הלכות מכירה כח:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 105a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 218",
+   "anchors": [
+    "Bava Batra 105a:5"
+   ],
+   "label": "טור, חושן משפט ריח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 218:14",
+   "anchors": [
+    "Bava Batra 105a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריח:יד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Bava Metzia 8:8",
+   "anchors": [
+    "Bava Batra 105a:2-3"
+   ],
+   "label": "משנה בבא מציעא ח:ח"
+  },
+  {
+   "ref": "Bava Metzia 102a:27-102b:1",
+   "anchors": [
+    "Bava Batra 105a:2-3"
+   ],
+   "label": "בבא מציעא קב."
+  },
+  {
+   "ref": "Bava Batra 86b:4",
+   "anchors": [
+    "Bava Batra 105a:6-7"
+   ],
+   "label": "בבא בתרא פו:"
+  },
+  {
+   "ref": "Bava Metzia 102b:8",
+   "anchors": [
+    "Bava Batra 105a:6-7"
+   ],
+   "label": "בבא מציעא קב:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 19,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

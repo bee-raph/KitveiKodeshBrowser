@@ -1,0 +1,266 @@
+{
+ "ref": "Temurah 15a",
+ "scan": {
+  "width": 620.5,
+  "height": 854.5,
+  "left": {
+   "x": 46.1,
+   "end": 108.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.3,
+      49.4,
+      63.2,
+      70.2,
+      77.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      100.7,
+      111.1,
+      117.9,
+      124.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.0,
+   "end": 588.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.2,
+      63.4,
+      70.2,
+      77.1,
+      83.9,
+      90.7,
+      97.6,
+      104.4,
+      111.3,
+      118.1,
+      124.9,
+      131.8,
+      138.6,
+      145.5,
+      152.3,
+      159.1,
+      166.0,
+      172.8,
+      179.7,
+      186.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 118b:22",
+   "anchors": [
+    "Temurah 15a:1"
+   ],
+   "label": "זבחים קיח:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Section 6 9",
+   "anchors": [
+    "Temurah 15a:3"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרשה ו ט"
+  },
+  {
+   "ref": "Temurah 16a:24",
+   "anchors": [
+    "Temurah 15a:3"
+   ],
+   "label": "תמורה טז."
+  },
+  {
+   "ref": "Temurah 22b:19",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "תמורה כב:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 11 1",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק יא א"
+  },
+  {
+   "ref": "Pesachim 97a:7",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "פסחים צז."
+  },
+  {
+   "ref": "Tosefta Temurah 2:6",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "תוספתא תמורה ב:ו"
+  },
+  {
+   "ref": "Zevachim 111b:17",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "זבחים קיא:"
+  },
+  {
+   "ref": "Meilah 7a:12",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "מעילה ז."
+  },
+  {
+   "ref": "Tosefta Meilah 1:2",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "תוספתא מעילה א:ב"
+  },
+  {
+   "ref": "Mishnah Temurah 4:3",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "משנה תמורה ד:ג"
+  },
+  {
+   "ref": "Temurah 18b:12",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "תמורה יח:"
+  },
+  {
+   "ref": "Menachot 79b:13",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "label": "מנחות עט:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:1",
+   "anchors": [
+    "Temurah 15a:2",
+    "Temurah 15a:3"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:3",
+   "anchors": [
+    "Temurah 15a:4",
+    "Temurah 15a:5"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 4:32",
+   "anchors": [
+    "Temurah 15a:4"
+   ],
+   "text": "ואם כבש יביא קרבנו לחטאת נקבה תמימה יביאנה",
+   "label": "ויקרא ד:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 26,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 21,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  }
+ ]
+}

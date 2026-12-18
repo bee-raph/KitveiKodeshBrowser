@@ -1,0 +1,231 @@
+{
+ "ref": "Meilah 14a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 40.6,
+   "end": 99.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      151.6,
+      188.2,
+      246.1,
+      267.7,
+      274.9,
+      318.2,
+      426.5,
+      462.6,
+      578.1,
+      592.6,
+      599.8,
+      614.2,
+      621.6,
+      628.8,
+      643.2,
+      650.4,
+      657.7,
+      679.3,
+      686.5,
+      708.2,
+      729.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 544.1,
+   "end": 578.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      79.3,
+      86.5,
+      101.0,
+      115.4,
+      122.6,
+      129.8,
+      144.3,
+      151.5,
+      180.5,
+      187.7,
+      223.8,
+      303.2,
+      339.3,
+      440.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Avodah Zarah 42b:9-11",
+   "anchors": [
+    "Meilah 14a:8-10"
+   ],
+   "label": "עבודה זרה מב:"
+  },
+  {
+   "ref": "Tosefta Meilah 1:12",
+   "anchors": [
+    "Meilah 14a:10"
+   ],
+   "label": "תוספתא מעילה א:יב"
+  },
+  {
+   "ref": "Keritot 6a:20",
+   "anchors": [
+    "Meilah 14a:12-14b:2"
+   ],
+   "label": "כריתות ו."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 8:11",
+   "anchors": [
+    "Meilah 14a:1"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ח:יא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 146",
+   "anchors": [
+    "Meilah 14a:1"
+   ],
+   "label": "טור, יורה דעה קמו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 146:11",
+   "anchors": [
+    "Meilah 14a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה קמו:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 7:12",
+   "anchors": [
+    "Meilah 14a:9"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ז:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 5:7",
+   "anchors": [
+    "Meilah 14a:9"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:ז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 142",
+   "anchors": [
+    "Meilah 14a:9"
+   ],
+   "label": "טור, יורה דעה קמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 142:8",
+   "anchors": [
+    "Meilah 14a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה קמב:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 5:9",
+   "anchors": [
+    "Meilah 14a:10"
+   ],
+   "label": "משנה תורה, הלכות מעילה ה:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 8:4",
+   "anchors": [
+    "Meilah 14a:11"
+   ],
+   "label": "משנה תורה, הלכות מעילה ח:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

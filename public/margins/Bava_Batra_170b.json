@@ -1,0 +1,177 @@
+{
+ "ref": "Bava Batra 170b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 32.8,
+   "end": 95.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.6,
+      52.7,
+      59.5,
+      66.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 516.1,
+   "end": 572.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      39.9,
+      52.9,
+      59.7,
+      66.5,
+      73.4,
+      80.2,
+      87.1,
+      94.1,
+      100.9,
+      107.8,
+      114.6,
+      121.4,
+      128.3,
+      135.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 15:1",
+   "anchors": [
+    "Bava Batra 170b:1"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען טו:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Batra 170b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 140",
+   "anchors": [
+    "Bava Batra 170b:1"
+   ],
+   "label": "טור, חושן משפט קמ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 140:4",
+   "anchors": [
+    "Bava Batra 170b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמ:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 6:5",
+   "anchors": [
+    "Bava Batra 170b:1"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ו:ה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 70",
+   "anchors": [
+    "Bava Batra 170b:1"
+   ],
+   "label": "טור, חושן משפט ע"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 70:2",
+   "anchors": [
+    "Bava Batra 170b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט ע:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 23:15",
+   "anchors": [
+    "Bava Batra 170b:3"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כג:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 170b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 54",
+   "anchors": [
+    "Bava Batra 170b:3"
+   ],
+   "label": "טור, חושן משפט נד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 54:1",
+   "anchors": [
+    "Bava Batra 170b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט נד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 56a:11",
+   "anchors": [
+    "Bava Batra 170b:2"
+   ],
+   "label": "כתובות נו."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

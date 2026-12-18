@@ -1,0 +1,328 @@
+{
+ "ref": "Gittin 87a",
+ "scan": {
+  "width": 632.2,
+  "height": 852.0,
+  "left": {
+   "x": 50.6,
+   "end": 109.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.0,
+      37.9,
+      50.9,
+      58.4,
+      65.9,
+      73.8,
+      81.4,
+      88.9,
+      96.5,
+      104.0,
+      111.5,
+      119.1,
+      126.6,
+      134.2,
+      141.7,
+      149.2,
+      156.8,
+      164.3,
+      171.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.6,
+   "end": 591.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.0,
+      51.0,
+      58.6,
+      66.1,
+      73.7,
+      81.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 4:25",
+   "anchors": [
+    "Gittin 87a:2",
+    "Gittin 87a:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין ד:כה"
+  },
+  {
+   "ref": "Tur, Even HaEzer 130",
+   "anchors": [
+    "Gittin 87a:2",
+    "Gittin 87a:3",
+    "Gittin 87a:5",
+    "Gittin 87a:6",
+    "Gittin 87a:7",
+    "Gittin 87a:12",
+    "Gittin 87a:17",
+    "Gittin 87a:19",
+    "Gittin 87a:22"
+   ],
+   "label": "טור, אבן העזר קל"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 130:3",
+   "anchors": [
+    "Gittin 87a:2",
+    "Gittin 87a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קל:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 87a:3",
+    "Gittin 87a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 130:9",
+   "anchors": [
+    "Gittin 87a:3",
+    "Gittin 87a:5",
+    "Gittin 87a:6",
+    "Gittin 87a:7",
+    "Gittin 87a:12"
+   ],
+   "label": "שולחן ערוך, אבן העזר קל:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 4:19",
+   "anchors": [
+    "Gittin 87a:5",
+    "Gittin 87a:6",
+    "Gittin 87a:7"
+   ],
+   "label": "משנה תורה, הלכות גירושין ד:יט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 130:10",
+   "anchors": [
+    "Gittin 87a:5",
+    "Gittin 87a:6",
+    "Gittin 87a:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר קל:י"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 4:21",
+   "anchors": [
+    "Gittin 87a:17",
+    "Gittin 87a:19",
+    "Gittin 87a:22"
+   ],
+   "label": "משנה תורה, הלכות גירושין ד:כא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 130:8",
+   "anchors": [
+    "Gittin 87a:17",
+    "Gittin 87a:19",
+    "Gittin 87a:22"
+   ],
+   "label": "שולחן ערוך, אבן העזר קל:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 130:12",
+   "anchors": [
+    "Gittin 87a:22"
+   ],
+   "label": "שולחן ערוך, אבן העזר קל:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 176a:10-12",
+   "anchors": [
+    "Gittin 87a:2-3"
+   ],
+   "label": "בבא בתרא קעו."
+  },
+  {
+   "ref": "Gittin 42a:3",
+   "anchors": [
+    "Gittin 87a:8"
+   ],
+   "label": "גיטין מב."
+  },
+  {
+   "ref": "Bava Batra 161a:7-9",
+   "anchors": [
+    "Gittin 87a:21-22"
+   ],
+   "label": "בבא בתרא קסא."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 24:1",
+   "anchors": [
+    "Gittin 87a:6"
+   ],
+   "text": "כי יקח איש אשה ובעלה והיה אם לא תמצא חן בעיניו כי מצא בה ערות דבר וכתב לה ספר כריתת ונתן בידה ושלחה מביתו",
+   "label": "דברים כד:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    1,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ט",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    1,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "ref": "Bava Batra 100a",
+ "scan": {
+  "width": 617.0,
+  "height": 850.0,
+  "left": {
+   "x": 54.9,
+   "end": 116.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.1,
+      41.9,
+      54.5,
+      61.1,
+      67.8,
+      75.2,
+      81.8,
+      88.5,
+      95.2,
+      101.8,
+      108.5,
+      115.1,
+      121.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.2,
+   "end": 598.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.9,
+      54.5,
+      61.5,
+      68.3,
+      75.2,
+      82.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      105.8,
+      116.0,
+      122.9,
+      129.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 1:13",
+   "anchors": [
+    "Bava Batra 100a:6",
+    "Bava Batra 100a:8"
+   ],
+   "label": "משנה תורה, הלכות מכירה א:יג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 100a:6",
+    "Bava Batra 100a:8",
+    "Bava Batra 100a:9",
+    "Bava Batra 100a:10",
+    "Bava Batra 100a:11"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 192",
+   "anchors": [
+    "Bava Batra 100a:6",
+    "Bava Batra 100a:8",
+    "Bava Batra 100a:9"
+   ],
+   "label": "טור, חושן משפט קצב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 192:7",
+   "anchors": [
+    "Bava Batra 100a:6",
+    "Bava Batra 100a:8",
+    "Bava Batra 100a:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט קצב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 1:14",
+   "anchors": [
+    "Bava Batra 100a:9"
+   ],
+   "label": "משנה תורה, הלכות מכירה א:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 21:9",
+   "anchors": [
+    "Bava Batra 100a:10",
+    "Bava Batra 100a:11"
+   ],
+   "label": "משנה תורה, הלכות מכירה כא:ט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 217",
+   "anchors": [
+    "Bava Batra 100a:10",
+    "Bava Batra 100a:11"
+   ],
+   "label": "טור, חושן משפט ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 217:4",
+   "anchors": [
+    "Bava Batra 100a:10",
+    "Bava Batra 100a:11"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריז:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Eruvin 94a:11-12",
+   "anchors": [
+    "Bava Batra 100a:2-3"
+   ],
+   "label": "עירובין צד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 13:17",
+   "anchors": [
+    "Bava Batra 100a:7"
+   ],
+   "text": "קום התהלך בארץ לארכה ולרחבה כי לך אתננה",
+   "label": "בראשית יג:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "ref": "Keritot 13a",
+ "scan": {
+  "width": 618.8,
+  "height": 853.2,
+  "left": {
+   "x": 64.8,
+   "end": 123.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.8,
+      45.0,
+      57.9,
+      64.0,
+      70.1,
+      76.2,
+      82.4,
+      88.5,
+      94.9,
+      101.1,
+      107.2,
+      113.3,
+      119.6,
+      125.7,
+      131.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 504.4,
+   "end": 566.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.7,
+      57.7,
+      63.8,
+      69.9,
+      76.1,
+      82.2,
+      88.3,
+      94.4,
+      100.5,
+      106.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Pesachim 44a:6-7",
+   "anchors": [
+    "Keritot 13a:5"
+   ],
+   "label": "פסחים מד."
+  },
+  {
+   "ref": "Tosefta Mikvaot 8:3",
+   "anchors": [
+    "Keritot 13a:6"
+   ],
+   "label": "תוספתא מקוואות ח:ג"
+  },
+  {
+   "ref": "Tosefta Pesachim 1:10",
+   "anchors": [
+    "Keritot 13a:6"
+   ],
+   "label": "תוספתא פסחים א:י"
+  },
+  {
+   "ref": "Tosefta Mikvaot 8:2",
+   "anchors": [
+    "Keritot 13a:6"
+   ],
+   "label": "תוספתא מקוואות ח:ב"
+  },
+  {
+   "ref": "Tosefta Terumot 7:3",
+   "anchors": [
+    "Keritot 13a:6"
+   ],
+   "label": "תוספתא תרומות ז:ג"
+  },
+  {
+   "ref": "Tosefta Keritot 2:2",
+   "anchors": [
+    "Keritot 13a:6"
+   ],
+   "label": "תוספתא כריתות ב:ב"
+  },
+  {
+   "ref": "Tosefta Yoma 4:4",
+   "anchors": [
+    "Keritot 13a:6"
+   ],
+   "label": "תוספתא יומא ד:ד"
+  },
+  {
+   "ref": "Mishnah Mikvaot 10:7",
+   "anchors": [
+    "Keritot 13a:8"
+   ],
+   "label": "משנה מקואות י:ז"
+  },
+  {
+   "ref": "Niddah 55b:18",
+   "anchors": [
+    "Keritot 13a:22-13b:1"
+   ],
+   "label": "נדה נה:"
+  },
+  {
+   "ref": "Sifra, Metzora Parashat Zavim, Section 1 13",
+   "anchors": [
+    "Keritot 13a:22-13b:1"
+   ],
+   "label": "ספרא, מצורע פרשת זבים, פרשה א יג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 14:8",
+   "anchors": [
+    "Keritot 13a:3"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יד:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 4:3",
+   "anchors": [
+    "Keritot 13a:5",
+    "Keritot 13a:8"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 8:11",
+   "anchors": [
+    "Keritot 13a:5",
+    "Keritot 13a:8",
+    "Keritot 13a:12"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ח:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 10:4",
+   "anchors": [
+    "Keritot 13a:17"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים י:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 8:12",
+   "anchors": [
+    "Keritot 13a:19"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ח:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 10:5",
+   "anchors": [
+    "Keritot 13a:21",
+    "Keritot 13a:22"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים י:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:38",
+   "anchors": [
+    "Keritot 13a:15"
+   ],
+   "text": "וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם",
+   "label": "ויקרא יא:לח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    8,
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

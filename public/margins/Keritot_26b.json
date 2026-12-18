@@ -1,0 +1,248 @@
+{
+ "ref": "Keritot 26b",
+ "scan": {
+  "width": 623.5,
+  "height": 855.7,
+  "left": {
+   "x": 53.6,
+   "end": 123.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.4,
+      64.5,
+      70.6,
+      76.8,
+      82.9,
+      89.0,
+      95.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 486.4,
+   "end": 553.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      43.1,
+      52.3,
+      64.7,
+      70.8,
+      77.3,
+      83.4,
+      89.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      110.8,
+      120.3,
+      126.4,
+      132.6,
+      138.7,
+      144.8,
+      150.9,
+      157.0,
+      163.2,
+      169.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Shevuot 8b:7",
+   "anchors": [
+    "Keritot 26b:5"
+   ],
+   "label": "שבועות ח:"
+  },
+  {
+   "ref": "Keritot 22b:24",
+   "anchors": [
+    "Keritot 26b:9"
+   ],
+   "label": "כריתות כב:"
+  },
+  {
+   "ref": "Mishnah Keritot 5:3",
+   "anchors": [
+    "Keritot 26b:9"
+   ],
+   "label": "משנה כריתות ה:ג"
+  },
+  {
+   "ref": "Tosefta Keritot 2:14",
+   "anchors": [
+    "Keritot 26b:9"
+   ],
+   "label": "תוספתא כריתות ב:יד"
+  },
+  {
+   "ref": "Tosefta Keritot 4:5",
+   "anchors": [
+    "Keritot 26b:14"
+   ],
+   "label": "תוספתא כריתות ד:ה"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 7:11",
+   "anchors": [
+    "Keritot 26b:9"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:25",
+   "anchors": [
+    "Keritot 26b:14"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:כה"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 4:6",
+   "anchors": [
+    "Keritot 26b:15",
+    "Keritot 26b:16"
+   ],
+   "label": "משנה תורה, הלכות מעילה ד:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 4:13",
+   "anchors": [
+    "Keritot 26b:2"
+   ],
+   "text": "ואם כל עדת ישראל ישגו ונעלם דבר מעיני הקהל ועשו אחת מכל מצות יהוה אשר לא תעשינה ואשמו",
+   "label": "ויקרא ד:יג"
+  },
+  {
+   "ref": "Leviticus 4:23",
+   "anchors": [
+    "Keritot 26b:5"
+   ],
+   "text": "או הודע אליו חטאתו אשר חטא בה והביא את קרבנו שעיר עזים זכר תמים",
+   "label": "ויקרא ד:כג"
+  },
+  {
+   "ref": "Leviticus 4:28",
+   "anchors": [
+    "Keritot 26b:5"
+   ],
+   "text": "או הודע אליו חטאתו אשר חטא והביא קרבנו שעירת עזים תמימה נקבה על חטאתו אשר חטא",
+   "label": "ויקרא ד:כח"
+  },
+  {
+   "ref": "Leviticus 5:16",
+   "anchors": [
+    "Keritot 26b:18"
+   ],
+   "text": "ואת אשר חטא מן הקדש ישלם ואת חמישתו יוסף עליו ונתן אתו לכהן והכהן יכפר עליו באיל האשם ונסלח לו",
+   "label": "ויקרא ה:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 4,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 18,
+   "word": 10,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

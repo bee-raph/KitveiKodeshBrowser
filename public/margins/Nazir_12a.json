@@ -1,0 +1,117 @@
+{
+ "ref": "Nazir 12a",
+ "scan": {
+  "width": 628.0,
+  "height": 848.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 9:6",
+   "anchors": [
+    "Nazir 12a:1",
+    "Nazir 12a:7"
+   ],
+   "label": "משנה תורה, הלכות אישות ט:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Nazir 12a:1",
+    "Nazir 12a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 35",
+   "anchors": [
+    "Nazir 12a:1",
+    "Nazir 12a:7"
+   ],
+   "label": "טור, אבן העזר לה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 35:11",
+   "anchors": [
+    "Nazir 12a:1",
+    "Nazir 12a:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר לה:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 9:1",
+   "anchors": [
+    "Nazir 12a:2"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ט:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Kinnim 2:1",
+   "anchors": [
+    "Nazir 12a:2"
+   ],
+   "label": "משנה קינים ב:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 12:8",
+   "anchors": [
+    "Nazir 12a:2"
+   ],
+   "text": "ואם לא תמצא ידה די שה ולקחה שתי תרים או שני בני יונה אחד לעלה ואחד לחטאת וכפר עליה הכהן וטהרה",
+   "label": "ויקרא יב:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

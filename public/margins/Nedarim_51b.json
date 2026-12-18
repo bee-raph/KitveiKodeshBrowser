@@ -1,0 +1,258 @@
+{
+ "ref": "Nedarim 51b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 35.5,
+   "end": 102.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      55.6,
+      63.0,
+      70.4,
+      77.7,
+      85.1,
+      92.5,
+      99.9,
+      107.3,
+      114.6,
+      122.0,
+      129.4,
+      136.8,
+      144.2,
+      151.5,
+      158.9,
+      166.3,
+      173.7,
+      181.1,
+      188.4,
+      195.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      226.5,
+      237.0,
+      244.4,
+      251.8,
+      259.2,
+      266.6,
+      274.3,
+      281.7,
+      289.2,
+      296.8,
+      304.2,
+      311.6,
+      318.9,
+      326.3,
+      334.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 509.8,
+   "end": 574.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      41.5,
+      55.2,
+      62.6,
+      70.0,
+      77.4,
+      84.8,
+      92.9,
+      100.6,
+      108.0,
+      115.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 9:3",
+   "anchors": [
+    "Nedarim 51b:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:ג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Nedarim 51b:1",
+    "Nedarim 51b:4",
+    "Nedarim 51b:9"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:3",
+   "anchors": [
+    "Nedarim 51b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 9:8",
+   "anchors": [
+    "Nedarim 51b:4",
+    "Nedarim 51b:9"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:12",
+   "anchors": [
+    "Nedarim 51b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:11",
+   "anchors": [
+    "Nedarim 51b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 4:1",
+   "anchors": [
+    "Nedarim 51b:1"
+   ],
+   "label": "תוספתא נדרים ד:א"
+  },
+  {
+   "ref": "Tosefta Nedarim 3:5",
+   "anchors": [
+    "Nedarim 51b:3-4"
+   ],
+   "label": "תוספתא נדרים ג:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Jonah 2:1",
+   "anchors": [
+    "Nedarim 51b:6"
+   ],
+   "text": "וימן יהוה דג גדול לבלע את יונה ויהי יונה במעי הדג שלשה ימים ושלשה לילות",
+   "label": "יונה ב:א"
+  },
+  {
+   "ref": "Jonah 2:2",
+   "anchors": [
+    "Nedarim 51b:6"
+   ],
+   "text": "ויתפלל יונה אל יהוה אלהיו ממעי הדגה",
+   "label": "יונה ב:ב"
+  },
+  {
+   "ref": "Exodus 7:21",
+   "anchors": [
+    "Nedarim 51b:7"
+   ],
+   "text": "והדגה אשר ביאר מתה ויבאש היאר ולא יכלו מצרים לשתות מים מן היאר ויהי הדם בכל ארץ מצרים",
+   "label": "שמות ז:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 20,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 7,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

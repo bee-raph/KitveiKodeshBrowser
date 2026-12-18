@@ -1,0 +1,267 @@
+{
+ "ref": "Nedarim 9a",
+ "scan": {
+  "width": 630.2,
+  "height": 849.6,
+  "left": {
+   "x": 48.8,
+   "end": 110.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.1,
+      40.1,
+      53.5,
+      61.1,
+      68.6,
+      76.1,
+      83.7,
+      91.6,
+      99.1,
+      106.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.8,
+   "end": 587.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.0,
+      53.2,
+      60.7,
+      68.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      96.1,
+      106.0,
+      113.3,
+      120.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:26",
+   "anchors": [
+    "Nedarim 9a:1",
+    "Nedarim 9a:3",
+    "Nedarim 9a:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:כו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 9a:1",
+    "Nedarim 9a:3",
+    "Nedarim 9a:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 206",
+   "anchors": [
+    "Nedarim 9a:1",
+    "Nedarim 9a:3",
+    "Nedarim 9a:4"
+   ],
+   "label": "טור, יורה דעה רו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 206:4",
+   "anchors": [
+    "Nedarim 9a:1",
+    "Nedarim 9a:3",
+    "Nedarim 9a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רו:ד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 237",
+   "anchors": [
+    "Nedarim 9a:1",
+    "Nedarim 9a:3",
+    "Nedarim 9a:4"
+   ],
+   "label": "טור, יורה דעה רלז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 237:9",
+   "anchors": [
+    "Nedarim 9a:1",
+    "Nedarim 9a:3",
+    "Nedarim 9a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלז:ט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 203",
+   "anchors": [
+    "Nedarim 9a:7"
+   ],
+   "label": "טור, יורה דעה רג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 203:1",
+   "anchors": [
+    "Nedarim 9a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רג:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 203:4",
+   "anchors": [
+    "Nedarim 9a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רג:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 107a:9-10",
+   "anchors": [
+    "Nedarim 9a:4-5"
+   ],
+   "label": "בבא מציעא קז."
+  },
+  {
+   "ref": "Vayikra Rabbah 37:1",
+   "anchors": [
+    "Nedarim 9a:6-7"
+   ],
+   "label": "ויקרא רבה לז:א"
+  },
+  {
+   "ref": "Tosefta Chullin 2:5",
+   "anchors": [
+    "Nedarim 9a:6-7"
+   ],
+   "label": "תוספתא חולין ב:ה"
+  },
+  {
+   "ref": "Otzar Midrashim, Midrash on Hallel 'Sefer HaMa'asim' 6:2",
+   "anchors": [
+    "Nedarim 9a:7"
+   ],
+   "label": "אוצר מדרשים, מדרש הַלֵל הנקרא ספר המעשים ו:ב"
+  },
+  {
+   "ref": "Kohelet Rabbah 5:4:1",
+   "anchors": [
+    "Nedarim 9a:7"
+   ],
+   "label": "קוהלת רבה ה:ד:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ecclesiastes 5:4",
+   "anchors": [
+    "Nedarim 9a:7"
+   ],
+   "text": "טוב אשר לא־תדר משתדור ולא תשלם",
+   "label": "קהלת ה:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 10,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

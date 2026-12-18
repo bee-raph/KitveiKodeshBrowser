@@ -1,0 +1,110 @@
+{
+ "ref": "Nazir 9b",
+ "scan": {
+  "width": 628.0,
+  "height": 848.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:10",
+   "anchors": [
+    "Nazir 9b:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:י"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:9",
+   "anchors": [
+    "Nazir 9b:3",
+    "Nazir 9b:5"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Chapter 10 6-7",
+   "anchors": [
+    "Nazir 9b:3"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרק י ו-ז"
+  },
+  {
+   "ref": "Mishnah Menachot 12:3",
+   "anchors": [
+    "Nazir 9b:3"
+   ],
+   "label": "משנה מנחות יב:ג"
+  },
+  {
+   "ref": "Menachot 103a:4",
+   "anchors": [
+    "Nazir 9b:3"
+   ],
+   "label": "מנחות קג."
+  },
+  {
+   "ref": "Menachot 103a:11-12",
+   "anchors": [
+    "Nazir 9b:8"
+   ],
+   "label": "מנחות קג."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

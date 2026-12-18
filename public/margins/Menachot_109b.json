@@ -1,0 +1,205 @@
+{
+ "ref": "Menachot 109b",
+ "scan": {
+  "width": 625.9,
+  "height": 853.2,
+  "left": {
+   "x": 47.3,
+   "end": 109.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.7,
+      51.4,
+      58.4,
+      65.5,
+      72.5,
+      79.5,
+      86.5,
+      93.5,
+      100.6,
+      107.6,
+      114.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      139.5,
+      149.9,
+      156.9,
+      163.9,
+      170.9,
+      178.0,
+      185.0,
+      192.0,
+      199.0,
+      206.0,
+      213.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.9,
+   "end": 585.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.6,
+      37.1,
+      51.6,
+      58.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 9:13",
+   "anchors": [
+    "Menachot 109b:5"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ט:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yoma 39b:3-4",
+   "anchors": [
+    "Menachot 109b:10-12"
+   ],
+   "label": "יומא לט:"
+  },
+  {
+   "ref": "Tosefta Sotah 13:8",
+   "anchors": [
+    "Menachot 109b:10"
+   ],
+   "label": "תוספתא סוטה יג:ח"
+  },
+  {
+   "ref": "Vayikra Rabbah 21:12",
+   "anchors": [
+    "Menachot 109b:11"
+   ],
+   "label": "ויקרא רבה כא:יב"
+  },
+  {
+   "ref": "Ketubot 103b:9",
+   "anchors": [
+    "Menachot 109b:15"
+   ],
+   "label": "כתובות קג:"
+  },
+  {
+   "ref": "Seder Olam Rabbah 23:1",
+   "anchors": [
+    "Menachot 109b:16"
+   ],
+   "label": "סדר עולם רבה כג:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Isaiah 19:19",
+   "anchors": [
+    "Menachot 109b:16"
+   ],
+   "text": "ביום ההוא יהיה מזבח ליהוה בתוך ארץ מצרים ומצבה אצל גבולה ליהוה",
+   "label": "ישעיהו יט:יט"
+  },
+  {
+   "ref": "I Samuel 10:21-22",
+   "anchors": [
+    "Menachot 109b:19"
+   ],
+   "text": "ויקרב את שבט בנימן למשפחתו [למשפחתיו] ותלכד משפחת המטרי וילכד שאול בן קיש ויבקשהו ולא נמצא וישאלו עוד ביהוה הבא עוד הלם איש ויאמר יהוה הנה הוא נחבא אל הכלים",
+   "label": "שמואל א י:כא-כב"
+  },
+  {
+   "ref": "Isaiah 19:18",
+   "anchors": [
+    "Menachot 109b:21"
+   ],
+   "text": "ביום ההוא יהיו חמש ערים בארץ מצרים מדברות שפת כנען ונשבעות ליהוה צבאות עיר ההרס יאמר לאחת",
+   "label": "ישעיהו יט:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 16,
+   "word": 47,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 21,
+   "word": 21,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

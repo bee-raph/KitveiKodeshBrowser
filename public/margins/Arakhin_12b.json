@@ -1,0 +1,106 @@
+{
+ "ref": "Arakhin 12b",
+ "scan": {
+  "width": 626.0,
+  "height": 851.4,
+  "left": {
+   "x": 35.3,
+   "end": 96.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.6,
+      59.7,
+      66.6,
+      73.4,
+      80.6,
+      87.1,
+      93.9,
+      100.8,
+      107.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.2,
+   "end": 579.2,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      44.7,
+      60.1,
+      66.9,
+      73.8,
+      80.6,
+      87.4,
+      94.3,
+      101.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chagigah 15a:9",
+   "anchors": [
+    "Arakhin 12b:11"
+   ],
+   "label": "חגיגה טו."
+  },
+  {
+   "ref": "Tosefta Ta'anit 2:1",
+   "anchors": [
+    "Arakhin 12b:11"
+   ],
+   "label": "תוספתא תענית ב:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ezekiel 40:1",
+   "anchors": [
+    "Arakhin 12b:5",
+    "Arakhin 12b:6"
+   ],
+   "text": "בעשרים וחמש שנה לגלותנו בראש השנה בעשור לחדש בארבע עשרה שנה אחר אשר הכתה העיר בעצם היום הזה היתה עלי יד יהוה ויבא אתי שמה",
+   "label": "יחזקאל מ:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 36,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

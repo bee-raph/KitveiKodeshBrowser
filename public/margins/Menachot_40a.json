@@ -1,0 +1,184 @@
+{
+ "ref": "Menachot 40a",
+ "scan": {
+  "width": 628.7,
+  "height": 855.2,
+  "left": {
+   "x": 46.4,
+   "end": 103.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.6,
+      39.0,
+      53.7,
+      60.7,
+      67.7,
+      74.7,
+      98.8,
+      109.5,
+      116.3,
+      123.5,
+      130.5,
+      137.5,
+      144.6,
+      151.6,
+      158.6,
+      165.6,
+      172.6,
+      179.7,
+      186.7,
+      193.7,
+      200.7,
+      208.6,
+      215.7,
+      222.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.7,
+   "end": 584.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.1,
+      53.7,
+      60.7,
+      67.7,
+      74.7,
+      81.7,
+      88.8,
+      95.8,
+      102.8,
+      109.8,
+      116.8,
+      123.9,
+      130.9,
+      137.9,
+      144.9,
+      151.9,
+      159.0,
+      166.0,
+      173.0,
+      180.0,
+      187.0,
+      194.1,
+      201.1,
+      208.1,
+      215.1,
+      222.1,
+      229.2,
+      236.2,
+      243.2,
+      250.2,
+      257.2,
+      264.3,
+      271.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Fringes 3:6",
+   "anchors": [
+    "Menachot 40a:1"
+   ],
+   "label": "משנה תורה, הלכות ציצית ג:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 26",
+   "anchors": [
+    "Menachot 40a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין כו"
+  },
+  {
+   "ref": "Tur, Orach Chayim 9",
+   "anchors": [
+    "Menachot 40a:1"
+   ],
+   "label": "טור, אורח חיים ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 9:6",
+   "anchors": [
+    "Menachot 40a:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים ט:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 133a:8",
+   "anchors": [
+    "Menachot 40a:7"
+   ],
+   "label": "שבת קלג."
+  },
+  {
+   "ref": "Yevamot 20b:16",
+   "anchors": [
+    "Menachot 40a:7"
+   ],
+   "label": "יבמות כ:"
+  },
+  {
+   "ref": "Nazir 41a:1-2",
+   "anchors": [
+    "Menachot 40a:7"
+   ],
+   "label": "נזיר מא."
+  },
+  {
+   "ref": "Nazir 58a:4",
+   "anchors": [
+    "Menachot 40a:7"
+   ],
+   "label": "נזיר נח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 22:12",
+   "anchors": [
+    "Menachot 40a"
+   ],
+   "text": "גדלים תעשה לך על ארבע כנפות כסותך אשר תכסה בה",
+   "label": "דברים כב:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

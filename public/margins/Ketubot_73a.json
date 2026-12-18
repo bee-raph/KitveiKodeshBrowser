@@ -1,0 +1,123 @@
+{
+ "ref": "Ketubot 73a",
+ "scan": {
+  "width": 625.0,
+  "height": 847.4,
+  "left": {
+   "x": 58.7,
+   "end": 114.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.7,
+      39.3,
+      51.9,
+      59.3,
+      66.7,
+      74.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 542.2,
+   "end": 597.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.6,
+      51.7,
+      58.9,
+      66.1,
+      73.3,
+      80.5,
+      88.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 11:6",
+   "anchors": [
+    "Ketubot 73a:2"
+   ],
+   "label": "משנה תורה, הלכות גירושין יא:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Ketubot 73a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 155",
+   "anchors": [
+    "Ketubot 73a:2"
+   ],
+   "label": "טור, אבן העזר קנה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 155:21",
+   "anchors": [
+    "Ketubot 73a:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנה:כא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 109b:14",
+   "anchors": [
+    "Ketubot 73a:2-3"
+   ],
+   "label": "יבמות קט:"
+  },
+  {
+   "ref": "Bava Metzia 37b:11",
+   "anchors": [
+    "Ketubot 73a:4-5"
+   ],
+   "label": "בבא מציעא לז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

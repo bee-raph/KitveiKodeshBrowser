@@ -1,0 +1,87 @@
+{
+ "ref": "Nazir 17a",
+ "scan": {
+  "width": 633.5,
+  "height": 852.0,
+  "left": {
+   "x": 45.2,
+   "end": 108.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.1,
+      34.3,
+      49.6,
+      57.2,
+      64.7,
+      72.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.6,
+   "end": 588.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.8,
+      49.3,
+      56.8,
+      64.3,
+      71.9,
+      100.2,
+      109.8,
+      117.3,
+      124.9,
+      132.4,
+      139.9,
+      147.5,
+      155.0,
+      162.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:7",
+   "anchors": [
+    "Nazir 17a:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:9",
+   "anchors": [
+    "Nazir 17a:9"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

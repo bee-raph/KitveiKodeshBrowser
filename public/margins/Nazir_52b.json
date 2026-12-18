@@ -1,0 +1,218 @@
+{
+ "ref": "Nazir 52b",
+ "scan": {
+  "width": 631.5,
+  "height": 850.5,
+  "left": {
+   "x": 46.9,
+   "end": 104.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      55.1,
+      62.7,
+      70.2,
+      77.8,
+      85.3,
+      92.8,
+      100.4,
+      107.9,
+      115.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.7,
+   "end": 586.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.4,
+      55.0,
+      62.5,
+      70.2,
+      77.8,
+      85.3,
+      92.8,
+      100.6,
+      108.1,
+      115.6,
+      143.4,
+      153.2,
+      160.7,
+      168.3,
+      175.8,
+      183.3,
+      190.9,
+      198.4,
+      206.0,
+      213.5,
+      221.0,
+      228.6,
+      236.1,
+      243.7,
+      251.2,
+      258.8,
+      266.3,
+      273.8,
+      281.4,
+      288.9,
+      296.5,
+      304.0,
+      311.5,
+      319.1,
+      326.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 4:4",
+   "anchors": [
+    "Nazir 52b:2"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ד:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:6",
+   "anchors": [
+    "Nazir 52b:4"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:2",
+   "anchors": [
+    "Nazir 52b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 2:9",
+   "anchors": [
+    "Nazir 52b:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 2:10",
+   "anchors": [
+    "Nazir 52b:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ב:י"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 3:1",
+   "anchors": [
+    "Nazir 52b:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ג:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 231",
+   "anchors": [
+    "Nazir 52b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין רלא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Eduyot 1:7",
+   "anchors": [
+    "Nazir 52b:7"
+   ],
+   "label": "משנה עדיות א:ז"
+  },
+  {
+   "ref": "Bekhorot 45a:15",
+   "anchors": [
+    "Nazir 52b:8"
+   ],
+   "label": "בכורות מה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 21:11",
+   "anchors": [
+    "Nazir 52b:6"
+   ],
+   "text": "ועל כל נפשת מת לא יבא לאביו ולאמו לא יטמא",
+   "label": "ויקרא כא:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

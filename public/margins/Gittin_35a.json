@@ -1,0 +1,202 @@
+{
+ "ref": "Gittin 35a",
+ "scan": {
+  "width": 632.7,
+  "height": 852.3,
+  "left": {
+   "x": 50.8,
+   "end": 110.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.8,
+      44.8,
+      58.7,
+      66.2,
+      73.8,
+      81.3,
+      88.9,
+      96.4,
+      103.9,
+      111.5,
+      119.0,
+      126.6,
+      134.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.2,
+   "end": 593.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.2,
+      58.7,
+      66.2,
+      73.8,
+      81.3,
+      88.9,
+      96.4,
+      103.9,
+      111.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 16:16",
+   "anchors": [
+    "Gittin 35a:6"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:טז"
+  },
+  {
+   "ref": "Tur, Even HaEzer 96",
+   "anchors": [
+    "Gittin 35a:6",
+    "Gittin 35a:8"
+   ],
+   "label": "טור, אבן העזר צו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 96:20",
+   "anchors": [
+    "Gittin 35a:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר צו:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:11",
+   "anchors": [
+    "Gittin 35a:8"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Gittin 35a:8",
+    "Gittin 35a:13"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 96:19",
+   "anchors": [
+    "Gittin 35a:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר צו:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 18:1",
+   "anchors": [
+    "Gittin 35a:13"
+   ],
+   "label": "משנה תורה, הלכות אישות יח:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 81",
+   "anchors": [
+    "Gittin 35a:13"
+   ],
+   "label": "ספר מצוות גדול, לאוין פא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 93:3",
+   "anchors": [
+    "Gittin 35a:13"
+   ],
+   "label": "שולחן ערוך, אבן העזר צג:ג"
+  },
+  {
+   "ref": "Tur, Even HaEzer 93",
+   "anchors": [
+    "Gittin 35a:13"
+   ],
+   "label": "טור, אבן העזר צג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bamidbar Rabbah 22:1",
+   "anchors": [
+    "Gittin 35a:3"
+   ],
+   "label": "במדבר רבה כב:א"
+  },
+  {
+   "ref": "Nedarim 21b:5-6",
+   "anchors": [
+    "Gittin 35a:12"
+   ],
+   "label": "נדרים כא:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 12,
+   "items": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

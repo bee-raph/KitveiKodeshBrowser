@@ -1,0 +1,320 @@
+{
+ "ref": "Ketubot 110a",
+ "scan": {
+  "width": 626.2,
+  "height": 852.3,
+  "left": {
+   "x": 45.9,
+   "end": 113.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.9,
+      40.3,
+      53.1,
+      60.3,
+      67.5,
+      74.7,
+      82.2,
+      89.4,
+      97.2,
+      104.4,
+      111.6,
+      119.3,
+      126.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.4,
+   "end": 599.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.2,
+      60.4,
+      67.6,
+      74.8,
+      82.0,
+      89.2,
+      96.4,
+      103.6,
+      110.8,
+      118.0,
+      125.2,
+      132.4,
+      139.6,
+      146.8,
+      154.0,
+      161.2,
+      168.4,
+      175.6,
+      185.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 19a:3",
+   "anchors": [
+    "Ketubot 110a"
+   ],
+   "label": "סוכה יט."
+  },
+  {
+   "ref": "Bava Batra 157a:7",
+   "anchors": [
+    "Ketubot 110a:1"
+   ],
+   "label": "בבא בתרא קנז."
+  },
+  {
+   "ref": "Bava Batra 125a:4",
+   "anchors": [
+    "Ketubot 110a:18"
+   ],
+   "label": "בבא בתרא קכה."
+  },
+  {
+   "ref": "Ketubot 92a:7",
+   "anchors": [
+    "Ketubot 110a:18"
+   ],
+   "label": "כתובות צב."
+  },
+  {
+   "ref": "Pesachim 31a:5",
+   "anchors": [
+    "Ketubot 110a:18"
+   ],
+   "label": "פסחים לא."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 24:11",
+   "anchors": [
+    "Ketubot 110a:2",
+    "Ketubot 110a:3"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כד:יא"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 85",
+   "anchors": [
+    "Ketubot 110a:2",
+    "Ketubot 110a:3",
+    "Ketubot 110a:4",
+    "Ketubot 110a:6",
+    "Ketubot 110a:7",
+    "Ketubot 110a:13",
+    "Ketubot 110a:16",
+    "Ketubot 110a:20"
+   ],
+   "label": "טור, חושן משפט פה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 85:1",
+   "anchors": [
+    "Ketubot 110a:2",
+    "Ketubot 110a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט פה:א"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 24:10",
+   "anchors": [
+    "Ketubot 110a:4",
+    "Ketubot 110a:6",
+    "Ketubot 110a:7",
+    "Ketubot 110a:13",
+    "Ketubot 110a:16"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כד:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 85:3",
+   "anchors": [
+    "Ketubot 110a:4",
+    "Ketubot 110a:6",
+    "Ketubot 110a:7",
+    "Ketubot 110a:13",
+    "Ketubot 110a:16"
+   ],
+   "label": "שולחן ערוך, חושן משפט פה:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 85:5",
+   "anchors": [
+    "Ketubot 110a:20"
+   ],
+   "label": "שולחן ערוך, חושן משפט פה:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 13:17",
+   "anchors": [
+    "Ketubot 110a:21"
+   ],
+   "label": "משנה תורה, הלכות אישות יג:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 81",
+   "anchors": [
+    "Ketubot 110a:21"
+   ],
+   "label": "ספר מצוות גדול, לאוין פא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 75",
+   "anchors": [
+    "Ketubot 110a:21"
+   ],
+   "label": "טור, אבן העזר עה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 75:1",
+   "anchors": [
+    "Ketubot 110a:21"
+   ],
+   "label": "שולחן ערוך, אבן העזר עה:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    1,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ט",
+   "segment": 21,
+   "word": 1,
+   "items": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

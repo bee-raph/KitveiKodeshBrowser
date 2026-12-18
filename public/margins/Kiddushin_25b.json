@@ -1,0 +1,264 @@
+{
+ "ref": "Kiddushin 25b",
+ "scan": {
+  "width": 628.1,
+  "height": 850.0,
+  "left": {
+   "x": 46.0,
+   "end": 104.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.2,
+      60.5,
+      67.9,
+      75.2,
+      82.6,
+      90.0,
+      97.3,
+      104.7,
+      112.1,
+      119.4,
+      126.8,
+      134.1,
+      141.5,
+      148.9,
+      156.2,
+      163.6,
+      171.0,
+      178.3,
+      185.7,
+      193.0,
+      200.4,
+      207.8,
+      215.1,
+      222.5,
+      229.8,
+      237.2,
+      244.6,
+      251.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.3,
+   "end": 583.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.8,
+      40.8,
+      54.1,
+      61.4,
+      68.8,
+      76.7,
+      84.0,
+      91.4,
+      98.8,
+      106.1,
+      114.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      141.5,
+      151.4,
+      158.7,
+      166.1,
+      173.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 7:8",
+   "anchors": [
+    "Kiddushin 25b:2"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 2:5",
+   "anchors": [
+    "Kiddushin 25b:4"
+   ],
+   "label": "משנה תורה, הלכות מכירה ב:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Kiddushin 25b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 197",
+   "anchors": [
+    "Kiddushin 25b:4"
+   ],
+   "label": "טור, חושן משפט קצז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 197:1",
+   "anchors": [
+    "Kiddushin 25b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט קצז:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bekhorot 39b:6-7",
+   "anchors": [
+    "Kiddushin 25b:1-2"
+   ],
+   "label": "בכורות לט:"
+  },
+  {
+   "ref": "Tosefta Yevamot 10:4",
+   "anchors": [
+    "Kiddushin 25b:2"
+   ],
+   "label": "תוספתא יבמות י:ד"
+  },
+  {
+   "ref": "Sifra, Emor, Chapter 7 9",
+   "anchors": [
+    "Kiddushin 25b:2"
+   ],
+   "label": "ספרא ט"
+  },
+  {
+   "ref": "Bava Batra 86b:3",
+   "anchors": [
+    "Kiddushin 25b:3"
+   ],
+   "label": "בבא בתרא פו:"
+  },
+  {
+   "ref": "Bava Kamma 11b:5",
+   "anchors": [
+    "Kiddushin 25b:4"
+   ],
+   "label": "בבא קמא יא:"
+  },
+  {
+   "ref": "Gittin 78a:4",
+   "anchors": [
+    "Kiddushin 25b:6"
+   ],
+   "label": "גיטין עח."
+  },
+  {
+   "ref": "Avodah Zarah 71b:5-6",
+   "anchors": [
+    "Kiddushin 25b:6"
+   ],
+   "label": "עבודה זרה עא:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 22:24",
+   "anchors": [
+    "Kiddushin 25b:1"
+   ],
+   "text": "ומעוך וכתות ונתוק וכרות לא תקריבו ליהוה ובארצכם לא תעשו",
+   "label": "ויקרא כב:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 39,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

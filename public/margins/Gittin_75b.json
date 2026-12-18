@@ -1,0 +1,274 @@
+{
+ "ref": "Gittin 75b",
+ "scan": {
+  "width": 638.5,
+  "height": 855.7,
+  "left": {
+   "x": 50.3,
+   "end": 113.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      54.0,
+      61.3,
+      68.7,
+      76.1,
+      83.4,
+      90.8,
+      98.1,
+      105.5,
+      112.9,
+      120.2,
+      127.6,
+      135.0,
+      142.3,
+      149.7,
+      157.0,
+      164.4,
+      171.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.8,
+   "end": 592.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      40.4,
+      53.4,
+      61.0,
+      68.7,
+      76.2,
+      83.8,
+      91.3,
+      98.9,
+      106.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 9:20",
+   "anchors": [
+    "Gittin 75b:7"
+   ],
+   "label": "משנה תורה, הלכות גירושין ט:כ"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 75b:7",
+    "Gittin 75b:9",
+    "Gittin 75b:17",
+    "Gittin 75b:19"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 145",
+   "anchors": [
+    "Gittin 75b:7"
+   ],
+   "label": "טור, אבן העזר קמה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 145:5",
+   "anchors": [
+    "Gittin 75b:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמה:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 8:19",
+   "anchors": [
+    "Gittin 75b:9",
+    "Gittin 75b:17",
+    "Gittin 75b:19"
+   ],
+   "label": "משנה תורה, הלכות גירושין ח:יט"
+  },
+  {
+   "ref": "Tur, Even HaEzer 143",
+   "anchors": [
+    "Gittin 75b:9",
+    "Gittin 75b:17",
+    "Gittin 75b:19"
+   ],
+   "label": "טור, אבן העזר קמג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 143:8",
+   "anchors": [
+    "Gittin 75b:9",
+    "Gittin 75b:17",
+    "Gittin 75b:19"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמג:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 60b:7",
+   "anchors": [
+    "Gittin 75b:2"
+   ],
+   "label": "קידושין ס:"
+  },
+  {
+   "ref": "Avodah Zarah 37a:11",
+   "anchors": [
+    "Gittin 75b:2"
+   ],
+   "label": "עבודה זרה לז."
+  },
+  {
+   "ref": "Mishnah Gittin 7:5",
+   "anchors": [
+    "Gittin 75b:9-10"
+   ],
+   "label": "משנה גיטין ז:ה"
+  },
+  {
+   "ref": "Gittin 74a:8",
+   "anchors": [
+    "Gittin 75b:9-10"
+   ],
+   "label": "גיטין עד."
+  },
+  {
+   "ref": "Tosefta Gittin 5:8",
+   "anchors": [
+    "Gittin 75b:10"
+   ],
+   "label": "תוספתא גיטין ה:ח"
+  },
+  {
+   "ref": "Eruvin 9a:15-16",
+   "anchors": [
+    "Gittin 75b:13-15"
+   ],
+   "label": "עירובין ט."
+  },
+  {
+   "ref": "Bekhorot 30b:8",
+   "anchors": [
+    "Gittin 75b:19"
+   ],
+   "label": "בכורות ל:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 1,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

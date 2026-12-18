@@ -1,0 +1,77 @@
+{
+ "ref": "Nazir 9a",
+ "scan": {
+  "width": 628.0,
+  "height": 848.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:10",
+   "anchors": [
+    "Nazir 9a:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 81b:11",
+   "anchors": [
+    "Nazir 9a:1"
+   ],
+   "label": "מנחות פא:"
+  },
+  {
+   "ref": "Menachot 103a:7",
+   "anchors": [
+    "Nazir 9a:1"
+   ],
+   "label": "מנחות קג."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:4",
+   "anchors": [
+    "Nazir 9a:2"
+   ],
+   "text": "כל ימי נזרו מכל אשר יעשה מגפן היין מחרצנים ועד זג לא יאכל",
+   "label": "במדבר ו:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

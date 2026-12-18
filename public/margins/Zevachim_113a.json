@@ -1,0 +1,287 @@
+{
+ "ref": "Zevachim 113a",
+ "scan": {
+  "width": 628.0,
+  "height": 854.6,
+  "left": {
+   "x": 42.3,
+   "end": 107.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.0,
+      37.1,
+      50.6,
+      57.4,
+      64.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      88.2,
+      98.6,
+      105.3,
+      111.9,
+      118.6,
+      125.3,
+      131.9,
+      138.6,
+      146.3,
+      153.2,
+      160.0,
+      166.8,
+      173.7,
+      180.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.5,
+   "end": 584.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.6,
+      50.8,
+      57.7,
+      64.5,
+      71.3,
+      78.2,
+      85.0,
+      91.9,
+      98.7,
+      105.5,
+      112.4,
+      119.2,
+      126.1,
+      132.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Red Heifer 4:5",
+   "anchors": [
+    "Zevachim 113a:6",
+    "Zevachim 113a:7"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה ד:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Red Heifer 2:7",
+   "anchors": [
+    "Zevachim 113a:13",
+    "Zevachim 113a:15"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה ב:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shir HaShirim Rabbah 4:1:2",
+   "anchors": [
+    "Zevachim 113a:11"
+   ],
+   "label": "שיר השירים רבה ד:א:ב"
+  },
+  {
+   "ref": "Devarim Rabbah 3:6",
+   "anchors": [
+    "Zevachim 113a:11"
+   ],
+   "label": "דברים רבה ג:ו"
+  },
+  {
+   "ref": "Shir HaShirim Rabbah 1:15:4",
+   "anchors": [
+    "Zevachim 113a:11"
+   ],
+   "label": "שיר השירים רבה א:טו:ד"
+  },
+  {
+   "ref": "Pirkei DeRabbi Eliezer 23:8",
+   "anchors": [
+    "Zevachim 113a:11"
+   ],
+   "label": "פרקי דרבי אליעזר כג:ח"
+  },
+  {
+   "ref": "Sukkah 21a:2-3",
+   "anchors": [
+    "Zevachim 113a:13-14"
+   ],
+   "label": "סוכה כא."
+  },
+  {
+   "ref": "Mishnah Parah 3:2",
+   "anchors": [
+    "Zevachim 113a:13-14"
+   ],
+   "label": "משנה פרה ג:ב"
+  },
+  {
+   "ref": "Tosefta Parah 3:2",
+   "anchors": [
+    "Zevachim 113a:13"
+   ],
+   "label": "תוספתא פרה ג:ב"
+  },
+  {
+   "ref": "Tosefta Eduyot 3:3",
+   "anchors": [
+    "Zevachim 113a:16"
+   ],
+   "label": "תוספתא עדויות ג:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 19:3",
+   "anchors": [
+    "Zevachim 113a:5",
+    "Zevachim 113a:6",
+    "Zevachim 113a:4"
+   ],
+   "text": "ונתתם אתה אל אלעזר הכהן והוציא אתה אל מחוץ למחנה ושחט אתה לפניו",
+   "label": "במדבר יט:ג"
+  },
+  {
+   "ref": "Numbers 19:5",
+   "anchors": [
+    "Zevachim 113a:8",
+    "Zevachim 113a:7"
+   ],
+   "text": "ושרף את הפרה לעיניו את ערה ואת בשרה ואת דמה על פרשה ישרף",
+   "label": "במדבר יט:ה"
+  },
+  {
+   "ref": "Ezekiel 22:24",
+   "anchors": [
+    "Zevachim 113a:11"
+   ],
+   "text": "בן אדם אמר לה את ארץ לא מטהרה היא לא גשמה ביום זעם",
+   "label": "יחזקאל כב:כד"
+  },
+  {
+   "ref": "Ezekiel 22:23",
+   "anchors": [
+    "Zevachim 113a:11"
+   ],
+   "text": "ויהי דבר יהוה אלי לאמר",
+   "label": "יחזקאל כב:כג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 28,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 9,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

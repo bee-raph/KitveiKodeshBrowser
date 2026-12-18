@@ -1,0 +1,223 @@
+{
+ "ref": "Chullin 72b",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 41.9,
+   "end": 98.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      56.0,
+      63.4,
+      70.8,
+      78.2,
+      85.6,
+      92.9,
+      100.3,
+      107.7,
+      115.1,
+      122.5,
+      129.8,
+      137.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.1,
+   "end": 580.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.4,
+      43.2,
+      56.2,
+      63.6,
+      71.0,
+      78.4,
+      85.7,
+      93.1,
+      130.0,
+      139.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Chullin 4:1",
+   "anchors": [
+    "Chullin 72b:2"
+   ],
+   "label": "תוספתא חולין ד:א"
+  },
+  {
+   "ref": "Chullin 76b:13",
+   "anchors": [
+    "Chullin 72b:2"
+   ],
+   "label": "חולין עו:"
+  },
+  {
+   "ref": "Sifra, Shemini, Section 10 1",
+   "anchors": [
+    "Chullin 72b:3"
+   ],
+   "label": "ספרא, שמיני, פרשה י א"
+  },
+  {
+   "ref": "Sifra, Shemini, Section 10 2-3",
+   "anchors": [
+    "Chullin 72b:3-6"
+   ],
+   "label": "ספרא, שמיני, פרשה י ב-ג"
+  },
+  {
+   "ref": "Sifra, Shemini, Chapter 6 2",
+   "anchors": [
+    "Chullin 72b:3"
+   ],
+   "label": "ספרא, שמיני, פרק ו ב"
+  },
+  {
+   "ref": "Zevachim 70a:7",
+   "anchors": [
+    "Chullin 72b:4"
+   ],
+   "label": "זבחים ע."
+  },
+  {
+   "ref": "Mishnah Kelim 27:10",
+   "anchors": [
+    "Chullin 72b:9-11"
+   ],
+   "label": "משנה כלים כז:י"
+  },
+  {
+   "ref": "Mishnah Kelim 27:9",
+   "anchors": [
+    "Chullin 72b:11"
+   ],
+   "label": "משנה כלים כז:ט"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 2:6",
+   "anchors": [
+    "Chullin 72b:1",
+    "Chullin 72b:7"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ב:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 23:9",
+   "anchors": [
+    "Chullin 72b:11",
+    "Chullin 72b:12"
+   ],
+   "label": "משנה תורה, הלכות כלים כג:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

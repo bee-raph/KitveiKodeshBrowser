@@ -1,0 +1,294 @@
+{
+ "ref": "Bekhorot 55b",
+ "scan": {
+  "width": 634.1,
+  "height": 857.2,
+  "left": {
+   "x": 45.9,
+   "end": 102.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.6,
+      62.5,
+      69.4,
+      76.2,
+      83.1,
+      89.9,
+      96.7,
+      103.6,
+      110.4,
+      117.3,
+      124.1,
+      130.9,
+      137.8,
+      144.6,
+      151.5,
+      158.3,
+      165.1,
+      172.0,
+      178.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.4,
+   "end": 585.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.3,
+      48.2,
+      62.2,
+      69.0,
+      75.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      100.3,
+      110.2,
+      117.1,
+      123.9,
+      130.7,
+      137.6,
+      144.4,
+      151.3,
+      158.1,
+      164.9,
+      171.8,
+      178.6,
+      185.5,
+      192.1,
+      199.0,
+      223.4,
+      233.0,
+      239.6,
+      246.3,
+      253.0,
+      259.6,
+      266.3,
+      273.8,
+      280.5,
+      287.2,
+      293.8,
+      300.5,
+      307.1,
+      313.8,
+      320.5,
+      327.1,
+      333.8,
+      340.4,
+      347.1,
+      353.8,
+      360.4,
+      367.1,
+      373.7,
+      380.4,
+      387.1,
+      393.7,
+      400.4,
+      407.0,
+      413.7,
+      420.4,
+      427.0,
+      433.7,
+      440.3,
+      447.0,
+      453.7,
+      460.3,
+      467.0,
+      473.6,
+      480.3,
+      487.0,
+      493.6,
+      500.3,
+      506.9,
+      513.6,
+      520.3,
+      526.9,
+      533.6,
+      540.2,
+      546.9,
+      553.6,
+      560.2,
+      574.8,
+      581.5,
+      588.1,
+      594.8,
+      601.4,
+      608.1,
+      614.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ruth Rabbah 7:2",
+   "anchors": [
+    "Bekhorot 55b:4"
+   ],
+   "label": "רות רבה ז:ב"
+  },
+  {
+   "ref": "Niddah 67a:2",
+   "anchors": [
+    "Bekhorot 55b:6"
+   ],
+   "label": "נדה סז."
+  },
+  {
+   "ref": "Shabbat 65b:3",
+   "anchors": [
+    "Bekhorot 55b:6"
+   ],
+   "label": "שבת סה:"
+  },
+  {
+   "ref": "Shabbat 65b:4",
+   "anchors": [
+    "Bekhorot 55b:8"
+   ],
+   "label": "שבת סה:"
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 22:29",
+   "anchors": [
+    "Bekhorot 55b:10-56a:1"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כב:כט"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Firstlings 6:10",
+   "anchors": [
+    "Bekhorot 55b:9"
+   ],
+   "label": "משנה תורה, הלכות בכורות ו:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 12",
+   "anchors": [
+    "Bekhorot 55b:9"
+   ],
+   "label": "ספר מצוות גדול, עשין יב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 2:14",
+   "anchors": [
+    "Bekhorot 55b:2"
+   ],
+   "text": "ושם הנהר השלישי חדקל הוא ההלך קדמת אשור והנהר הרביעי הוא פרת",
+   "label": "בראשית ב:יד"
+  },
+  {
+   "ref": "Jeremiah 17:8",
+   "anchors": [
+    "Bekhorot 55b:4"
+   ],
+   "text": "והיה כעץ שתול על מים ועל יובל ישלח שרשיו ולא ירא [יראה] כי יבא חם והיה עלהו רענן ובשנת בצרת לא ידאג ולא ימיש מעשות פרי",
+   "label": "ירמיהו יז:ח"
+  },
+  {
+   "ref": "Exodus 22:28",
+   "anchors": [
+    "Bekhorot 55b:10"
+   ],
+   "text": "מלאתך ודמעך לא תאחר בכור בניך תתן לי",
+   "label": "שמות כב:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 9,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

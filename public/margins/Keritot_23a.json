@@ -1,0 +1,327 @@
+{
+ "ref": "Keritot 23a",
+ "scan": {
+  "width": 621.0,
+  "height": 855.9,
+  "left": {
+   "x": 65.0,
+   "end": 125.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.6,
+      46.8,
+      59.7,
+      66.0,
+      72.1,
+      78.2,
+      84.3,
+      90.4,
+      96.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 504.1,
+   "end": 566.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.8,
+      60.2,
+      66.3,
+      72.4,
+      78.6,
+      84.7,
+      90.8,
+      96.9,
+      103.0,
+      109.2,
+      115.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Keritot 7b:15",
+   "anchors": [
+    "Keritot 23a:2"
+   ],
+   "label": "כריתות ז:"
+  },
+  {
+   "ref": "Tosefta Keritot 3:7-4:1",
+   "anchors": [
+    "Keritot 23a:3"
+   ],
+   "label": "תוספתא כריתות ג:ז-ד:א"
+  },
+  {
+   "ref": "Tosefta Keritot 3:4",
+   "anchors": [
+    "Keritot 23a:4-5"
+   ],
+   "label": "תוספתא כריתות ג:ד"
+  },
+  {
+   "ref": "Keritot 17b:12",
+   "anchors": [
+    "Keritot 23a:4"
+   ],
+   "label": "כריתות יז:"
+  },
+  {
+   "ref": "Tosefta Keritot 3:6",
+   "anchors": [
+    "Keritot 23a:6"
+   ],
+   "label": "תוספתא כריתות ג:ו"
+  },
+  {
+   "ref": "Mishnah Keritot 6:3",
+   "anchors": [
+    "Keritot 23a:9"
+   ],
+   "label": "משנה כריתות ו:ג"
+  },
+  {
+   "ref": "Keritot 25b:1",
+   "anchors": [
+    "Keritot 23a:9"
+   ],
+   "label": "כריתות כה:"
+  },
+  {
+   "ref": "Pesachim 32b:7",
+   "anchors": [
+    "Keritot 23a:10-11"
+   ],
+   "label": "פסחים לב:"
+  },
+  {
+   "ref": "Mishnah Keritot 3:3-4",
+   "anchors": [
+    "Keritot 23a:11-12"
+   ],
+   "label": "משנה כריתות ג:ג-ד"
+  },
+  {
+   "ref": "Shevuot 24b:8",
+   "anchors": [
+    "Keritot 23a:12"
+   ],
+   "label": "שבועות כד:"
+  },
+  {
+   "ref": "Keritot 13b:21",
+   "anchors": [
+    "Keritot 23a:12"
+   ],
+   "label": "כריתות יג:"
+  },
+  {
+   "ref": "Yevamot 34a:2",
+   "anchors": [
+    "Keritot 23a:12"
+   ],
+   "label": "יבמות לד."
+  },
+  {
+   "ref": "Shabbat 102a:11",
+   "anchors": [
+    "Keritot 23a:12"
+   ],
+   "label": "שבת קב."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 9:12",
+   "anchors": [
+    "Keritot 23a:1"
+   ],
+   "label": "משנה תורה, הלכות שגגות ט:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 8:9",
+   "anchors": [
+    "Keritot 23a:2"
+   ],
+   "label": "משנה תורה, הלכות שגגות ח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 9:13",
+   "anchors": [
+    "Keritot 23a:3",
+    "Keritot 23a:4"
+   ],
+   "label": "משנה תורה, הלכות שגגות ט:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 8:10",
+   "anchors": [
+    "Keritot 23a:6"
+   ],
+   "label": "משנה תורה, הלכות שגגות ח:י"
+  },
+  {
+   "ref": "Mishneh Torah, Rest on the Tenth of Tishrei 2:2",
+   "anchors": [
+    "Keritot 23a:15"
+   ],
+   "label": "משנה תורה, הלכות שביתת עשור ב:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ז",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ח",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  }
+ ]
+}

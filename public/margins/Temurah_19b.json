@@ -1,0 +1,207 @@
+{
+ "ref": "Temurah 19b",
+ "scan": {
+  "width": 617.0,
+  "height": 851.0,
+  "left": {
+   "x": 34.0,
+   "end": 97.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.2,
+      63.2,
+      69.9,
+      76.5,
+      83.2,
+      89.8,
+      96.5,
+      103.2,
+      109.8,
+      116.5,
+      123.1,
+      131.4,
+      138.1,
+      144.7,
+      151.4,
+      158.1,
+      164.7,
+      172.5,
+      179.1,
+      185.8,
+      192.4,
+      199.1,
+      205.8,
+      212.4,
+      220.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.4,
+   "end": 573.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.0,
+      49.1,
+      63.0,
+      70.0,
+      76.7,
+      83.5,
+      90.2,
+      96.9,
+      103.9,
+      110.5,
+      117.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bekhorot 21b:1",
+   "anchors": [
+    "Temurah 19b:15"
+   ],
+   "label": "בכורות כא:"
+  },
+  {
+   "ref": "Bekhorot 56a:10",
+   "anchors": [
+    "Temurah 19b:15"
+   ],
+   "label": "בכורות נו."
+  },
+  {
+   "ref": "Tosefta Pesachim 9:8",
+   "anchors": [
+    "Temurah 19b:16-20a:3"
+   ],
+   "label": "תוספתא פסחים ט:ח"
+  },
+  {
+   "ref": "Tosefta Temurah 2:3",
+   "anchors": [
+    "Temurah 19b:16-20a:3"
+   ],
+   "label": "תוספתא תמורה ב:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:16",
+   "anchors": [
+    "Temurah 19b:5"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:26",
+   "anchors": [
+    "Temurah 19b:12"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:כו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 15:5",
+   "anchors": [
+    "Temurah 19b:13"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טו:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:14",
+   "anchors": [
+    "Temurah 19b:13"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 6:14",
+   "anchors": [
+    "Temurah 19b:15"
+   ],
+   "label": "משנה תורה, הלכות בכורות ו:יד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:29",
+   "anchors": [
+    "Temurah 19b:13"
+   ],
+   "text": "כן תעשה לשרך לצאנך שבעת ימים יהיה עם אמו ביום השמיני תתנו לי",
+   "label": "שמות כב:כט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

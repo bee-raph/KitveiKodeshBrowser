@@ -1,0 +1,234 @@
+{
+ "ref": "Yoma 82b",
+ "scan": {
+  "width": 625.5,
+  "height": 850.9,
+  "left": {
+   "x": 46.8,
+   "end": 103.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.0,
+      53.5,
+      61.1,
+      68.6,
+      76.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.1,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.3,
+      54.1,
+      61.6,
+      69.4,
+      76.9,
+      84.5,
+      92.0,
+      99.6,
+      107.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      135.2,
+      144.4,
+      152.0,
+      159.5,
+      167.1
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      203.3,
+      212.3,
+      219.7,
+      227.0,
+      234.4,
+      241.8,
+      249.2,
+      256.6,
+      263.9,
+      271.3,
+      278.7,
+      286.1,
+      293.5,
+      300.8,
+      308.2,
+      315.6,
+      323.0,
+      330.4,
+      337.7,
+      345.1,
+      352.5,
+      359.9,
+      377.7,
+      385.3,
+      392.8,
+      421.6,
+      430.8,
+      438.2,
+      445.6,
+      452.9,
+      460.3,
+      467.7,
+      475.1,
+      482.5,
+      489.8,
+      497.2,
+      504.6,
+      512.0,
+      519.4,
+      526.7,
+      534.1,
+      541.5,
+      548.9,
+      556.3,
+      563.6,
+      571.0,
+      578.4,
+      585.8,
+      593.2,
+      600.5,
+      607.9
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Yoma 82b:1",
+   "text": "עוברה דארחא ואתיא לקמיה דרבי ולחשו לה באודנא ואילחישא. וקרו עליה טרם תצא מרחם הקדשתיך ונפק מינה ר' יוחנן.",
+   "anchors": []
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 5",
+   "anchors": [
+    "Yoma 82b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין ה"
+  },
+  {
+   "ref": "Mishneh Torah, Foundations of the Torah 5:7",
+   "anchors": [
+    "Yoma 82b:1"
+   ],
+   "label": "משנה תורה, הלכות יסודי התורה ה:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Rest on the Tenth of Tishrei 2:9",
+   "anchors": [
+    "Yoma 82b:2"
+   ],
+   "label": "משנה תורה, הלכות שביתת עשור ב:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 69",
+   "anchors": [
+    "Yoma 82b:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין סט"
+  },
+  {
+   "ref": "Tur, Orach Chayim 617",
+   "anchors": [
+    "Yoma 82b:2"
+   ],
+   "label": "טור, אורח חיים תריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 617:2",
+   "anchors": [
+    "Yoma 82b:2"
+   ],
+   "label": "שולחן ערוך, אורח חיים תריז:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sanhedrin 74b:7",
+   "anchors": [
+    "Yoma 82b:1"
+   ],
+   "label": "סנהדרין עד:"
+  },
+  {
+   "ref": "Pesachim 25b:4",
+   "anchors": [
+    "Yoma 82b:1"
+   ],
+   "label": "פסחים כה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Jeremiah 1:5",
+   "anchors": [
+    "Yoma 82b:2"
+   ],
+   "text": "בטרם אצורך [אצרך] בבטן ידעתיך ובטרם תצא מרחם הקדשתיך נביא לגוים נתתיך",
+   "label": "ירמיהו א:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 20,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

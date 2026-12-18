@@ -1,0 +1,215 @@
+{
+ "ref": "Nazir 51a",
+ "scan": {
+  "width": 631.7,
+  "height": 850.7,
+  "left": {
+   "x": 44.0,
+   "end": 103.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.5,
+      39.1,
+      54.9,
+      62.6,
+      70.0,
+      77.7,
+      85.0,
+      92.9,
+      100.3,
+      108.0,
+      115.4,
+      122.9,
+      130.3,
+      138.0,
+      145.4,
+      152.7,
+      160.4,
+      167.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.2,
+   "end": 586.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      54.7,
+      62.2,
+      69.8,
+      77.3,
+      84.9,
+      92.4,
+      99.9,
+      107.5,
+      115.0,
+      142.5,
+      152.7,
+      160.3,
+      167.8,
+      175.3,
+      182.9,
+      190.4,
+      198.0,
+      205.5,
+      213.1,
+      220.6,
+      228.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:3",
+   "anchors": [
+    "Nazir 51a:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 3:4",
+   "anchors": [
+    "Nazir 51a:1"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ג:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 127",
+   "anchors": [
+    "Nazir 51a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין קכז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:4",
+   "anchors": [
+    "Nazir 51a:4",
+    "Nazir 51a:6",
+    "Nazir 51a:12"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 3:5",
+   "anchors": [
+    "Nazir 51a:4",
+    "Nazir 51a:6",
+    "Nazir 51a:12"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 126",
+   "anchors": [
+    "Nazir 51a:4",
+    "Nazir 51a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין קכו"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 3:13",
+   "anchors": [
+    "Nazir 51a:6",
+    "Nazir 51a:8"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ג:יג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 231",
+   "anchors": [
+    "Nazir 51a:6",
+    "Nazir 51a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין רלא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Niddah 27b:3",
+   "anchors": [
+    "Nazir 51a:1"
+   ],
+   "label": "נדה כז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 8,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

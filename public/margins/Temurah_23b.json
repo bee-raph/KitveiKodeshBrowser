@@ -1,0 +1,176 @@
+{
+ "ref": "Temurah 23b",
+ "scan": {
+  "width": 622.8,
+  "height": 854.1,
+  "left": {
+   "x": 28.4,
+   "end": 102.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.3,
+      61.1,
+      67.8,
+      74.4,
+      81.1,
+      87.7,
+      94.4,
+      101.1,
+      107.7,
+      114.4,
+      121.0,
+      127.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      152.8,
+      163.5,
+      170.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 509.2,
+   "end": 583.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.7,
+      46.8,
+      60.6,
+      67.6,
+      74.2,
+      81.3,
+      87.9,
+      94.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Yoma 55b:2",
+   "anchors": [
+    "Temurah 23b:13"
+   ],
+   "label": "יומא נה:"
+  },
+  {
+   "ref": "Mishnah Shekalim 6:5",
+   "anchors": [
+    "Temurah 23b:13"
+   ],
+   "label": "משנה שקלים ו:ה"
+  },
+  {
+   "ref": "Tosefta Shekalim 3:1",
+   "anchors": [
+    "Temurah 23b:13"
+   ],
+   "label": "תוספתא שקלים ג:א"
+  },
+  {
+   "ref": "Zevachim 103a:11-12",
+   "anchors": [
+    "Temurah 23b:14-15"
+   ],
+   "label": "זבחים קג."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:5",
+   "anchors": [
+    "Temurah 23b:9"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ה:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 2:2",
+   "anchors": [
+    "Temurah 23b:13",
+    "Temurah 23b:15"
+   ],
+   "label": "משנה תורה, הלכות שקלים ב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:9",
+   "anchors": [
+    "Temurah 23b:15"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ה:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:19",
+   "anchors": [
+    "Temurah 23b:15"
+   ],
+   "text": "אשם הוא אשם אשם ליהוה",
+   "label": "ויקרא ה:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 15,
+   "word": 29,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

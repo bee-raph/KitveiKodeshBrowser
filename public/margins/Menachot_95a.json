@@ -1,0 +1,231 @@
+{
+ "ref": "Menachot 95a",
+ "scan": {
+  "width": 625.1,
+  "height": 853.6,
+  "left": {
+   "x": 47.0,
+   "end": 110.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.2,
+      37.6,
+      52.5,
+      59.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.5,
+   "end": 587.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.4,
+      52.6,
+      59.7,
+      66.7,
+      73.7,
+      80.7,
+      87.7,
+      94.8,
+      101.8,
+      108.8,
+      115.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      140.6,
+      151.1,
+      158.1,
+      165.2,
+      172.2,
+      179.4,
+      186.4,
+      193.4,
+      200.4,
+      207.4,
+      214.5,
+      221.5,
+      228.5,
+      235.5,
+      242.6,
+      249.6,
+      256.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 5:9",
+   "anchors": [
+    "Menachot 95a:1"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ה:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 61b:3",
+   "anchors": [
+    "Menachot 95a:9"
+   ],
+   "label": "זבחים סא:"
+  },
+  {
+   "ref": "Zevachim 116b:17",
+   "anchors": [
+    "Menachot 95a:9"
+   ],
+   "label": "זבחים קטז:"
+  },
+  {
+   "ref": "Zevachim 60b:13",
+   "anchors": [
+    "Menachot 95a:13"
+   ],
+   "label": "זבחים ס:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 2:17",
+   "anchors": [
+    "Menachot 95a:4",
+    "Menachot 95a:12",
+    "Menachot 95a:6",
+    "Menachot 95a:9",
+    "Menachot 95a:8"
+   ],
+   "text": "ונסע אהל מועד מחנה הלוים בתוך המחנת כאשר יחנו כן יסעו איש על ידו לדגליהם",
+   "label": "במדבר ב:יז"
+  },
+  {
+   "ref": "Numbers 4:7",
+   "anchors": [
+    "Menachot 95a:5"
+   ],
+   "text": "ועל שלחן הפנים יפרשו בגד תכלת ונתנו עליו את הקערת ואת הכפת ואת המנקית ואת קשות הנסך ולחם התמיד עליו יהיה",
+   "label": "במדבר ד:ז"
+  },
+  {
+   "ref": "Exodus 13:21",
+   "anchors": [
+    "Menachot 95a:17"
+   ],
+   "text": "ויהוה הלך לפניהם יומם בעמוד ענן לנחתם הדרך ולילה בעמוד אש להאיר להם ללכת יומם ולילה",
+   "label": "שמות יג:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 8,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 9,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 12,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "7",
+   "segment": 17,
+   "word": 1,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

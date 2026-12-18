@@ -1,0 +1,277 @@
+{
+ "ref": "Chullin 88a",
+ "scan": {
+  "width": 623.0,
+  "height": 847.1,
+  "left": {
+   "x": 43.2,
+   "end": 99.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.4,
+      43.2,
+      56.2,
+      63.6,
+      71.0,
+      78.4,
+      86.5,
+      93.8,
+      101.2,
+      108.6,
+      116.0,
+      123.4,
+      151.6,
+      163.1,
+      190.5,
+      199.5,
+      206.9,
+      214.3,
+      221.6,
+      229.0,
+      258.5,
+      267.4,
+      274.7,
+      282.1,
+      289.5,
+      296.9,
+      304.3,
+      311.6,
+      319.0,
+      326.4,
+      333.8,
+      341.2,
+      348.5,
+      355.9,
+      363.3,
+      370.7,
+      378.1,
+      385.4,
+      392.8,
+      400.2,
+      407.6,
+      415.0,
+      422.3,
+      429.7,
+      437.1,
+      444.5,
+      451.9,
+      459.2,
+      466.6,
+      474.0,
+      481.4,
+      488.8,
+      496.1,
+      503.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.2,
+   "end": 582.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      55.5,
+      63.1,
+      70.6,
+      78.2,
+      85.7,
+      93.3,
+      100.9,
+      108.4,
+      116.0,
+      123.5,
+      131.1,
+      138.7,
+      146.2,
+      153.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Beitzah 39a:6",
+   "anchors": [
+    "Chullin 88a:3"
+   ],
+   "label": "ביצה לט."
+  },
+  {
+   "ref": "Mishnah Chullin 6:6",
+   "anchors": [
+    "Chullin 88a:4"
+   ],
+   "label": "משנה חולין ו:ו"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 11 10",
+   "anchors": [
+    "Chullin 88a:4"
+   ],
+   "label": "ספרא, אחרי מות, פרק יא י"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 11 12",
+   "anchors": [
+    "Chullin 88a:7"
+   ],
+   "label": "ספרא, אחרי מות, פרק יא יב"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 11 11",
+   "anchors": [
+    "Chullin 88a:10-88b:1"
+   ],
+   "label": "ספרא, אחרי מות, פרק יא יא"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 10:4",
+   "anchors": [
+    "Chullin 88a:2"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות י:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 14:11",
+   "anchors": [
+    "Chullin 88a:7",
+    "Chullin 88a:10"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 14:12",
+   "anchors": [
+    "Chullin 88a:7",
+    "Chullin 88a:10"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יד:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 64",
+   "anchors": [
+    "Chullin 88a:7",
+    "Chullin 88a:10"
+   ],
+   "label": "ספר מצוות גדול, עשין סד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 28",
+   "anchors": [
+    "Chullin 88a:7",
+    "Chullin 88a:10"
+   ],
+   "label": "טור, יורה דעה כח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 28:23",
+   "anchors": [
+    "Chullin 88a:7",
+    "Chullin 88a:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה כח:כג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 17:13",
+   "anchors": [
+    "Chullin 88a:10",
+    "Chullin 88a:4",
+    "Chullin 88a:6"
+   ],
+   "text": "ואיש איש מבני ישראל ומן הגר הגר בתוכם אשר יצוד ציד חיה או עוף אשר יאכל ושפך את דמו וכסהו בעפר",
+   "label": "ויקרא יז:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "ref": "Bava Kamma 77b",
+ "scan": {
+  "width": 633.3,
+  "height": 854.8,
+  "left": {
+   "x": 46.9,
+   "end": 104.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.6,
+      56.9,
+      64.4,
+      71.9,
+      79.5,
+      87.0,
+      94.6,
+      102.1,
+      109.6,
+      117.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      144.4,
+      154.9,
+      162.3,
+      169.6,
+      177.0,
+      184.3,
+      192.2,
+      199.6,
+      207.0,
+      214.3,
+      221.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.1,
+   "end": 584.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.8,
+      42.6,
+      57.0,
+      64.4,
+      71.8,
+      79.1,
+      86.5,
+      93.8,
+      101.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Theft 2:9",
+   "anchors": [
+    "Bava Kamma 77b:6"
+   ],
+   "label": "משנה תורה, הלכות גניבה ב:ט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 350",
+   "anchors": [
+    "Bava Kamma 77b:6"
+   ],
+   "label": "טור, חושן משפט שנ"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:4",
+   "anchors": [
+    "Bava Kamma 77b:15"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:11",
+   "anchors": [
+    "Bava Kamma 77b:15"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:5",
+   "anchors": [
+    "Bava Kamma 77b:15"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 55b:6",
+   "anchors": [
+    "Bava Kamma 77b:6"
+   ],
+   "label": "גיטין נה:"
+  },
+  {
+   "ref": "Mishnah Bava Kamma 7:4",
+   "anchors": [
+    "Bava Kamma 77b:6"
+   ],
+   "label": "משנה בבא קמא ז:ד"
+  },
+  {
+   "ref": "Bava Kamma 74b:14",
+   "anchors": [
+    "Bava Kamma 77b:6"
+   ],
+   "label": "בבא קמא עד:"
+  },
+  {
+   "ref": "Horayot 7b:18",
+   "anchors": [
+    "Bava Kamma 77b:10"
+   ],
+   "label": "הוריות ז:"
+  },
+  {
+   "ref": "Chullin 78a:19-78b:2",
+   "anchors": [
+    "Bava Kamma 77b:13-15"
+   ],
+   "label": "חולין עח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:37",
+   "anchors": [
+    "Bava Kamma 77b:3",
+    "Bava Kamma 77b:13",
+    "Bava Kamma 77b:14"
+   ],
+   "text": "כי יגנב איש שור או שה וטבחו או מכרו חמשה בקר ישלם תחת השור וארבע צאן תחת השה",
+   "label": "שמות כא:לז"
+  },
+  {
+   "ref": "Deuteronomy 14:4",
+   "anchors": [
+    "Bava Kamma 77b:13"
+   ],
+   "text": "זאת הבהמה אשר תאכלו שור שה כשבים ושה עזים",
+   "label": "דברים יד:ד"
+  },
+  {
+   "ref": "Leviticus 22:27",
+   "anchors": [
+    "Bava Kamma 77b:15"
+   ],
+   "text": "שור או כשב או עז כי יולד והיה שבעת ימים תחת אמו ומיום השמיני והלאה ירצה לקרבן אשה ליהוה",
+   "label": "ויקרא כב:כז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 3,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 15,
+   "word": 5,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

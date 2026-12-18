@@ -1,0 +1,166 @@
+{
+ "ref": "Nedarim 68a",
+ "scan": {
+  "width": 628.2,
+  "height": 852.8,
+  "left": {
+   "x": 45.7,
+   "end": 103.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.4,
+      42.6,
+      54.3,
+      61.7,
+      69.1,
+      76.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.6,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.6,
+      54.2,
+      61.5,
+      68.9,
+      76.3,
+      83.7,
+      91.1,
+      98.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      127.0,
+      137.5,
+      144.9,
+      152.3,
+      159.6,
+      167.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 11:10",
+   "anchors": [
+    "Nedarim 68a:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 68a:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 68a:5"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:11",
+   "anchors": [
+    "Nedarim 68a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 6:2",
+   "anchors": [
+    "Nedarim 68a:5"
+   ],
+   "label": "תוספתא נדרים ו:ב"
+  },
+  {
+   "ref": "Nedarim 78b:4",
+   "anchors": [
+    "Nedarim 68a:5"
+   ],
+   "label": "נדרים עח:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:17",
+   "anchors": [
+    "Nedarim 68a:1",
+    "Nedarim 68a:2"
+   ],
+   "text": "אלה החקים אשר צוה יהוה את משה בין איש לאשתו בין אב לבתו בנעריה בית אביה",
+   "label": "במדבר ל:יז"
+  },
+  {
+   "ref": "Numbers 30:7",
+   "anchors": [
+    "Nedarim 68a:1",
+    "Nedarim 68a:2"
+   ],
+   "text": "ואם היו תהיה לאיש ונדריה עליה או מבטא שפתיה אשר אסרה על נפשה",
+   "label": "במדבר ל:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 1,
+   "word": 21,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

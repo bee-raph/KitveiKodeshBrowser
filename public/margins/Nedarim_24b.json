@@ -1,0 +1,136 @@
+{
+ "ref": "Nedarim 24b",
+ "scan": {
+  "width": 633.1,
+  "height": 855.7,
+  "left": {
+   "x": 44.9,
+   "end": 100.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      52.1,
+      59.6,
+      67.2,
+      74.7,
+      82.3,
+      89.8,
+      97.3,
+      104.9,
+      112.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.9,
+   "end": 585.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.3,
+      38.2,
+      51.9,
+      59.4,
+      67.0,
+      74.7,
+      82.3,
+      89.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Oaths 3:5",
+   "anchors": [
+    "Nedarim 24b:3"
+   ],
+   "label": "משנה תורה, הלכות שבועות ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 241",
+   "anchors": [
+    "Nedarim 24b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 232",
+   "anchors": [
+    "Nedarim 24b:3"
+   ],
+   "label": "טור, יורה דעה רלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:4",
+   "anchors": [
+    "Nedarim 24b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלב:ד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 239",
+   "anchors": [
+    "Nedarim 24b:4"
+   ],
+   "label": "טור, יורה דעה רלט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 239:1",
+   "anchors": [
+    "Nedarim 24b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלט:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shevuot 29a:8-9",
+   "anchors": [
+    "Nedarim 24b:6-7"
+   ],
+   "label": "שבועות כט."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

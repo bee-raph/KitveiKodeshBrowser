@@ -1,0 +1,232 @@
+{
+ "ref": "Arakhin 27b",
+ "scan": {
+  "width": 625.0,
+  "height": 850.5,
+  "left": {
+   "x": 29.5,
+   "end": 102.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.4,
+      62.3,
+      69.4,
+      76.2,
+      83.0,
+      89.9,
+      96.7,
+      103.6,
+      110.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.2,
+   "end": 585.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.7,
+      49.0,
+      62.9,
+      69.5,
+      76.4,
+      83.0,
+      89.7,
+      96.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Arakhin 4:9",
+   "anchors": [
+    "Arakhin 27b:1-2"
+   ],
+   "label": "תוספתא ערכין ד:ט"
+  },
+  {
+   "ref": "Bava Batra 94a:12-94b:1",
+   "anchors": [
+    "Arakhin 27b:7-8"
+   ],
+   "label": "בבא בתרא צד."
+  },
+  {
+   "ref": "Ketubot 99a:10-12",
+   "anchors": [
+    "Arakhin 27b:7-8"
+   ],
+   "label": "כתובות צט."
+  },
+  {
+   "ref": "Sifra, Bechukotai, Section 4 6",
+   "anchors": [
+    "Arakhin 27b:8"
+   ],
+   "label": "ספרא ו"
+  },
+  {
+   "ref": "Rosh Hashanah 27b:15-16",
+   "anchors": [
+    "Arakhin 27b:9-10"
+   ],
+   "label": "ראש השנה כז:"
+  },
+  {
+   "ref": "Sukkah 16a:7-8",
+   "anchors": [
+    "Arakhin 27b:9-10"
+   ],
+   "label": "סוכה טז."
+  },
+  {
+   "ref": "Mishnah Maaser Sheni 4:3",
+   "anchors": [
+    "Arakhin 27b:11"
+   ],
+   "label": "משנה מעשר שני ד:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 8:5",
+   "anchors": [
+    "Arakhin 27b:2",
+    "Arakhin 27b:14"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ח:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 8:7",
+   "anchors": [
+    "Arakhin 27b:3"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ח:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 8:4",
+   "anchors": [
+    "Arakhin 27b:9"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ח:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 8:6",
+   "anchors": [
+    "Arakhin 27b:15"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ח:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

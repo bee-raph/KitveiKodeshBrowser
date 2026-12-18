@@ -1,0 +1,266 @@
+{
+ "ref": "Ketubot 91a",
+ "scan": {
+  "width": 623.0,
+  "height": 844.9,
+  "left": {
+   "x": 45.2,
+   "end": 102.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.0,
+      50.2,
+      57.4,
+      64.6,
+      72.7,
+      79.9,
+      87.1,
+      94.3,
+      101.5,
+      108.7,
+      115.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.7,
+   "end": 584.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      49.3,
+      56.8,
+      84.3,
+      93.2,
+      100.4,
+      107.6,
+      114.8,
+      122.0,
+      129.2,
+      136.4,
+      143.6,
+      150.8,
+      158.0,
+      165.2,
+      172.4,
+      179.6,
+      186.8,
+      194.4,
+      201.2,
+      208.4,
+      215.6,
+      222.8,
+      230.0,
+      237.2,
+      244.4,
+      251.6,
+      258.8,
+      266.0,
+      273.2,
+      280.4,
+      288.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 19:3",
+   "anchors": [
+    "Ketubot 91a:13",
+    "Ketubot 91a:14"
+   ],
+   "label": "משנה תורה, הלכות אישות יט:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 91a:13",
+    "Ketubot 91a:14"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 111",
+   "anchors": [
+    "Ketubot 91a:13",
+    "Ketubot 91a:14",
+    "Ketubot 91a:15",
+    "Ketubot 91a:16",
+    "Ketubot 91a:17",
+    "Ketubot 91a:19",
+    "Ketubot 91a:21"
+   ],
+   "label": "טור, אבן העזר קיא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 111:2",
+   "anchors": [
+    "Ketubot 91a:13",
+    "Ketubot 91a:14"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיא:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 19:5",
+   "anchors": [
+    "Ketubot 91a:15",
+    "Ketubot 91a:19",
+    "Ketubot 91a:21"
+   ],
+   "label": "משנה תורה, הלכות אישות יט:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 111:5",
+   "anchors": [
+    "Ketubot 91a:15",
+    "Ketubot 91a:19",
+    "Ketubot 91a:21"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיא:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 111:3",
+   "anchors": [
+    "Ketubot 91a:16"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיא:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 111:14",
+   "anchors": [
+    "Ketubot 91a:17"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיא:יד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Ketubot 10:3",
+   "anchors": [
+    "Ketubot 91a:2"
+   ],
+   "label": "משנה כתובות י:ג"
+  },
+  {
+   "ref": "Bava Batra 140a:2",
+   "anchors": [
+    "Ketubot 91a:19"
+   ],
+   "label": "בבא בתרא קמ."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 13,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    2,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "ref": "Shabbat 110b",
+ "scan": {
+  "width": 632.7,
+  "height": 859.0,
+  "left": {
+   "x": 51.3,
+   "end": 107.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.9,
+      61.5,
+      68.5,
+      75.5,
+      82.5,
+      89.6,
+      96.6,
+      103.6,
+      110.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.5,
+   "end": 591.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.7,
+      46.1,
+      60.8,
+      67.8,
+      74.8,
+      82.2,
+      89.2,
+      96.2,
+      103.2,
+      110.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      133.9,
+      145.0,
+      152.0,
+      159.0,
+      166.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 16:11",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה טז:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 120",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין קכ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 5",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "label": "טור, אבן העזר ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 5:12",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר ה:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 16:10",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה טז:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 5:11",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר ה:יא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 5:13",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר ה:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 56b:2-3",
+   "anchors": [
+    "Shabbat 110b:7-111a:1"
+   ],
+   "label": "מנחות נו:"
+  },
+  {
+   "ref": "Bekhorot 33b:15-16",
+   "anchors": [
+    "Shabbat 110b:7-111a:1"
+   ],
+   "label": "בכורות לג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 22:24",
+   "anchors": [
+    "Shabbat 110b:6"
+   ],
+   "text": "ומעוך וכתות ונתוק וכרות לא תקריבו ליהוה ובארצכם לא תעשו",
+   "label": "ויקרא כב:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

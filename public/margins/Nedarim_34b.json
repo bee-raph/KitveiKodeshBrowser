@@ -1,0 +1,111 @@
+{
+ "ref": "Nedarim 34b",
+ "scan": {
+  "width": 625.9,
+  "height": 851.2,
+  "left": {
+   "x": 42.8,
+   "end": 111.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.3,
+      59.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.4,
+   "end": 586.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.3,
+      39.2,
+      52.7,
+      60.3,
+      67.8,
+      75.4,
+      82.9,
+      90.7,
+      98.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 4:9",
+   "anchors": [
+    "Nedarim 34b:1"
+   ],
+   "label": "משנה תורה, הלכות מעילה ד:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 4:10",
+   "anchors": [
+    "Nedarim 34b:3"
+   ],
+   "label": "משנה תורה, הלכות מעילה ד:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 5:4",
+   "anchors": [
+    "Nedarim 34b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 34b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 216",
+   "anchors": [
+    "Nedarim 34b:3"
+   ],
+   "label": "טור, יורה דעה רטז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 216:8",
+   "anchors": [
+    "Nedarim 34b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטז:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

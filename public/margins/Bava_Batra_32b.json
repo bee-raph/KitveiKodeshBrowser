@@ -1,0 +1,195 @@
+{
+ "ref": "Bava Batra 32b",
+ "scan": {
+  "width": 628.6,
+  "height": 851.9,
+  "left": {
+   "x": 37.8,
+   "end": 94.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      27.6,
+      43.5,
+      50.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.5,
+   "end": 577.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      20.0,
+      30.5,
+      43.7,
+      50.5,
+      57.4,
+      64.2,
+      71.1,
+      77.9,
+      84.7,
+      91.6,
+      98.4,
+      105.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 15:9",
+   "anchors": [
+    "Bava Batra 32b:2"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען טו:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 55",
+   "anchors": [
+    "Bava Batra 32b:2",
+    "Bava Batra 32b:5",
+    "Bava Batra 32b:7",
+    "Bava Batra 32b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין נה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 146",
+   "anchors": [
+    "Bava Batra 32b:2"
+   ],
+   "label": "טור, חושן משפט קמו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 146:25",
+   "anchors": [
+    "Bava Batra 32b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמו:כה"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 14:6",
+   "anchors": [
+    "Bava Batra 32b:5"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה יד:ו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 83",
+   "anchors": [
+    "Bava Batra 32b:5"
+   ],
+   "label": "טור, חושן משפט פג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 83:4",
+   "anchors": [
+    "Bava Batra 32b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט פג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 14:8",
+   "anchors": [
+    "Bava Batra 32b:7",
+    "Bava Batra 32b:8"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה יד:ח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 57",
+   "anchors": [
+    "Bava Batra 32b:7",
+    "Bava Batra 32b:8"
+   ],
+   "label": "טור, חושן משפט נז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 57:2",
+   "anchors": [
+    "Bava Batra 32b:7",
+    "Bava Batra 32b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט נז:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shevuot 42a:2",
+   "anchors": [
+    "Bava Batra 32b:3"
+   ],
+   "label": "שבועות מב."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 21,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 11,
+   "items": [
+    1,
+    7,
+    8,
+    9
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

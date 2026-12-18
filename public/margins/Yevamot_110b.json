@@ -1,0 +1,164 @@
+{
+ "ref": "Yevamot 110b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 58.1,
+   "end": 101.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      51.3,
+      74.5,
+      90.0,
+      97.6,
+      174.8,
+      314.4,
+      391.6,
+      422.4,
+      445.6,
+      484.2,
+      538.3,
+      576.8,
+      623.2,
+      677.3
+     ]
+    }
+   ]
+  },
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 5:24",
+   "anchors": [
+    "Yevamot 110b:14",
+    "Yevamot 110b:15"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ה:כד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Yevamot 110b:14",
+    "Yevamot 110b:15"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 171",
+   "anchors": [
+    "Yevamot 110b:14",
+    "Yevamot 110b:15"
+   ],
+   "label": "טור, אבן העזר קעא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 171:1",
+   "anchors": [
+    "Yevamot 110b:14",
+    "Yevamot 110b:15"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעא:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 112b:12",
+   "anchors": [
+    "Yevamot 110b:4-5"
+   ],
+   "label": "יבמות קיב:"
+  },
+  {
+   "ref": "Yevamot 112b:9",
+   "anchors": [
+    "Yevamot 110b:9"
+   ],
+   "label": "יבמות קיב:"
+  },
+  {
+   "ref": "Gittin 71b:1-2",
+   "anchors": [
+    "Yevamot 110b:9"
+   ],
+   "label": "גיטין עא:"
+  },
+  {
+   "ref": "Mishnah Yevamot 14:3",
+   "anchors": [
+    "Yevamot 110b:9"
+   ],
+   "label": "משנה יבמות יד:ג"
+  },
+  {
+   "ref": "Tosefta Yevamot 13:10",
+   "anchors": [
+    "Yevamot 110b:9"
+   ],
+   "label": "תוספתא יבמות יג:י"
+  },
+  {
+   "ref": "Menachot 94a:11",
+   "anchors": [
+    "Yevamot 110b:9"
+   ],
+   "label": "מנחות צד."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

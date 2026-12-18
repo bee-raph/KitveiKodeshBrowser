@@ -1,0 +1,218 @@
+{
+ "ref": "Zevachim 55b",
+ "scan": {
+  "width": 617.0,
+  "height": 851.0,
+  "left": {
+   "x": 43.6,
+   "end": 106.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.3,
+      51.9,
+      58.7,
+      65.6,
+      72.4,
+      79.2,
+      86.1,
+      92.9,
+      99.8,
+      106.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      130.5,
+      140.8,
+      147.6,
+      154.5,
+      161.3,
+      168.3,
+      175.0,
+      181.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.6,
+   "end": 583.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.2,
+      37.3,
+      51.1,
+      57.9,
+      64.8,
+      71.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 5:5",
+   "anchors": [
+    "Zevachim 55b:3",
+    "Zevachim 55b:6"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ה:ה"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 5:5",
+   "anchors": [
+    "Zevachim 55b:9"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ה:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yoma 62b:20",
+   "anchors": [
+    "Zevachim 55b:3"
+   ],
+   "label": "יומא סב:"
+  },
+  {
+   "ref": "Eruvin 2a:13",
+   "anchors": [
+    "Zevachim 55b:3"
+   ],
+   "label": "עירובין ב."
+  },
+  {
+   "ref": "Mishnah Middot 2:3",
+   "anchors": [
+    "Zevachim 55b:9"
+   ],
+   "label": "משנה מדות ב:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 3:2",
+   "anchors": [
+    "Zevachim 55b:3",
+    "Zevachim 55b:4"
+   ],
+   "text": "וסמך ידו על ראש קרבנו ושחטו פתח אהל מועד וזרקו בני אהרן הכהנים את הדם על המזבח סביב",
+   "label": "ויקרא ג:ב"
+  },
+  {
+   "ref": "Leviticus 3:8",
+   "anchors": [
+    "Zevachim 55b:3"
+   ],
+   "text": "וסמך את ידו על ראש קרבנו ושחט אתו לפני אהל מועד וזרקו בני אהרן את דמו על המזבח סביב",
+   "label": "ויקרא ג:ח"
+  },
+  {
+   "ref": "I Chronicles 26:18",
+   "anchors": [
+    "Zevachim 55b:11"
+   ],
+   "text": "לפרבר למערב ארבעה למסלה שנים לפרבר",
+   "label": "דברי הימים א כו:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 11,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 34,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 4,
+   "word": 20,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 11,
+   "word": 34,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

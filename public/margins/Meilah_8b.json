@@ -1,0 +1,226 @@
+{
+ "ref": "Meilah 8b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 40.4,
+   "end": 108.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      66.0,
+      72.1,
+      79.3,
+      86.5,
+      93.7,
+      101.0,
+      129.8,
+      137.1,
+      144.3,
+      152.1,
+      173.3,
+      180.6,
+      194.9,
+      209.0,
+      238.2,
+      252.7,
+      267.1,
+      288.8,
+      303.6,
+      322.5,
+      332.1,
+      339.3,
+      361.1,
+      369.8,
+      382.7,
+      404.4,
+      407.7,
+      455.0,
+      474.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.9,
+   "end": 578.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      209.8,
+      217.0,
+      231.4,
+      238.6,
+      260.4,
+      267.6,
+      274.8,
+      282.1,
+      289.3,
+      296.5,
+      310.9,
+      339.8,
+      462.6,
+      527.6,
+      534.8,
+      542.0,
+      549.3,
+      556.5,
+      570.9,
+      607.0,
+      614.2,
+      628.8,
+      643.2,
+      650.4,
+      679.3,
+      693.7,
+      701.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Tahorot 1:3",
+   "anchors": [
+    "Meilah 8b:2"
+   ],
+   "label": "תוספתא טהרות א:ג"
+  },
+  {
+   "ref": "Zevachim 52a:15",
+   "anchors": [
+    "Meilah 8b:8-9"
+   ],
+   "label": "זבחים נב."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 10:3",
+   "anchors": [
+    "Meilah 8b:2"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות י:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 1:32",
+   "anchors": [
+    "Meilah 8b:6"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין א:לב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 7:7",
+   "anchors": [
+    "Meilah 8b:8"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ז:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:9",
+   "anchors": [
+    "Meilah 8b:9",
+    "Meilah 8b:10",
+    "Meilah 8b:7"
+   ],
+   "text": "והזה מדם החטאת על קיר המזבח והנשאר בדם ימצה אל יסוד המזבח חטאת הוא",
+   "label": "ויקרא ה:ט"
+  },
+  {
+   "ref": "Leviticus 5:11",
+   "anchors": [
+    "Meilah 8b:10"
+   ],
+   "text": "ואם לא תשיג ידו לשתי תרים או לשני בני יונה והביא את קרבנו אשר חטא עשירת האפה סלת לחטאת לא ישים עליה שמן ולא יתן עליה לבנה כי חטאת היא",
+   "label": "ויקרא ה:יא"
+  },
+  {
+   "ref": "Leviticus 2:3",
+   "anchors": [
+    "Meilah 8b:11"
+   ],
+   "text": "והנותרת מן המנחה לאהרן ולבניו קדש קדשים מאשי יהוה",
+   "label": "ויקרא ב:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 7,
+   "items": [
+    0,
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

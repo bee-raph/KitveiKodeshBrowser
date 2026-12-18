@@ -1,0 +1,81 @@
+{
+ "ref": "Nedarim 86a",
+ "scan": {
+  "width": 630.2,
+  "height": 854.3,
+  "left": {
+   "x": 47.5,
+   "end": 111.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.2,
+      45.0,
+      58.1,
+      65.5,
+      72.9,
+      80.8,
+      88.2,
+      95.6,
+      102.9,
+      110.3,
+      117.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.9,
+   "end": 589.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.2,
+      58.5,
+      66.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 59a:14-15",
+   "anchors": [
+    "Nedarim 86a:1-2"
+   ],
+   "label": "כתובות נט."
+  },
+  {
+   "ref": "Ketubot 59a:16-59b:1",
+   "anchors": [
+    "Nedarim 86a:4"
+   ],
+   "label": "כתובות נט."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

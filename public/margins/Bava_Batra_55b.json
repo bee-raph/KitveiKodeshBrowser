@@ -1,0 +1,171 @@
+{
+ "ref": "Bava Batra 55b",
+ "scan": {
+  "width": 625.9,
+  "height": 852.1,
+  "left": {
+   "x": 35.8,
+   "end": 96.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.3,
+      46.1,
+      52.9,
+      59.7,
+      66.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.8,
+   "end": 575.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.9,
+      33.7,
+      46.2,
+      53.1,
+      59.9,
+      66.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 20:9",
+   "anchors": [
+    "Bava Batra 55b:2"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות כ:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 18:24",
+   "anchors": [
+    "Bava Batra 55b:6"
+   ],
+   "label": "משנה תורה, הלכות שבת יח:כד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Peah 1:10",
+   "anchors": [
+    "Bava Batra 55b:1"
+   ],
+   "label": "תוספתא פאה א:י"
+  },
+  {
+   "ref": "Mishnah Peah 2:1",
+   "anchors": [
+    "Bava Batra 55b:1"
+   ],
+   "label": "משנה פאה ב:א"
+  },
+  {
+   "ref": "Avodah Zarah 70a:12",
+   "anchors": [
+    "Bava Batra 55b:2"
+   ],
+   "label": "עבודה זרה ע."
+  },
+  {
+   "ref": "Pesachim 10a:6-7",
+   "anchors": [
+    "Bava Batra 55b:2-3"
+   ],
+   "label": "פסחים י."
+  },
+  {
+   "ref": "Mishnah Tahorot 6:5",
+   "anchors": [
+    "Bava Batra 55b:2"
+   ],
+   "label": "משנה טהרות ו:ה"
+  },
+  {
+   "ref": "Tosefta Shabbat 10:7",
+   "anchors": [
+    "Bava Batra 55b:5"
+   ],
+   "label": "תוספתא שבת י:ז"
+  },
+  {
+   "ref": "Keritot 17a:10-11",
+   "anchors": [
+    "Bava Batra 55b:5-56a:1"
+   ],
+   "label": "כריתות יז."
+  },
+  {
+   "ref": "Shabbat 80a:5-6",
+   "anchors": [
+    "Bava Batra 55b:5-56a:3"
+   ],
+   "label": "שבת פ."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

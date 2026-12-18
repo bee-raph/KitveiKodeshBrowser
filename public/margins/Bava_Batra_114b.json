@@ -1,0 +1,176 @@
+{
+ "ref": "Bava Batra 114b",
+ "scan": {
+  "width": 619.0,
+  "height": 851.4,
+  "left": {
+   "x": 33.1,
+   "end": 90.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.7,
+      56.5,
+      63.1,
+      69.8,
+      76.4,
+      83.1,
+      89.8,
+      96.4,
+      103.1,
+      109.7,
+      116.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      141.6,
+      152.0,
+      158.9,
+      165.7,
+      172.6,
+      179.4,
+      186.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 516.2,
+   "end": 572.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.3,
+      43.1,
+      56.8,
+      63.7,
+      70.7,
+      77.5,
+      84.4,
+      91.2,
+      98.0,
+      104.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 1:12",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 90",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "טור, אבן העזר צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:1",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:א"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:13",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:יג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 276",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "טור, חושן משפט רעו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 276:5",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעו:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 142b:1",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "בבא בתרא קמב:"
+  },
+  {
+   "ref": "Bava Batra 159b:8",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "בבא בתרא קנט:"
+  },
+  {
+   "ref": "Arakhin 7a:18",
+   "anchors": [
+    "Bava Batra 114b:3"
+   ],
+   "label": "ערכין ז."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 36:8",
+   "anchors": [
+    "Bava Batra 114b:4"
+   ],
+   "text": "וכל בת ירשת נחלה ממטות בני ישראל לאחד ממשפחת מטה אביה תהיה לאשה למען יירשו בני ישראל איש נחלת אבתיו",
+   "label": "במדבר לו:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 15,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

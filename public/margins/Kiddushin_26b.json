@@ -1,0 +1,244 @@
+{
+ "ref": "Kiddushin 26b",
+ "scan": {
+  "width": 631.1,
+  "height": 850.4,
+  "left": {
+   "x": 48.3,
+   "end": 106.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.5,
+      55.4,
+      62.8,
+      70.2,
+      77.5,
+      84.9,
+      92.2,
+      99.6,
+      107.0,
+      114.3,
+      121.7,
+      129.0,
+      136.4,
+      143.8,
+      151.1,
+      158.5,
+      165.9,
+      173.2,
+      180.6,
+      187.9,
+      195.3,
+      202.7,
+      210.0,
+      217.4,
+      224.7,
+      232.1,
+      239.5,
+      246.8,
+      254.2,
+      261.6,
+      268.9,
+      276.3,
+      283.6,
+      291.0,
+      298.4,
+      305.7,
+      313.1,
+      320.4,
+      327.8,
+      335.2,
+      342.5,
+      349.9,
+      383.7,
+      393.2,
+      400.9,
+      408.2,
+      415.6,
+      423.0,
+      430.3,
+      437.7,
+      445.1,
+      452.4,
+      459.8,
+      467.1,
+      474.5,
+      481.9,
+      489.2,
+      496.6,
+      503.9,
+      511.3,
+      518.7,
+      526.0,
+      533.4,
+      540.8,
+      548.1,
+      555.5,
+      562.8,
+      570.2,
+      577.6,
+      584.9,
+      592.3,
+      599.7,
+      607.0,
+      614.4,
+      621.7,
+      629.1,
+      636.5,
+      643.8,
+      651.2,
+      658.9,
+      665.9,
+      673.3,
+      680.6,
+      688.0,
+      695.4,
+      702.7,
+      710.1,
+      717.4,
+      724.8,
+      732.2,
+      739.5,
+      746.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.6,
+   "end": 584.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.1,
+      42.0,
+      55.3,
+      62.8,
+      70.3,
+      77.9,
+      85.4,
+      93.0,
+      100.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 9:19",
+   "anchors": [
+    "Kiddushin 26b:1"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ט:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 271",
+   "anchors": [
+    "Kiddushin 26b:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רעא"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 3:9",
+   "anchors": [
+    "Kiddushin 26b:1"
+   ],
+   "label": "משנה תורה, הלכות מכירה ג:ט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 202",
+   "anchors": [
+    "Kiddushin 26b:1"
+   ],
+   "label": "טור, חושן משפט רב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 202:7",
+   "anchors": [
+    "Kiddushin 26b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רב:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 156b:2-3",
+   "anchors": [
+    "Kiddushin 26b:3"
+   ],
+   "label": "בבא בתרא קנו:"
+  },
+  {
+   "ref": "Beitzah 36a:10-11",
+   "anchors": [
+    "Kiddushin 26b:7"
+   ],
+   "label": "ביצה לו."
+  },
+  {
+   "ref": "Bava Metzia 11a:22-11b:2",
+   "anchors": [
+    "Kiddushin 26b:11-27a:1"
+   ],
+   "label": "בבא מציעא יא."
+  },
+  {
+   "ref": "Mishnah Maaser Sheni 5:9",
+   "anchors": [
+    "Kiddushin 26b:11-27a:1"
+   ],
+   "label": "משנה מעשר שני ה:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

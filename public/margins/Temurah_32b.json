@@ -1,0 +1,389 @@
+{
+ "ref": "Temurah 32b",
+ "scan": {
+  "width": 619.0,
+  "height": 853.4,
+  "left": {
+   "x": 32.2,
+   "end": 98.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.4,
+      62.4,
+      69.4,
+      76.2,
+      83.1,
+      89.9,
+      96.7,
+      103.6,
+      110.4,
+      117.3,
+      124.1,
+      130.9,
+      137.8,
+      144.6,
+      151.5,
+      158.3,
+      165.1,
+      172.0,
+      178.8,
+      185.7,
+      192.5,
+      199.3,
+      206.2,
+      213.0,
+      219.9,
+      226.7,
+      233.5,
+      240.4,
+      247.2,
+      254.1,
+      260.9,
+      267.7,
+      274.6,
+      281.4,
+      288.3,
+      295.1,
+      301.9,
+      308.8,
+      316.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.8,
+   "end": 588.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.7,
+      48.8,
+      62.7,
+      69.6,
+      76.4,
+      83.2,
+      90.1,
+      96.9,
+      103.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      134.0,
+      144.6,
+      151.5,
+      158.3,
+      165.1,
+      172.0,
+      179.0,
+      185.7,
+      192.3,
+      199.2,
+      205.8,
+      212.5,
+      219.7,
+      226.7,
+      233.5,
+      240.4,
+      247.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Keritot 23b:5-6",
+   "anchors": [
+    "Temurah 32b:5"
+   ],
+   "label": "כריתות כג:"
+  },
+  {
+   "ref": "Shevuot 11b:5",
+   "anchors": [
+    "Temurah 32b:11-12"
+   ],
+   "label": "שבועות יא:"
+  },
+  {
+   "ref": "Bekhorot 14b:15",
+   "anchors": [
+    "Temurah 32b:11-12"
+   ],
+   "label": "בכורות יד:"
+  },
+  {
+   "ref": "Bekhorot 32b:5",
+   "anchors": [
+    "Temurah 32b:12"
+   ],
+   "label": "בכורות לב:"
+  },
+  {
+   "ref": "Sanhedrin 86a:17",
+   "anchors": [
+    "Temurah 32b:17-18"
+   ],
+   "label": "סנהדרין פו."
+  },
+  {
+   "ref": "Bekhorot 37b:2-4",
+   "anchors": [
+    "Temurah 32b:17-33a:2"
+   ],
+   "label": "בכורות לז:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 2:1",
+   "anchors": [
+    "Temurah 32b:5"
+   ],
+   "label": "משנה תורה, הלכות מעילה ב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:10",
+   "anchors": [
+    "Temurah 32b:7",
+    "Temurah 32b:8"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:י"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:12",
+   "anchors": [
+    "Temurah 32b:11"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:11",
+   "anchors": [
+    "Temurah 32b:17",
+    "Temurah 32b:18"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 1:10",
+   "anchors": [
+    "Temurah 32b:17",
+    "Temurah 32b:18"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח א:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:28",
+   "anchors": [
+    "Temurah 32b:2"
+   ],
+   "text": "אך כל חרם אשר יחרם איש ליהוה מכל אשר לו מאדם ובהמה ומשדה אחזתו לא ימכר ולא יגאל כל חרם קדש קדשים הוא ליהוה",
+   "label": "ויקרא כז:כח"
+  },
+  {
+   "ref": "Leviticus 5:15",
+   "anchors": [
+    "Temurah 32b:4"
+   ],
+   "text": "נפש כי תמעל מעל וחטאה בשגגה מקדשי יהוה והביא את אשמו ליהוה איל תמים מן הצאן בערכך כסף שקלים בשקל הקדש לאשם",
+   "label": "ויקרא ה:טו"
+  },
+  {
+   "ref": "Leviticus 3:16",
+   "anchors": [
+    "Temurah 32b:5"
+   ],
+   "text": "והקטירם הכהן המזבחה לחם אשה לריח ניחח כל חלב ליהוה",
+   "label": "ויקרא ג:טז"
+  },
+  {
+   "ref": "Leviticus 27:11-12",
+   "anchors": [
+    "Temurah 32b:17",
+    "Temurah 32b:11"
+   ],
+   "text": "ואם כל בהמה טמאה אשר לא יקריבו ממנה קרבן ליהוה והעמיד את הבהמה לפני הכהן והעריך הכהן אתה בין טוב ובין רע כערכך הכהן כן יהיה",
+   "label": "ויקרא כז:יא-יב"
+  },
+  {
+   "ref": "Leviticus 27:9",
+   "anchors": [
+    "Temurah 32b:17"
+   ],
+   "text": "ואם בהמה אשר יקריבו ממנה קרבן ליהוה כל אשר יתן ממנו ליהוה יהיה קדש",
+   "label": "ויקרא כז:ט"
+  },
+  {
+   "ref": "Leviticus 27:11",
+   "anchors": [
+    "Temurah 32b:17"
+   ],
+   "text": "ואם כל בהמה טמאה אשר לא יקריבו ממנה קרבן ליהוה והעמיד את הבהמה לפני הכהן",
+   "label": "ויקרא כז:יא"
+  },
+  {
+   "ref": "Leviticus 27:27",
+   "anchors": [
+    "Temurah 32b:18"
+   ],
+   "text": "ואם בבהמה הטמאה ופדה בערכך ויסף חמשתו עליו ואם לא יגאל ונמכר בערכך",
+   "label": "ויקרא כז:כז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 14,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 17,
+   "word": 4,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 17,
+   "word": 7,
+   "items": [
+    3,
+    5
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 18,
+   "word": 11,
+   "items": [
+    6
+   ],
+   "method": "scan"
+  }
+ ]
+}

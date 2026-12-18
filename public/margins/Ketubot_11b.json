@@ -1,0 +1,239 @@
+{
+ "ref": "Ketubot 11b",
+ "scan": {
+  "width": 631.8,
+  "height": 848.9,
+  "left": {
+   "x": 44.2,
+   "end": 100.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      29.5,
+      45.0,
+      52.4,
+      59.8,
+      67.1,
+      74.3,
+      81.5,
+      88.7,
+      95.9,
+      103.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.0,
+   "end": 583.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.0,
+      32.6,
+      45.0,
+      52.2,
+      59.4,
+      66.6,
+      74.3,
+      81.5,
+      88.7,
+      95.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 11:1",
+   "anchors": [
+    "Ketubot 11b:2"
+   ],
+   "label": "משנה תורה, הלכות אישות יא:א"
+  },
+  {
+   "ref": "Tur, Even HaEzer 67",
+   "anchors": [
+    "Ketubot 11b:2",
+    "Ketubot 11b:3",
+    "Ketubot 11b:14",
+    "Ketubot 11b:16"
+   ],
+   "label": "טור, אבן העזר סז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 67:3",
+   "anchors": [
+    "Ketubot 11b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר סז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 11:3",
+   "anchors": [
+    "Ketubot 11b:3",
+    "Ketubot 11b:14"
+   ],
+   "label": "משנה תורה, הלכות אישות יא:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 67:4",
+   "anchors": [
+    "Ketubot 11b:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר סז:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 67:5",
+   "anchors": [
+    "Ketubot 11b:14"
+   ],
+   "label": "שולחן ערוך, אבן העזר סז:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 67:2",
+   "anchors": [
+    "Ketubot 11b:16"
+   ],
+   "label": "שולחן ערוך, אבן העזר סז:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Niddah 5:4",
+   "anchors": [
+    "Ketubot 11b:6"
+   ],
+   "label": "משנה נדה ה:ד"
+  },
+  {
+   "ref": "Ketubot 16a:9",
+   "anchors": [
+    "Ketubot 11b:9"
+   ],
+   "label": "כתובות טז."
+  },
+  {
+   "ref": "Mishnah Ketubot 1:7",
+   "anchors": [
+    "Ketubot 11b:9"
+   ],
+   "label": "משנה כתובות א:ז"
+  },
+  {
+   "ref": "Ketubot 46a:17-18",
+   "anchors": [
+    "Ketubot 11b:11"
+   ],
+   "label": "כתובות מו."
+  },
+  {
+   "ref": "Ketubot 16a:11",
+   "anchors": [
+    "Ketubot 11b:12"
+   ],
+   "label": "כתובות טז."
+  },
+  {
+   "ref": "Mishnah Ketubot 1:6",
+   "anchors": [
+    "Ketubot 11b:12"
+   ],
+   "label": "משנה כתובות א:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

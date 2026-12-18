@@ -1,0 +1,233 @@
+{
+ "ref": "Bava Kamma 89b",
+ "scan": {
+  "width": 628.1,
+  "height": 848.9,
+  "left": {
+   "x": 38.6,
+   "end": 94.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.8,
+      56.3,
+      63.9,
+      71.2,
+      78.9,
+      86.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 576.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.9,
+      41.9,
+      56.3,
+      63.7,
+      71.0,
+      79.1,
+      86.5,
+      93.8,
+      101.2,
+      109.1,
+      116.5,
+      123.8,
+      131.2,
+      138.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 70",
+   "anchors": [
+    "Bava Kamma 89b:9",
+    "Bava Kamma 89b:11",
+    "Bava Kamma 89b:4",
+    "Bava Kamma 89b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין ע"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 4:18",
+   "anchors": [
+    "Bava Kamma 89b:4",
+    "Bava Kamma 89b:6"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ד:יח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 424",
+   "anchors": [
+    "Bava Kamma 89b:4",
+    "Bava Kamma 89b:6"
+   ],
+   "label": "טור, חושן משפט תכד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 424:10",
+   "anchors": [
+    "Bava Kamma 89b:4",
+    "Bava Kamma 89b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט תכד:י"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 17:19",
+   "anchors": [
+    "Bava Kamma 89b:10"
+   ],
+   "label": "משנה תורה, הלכות אישות יז:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Bava Kamma 89b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 105",
+   "anchors": [
+    "Bava Kamma 89b:10"
+   ],
+   "label": "טור, אבן העזר קה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 105:4",
+   "anchors": [
+    "Bava Kamma 89b:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר קה:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 5:16",
+   "anchors": [
+    "Bava Kamma 89b:11"
+   ],
+   "label": "משנה תורה, הלכות עבדים ה:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 27",
+   "anchors": [
+    "Bava Kamma 89b:11"
+   ],
+   "label": "ספר מצוות גדול, עשין כז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 267",
+   "anchors": [
+    "Bava Kamma 89b:11"
+   ],
+   "label": "טור, יורה דעה רסז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:38",
+   "anchors": [
+    "Bava Kamma 89b:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:לח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Arakhin 26b:19-20",
+   "anchors": [
+    "Bava Kamma 89b:12"
+   ],
+   "label": "ערכין כו:"
+  },
+  {
+   "ref": "Bava Batra 137a:15",
+   "anchors": [
+    "Bava Kamma 89b:12"
+   ],
+   "label": "בבא בתרא קלז."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 18,
+   "items": [
+    0,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

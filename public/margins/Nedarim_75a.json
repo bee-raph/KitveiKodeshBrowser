@@ -1,0 +1,177 @@
+{
+ "ref": "Nedarim 75a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 46.1,
+   "end": 104.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.0,
+      42.2,
+      54.3,
+      61.9,
+      69.5,
+      77.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.8,
+   "end": 585.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.4,
+      61.0,
+      68.6,
+      76.1,
+      83.7,
+      91.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      118.7,
+      129.0,
+      136.2,
+      143.4,
+      151.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 13:9",
+   "anchors": [
+    "Nedarim 75a:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים יג:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 75a:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 75a:5"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:28",
+   "anchors": [
+    "Nedarim 75a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:כח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nazir 12b:4",
+   "anchors": [
+    "Nedarim 75a:5"
+   ],
+   "label": "נזיר יב:"
+  },
+  {
+   "ref": "Sifra, Shemini, Section 10 6",
+   "anchors": [
+    "Nedarim 75a:6"
+   ],
+   "label": "ספרא, שמיני, פרשה י ו"
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 13:12",
+   "anchors": [
+    "Nedarim 75a:6"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי יג:יב"
+  },
+  {
+   "ref": "Tosefta Nedarim 6:6",
+   "anchors": [
+    "Nedarim 75a:6"
+   ],
+   "label": "תוספתא נדרים ו:ו"
+  },
+  {
+   "ref": "Sifrei Bamidbar 153:10",
+   "anchors": [
+    "Nedarim 75a:6"
+   ],
+   "label": "ספרי במדבר קנג:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:14",
+   "anchors": [
+    "Nedarim 75a:6"
+   ],
+   "text": "כל נדר וכל שבעת אסר לענת נפש אישה יקימנו ואישה יפרנו",
+   "label": "במדבר ל:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

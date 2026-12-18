@@ -1,0 +1,199 @@
+{
+ "ref": "Bava Kamma 75b",
+ "scan": {
+  "width": 632.6,
+  "height": 851.4,
+  "left": {
+   "x": 45.6,
+   "end": 101.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.4,
+      59.7,
+      66.9,
+      74.3,
+      81.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.2,
+   "end": 583.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.0,
+      44.8,
+      59.2,
+      66.7,
+      74.3,
+      81.8,
+      89.4,
+      96.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Testimony 21:6",
+   "anchors": [
+    "Bava Kamma 75b:8"
+   ],
+   "label": "משנה תורה, הלכות עדות כא:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 20:7",
+   "anchors": [
+    "Bava Kamma 75b:21"
+   ],
+   "label": "משנה תורה, הלכות עדות כ:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 2:9",
+   "anchors": [
+    "Bava Kamma 75b:21"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ב:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 161",
+   "anchors": [
+    "Bava Kamma 75b:21"
+   ],
+   "label": "ספר מצוות גדול, לאוין קסא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sotah 2a:1",
+   "anchors": [
+    "Bava Kamma 75b:1"
+   ],
+   "label": "סוטה ב."
+  },
+  {
+   "ref": "Mishnah Sotah 1:1",
+   "anchors": [
+    "Bava Kamma 75b:1"
+   ],
+   "label": "משנה סוטה א:א"
+  },
+  {
+   "ref": "Bamidbar Rabbah 9:30",
+   "anchors": [
+    "Bava Kamma 75b:1"
+   ],
+   "label": "במדבר רבה ט:ל"
+  },
+  {
+   "ref": "Sanhedrin 88a:7",
+   "anchors": [
+    "Bava Kamma 75b:1"
+   ],
+   "label": "סנהדרין פח."
+  },
+  {
+   "ref": "Bava Kamma 73a:11-12",
+   "anchors": [
+    "Bava Kamma 75b:8-9"
+   ],
+   "label": "בבא קמא עג."
+  },
+  {
+   "ref": "Sanhedrin 41a:13",
+   "anchors": [
+    "Bava Kamma 75b:19"
+   ],
+   "label": "סנהדרין מא."
+  },
+  {
+   "ref": "Sanhedrin 78a:10",
+   "anchors": [
+    "Bava Kamma 75b:19"
+   ],
+   "label": "סנהדרין עח."
+  },
+  {
+   "ref": "Pesachim 12a:9",
+   "anchors": [
+    "Bava Kamma 75b:19"
+   ],
+   "label": "פסחים יב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:37",
+   "anchors": [
+    "Bava Kamma 75b:7"
+   ],
+   "text": "כי יגנב איש שור או שה וטבחו או מכרו חמשה בקר ישלם תחת השור וארבע צאן תחת השה",
+   "label": "שמות כא:לז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

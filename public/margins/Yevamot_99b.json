@@ -1,0 +1,206 @@
+{
+ "ref": "Yevamot 99b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 70.6,
+   "end": 104.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.3,
+      59.0,
+      66.8,
+      74.5,
+      97.6,
+      113.1,
+      120.8,
+      128.5,
+      136.3,
+      144.0,
+      198.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 551.3,
+   "end": 606.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      121.3,
+      129.0,
+      136.8,
+      190.8,
+      221.6,
+      252.6,
+      298.9,
+      360.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 12:22",
+   "anchors": [
+    "Yevamot 99b:13"
+   ],
+   "label": "משנה תורה, הלכות תרומות יב:כב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Yevamot 11:7",
+   "anchors": [
+    "Yevamot 99b:3-4"
+   ],
+   "label": "משנה יבמות יא:ז"
+  },
+  {
+   "ref": "Kiddushin 52a:2",
+   "anchors": [
+    "Yevamot 99b:6"
+   ],
+   "label": "קידושין נב."
+  },
+  {
+   "ref": "Yevamot 23b:12",
+   "anchors": [
+    "Yevamot 99b:6"
+   ],
+   "label": "יבמות כג:"
+  },
+  {
+   "ref": "Ketubot 28b:2-5",
+   "anchors": [
+    "Yevamot 99b:8-12"
+   ],
+   "label": "כתובות כח:"
+  },
+  {
+   "ref": "Chullin 5b:10",
+   "anchors": [
+    "Yevamot 99b:11"
+   ],
+   "label": "חולין ה:"
+  },
+  {
+   "ref": "Chullin 7a:8",
+   "anchors": [
+    "Yevamot 99b:11"
+   ],
+   "label": "חולין ז."
+  },
+  {
+   "ref": "Chullin 6a:13",
+   "anchors": [
+    "Yevamot 99b:11"
+   ],
+   "label": "חולין ו."
+  },
+  {
+   "ref": "Gittin 7a:3-4",
+   "anchors": [
+    "Yevamot 99b:11-12"
+   ],
+   "label": "גיטין ז."
+  },
+  {
+   "ref": "Tosefta Terumot 10:18",
+   "anchors": [
+    "Yevamot 99b:13"
+   ],
+   "label": "תוספתא תרומות י:יח"
+  },
+  {
+   "ref": "Tractate Derekh Eretz Rabbah 1:12",
+   "anchors": [
+    "Yevamot 99b:13"
+   ],
+   "label": "מסכת דרך ארץ רבה א:יב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 22:14",
+   "anchors": [
+    "Yevamot 99b:2"
+   ],
+   "text": "ואיש כי יאכל קדש בשגגה ויסף חמשיתו עליו ונתן לכהן את הקדש",
+   "label": "ויקרא כב:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    8,
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

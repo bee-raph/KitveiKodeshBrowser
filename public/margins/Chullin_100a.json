@@ -1,0 +1,248 @@
+{
+ "ref": "Chullin 100a",
+ "scan": {
+  "width": 624.1,
+  "height": 850.7,
+  "left": {
+   "x": 48.8,
+   "end": 105.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.2,
+      54.1,
+      61.4,
+      68.8,
+      76.2,
+      83.6,
+      91.0,
+      98.3,
+      105.7,
+      114.4,
+      121.7,
+      149.6,
+      159.4,
+      166.9,
+      174.5,
+      182.0,
+      189.6,
+      197.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.6,
+   "end": 588.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.8,
+      53.5,
+      60.9,
+      68.3,
+      75.7,
+      83.0,
+      90.4,
+      97.8,
+      105.2,
+      112.6,
+      119.9,
+      127.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 72a:3-4",
+   "anchors": [
+    "Chullin 100a:3"
+   ],
+   "label": "זבחים עב."
+  },
+  {
+   "ref": "Yevamot 81a:10-11",
+   "anchors": [
+    "Chullin 100a:3"
+   ],
+   "label": "יבמות פא."
+  },
+  {
+   "ref": "Beitzah 3b:11-12",
+   "anchors": [
+    "Chullin 100a:3"
+   ],
+   "label": "ביצה ג:"
+  },
+  {
+   "ref": "Chullin 108a:6-8",
+   "anchors": [
+    "Chullin 100a:7-8"
+   ],
+   "label": "חולין קח."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 16:6",
+   "anchors": [
+    "Chullin 100a:1"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טז:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 141",
+   "anchors": [
+    "Chullin 100a:1",
+    "Chullin 100a:2",
+    "Chullin 100a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 100",
+   "anchors": [
+    "Chullin 100a:1"
+   ],
+   "label": "טור, יורה דעה ק"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 100:2",
+   "anchors": [
+    "Chullin 100a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה ק:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 16:5",
+   "anchors": [
+    "Chullin 100a:2",
+    "Chullin 100a:3"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טז:ה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 92",
+   "anchors": [
+    "Chullin 100a:2",
+    "Chullin 100a:3",
+    "Chullin 100a:6"
+   ],
+   "label": "טור, יורה דעה צב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 92:3",
+   "anchors": [
+    "Chullin 100a:2",
+    "Chullin 100a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה צב:ג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 101",
+   "anchors": [
+    "Chullin 100a:2",
+    "Chullin 100a:3"
+   ],
+   "label": "טור, יורה דעה קא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 101:1",
+   "anchors": [
+    "Chullin 100a:2",
+    "Chullin 100a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה קא:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 92:4",
+   "anchors": [
+    "Chullin 100a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה צב:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 18,
+   "items": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "ref": "Gittin 16b",
+ "scan": {
+  "width": 631.7,
+  "height": 850.7,
+  "left": {
+   "x": 43.1,
+   "end": 104.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.0,
+      49.1,
+      56.4,
+      63.8,
+      71.2,
+      78.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.9,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.0,
+      35.9,
+      49.3,
+      56.8,
+      64.3,
+      71.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 7:14",
+   "anchors": [
+    "Gittin 16b:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 7:15",
+   "anchors": [
+    "Gittin 16b:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 16b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 142",
+   "anchors": [
+    "Gittin 16b:3"
+   ],
+   "label": "טור, אבן העזר קמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 142:19",
+   "anchors": [
+    "Gittin 16b:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמב:יט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 1:2",
+   "anchors": [
+    "Gittin 16b:1"
+   ],
+   "label": "תוספתא גיטין א:ב"
+  },
+  {
+   "ref": "Mishnah Gittin 1:3",
+   "anchors": [
+    "Gittin 16b:1"
+   ],
+   "label": "משנה גיטין א:ג"
+  },
+  {
+   "ref": "Gittin 5a:8",
+   "anchors": [
+    "Gittin 16b:1"
+   ],
+   "label": "גיטין ה."
+  },
+  {
+   "ref": "Gittin 2a:1",
+   "anchors": [
+    "Gittin 16b:1"
+   ],
+   "label": "גיטין ב."
+  },
+  {
+   "ref": "Mishnah Gittin 1:1",
+   "anchors": [
+    "Gittin 16b:1"
+   ],
+   "label": "משנה גיטין א:א"
+  },
+  {
+   "ref": "Gittin 5b:9-10",
+   "anchors": [
+    "Gittin 16b:7-8"
+   ],
+   "label": "גיטין ה:"
+  },
+  {
+   "ref": "Gittin 4a:8",
+   "anchors": [
+    "Gittin 16b:7"
+   ],
+   "label": "גיטין ד."
+  },
+  {
+   "ref": "Gittin 39a:8",
+   "anchors": [
+    "Gittin 16b:10"
+   ],
+   "label": "גיטין לט."
+  },
+  {
+   "ref": "Mishnah Gittin 2:1",
+   "anchors": [
+    "Gittin 16b:12-13"
+   ],
+   "label": "משנה גיטין ב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 17,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

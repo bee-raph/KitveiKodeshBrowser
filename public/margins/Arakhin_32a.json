@@ -1,0 +1,297 @@
+{
+ "ref": "Arakhin 32a",
+ "scan": {
+  "width": 629.6,
+  "height": 852.8,
+  "left": {
+   "x": 49.7,
+   "end": 106.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.6,
+      47.5,
+      61.6,
+      68.4,
+      75.3,
+      82.1,
+      88.9,
+      95.8,
+      102.6,
+      109.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.2,
+   "end": 591.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.4,
+      61.8,
+      68.6,
+      75.4,
+      82.3,
+      89.1,
+      96.0,
+      102.8,
+      109.6,
+      116.5,
+      123.3,
+      130.2,
+      137.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      160.9,
+      171.7,
+      178.5,
+      185.3,
+      192.2,
+      199.0,
+      205.9,
+      212.7,
+      219.5,
+      226.4,
+      233.2,
+      256.9,
+      267.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Gittin 21a:10",
+   "anchors": [
+    "Arakhin 32a:2"
+   ],
+   "label": "גיטין כא."
+  },
+  {
+   "ref": "Sifra, Behar, Section 4 6",
+   "anchors": [
+    "Arakhin 32a:6"
+   ],
+   "label": "ספרא ו"
+  },
+  {
+   "ref": "Sifra, Behar, Section 4 1",
+   "anchors": [
+    "Arakhin 32a:10"
+   ],
+   "label": "ספרא א"
+  },
+  {
+   "ref": "Sifra, Behar, Section 4 7",
+   "anchors": [
+    "Arakhin 32a:11-12"
+   ],
+   "label": "ספרא ז"
+  },
+  {
+   "ref": "Megillah 3b:15-16",
+   "anchors": [
+    "Arakhin 32a:12-13"
+   ],
+   "label": "מגילה ג:"
+  },
+  {
+   "ref": "Shevuot 16a:17",
+   "anchors": [
+    "Arakhin 32a:12"
+   ],
+   "label": "שבועות טז."
+  },
+  {
+   "ref": "Megillah 10b:3",
+   "anchors": [
+    "Arakhin 32a:12"
+   ],
+   "label": "מגילה י:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:11",
+   "anchors": [
+    "Arakhin 32a:5"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל יב:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:12",
+   "anchors": [
+    "Arakhin 32a:5"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל יב:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:13",
+   "anchors": [
+    "Arakhin 32a:10",
+    "Arakhin 32a:11"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל יב:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:15",
+   "anchors": [
+    "Arakhin 32a:10",
+    "Arakhin 32a:12"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל יב:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:14",
+   "anchors": [
+    "Arakhin 32a:10"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל יב:יד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 25:30",
+   "anchors": [
+    "Arakhin 32a:6",
+    "Arakhin 32a:12",
+    "Arakhin 32a:11"
+   ],
+   "text": "ואם לא יגאל עד מלאת לו שנה תמימה וקם הבית אשר בעיר אשר לא [לו] חמה לצמיתת לקנה אתו לדרתיו לא יצא ביבל",
+   "label": "ויקרא כה:ל"
+  },
+  {
+   "ref": "Joshua 2:15",
+   "anchors": [
+    "Arakhin 32a:9"
+   ],
+   "text": "ותורדם בחבל בעד החלון כי ביתה בקיר החומה ובחומה היא יושבת",
+   "label": "יהושע ב:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 21,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 17,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

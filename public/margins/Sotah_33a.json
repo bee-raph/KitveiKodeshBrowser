@@ -1,0 +1,308 @@
+{
+ "ref": "Sotah 33a",
+ "scan": {
+  "width": 625.0,
+  "height": 851.4,
+  "left": {
+   "x": 40.9,
+   "end": 97.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.2,
+      39.9,
+      54.8,
+      62.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.9,
+   "end": 580.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.6,
+      54.8,
+      62.2,
+      69.6,
+      76.9,
+      84.3,
+      91.7,
+      99.1,
+      106.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      135.1,
+      145.2,
+      152.6,
+      160.0,
+      167.4,
+      174.9,
+      182.3,
+      189.7,
+      197.1,
+      205.2,
+      212.7,
+      220.1,
+      227.5,
+      234.9,
+      242.3,
+      250.4,
+      257.9,
+      265.5,
+      273.0,
+      280.6,
+      288.0,
+      295.4,
+      302.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Orach Chayim 101",
+   "anchors": [
+    "Sotah 33a:6",
+    "Sotah 33a:7"
+   ],
+   "label": "טור, אורח חיים קא"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 101:4",
+   "anchors": [
+    "Sotah 33a:6",
+    "Sotah 33a:7"
+   ],
+   "label": "שולחן ערוך, אורח חיים קא:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 12b:2",
+   "anchors": [
+    "Sotah 33a:6"
+   ],
+   "label": "שבת יב:"
+  },
+  {
+   "ref": "Shir HaShirim Rabbah 8:9:3",
+   "anchors": [
+    "Sotah 33a:8"
+   ],
+   "label": "שיר השירים רבה ח:ט:ג"
+  },
+  {
+   "ref": "Megillat Ta'anit, Shevat 5",
+   "anchors": [
+    "Sotah 33a:8"
+   ],
+   "label": "מגילת תענית ה"
+  },
+  {
+   "ref": "Mishnah Sotah 7:3",
+   "anchors": [
+    "Sotah 33a:13"
+   ],
+   "label": "משנה סוטה ז:ג"
+  },
+  {
+   "ref": "Sotah 44b:13",
+   "anchors": [
+    "Sotah 33a:13"
+   ],
+   "label": "סוטה מד:"
+  },
+  {
+   "ref": "Sotah 42a:12",
+   "anchors": [
+    "Sotah 33a:14"
+   ],
+   "label": "סוטה מב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 8:10",
+   "anchors": [
+    "Sotah 33a:10"
+   ],
+   "text": "ואכלת ושבעת וברכת את יהוה אלהיך על הארץ הטבה אשר נתן לך",
+   "label": "דברים ח:י"
+  },
+  {
+   "ref": "Leviticus 5:1",
+   "anchors": [
+    "Sotah 33a:11",
+    "Sotah 33a:12"
+   ],
+   "text": "ונפש כי תחטא ושמעה קול אלה והוא עד או ראה או ידע אם לוא יגיד ונשא עונו",
+   "label": "ויקרא ה:א"
+  },
+  {
+   "ref": "Leviticus 5:21",
+   "anchors": [
+    "Sotah 33a:12"
+   ],
+   "text": "נפש כי תחטא ומעלה מעל ביהוה וכחש בעמיתו בפקדון או בתשומת יד או בגזל או עשק את עמיתו",
+   "label": "ויקרא ה:כא"
+  },
+  {
+   "ref": "Deuteronomy 26:5",
+   "anchors": [
+    "Sotah 33a:13"
+   ],
+   "text": "וענית ואמרת לפני יהוה אלהיך ארמי אבד אבי וירד מצרימה ויגר שם במתי מעט ויהי שם לגוי גדול עצום ורב",
+   "label": "דברים כו:ה"
+  },
+  {
+   "ref": "Deuteronomy 27:14",
+   "anchors": [
+    "Sotah 33a:13",
+    "Sotah 33a:14"
+   ],
+   "text": "וענו הלוים ואמרו אל כל איש ישראל קול רם",
+   "label": "דברים כז:יד"
+  },
+  {
+   "ref": "Exodus 19:19",
+   "anchors": [
+    "Sotah 33a:14"
+   ],
+   "text": "ויהי קול השופר הולך וחזק מאד משה ידבר והאלהים יעננו בקול",
+   "label": "שמות יט:יט"
+  },
+  {
+   "ref": "Deuteronomy 25:9",
+   "anchors": [
+    "Sotah 33a:15"
+   ],
+   "text": "ונגשה יבמתו אליו לעיני הזקנים וחלצה נעלו מעל רגלו וירקה בפניו וענתה ואמרה ככה יעשה לאיש אשר לא יבנה את בית אחיו",
+   "label": "דברים כה:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 11,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 13,
+   "word": 12,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 13,
+   "word": 20,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 14,
+   "word": 13,
+   "items": [
+    5
+   ],
+   "method": "scan"
+  }
+ ]
+}

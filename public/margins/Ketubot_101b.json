@@ -1,0 +1,284 @@
+{
+ "ref": "Ketubot 101b",
+ "scan": {
+  "width": 625.5,
+  "height": 850.9,
+  "left": {
+   "x": 35.8,
+   "end": 100.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.2,
+      50.0,
+      57.2,
+      64.4,
+      71.6,
+      78.8,
+      86.2,
+      93.6,
+      101.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 512.5,
+   "end": 575.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.7,
+      37.3,
+      49.8,
+      57.2,
+      64.4,
+      71.6,
+      78.8,
+      86.4,
+      93.6,
+      101.1,
+      108.3,
+      115.5,
+      123.1,
+      130.3,
+      137.7,
+      144.9,
+      152.2,
+      159.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 23:17",
+   "anchors": [
+    "Ketubot 101b:13",
+    "Ketubot 101b:14"
+   ],
+   "label": "משנה תורה, הלכות אישות כג:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 11:16",
+   "anchors": [
+    "Ketubot 101b:13"
+   ],
+   "label": "משנה תורה, הלכות מכירה יא:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 11:17",
+   "anchors": [
+    "Ketubot 101b:13"
+   ],
+   "label": "משנה תורה, הלכות מכירה יא:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 81",
+   "anchors": [
+    "Ketubot 101b:13"
+   ],
+   "label": "ספר מצוות גדול, לאוין פא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 114",
+   "anchors": [
+    "Ketubot 101b:13",
+    "Ketubot 101b:14",
+    "Ketubot 101b:16",
+    "Ketubot 101b:17"
+   ],
+   "label": "טור, אבן העזר קיד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 114:1",
+   "anchors": [
+    "Ketubot 101b:13"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיד:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 207",
+   "anchors": [
+    "Ketubot 101b:13"
+   ],
+   "label": "טור, חושן משפט רז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 114:8",
+   "anchors": [
+    "Ketubot 101b:14"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיד:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 23:18",
+   "anchors": [
+    "Ketubot 101b:16"
+   ],
+   "label": "משנה תורה, הלכות אישות כג:יח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 114:10",
+   "anchors": [
+    "Ketubot 101b:16"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיד:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 114:11",
+   "anchors": [
+    "Ketubot 101b:17"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 11:15",
+   "anchors": [
+    "Ketubot 101b:18",
+    "Ketubot 101b:20"
+   ],
+   "label": "משנה תורה, הלכות מכירה יא:טו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 40",
+   "anchors": [
+    "Ketubot 101b:18",
+    "Ketubot 101b:20"
+   ],
+   "label": "טור, חושן משפט מ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 40:1",
+   "anchors": [
+    "Ketubot 101b:18",
+    "Ketubot 101b:20"
+   ],
+   "label": "שולחן ערוך, חושן משפט מ:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chullin 29b:16-30a:1",
+   "anchors": [
+    "Ketubot 101b:3"
+   ],
+   "label": "חולין כט:"
+  },
+  {
+   "ref": "Megillah 26a:4",
+   "anchors": [
+    "Ketubot 101b:3"
+   ],
+   "label": "מגילה כו."
+  },
+  {
+   "ref": "Gittin 51a:6-7",
+   "anchors": [
+    "Ketubot 101b:16"
+   ],
+   "label": "גיטין נא."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0,
+    4,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    4,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    11,
+    12,
+    13
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    11,
+    12,
+    13
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

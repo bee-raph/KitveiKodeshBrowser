@@ -1,0 +1,156 @@
+{
+ "ref": "Nazir 41b",
+ "scan": {
+  "width": 634.2,
+  "height": 852.5,
+  "left": {
+   "x": 55.7,
+   "end": 113.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.2,
+      51.9,
+      59.3,
+      66.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.0,
+   "end": 595.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.3,
+      36.5,
+      52.3,
+      59.6,
+      67.0,
+      74.4,
+      81.7,
+      89.1,
+      96.4,
+      103.8,
+      111.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      140.3,
+      150.5,
+      157.8,
+      165.2,
+      172.6,
+      179.9,
+      187.9,
+      215.7,
+      224.7,
+      232.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:15",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Fringes 3:6",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "משנה תורה, הלכות ציצית ג:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 6:10",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ו:י"
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 1:9",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "משנה תורה, הלכות מילה א:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 10:5",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת י:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 28",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין כח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 266",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "טור, יורה דעה רסו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 266:1",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסו:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 22:11",
+   "anchors": [
+    "Nazir 41b:2"
+   ],
+   "text": "לא תלבש שעטנז צמר ופשתים יחדו",
+   "label": "דברים כב:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

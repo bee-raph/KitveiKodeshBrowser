@@ -1,0 +1,285 @@
+let copyTimer
+async function copyText(text){
+  const toast=$('#copied')
+  const host=document.querySelector('dialog[open]')||document.body
+  if(toast.parentNode!==host)host.append(toast)
+  try{
+    await navigator.clipboard.writeText(text)
+    toast.textContent='הטקסט הועתק'
+  }catch{
+    // Local file and non-secure browser contexts may lack async clipboard access.
+    const area=node('textarea')
+    area.value=text
+    host.append(area)
+    area.select()
+    const ok=document.execCommand('copy')
+    area.remove()
+    toast.textContent=ok?'הטקסט הועתק':'ההעתקה נכשלה'
+  }
+  toast.hidden=false
+  clearTimeout(copyTimer)
+  copyTimer=setTimeout(()=>toast.hidden=true,1700)
+}
+
+const Margins=(()=>{
+  const names={chananel:'רבנו חננאל',masoret:'מסורת הש״ס',ein:'עין משפט נר מצוה',verses:'פסוקים מלאים'}
+  const controls={}
+  const dialog=document.querySelector('#reading')
+  let data,layout
+  const enabled=k=>controls[k].checked&&data?.[k]?.length
+  function init(){
+    for(const [kind,title] of Object.entries(names)){
+      const label=node('label','vowels')
+      const input=node('input')
+      controls[kind]=input
+      input.type='checkbox'
+      input.id='margin-'+kind
+      input.checked=preference(input)!=='0'
+      input.onchange=()=>{
+        preference(input,Number(input.checked))
+        set(data)
+        size()
+        mark(selected?.anchor)
+      }
+      label.append(input,title,node('small'))
+      $('#margins .choices').append(label)
+    }
+    $('#allMargins').onclick=()=>show()
+    dialog.querySelector('button').onclick=()=>dialog.close()
+  }
+  function set(page){
+    data=page
+    const folio=paper.querySelector('.folio')
+    const sides=['left','right']
+    layout={left:[],right:[]}
+    for(const side of sides)folio.querySelector('.'+side).replaceChildren()
+    $('#allMargins').disabled=!data
+    for(const kind of Object.keys(names)){
+      const count=data?.[kind]?.length||0
+      controls[kind].parentNode.querySelector('small').textContent=count||'—'
+      if(!enabled(kind))continue
+      // Prefer the longest region carrying this heading. Unidentified headings
+      // share the measured outer column, never an existing main-text line.
+      const candidates=sides.flatMap(side=>(data.scan[side]?.regions||[])
+        .filter(region=>region.kind===kind).map(r=>({side,rows:r.rows})))
+      const best=candidates.sort((a,b)=>b.rows.length-a.rows.length)[0]
+      const outer=data.ref.endsWith('a')?'left':'right'
+      const side=best?.side||(['ein','chananel'].includes(kind)?outer:outer==='left'?'right':'left')
+      layout[side].push({kind,rows:best?.rows})
+    }
+    for(const side of sides){
+      const rail=data?.scan[side]
+      const width=rail?Math.max(42,Math.min(68,rail.end-rail.x)):54
+      const ratio=layout[side].length?(width+8)/bounds[2]:0
+      folio.style.setProperty('--'+side,ratio+'fr')
+      layout[side].sort((a,b)=>(a.rows?.[0]??Infinity)-(b.rows?.[0]??Infinity))
+    }
+  }
+  function related(item,anchor){
+    if(!anchor)return false
+    const n=Number(anchor.split(':')[1])
+    return item.anchors.some(ref=>{
+      if(ref===anchor)return true
+      const [page,range]=ref.split(':')
+      if(page!==anchor.split(':')[0]||!range)return false
+      const [a,b]=range.split('-').map(Number)
+      return n>=a&&n<=b
+    })
+  }
+  const symbol=group=>group.sign+(group.kind==='masoret'?')':'')
+  function explain(group){
+    const source={reviewed:'לפי הדפוס',scan:'זיהוי מהסריקה',quotation:'לפי לשון הפסוק',segment:'סימון משוחזר לפי הקטע'}
+    return names[group.kind]+' · '+symbol(group)+' · '+source[group.method]
+  }
+  function annotate(){
+    // Empty superscripts use generated content so copy, vocalization and word
+    // indices stay unchanged. Include their widths in the normal line fitter.
+    for(const el of sheet.querySelectorAll('.refSign'))el.remove()
+    if(!data?.signs?.length)return
+    const bases=new Map(entries.filter(e=>!e.k).map(e=>[e.i+1,e]))
+    for(const group of data.signs){
+      if(!enabled(group.kind))continue
+      const entry=bases.get(group.segment)
+      if(!entry)continue
+      const candidates=entry.elements.filter(el=>!el.chunk[8])
+      const chunk=candidates.find(el=>group.word>=el.chunk[4]&&group.word<el.chunk[5])
+      const word=chunk?.querySelector('[data-n="'+group.word+'"]')||candidates[0]?.querySelector('[data-n]')
+      if(!word)continue
+      const sup=node('sup','refSign '+group.kind)
+      sup.dataset.sign=symbol(group)
+      sup.title=explain(group)
+      sup.setAttribute('aria-label',sup.title)
+      sup.setAttribute('role','link')
+      sup.tabIndex=0
+      sup.onkeydown=event=>{
+        if(event.key==='Enter'||event.key===' '){
+          event.preventDefault()
+          event.stopPropagation()
+          sup.click()
+        }
+      }
+      sup.onclick=event=>{
+        event.stopPropagation()
+        choose(entry)
+        show(group.kind,data[group.kind][group.items[0]],group)
+      }
+      word.append(sup)
+    }
+  }
+  function mark(anchor){
+    if(!highlight.checked)anchor=null
+    for(const el of paper.querySelectorAll('.rail .source')){
+      el.classList.toggle('linked',el.segment?anchor===data.ref+':'+el.segment:related(el.record,anchor))
+    }
+  }
+  function caption(item){
+    return item.label?.replace('משנה תורה, הלכות ','רמב״ם ').replace('שולחן ערוך, ','שו״ע ')
+      .replace('ספר מצוות גדול, ','סמ״ג ').replace('אורח חיים','או״ח').replace('יורה דעה','יו״ד')
+      .replace('חושן משפט','חו״מ').replace('אבן העזר','אה״ע')||display(item.text)
+  }
+  function fit(scale,[,top,,height]){
+    if(!data)return
+    for(const side of ['left','right']){
+      const rail=paper.querySelector('.rail.'+side)
+      rail.replaceChildren()
+      const blocks=layout[side]
+      if(!blocks.length)continue
+      // Reserve a minimum for each heading. If OCR missed a heading, allocate
+      // the remaining strip in proportion to the printed rows and text length.
+      const min=Math.min(40,height/(blocks.length*2))
+      const weights=blocks.map(b=>b.rows?.length||Math.min(55,4+data[b.kind].reduce((n,x)=>n+caption(x).length,0)/18))
+      const total=weights.reduce((a,b)=>a+b)
+      let cursor=0
+      for(const [i,{kind,rows}] of blocks.entries()){
+        const remaining=blocks.length-i-1
+        const maxEnd=height-remaining*min
+        const estimated=blocks.some(b=>!b.rows)
+        const start=estimated?cursor:Math.min(maxEnd-min,Math.max(cursor,rows[0]-top))
+        const end=estimated?Math.min(maxEnd,start+min+(height-min*blocks.length)*weights[i]/total):
+          Math.min(maxEnd,Math.max(start+min,rows.at(-1)-top+6))
+        cursor=end
+        const box=node('section','marginBlock '+kind)
+        const steps=rows?.slice(1).map((v,j)=>v-rows[j]).filter(x=>x>4&&x<13).sort((a,b)=>a-b)
+        const pitch=steps?.[Math.floor(steps.length/2)]||7.3
+        Object.assign(box.style,{top:start*scale+'px',height:(end-start)*scale+'px',fontSize:Math.max(5,Math.min(8,pitch*.91))*scale+'px'})
+        const title=node('button','railTitle',names[kind]+(estimated?' ⁎':''))
+        title.title='לקריאת כל המקורות'+(estimated?' · מיקום משוער':'')
+        title.onclick=()=>show(kind)
+        box.append(title)
+        const body=node('div','railBody')
+        const groups=(data.signs||[]).filter(g=>g.kind===kind)
+        const listed=new Set()
+        function append(item,group,first){
+          const link=node('span','source',caption(item))
+          if(first&&group){
+            const marker=node('b','marker',symbol(group)+' ')
+            marker.title=explain(group)
+            link.prepend(marker)
+          }
+          link.record=item
+          link.segment=group?.segment
+          link.title=group?explain(group):names[kind]+' · לקריאה מלאה'
+          button(link,()=>{
+            const base=entries.find(r=>!r.k&&(group?r.i+1===group.segment:related(item,r.ref)))
+            if(base)choose(base)
+            show(kind,item,group)
+          })
+          body.append(link,' ')
+        }
+        for(const group of groups)group.items.forEach((index,i)=>{
+          listed.add(index)
+          append(data[kind][index],group,i===0)
+        })
+        data[kind].forEach((item,index)=>{
+          if(!listed.has(index)&&(kind!=='verses'||!groups.length))append(item)
+        })
+        box.append(body)
+        rail.append(box)
+      }
+    }
+    // Clamp at a whole baseline. A heading always opens every source even
+    // when the original margin is too short for the Sefaria wording.
+    const bodies=[...paper.querySelectorAll('.railBody')]
+    const heights=bodies.map(body=>{
+      if(body.scrollHeight<=body.clientHeight)return null
+      return Math.floor(body.getBoundingClientRect().height/parseFloat(getComputedStyle(body).lineHeight))
+    })
+    bodies.forEach((body,i)=>{
+      if(heights[i]===null)return
+      if(!heights[i])body.hidden=true
+      else body.style.webkitLineClamp=heights[i]
+    })
+    mark(selected?.anchor)
+  }
+  function show(kind,focus,group){
+    if(!data)return
+    const sources=dialog.querySelector('.sources')
+    sources.replaceChildren()
+    dialog.querySelector('h2').textContent=(names[kind]||'מקורות')+' · '+titles[data.ref]
+    let target
+    for(const key of kind?[kind]:Object.keys(names)){
+      if(!data[key]?.length)continue
+      if(!kind)sources.append(node('h3','',names[key]))
+      const records=group?group.items.map(i=>data[key][i]):data[key]
+      if(group)sources.append(node('h3','',explain(group)))
+      for(const item of records){
+        const card=node('section','sourceCard')
+        if(focus===item){target=card;if(highlight.checked)card.classList.add('linked')}
+        if(!group){
+          const index=data[key].indexOf(item)
+          const refs=(data.signs||[]).filter(g=>g.kind===key&&g.items.includes(index))
+          if(refs.length){
+            const badges=node('div','sourceSigns')
+            for(const g of refs){
+              const jump=node('button','copy',symbol(g))
+              jump.title=explain(g)
+              jump.onclick=()=>{
+                dialog.close()
+                const base=entries.find(e=>!e.k&&e.i+1===g.segment)
+                if(!base)return
+                choose(base)
+                const el=base.elements.find(line=>line.querySelector('[data-n="'+g.word+'"]'))
+                ;(el||base.elements[0])?.scrollIntoView({block:'center'})
+              }
+              badges.append(jump)
+            }
+            card.append(badges)
+          }
+        }
+        const text=[item.label,display(item.text||'')].filter(Boolean).join(' · ')
+        card.append(node('p','',text))
+        const copy=node('button','copy','העתקה')
+        copy.onclick=()=>copyText(text)
+        card.append(copy)
+        const anchor=entries.find(r=>!r.k&&(group?r.i+1===group.segment:related(item,r.ref)))
+        if(anchor){
+          const locate=node('button','copy',item.inferred?'התאמה משוערת בגמרא':'הצגה בגמרא')
+          locate.onclick=()=>{dialog.close();choose(anchor);anchor.elements[0]?.scrollIntoView({block:'center'})}
+          card.append(locate)
+        }
+        const dest=item.ref.split(':')[0]
+        if(titles[dest]){
+          const jump=node('button','copy','מעבר לעמוד')
+          jump.onclick=async()=>{
+            dialog.close()
+            await setPage(dest)
+            const r=entries.find(e=>!e.k&&e.ref===item.ref)
+            if(r){choose(r);r.elements[0]?.scrollIntoView({block:'center'})}
+          }
+          card.append(jump)
+        }
+        const external=node('a','copy','ספריא ↖')
+        external.target='_blank'
+        external.rel='noopener noreferrer'
+        external.href='https://www.sefaria.org/'+encodeURIComponent(item.ref.replaceAll(' ','_'))
+        card.append(external)
+        sources.append(card)
+      }
+    }
+    if(!sources.childElementCount)sources.append(node('p','','אין מקורות נוספים לעמוד זה'))
+    dialog.showModal()
+    sources.scrollTop=0
+    target?.scrollIntoView({block:'center'})
+  }
+  return {init,set,fit,mark,annotate}
+})()

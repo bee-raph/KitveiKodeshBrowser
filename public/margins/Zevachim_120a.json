@@ -1,0 +1,241 @@
+{
+ "ref": "Zevachim 120a",
+ "scan": {
+  "width": 626.2,
+  "height": 854.3,
+  "left": {
+   "x": 39.4,
+   "end": 109.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.2,
+      38.6,
+      52.8,
+      59.7,
+      66.5,
+      73.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      97.6,
+      107.7,
+      114.6,
+      121.4,
+      128.2,
+      135.3,
+      142.1,
+      148.9,
+      155.8,
+      162.6,
+      169.5,
+      176.3,
+      183.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.4,
+   "end": 584.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.6,
+      59.5,
+      66.3,
+      73.2,
+      80.0,
+      86.8,
+      93.7,
+      100.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 3:1",
+   "anchors": [
+    "Zevachim 120a:2"
+   ],
+   "label": "משנה תורה, הלכות מעילה ג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 3:7",
+   "anchors": [
+    "Zevachim 120a:2"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ג:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shir HaShirim Rabbah 5:15:1",
+   "anchors": [
+    "Zevachim 120a:9"
+   ],
+   "label": "שיר השירים רבה ה:טו:א"
+  },
+  {
+   "ref": "Chagigah 6b:11",
+   "anchors": [
+    "Zevachim 120a:11"
+   ],
+   "label": "חגיגה ו:"
+  },
+  {
+   "ref": "Tosefta Zevachim 13:7",
+   "anchors": [
+    "Zevachim 120a:13"
+   ],
+   "label": "תוספתא זבחים יג:ז"
+  },
+  {
+   "ref": "Tosefta Zevachim 13:8",
+   "anchors": [
+    "Zevachim 120a:14"
+   ],
+   "label": "תוספתא זבחים יג:ח"
+  },
+  {
+   "ref": "Sifra, Tzav, Section 6 1",
+   "anchors": [
+    "Zevachim 120a:16"
+   ],
+   "label": "ספרא א"
+  },
+  {
+   "ref": "Sifra, Tzav, Section 6 2",
+   "anchors": [
+    "Zevachim 120a:17-120b:1"
+   ],
+   "label": "ספרא ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "I Samuel 14:33",
+   "anchors": [
+    "Zevachim 120a:8"
+   ],
+   "text": "ויגידו לשאול לאמר הנה העם חטאים ליהוה לאכל על הדם ויאמר בגדתם גלו אלי היום אבן גדולה",
+   "label": "שמואל א יד:לג"
+  },
+  {
+   "ref": "I Samuel 14:34",
+   "anchors": [
+    "Zevachim 120a:9"
+   ],
+   "text": "ויאמר שאול פצו בעם ואמרתם להם הגישו אלי איש שורו ואיש שיהו ושחטתם בזה ואכלתם ולא תחטאו ליהוה לאכל אל הדם ויגשו כל העם איש שורו בידו הלילה וישחטו שם",
+   "label": "שמואל א יד:לד"
+  },
+  {
+   "ref": "Leviticus 1:6",
+   "anchors": [
+    "Zevachim 120a:11"
+   ],
+   "text": "והפשיט את העלה ונתח אתה לנתחיה",
+   "label": "ויקרא א:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 1,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

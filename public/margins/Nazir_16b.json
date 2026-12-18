@@ -1,0 +1,165 @@
+{
+ "ref": "Nazir 16b",
+ "scan": {
+  "width": 628.0,
+  "height": 848.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:8",
+   "anchors": [
+    "Nazir 16b:3",
+    "Nazir 16b:5"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:10",
+   "anchors": [
+    "Nazir 16b:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:י"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:7",
+   "anchors": [
+    "Nazir 16b:5",
+    "Nazir 16b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nazir 19a:10",
+   "anchors": [
+    "Nazir 16b:4"
+   ],
+   "label": "נזיר יט."
+  },
+  {
+   "ref": "Nedarim 18a:4",
+   "anchors": [
+    "Nazir 16b:5"
+   ],
+   "label": "נדרים יח."
+  },
+  {
+   "ref": "Tosefta Nazir 5:5",
+   "anchors": [
+    "Nazir 16b:7"
+   ],
+   "label": "תוספתא נזיר ה:ה"
+  },
+  {
+   "ref": "Tosefta Nazir 2:10",
+   "anchors": [
+    "Nazir 16b:7"
+   ],
+   "label": "תוספתא נזיר ב:י"
+  },
+  {
+   "ref": "Tosefta Nazir 2:9",
+   "anchors": [
+    "Nazir 16b:7"
+   ],
+   "label": "תוספתא נזיר ב:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:10",
+   "anchors": [
+    "Nazir 16b:3"
+   ],
+   "text": "וביום השמיני יבא שתי תרים או שני בני יונה אל הכהן אל פתח אהל מועד",
+   "label": "במדבר ו:י"
+  },
+  {
+   "ref": "Numbers 6:12",
+   "anchors": [
+    "Nazir 16b:4"
+   ],
+   "text": "והזיר ליהוה את ימי נזרו והביא כבש בן שנתו לאשם והימים הראשנים יפלו כי טמא נזרו",
+   "label": "במדבר ו:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

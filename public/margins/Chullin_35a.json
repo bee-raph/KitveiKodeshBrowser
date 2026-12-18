@@ -1,0 +1,199 @@
+{
+ "ref": "Chullin 35a",
+ "scan": {
+  "width": 618.5,
+  "height": 849.1,
+  "left": {
+   "x": 45.4,
+   "end": 101.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.8,
+      41.7,
+      55.2,
+      62.6,
+      70.0,
+      77.4,
+      84.7,
+      92.1,
+      99.5,
+      106.9,
+      114.3,
+      121.6,
+      129.0,
+      136.4,
+      166.1,
+      175.8,
+      183.2,
+      190.6,
+      198.0,
+      205.3,
+      212.7,
+      220.1,
+      227.5,
+      234.9,
+      242.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.8,
+   "end": 584.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.0,
+      55.2,
+      62.8,
+      70.3,
+      77.9,
+      85.5,
+      93.0,
+      100.6,
+      108.1,
+      115.7,
+      123.3,
+      130.8,
+      138.4,
+      145.9,
+      153.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Shabbat 14a:1",
+   "anchors": [
+    "Chullin 35a:5"
+   ],
+   "label": "שבת יד."
+  },
+  {
+   "ref": "Sotah 30a:6-7",
+   "anchors": [
+    "Chullin 35a:5"
+   ],
+   "label": "סוטה ל."
+  },
+  {
+   "ref": "Mishnah Tahorot 2:2",
+   "anchors": [
+    "Chullin 35a:5"
+   ],
+   "label": "משנה טהרות ב:ב"
+  },
+  {
+   "ref": "Mishnah Chagigah 2:7",
+   "anchors": [
+    "Chullin 35a:7"
+   ],
+   "label": "משנה חגיגה ב:ז"
+  },
+  {
+   "ref": "Chagigah 18b:3",
+   "anchors": [
+    "Chullin 35a:7"
+   ],
+   "label": "חגיגה יח:"
+  },
+  {
+   "ref": "Chagigah 19b:3",
+   "anchors": [
+    "Chullin 35a:7"
+   ],
+   "label": "חגיגה יט:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:11",
+   "anchors": [
+    "Chullin 35a:2"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:12",
+   "anchors": [
+    "Chullin 35a:2"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 13:1",
+   "anchors": [
+    "Chullin 35a:7"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 10:1",
+   "anchors": [
+    "Chullin 35a:7"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב י:א"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 12:4",
+   "anchors": [
+    "Chullin 35a:7"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יב:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

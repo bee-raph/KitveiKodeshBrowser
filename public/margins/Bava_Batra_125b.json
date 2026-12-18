@@ -1,0 +1,166 @@
+{
+ "ref": "Bava Batra 125b",
+ "scan": {
+  "width": 623.5,
+  "height": 855.7,
+  "left": {
+   "x": 35.6,
+   "end": 91.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.0,
+      51.9,
+      58.7,
+      65.6,
+      72.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.3,
+   "end": 574.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.5,
+      38.1,
+      52.1,
+      58.7,
+      65.7,
+      72.4,
+      79.2,
+      85.9,
+      93.1,
+      99.8,
+      106.4,
+      113.1,
+      120.3,
+      126.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 12:12",
+   "anchors": [
+    "Bava Batra 125b:3"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה יב:יב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 248",
+   "anchors": [
+    "Bava Batra 125b:3"
+   ],
+   "label": "טור, חושן משפט רמח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 248:9",
+   "anchors": [
+    "Bava Batra 125b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רמח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:11",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 90",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "טור, אבן העזר צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:1",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:א"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 3:9",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "משנה תורה, הלכות נחלות ג:ט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 278",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "טור, חושן משפט רעח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:3",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 3:5",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "משנה תורה, הלכות נחלות ג:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:7",
+   "anchors": [
+    "Bava Batra 125b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  }
+ ]
+}

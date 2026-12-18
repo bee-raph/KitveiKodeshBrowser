@@ -1,0 +1,241 @@
+{
+ "ref": "Ketubot 91b",
+ "scan": {
+  "width": 623.0,
+  "height": 844.9,
+  "left": {
+   "x": 42.3,
+   "end": 106.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.6,
+      50.4,
+      57.6,
+      64.8,
+      72.0,
+      79.2,
+      86.4,
+      93.6,
+      100.8,
+      108.0,
+      115.2,
+      122.4,
+      129.6,
+      136.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.1,
+   "end": 582.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.7,
+      37.4,
+      49.8,
+      57.0,
+      64.2,
+      72.0,
+      79.2,
+      86.4,
+      93.6,
+      100.8,
+      108.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 18:9",
+   "anchors": [
+    "Ketubot 91b:3",
+    "Ketubot 91b:8"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה יח:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Ketubot 91b:3",
+    "Ketubot 91b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 114",
+   "anchors": [
+    "Ketubot 91b:3",
+    "Ketubot 91b:8"
+   ],
+   "label": "טור, חושן משפט קיד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 114:3",
+   "anchors": [
+    "Ketubot 91b:3",
+    "Ketubot 91b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט קיד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 18:10",
+   "anchors": [
+    "Ketubot 91b:9",
+    "Ketubot 91b:15"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה יח:י"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 107",
+   "anchors": [
+    "Ketubot 91b:9",
+    "Ketubot 91b:15"
+   ],
+   "label": "טור, חושן משפט קז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 107:6",
+   "anchors": [
+    "Ketubot 91b:9",
+    "Ketubot 91b:15"
+   ],
+   "label": "שולחן ערוך, חושן משפט קז:ו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 105",
+   "anchors": [
+    "Ketubot 91b:16"
+   ],
+   "label": "טור, אבן העזר קה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 105:7",
+   "anchors": [
+    "Ketubot 91b:16"
+   ],
+   "label": "שולחן ערוך, אבן העזר קה:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 109b:11-12",
+   "anchors": [
+    "Ketubot 91b:11"
+   ],
+   "label": "כתובות קט:"
+  },
+  {
+   "ref": "Pesachim 31a:3",
+   "anchors": [
+    "Ketubot 91b:18-92a:1"
+   ],
+   "label": "פסחים לא."
+  },
+  {
+   "ref": "Bava Metzia 14a:10",
+   "anchors": [
+    "Ketubot 91b:18-92a:1"
+   ],
+   "label": "בבא מציעא יד."
+  },
+  {
+   "ref": "Bava Kamma 8b:17",
+   "anchors": [
+    "Ketubot 91b:18-92a:1"
+   ],
+   "label": "בבא קמא ח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

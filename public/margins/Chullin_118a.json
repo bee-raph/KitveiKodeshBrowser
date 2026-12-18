@@ -1,0 +1,305 @@
+{
+ "ref": "Chullin 118a",
+ "scan": {
+  "width": 628.0,
+  "height": 852.7,
+  "left": {
+   "x": 48.8,
+   "end": 106.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.7,
+      42.3,
+      55.4,
+      62.8,
+      70.7,
+      78.2,
+      85.6,
+      93.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.8,
+   "end": 590.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      55.7,
+      63.5,
+      70.9,
+      78.2,
+      85.6,
+      93.0,
+      100.4,
+      107.8,
+      115.1,
+      122.5,
+      131.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      159.2,
+      169.5,
+      177.1,
+      184.7,
+      192.2,
+      199.8,
+      207.3,
+      214.9,
+      222.3,
+      229.7,
+      237.0,
+      244.4,
+      251.3,
+      279.8,
+      290.5,
+      298.2,
+      305.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Oktzin 1:1",
+   "anchors": [
+    "Chullin 118a:6"
+   ],
+   "label": "משנה עוקצים א:א"
+  },
+  {
+   "ref": "Bava Metzia 61a:11",
+   "anchors": [
+    "Chullin 118a:20-21"
+   ],
+   "label": "בבא מציעא סא."
+  },
+  {
+   "ref": "Kiddushin 5a:12",
+   "anchors": [
+    "Chullin 118a:20-21"
+   ],
+   "label": "קידושין ה."
+  },
+  {
+   "ref": "Chullin 120a:27",
+   "anchors": [
+    "Chullin 118a:20-21"
+   ],
+   "label": "חולין קכ."
+  },
+  {
+   "ref": "Bekhorot 43a:19",
+   "anchors": [
+    "Chullin 118a:20-21"
+   ],
+   "label": "בכורות מג."
+  },
+  {
+   "ref": "Kiddushin 41b:7-8",
+   "anchors": [
+    "Chullin 118a:20-21"
+   ],
+   "label": "קידושין מא:"
+  },
+  {
+   "ref": "Zevachim 50a:6-7",
+   "anchors": [
+    "Chullin 118a:24-25"
+   ],
+   "label": "זבחים נ."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:7",
+   "anchors": [
+    "Chullin 118a:2"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:11",
+   "anchors": [
+    "Chullin 118a:4"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 5:5",
+   "anchors": [
+    "Chullin 118a:5",
+    "Chullin 118a:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ה:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:39",
+   "anchors": [
+    "Chullin 118a:8",
+    "Chullin 118a:1"
+   ],
+   "text": "וכי ימות מן הבהמה אשר היא לכם לאכלה הנגע בנבלתה יטמא עד הערב",
+   "label": "ויקרא יא:לט"
+  },
+  {
+   "ref": "Leviticus 11:24",
+   "anchors": [
+    "Chullin 118a:1"
+   ],
+   "text": "ולאלה תטמאו כל הנגע בנבלתם יטמא עד הערב",
+   "label": "ויקרא יא:כד"
+  },
+  {
+   "ref": "Leviticus 11:38",
+   "anchors": [
+    "Chullin 118a:7"
+   ],
+   "text": "וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם",
+   "label": "ויקרא יא:לח"
+  },
+  {
+   "ref": "Leviticus 11:37-38",
+   "anchors": [
+    "Chullin 118a:10"
+   ],
+   "text": "וכי יפל מנבלתם על כל זרע זרוע אשר יזרע טהור הוא וכי יתן מים על זרע ונפל מנבלתם עליו טמא הוא לכם",
+   "label": "ויקרא יא:לז-לח"
+  },
+  {
+   "ref": "Leviticus 11:35",
+   "anchors": [
+    "Chullin 118a:14"
+   ],
+   "text": "וכל אשר יפל מנבלתם עליו יטמא תנור וכירים יתץ טמאים הם וטמאים יהיו לכם",
+   "label": "ויקרא יא:לה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 24,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 4,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 8,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 14,
+   "word": 3,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  }
+ ]
+}

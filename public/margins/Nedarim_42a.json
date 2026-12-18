@@ -1,0 +1,149 @@
+{
+ "ref": "Nedarim 42a",
+ "scan": {
+  "width": 626.2,
+  "height": 854.3,
+  "left": {
+   "x": 47.0,
+   "end": 104.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.0,
+      42.8,
+      56.3,
+      63.8,
+      71.4,
+      78.9,
+      86.5,
+      94.1,
+      101.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.3,
+   "end": 587.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.8,
+      55.9,
+      63.3,
+      70.7,
+      78.0,
+      95.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 6:13",
+   "anchors": [
+    "Nedarim 42a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ו:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 6:15",
+   "anchors": [
+    "Nedarim 42a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ו:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 5:6",
+   "anchors": [
+    "Nedarim 42a:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 42a:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 216",
+   "anchors": [
+    "Nedarim 42a:6"
+   ],
+   "label": "טור, יורה דעה רטז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 216:7",
+   "anchors": [
+    "Nedarim 42a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטז:ז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 223",
+   "anchors": [
+    "Nedarim 42a:6"
+   ],
+   "label": "טור, יורה דעה רכג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 223:2",
+   "anchors": [
+    "Nedarim 42a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכג:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 2:8",
+   "anchors": [
+    "Nedarim 42a:1"
+   ],
+   "label": "תוספתא נדרים ב:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

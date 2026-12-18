@@ -1,0 +1,218 @@
+{
+ "ref": "Nedarim 48a",
+ "scan": {
+  "width": 628.6,
+  "height": 855.2,
+  "left": {
+   "x": 49.7,
+   "end": 110.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.4,
+      42.4,
+      54.3,
+      61.9,
+      69.5,
+      77.2,
+      84.8,
+      92.3,
+      99.9,
+      107.4,
+      115.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.7,
+   "end": 593.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.8,
+      54.5,
+      61.9,
+      69.3,
+      76.7,
+      84.0,
+      91.4,
+      98.8,
+      106.2,
+      113.6,
+      120.9,
+      128.3,
+      135.7,
+      143.1,
+      150.5,
+      157.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 7:2",
+   "anchors": [
+    "Nedarim 48a:1",
+    "Nedarim 48a:3",
+    "Nedarim 48a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:3",
+   "anchors": [
+    "Nedarim 48a:1",
+    "Nedarim 48a:3",
+    "Nedarim 48a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 48a:1",
+    "Nedarim 48a:3",
+    "Nedarim 48a:2",
+    "Nedarim 48a:6",
+    "Nedarim 48a:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 224",
+   "anchors": [
+    "Nedarim 48a:1",
+    "Nedarim 48a:3",
+    "Nedarim 48a:2"
+   ],
+   "label": "טור, יורה דעה רכד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 224:1",
+   "anchors": [
+    "Nedarim 48a:1",
+    "Nedarim 48a:3",
+    "Nedarim 48a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:14",
+   "anchors": [
+    "Nedarim 48a:6",
+    "Nedarim 48a:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:יד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 221",
+   "anchors": [
+    "Nedarim 48a:6",
+    "Nedarim 48a:7"
+   ],
+   "label": "טור, יורה דעה רכא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 221:9",
+   "anchors": [
+    "Nedarim 48a:6",
+    "Nedarim 48a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכא:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 134a:3-5",
+   "anchors": [
+    "Nedarim 48a:6-7"
+   ],
+   "label": "בבא בתרא קלד."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

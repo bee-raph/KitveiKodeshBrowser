@@ -1,0 +1,139 @@
+{
+ "ref": "Nazir 21a",
+ "scan": {
+  "width": 630.6,
+  "height": 850.0,
+  "left": {
+   "x": 43.1,
+   "end": 100.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      40.8,
+      56.2,
+      63.8,
+      71.3,
+      78.8,
+      86.4,
+      93.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.4,
+   "end": 583.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.6,
+      56.2,
+      63.8,
+      71.3,
+      78.8,
+      86.4,
+      93.9,
+      122.1,
+      131.8,
+      139.3,
+      146.9,
+      154.4,
+      162.0,
+      169.5,
+      177.1,
+      184.6,
+      192.1,
+      199.7,
+      207.2,
+      214.9,
+      222.5,
+      230.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 4:9",
+   "anchors": [
+    "Nazir 21a:11"
+   ],
+   "label": "משנה תורה, הלכות נדרים ד:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nazir 21a:11"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 229",
+   "anchors": [
+    "Nazir 21a:11"
+   ],
+   "label": "טור, יורה דעה רכט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 229:3",
+   "anchors": [
+    "Nazir 21a:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:4",
+   "anchors": [
+    "Nazir 21a:11"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 66a:4",
+   "anchors": [
+    "Nazir 21a:11"
+   ],
+   "label": "נדרים סו."
+  },
+  {
+   "ref": "Mishnah Nedarim 9:7",
+   "anchors": [
+    "Nazir 21a:11"
+   ],
+   "label": "משנה נדרים ט:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

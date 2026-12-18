@@ -1,0 +1,247 @@
+{
+ "ref": "Zevachim 110b",
+ "scan": {
+  "width": 625.3,
+  "height": 852.7,
+  "left": {
+   "x": 42.1,
+   "end": 109.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.9,
+      54.8,
+      61.7,
+      68.5,
+      75.3,
+      82.2,
+      89.0,
+      95.9,
+      102.7,
+      109.5,
+      116.4,
+      123.2,
+      130.1,
+      136.9,
+      143.7,
+      150.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      175.0,
+      185.0,
+      191.8,
+      198.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.3,
+   "end": 585.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.7,
+      41.6,
+      55.0,
+      61.8,
+      68.7,
+      75.5,
+      82.5,
+      89.4,
+      96.2,
+      103.1,
+      109.9,
+      116.7,
+      123.6,
+      130.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 34a:2",
+   "anchors": [
+    "Zevachim 110b"
+   ],
+   "label": "סוכה לד."
+  },
+  {
+   "ref": "Sukkah 44a:5",
+   "anchors": [
+    "Zevachim 110b",
+    "Zevachim 110b:6"
+   ],
+   "label": "סוכה מד."
+  },
+  {
+   "ref": "Zevachim 42a:5",
+   "anchors": [
+    "Zevachim 110b:2-3"
+   ],
+   "label": "זבחים מב."
+  },
+  {
+   "ref": "Taanit 2b:16",
+   "anchors": [
+    "Zevachim 110b:4"
+   ],
+   "label": "תענית ב:"
+  },
+  {
+   "ref": "Meilah 13b:7-9",
+   "anchors": [
+    "Zevachim 110b:4"
+   ],
+   "label": "מעילה יג:"
+  },
+  {
+   "ref": "Moed Katan 3b:11",
+   "anchors": [
+    "Zevachim 110b:6"
+   ],
+   "label": "מועד קטן ג:"
+  },
+  {
+   "ref": "Taanit 3a:7",
+   "anchors": [
+    "Zevachim 110b:6"
+   ],
+   "label": "תענית ג."
+  },
+  {
+   "ref": "Sukkah 34a:2-3",
+   "anchors": [
+    "Zevachim 110b:6-7"
+   ],
+   "label": "סוכה לד."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 19:3",
+   "anchors": [
+    "Zevachim 110b:1",
+    "Zevachim 110b:2",
+    "Zevachim 110b:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 3:5",
+   "anchors": [
+    "Zevachim 110b:6"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ג:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 7:20",
+   "anchors": [
+    "Zevachim 110b:6"
+   ],
+   "label": "משנה תורה, הלכות שופר וסוכה ולולב ז:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 10:6",
+   "anchors": [
+    "Zevachim 110b:6"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין י:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 29:31",
+   "anchors": [
+    "Zevachim 110b:4"
+   ],
+   "text": "ושעיר חטאת אחד מלבד עלת התמיד מנחתה ונסכיה",
+   "label": "במדבר כט:לא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

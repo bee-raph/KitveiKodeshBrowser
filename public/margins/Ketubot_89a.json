@@ -1,0 +1,224 @@
+{
+ "ref": "Ketubot 89a",
+ "scan": {
+  "width": 624.2,
+  "height": 850.9,
+  "left": {
+   "x": 49.1,
+   "end": 111.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.9,
+      42.6,
+      55.2,
+      62.4,
+      69.6,
+      77.3,
+      84.5,
+      91.7,
+      98.9,
+      106.7,
+      113.9,
+      121.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.8,
+   "end": 599.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.4,
+      54.7,
+      61.9,
+      69.1,
+      76.3,
+      83.5,
+      90.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 9:24",
+   "anchors": [
+    "Ketubot 89a:2",
+    "Ketubot 89a:3"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ט:כד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 281",
+   "anchors": [
+    "Ketubot 89a:2",
+    "Ketubot 89a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רפא"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 67",
+   "anchors": [
+    "Ketubot 89a:2",
+    "Ketubot 89a:3"
+   ],
+   "label": "טור, חושן משפט סז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 67:33",
+   "anchors": [
+    "Ketubot 89a:2",
+    "Ketubot 89a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט סז:לג"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:28",
+   "anchors": [
+    "Ketubot 89a:6",
+    "Ketubot 89a:7"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:כח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 89a:6",
+    "Ketubot 89a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 100",
+   "anchors": [
+    "Ketubot 89a:6",
+    "Ketubot 89a:7",
+    "Ketubot 89a:11"
+   ],
+   "label": "טור, אבן העזר ק"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:9",
+   "anchors": [
+    "Ketubot 89a:6",
+    "Ketubot 89a:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר ק:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:12",
+   "anchors": [
+    "Ketubot 89a:6",
+    "Ketubot 89a:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר ק:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:26",
+   "anchors": [
+    "Ketubot 89a:11"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:כו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:11",
+   "anchors": [
+    "Ketubot 89a:11"
+   ],
+   "label": "שולחן ערוך, אבן העזר ק:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 37b:7",
+   "anchors": [
+    "Ketubot 89a:2"
+   ],
+   "label": "גיטין לז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

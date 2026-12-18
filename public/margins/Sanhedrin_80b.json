@@ -1,0 +1,208 @@
+{
+ "ref": "Sanhedrin 80b",
+ "scan": {
+  "width": 625.7,
+  "height": 851.9,
+  "left": {
+   "x": 35.3,
+   "end": 94.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.2,
+      66.2,
+      73.3,
+      80.6,
+      87.8,
+      95.0,
+      102.2,
+      109.4,
+      116.6,
+      123.8,
+      131.0,
+      138.2,
+      145.3,
+      152.5,
+      159.7,
+      167.0,
+      174.2,
+      181.4,
+      188.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.5,
+   "end": 574.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      43.4,
+      53.9,
+      66.2,
+      73.4,
+      80.6,
+      88.2,
+      95.3,
+      102.7,
+      109.9,
+      117.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 7:14",
+   "anchors": [
+    "Sanhedrin 80b:1"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ז:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 45",
+   "anchors": [
+    "Sanhedrin 80b:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין מה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 242",
+   "anchors": [
+    "Sanhedrin 80b:1"
+   ],
+   "label": "טור, יורה דעה רמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 242:11",
+   "anchors": [
+    "Sanhedrin 80b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רמב:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 11:12",
+   "anchors": [
+    "Sanhedrin 80b:2"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יא:יב"
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 12:2",
+   "anchors": [
+    "Sanhedrin 80b:4"
+   ],
+   "label": "משנה תורה, הלכות סנהדרין והעונשין המסורין להם יב:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Sanhedrin 11:1",
+   "anchors": [
+    "Sanhedrin 80b:4"
+   ],
+   "label": "תוספתא סנהדרין יא:א"
+  },
+  {
+   "ref": "Sanhedrin 8b:3-5",
+   "anchors": [
+    "Sanhedrin 80b:4"
+   ],
+   "label": "סנהדרין ח:"
+  },
+  {
+   "ref": "Kiddushin 32a:9-13",
+   "anchors": [
+    "Sanhedrin 80b:6-81a:1"
+   ],
+   "label": "קידושין לב."
+  },
+  {
+   "ref": "Mishnah Sanhedrin 9:3",
+   "anchors": [
+    "Sanhedrin 80b:8"
+   ],
+   "label": "משנה סנהדרין ט:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 15:32-36",
+   "anchors": [
+    "Sanhedrin 80b:5"
+   ],
+   "text": "ויהיו בני ישראל במדבר וימצאו איש מקשש עצים ביום השבת ויקריבו אתו המצאים אתו מקשש עצים אל משה ואל אהרן ואל כל העדה ויניחו אתו במשמר כי לא פרש מה יעשה לו ויאמר יהוה אל משה מות יומת האיש רגום אתו באבנים כל העדה מחוץ למחנה ויציאו אתו כל העדה אל מחוץ למחנה וירגמו אתו באבנים וימת כאשר צוה יהוה את משה",
+   "label": "במדבר טו:לב-לו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 3,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 4,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 25,
+   "items": [
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

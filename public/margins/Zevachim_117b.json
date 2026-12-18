@@ -1,0 +1,151 @@
+{
+ "ref": "Zevachim 117b",
+ "scan": {
+  "width": 625.9,
+  "height": 853.9,
+  "left": {
+   "x": 42.5,
+   "end": 106.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      52.3,
+      59.1,
+      66.0,
+      72.8,
+      79.6,
+      86.5,
+      93.3,
+      100.2,
+      107.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.2,
+   "end": 583.3,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      36.8,
+      52.1,
+      58.9,
+      65.8,
+      72.8,
+      79.6,
+      86.5,
+      93.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 114a:12",
+   "anchors": [
+    "Zevachim 117b:2-3"
+   ],
+   "label": "זבחים קיד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 12:8",
+   "anchors": [
+    "Zevachim 117b:2",
+    "Zevachim 117b:10"
+   ],
+   "text": "לא תעשון ככל אשר אנחנו עשים פה היום איש כל הישר בעיניו",
+   "label": "דברים יב:ח"
+  },
+  {
+   "ref": "Leviticus 7:34",
+   "anchors": [
+    "Zevachim 117b:6"
+   ],
+   "text": "כי את חזה התנופה ואת שוק התרומה לקחתי מאת בני ישראל מזבחי שלמיהם ואתן אתם לאהרן הכהן ולבניו לחק עולם מאת בני ישראל",
+   "label": "ויקרא ז:לד"
+  },
+  {
+   "ref": "Leviticus 7:14",
+   "anchors": [
+    "Zevachim 117b:6"
+   ],
+   "text": "והקריב ממנו אחד מכל קרבן תרומה ליהוה לכהן הזרק את דם השלמים לו יהיה",
+   "label": "ויקרא ז:יד"
+  },
+  {
+   "ref": "Numbers 6:19-20",
+   "anchors": [
+    "Zevachim 117b:6"
+   ],
+   "text": "ולקח הכהן את הזרע בשלה מן האיל וחלת מצה אחת מן הסל ורקיק מצה אחד ונתן על כפי הנזיר אחר התגלחו את נזרו והניף אותם הכהן תנופה לפני יהוה קדש הוא לכהן על חזה התנופה ועל שוק התרומה ואחר ישתה הנזיר יין",
+   "label": "במדבר ו:יט-כ"
+  },
+  {
+   "ref": "Judges 17:6",
+   "anchors": [
+    "Zevachim 117b:10"
+   ],
+   "text": "בימים ההם אין מלך בישראל איש הישר בעיניו יעשה",
+   "label": "שופטים יז:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 15,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 5,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 10,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

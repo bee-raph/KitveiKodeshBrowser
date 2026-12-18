@@ -1,0 +1,256 @@
+{
+ "ref": "Zevachim 7a",
+ "scan": {
+  "width": 628.1,
+  "height": 851.1,
+  "left": {
+   "x": 40.4,
+   "end": 103.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.0,
+      35.2,
+      49.4,
+      56.4,
+      63.2,
+      70.1,
+      76.9,
+      83.7,
+      90.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      114.4,
+      124.6,
+      131.5,
+      138.3,
+      145.1,
+      151.9,
+      158.8,
+      165.6,
+      172.6,
+      179.4,
+      186.2,
+      193.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.3,
+   "end": 579.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.2,
+      49.9,
+      56.4,
+      63.4,
+      70.4,
+      77.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:11",
+   "anchors": [
+    "Zevachim 7a:1"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 15:13",
+   "anchors": [
+    "Zevachim 7a:7"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טו:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 15:7",
+   "anchors": [
+    "Zevachim 7a:11"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 15:8",
+   "anchors": [
+    "Zevachim 7a:11"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טו:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 15:9",
+   "anchors": [
+    "Zevachim 7a:16"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טו:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 15:14",
+   "anchors": [
+    "Zevachim 7a:16"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טו:יד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 4a:19",
+   "anchors": [
+    "Zevachim 7a:7"
+   ],
+   "label": "זבחים ד."
+  },
+  {
+   "ref": "Zevachim 9b:22",
+   "anchors": [
+    "Zevachim 7a:14"
+   ],
+   "label": "זבחים ט:"
+  },
+  {
+   "ref": "Zevachim 3b:11",
+   "anchors": [
+    "Zevachim 7a:18"
+   ],
+   "label": "זבחים ג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 7:15",
+   "anchors": [
+    "Zevachim 7a:7"
+   ],
+   "text": "ובשר זבח תודת שלמיו ביום קרבנו יאכל לא יניח ממנו עד בקר",
+   "label": "ויקרא ז:טו"
+  },
+  {
+   "ref": "Leviticus 4:33",
+   "anchors": [
+    "Zevachim 7a:13"
+   ],
+   "text": "וסמך את ידו על ראש החטאת ושחט אתה לחטאת במקום אשר ישחט את העלה",
+   "label": "ויקרא ד:לג"
+  },
+  {
+   "ref": "Leviticus 4:26",
+   "anchors": [
+    "Zevachim 7a:15"
+   ],
+   "text": "ואת כל חלבו יקטיר המזבחה כחלב זבח השלמים וכפר עליו הכהן מחטאתו ונסלח לו",
+   "label": "ויקרא ד:כו"
+  },
+  {
+   "ref": "Leviticus 4:35",
+   "anchors": [
+    "Zevachim 7a:15"
+   ],
+   "text": "ואת כל חלבה יסיר כאשר יוסר חלב הכשב מזבח השלמים והקטיר הכהן אתם המזבחה על אשי יהוה וכפר עליו הכהן על חטאתו אשר חטא ונסלח לו",
+   "label": "ויקרא ד:לה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 13,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

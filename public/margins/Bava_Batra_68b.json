@@ -1,0 +1,228 @@
+{
+ "ref": "Bava Batra 68b",
+ "scan": {
+  "width": 619.6,
+  "height": 848.9,
+  "left": {
+   "x": 34.2,
+   "end": 90.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.7,
+      54.5,
+      61.1,
+      67.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      91.8,
+      102.0,
+      108.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.1,
+   "end": 572.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.3,
+      42.1,
+      54.3,
+      61.1,
+      68.3,
+      75.2,
+      82.0,
+      88.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 26:1",
+   "anchors": [
+    "Bava Batra 68b:5",
+    "Bava Batra 68b:7",
+    "Bava Batra 68b:8"
+   ],
+   "label": "משנה תורה, הלכות מכירה כו:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 68b:5",
+    "Bava Batra 68b:7",
+    "Bava Batra 68b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 215",
+   "anchors": [
+    "Bava Batra 68b:5",
+    "Bava Batra 68b:7",
+    "Bava Batra 68b:8",
+    "Bava Batra 68b:9"
+   ],
+   "label": "טור, חושן משפט רטו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 215:4",
+   "anchors": [
+    "Bava Batra 68b:5",
+    "Bava Batra 68b:7",
+    "Bava Batra 68b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט רטו:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 26:2",
+   "anchors": [
+    "Bava Batra 68b:9"
+   ],
+   "label": "משנה תורה, הלכות מכירה כו:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 215:5",
+   "anchors": [
+    "Bava Batra 68b:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט רטו:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Batra 3:5",
+   "anchors": [
+    "Bava Batra 68b:3"
+   ],
+   "label": "תוספתא בבא בתרא ג:ה"
+  },
+  {
+   "ref": "Bava Batra 78b:6",
+   "anchors": [
+    "Bava Batra 68b:5"
+   ],
+   "label": "בבא בתרא עח:"
+  },
+  {
+   "ref": "Bava Batra 65a:11-65b:1",
+   "anchors": [
+    "Bava Batra 68b:10"
+   ],
+   "label": "בבא בתרא סה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Job 5:10",
+   "anchors": [
+    "Bava Batra 68b:1"
+   ],
+   "text": "הנתן מטר על פני ארץ ושלח מים על פני חוצות",
+   "label": "איוב ה:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 27,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

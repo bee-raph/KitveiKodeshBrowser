@@ -1,0 +1,189 @@
+{
+ "ref": "Gittin 12b",
+ "scan": {
+  "width": 629.5,
+  "height": 849.1,
+  "left": {
+   "x": 41.3,
+   "end": 97.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      55.5,
+      62.9,
+      70.3,
+      77.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.8,
+   "end": 584.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.6,
+      42.5,
+      55.9,
+      63.4,
+      71.0,
+      78.5,
+      86.1,
+      93.6,
+      101.3,
+      108.9,
+      116.4,
+      124.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:19",
+   "anchors": [
+    "Gittin 12b:3"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 70",
+   "anchors": [
+    "Gittin 12b:8",
+    "Gittin 12b:12"
+   ],
+   "label": "ספר מצוות גדול, עשין ע"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 267",
+   "anchors": [
+    "Gittin 12b:8",
+    "Gittin 12b:12"
+   ],
+   "label": "טור, יורה דעה רסז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 424:3",
+   "anchors": [
+    "Gittin 12b:8",
+    "Gittin 12b:12"
+   ],
+   "label": "שולחן ערוך, חושן משפט תכד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 4:10",
+   "anchors": [
+    "Gittin 12b:12",
+    "Gittin 12b:8"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ד:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:21",
+   "anchors": [
+    "Gittin 12b:12",
+    "Gittin 12b:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:כא"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 424",
+   "anchors": [
+    "Gittin 12b:12",
+    "Gittin 12b:8"
+   ],
+   "label": "טור, חושן משפט תכד"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 6:1",
+   "anchors": [
+    "Gittin 12b:14"
+   ],
+   "label": "משנה תורה, הלכות תרומות ו:א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Gittin 12b:14"
+   ],
+   "label": "טור, יורה דעה שלא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 1:10",
+   "anchors": [
+    "Gittin 12b:13-14"
+   ],
+   "label": "תוספתא גיטין א:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 6,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

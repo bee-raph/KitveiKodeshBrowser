@@ -1,0 +1,203 @@
+{
+ "ref": "Yevamot 85b",
+ "scan": {
+  "width": 629.6,
+  "height": 853.9,
+  "left": {
+   "x": 47.0,
+   "end": 105.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.6,
+      55.0,
+      62.6,
+      70.1,
+      77.7,
+      85.2,
+      92.8,
+      100.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.0,
+   "end": 589.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.4,
+      41.5,
+      54.3,
+      62.0,
+      69.6,
+      77.1,
+      84.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 24:4",
+   "anchors": [
+    "Yevamot 85b:2"
+   ],
+   "label": "משנה תורה, הלכות אישות כד:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 1:2",
+   "anchors": [
+    "Yevamot 85b:13"
+   ],
+   "label": "משנה תורה, הלכות מעשרות א:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 138",
+   "anchors": [
+    "Yevamot 85b:13"
+   ],
+   "label": "ספר מצוות גדול, עשין קלח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Ta'anit 2:7",
+   "anchors": [
+    "Yevamot 85b:2"
+   ],
+   "label": "תוספתא תענית ב:ז"
+  },
+  {
+   "ref": "Megillat Ta'anit, Shevat 3",
+   "anchors": [
+    "Yevamot 85b:2"
+   ],
+   "label": "מגילת תענית ג"
+  },
+  {
+   "ref": "Rosh Hashanah 19a:3",
+   "anchors": [
+    "Yevamot 85b:2"
+   ],
+   "label": "ראש השנה יט."
+  },
+  {
+   "ref": "Taanit 17b:12",
+   "anchors": [
+    "Yevamot 85b:2"
+   ],
+   "label": "תענית יז:"
+  },
+  {
+   "ref": "Avodah Zarah 44b:14",
+   "anchors": [
+    "Yevamot 85b:7"
+   ],
+   "label": "עבודה זרה מד:"
+  },
+  {
+   "ref": "Yevamot 61b:7",
+   "anchors": [
+    "Yevamot 85b:10"
+   ],
+   "label": "יבמות סא:"
+  },
+  {
+   "ref": "Chullin 131b:9-10",
+   "anchors": [
+    "Yevamot 85b:13-86a:1"
+   ],
+   "label": "חולין קלא:"
+  },
+  {
+   "ref": "Bava Batra 81b:6",
+   "anchors": [
+    "Yevamot 85b:13-86a:1"
+   ],
+   "label": "בבא בתרא פא:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 18:24",
+   "anchors": [
+    "Yevamot 85b:11",
+    "Yevamot 85b:13"
+   ],
+   "text": "כי את מעשר בני ישראל אשר ירימו ליהוה תרומה נתתי ללוים לנחלה על כן אמרתי להם בתוך בני ישראל לא ינחלו נחלה",
+   "label": "במדבר יח:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

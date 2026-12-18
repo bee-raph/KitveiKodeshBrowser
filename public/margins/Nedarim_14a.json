@@ -1,0 +1,208 @@
+{
+ "ref": "Nedarim 14a",
+ "scan": {
+  "width": 634.2,
+  "height": 853.4,
+  "left": {
+   "x": 45.2,
+   "end": 109.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.2,
+      44.0,
+      57.7,
+      65.2,
+      72.7,
+      80.5,
+      88.0,
+      95.5,
+      103.1,
+      110.6,
+      118.2,
+      125.7,
+      133.2,
+      140.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.6,
+   "end": 585.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.3,
+      57.5,
+      65.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      93.2,
+      102.7,
+      110.3,
+      117.8,
+      125.3,
+      132.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:9",
+   "anchors": [
+    "Nedarim 14a:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 14a:6",
+    "Nedarim 14a:8",
+    "Nedarim 14a:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 204",
+   "anchors": [
+    "Nedarim 14a:6"
+   ],
+   "label": "טור, יורה דעה רד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 204:1",
+   "anchors": [
+    "Nedarim 14a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:12",
+   "anchors": [
+    "Nedarim 14a:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:יב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 205",
+   "anchors": [
+    "Nedarim 14a:8"
+   ],
+   "label": "טור, יורה דעה רה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 205:1",
+   "anchors": [
+    "Nedarim 14a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה רה:א"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 12:5",
+   "anchors": [
+    "Nedarim 14a:9"
+   ],
+   "label": "משנה תורה, הלכות שבועות יב:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:27",
+   "anchors": [
+    "Nedarim 14a:9"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:כז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 241",
+   "anchors": [
+    "Nedarim 14a:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 212",
+   "anchors": [
+    "Nedarim 14a:9"
+   ],
+   "label": "טור, יורה דעה ריב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 212:1",
+   "anchors": [
+    "Nedarim 14a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריב:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:3",
+   "anchors": [
+    "Nedarim 14a:5"
+   ],
+   "text": "איש כי ידר נדר ליהוה או השבע שבעה לאסר אסר על נפשו לא יחל דברו ככל היצא מפיו יעשה",
+   "label": "במדבר ל:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 1,
+   "items": [
+    1,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

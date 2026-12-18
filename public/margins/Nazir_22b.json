@@ -1,0 +1,141 @@
+{
+ "ref": "Nazir 22b",
+ "scan": {
+  "width": 628.1,
+  "height": 846.0,
+  "left": {
+   "x": 50.8,
+   "end": 113.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.6,
+      52.6,
+      59.8,
+      67.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 589.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.0,
+      36.6,
+      52.1,
+      59.4,
+      66.8,
+      74.2,
+      81.5,
+      88.9,
+      96.3,
+      124.8,
+      134.7,
+      142.0,
+      149.4,
+      156.8,
+      164.1,
+      171.5,
+      178.9,
+      186.2,
+      193.6,
+      200.9,
+      208.3,
+      215.7,
+      223.0,
+      230.4,
+      237.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:15",
+   "anchors": [
+    "Nazir 22b:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nazir 22b:2",
+    "Nazir 22b:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 13:14",
+   "anchors": [
+    "Nazir 22b:9"
+   ],
+   "label": "משנה תורה, הלכות נדרים יג:יד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nazir 22b:9"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:54",
+   "anchors": [
+    "Nazir 22b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:נד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Nazir 4:2",
+   "anchors": [
+    "Nazir 22b:8"
+   ],
+   "label": "משנה נזיר ד:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

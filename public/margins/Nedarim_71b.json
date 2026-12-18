@@ -1,0 +1,74 @@
+{
+ "ref": "Nedarim 71b",
+ "scan": {
+  "width": 631.8,
+  "height": 854.5,
+  "left": {
+   "x": 46.1,
+   "end": 102.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.0,
+      55.1,
+      62.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 585.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.4,
+      42.4,
+      54.5,
+      62.1,
+      69.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 11:17",
+   "anchors": [
+    "Nedarim 71b:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:יז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 71b:2"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:20",
+   "anchors": [
+    "Nedarim 71b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

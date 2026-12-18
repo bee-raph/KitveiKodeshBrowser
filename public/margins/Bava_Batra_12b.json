@@ -1,0 +1,265 @@
+{
+ "ref": "Bava Batra 12b",
+ "scan": {
+  "width": 627.5,
+  "height": 853.2,
+  "left": {
+   "x": 40.7,
+   "end": 112.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.5,
+      51.1,
+      57.9,
+      64.8,
+      71.6,
+      78.4,
+      85.3,
+      92.1,
+      99.0,
+      105.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      129.5,
+      139.8,
+      146.7,
+      153.5,
+      160.3,
+      167.2,
+      174.2,
+      181.0,
+      187.9,
+      194.7,
+      201.6,
+      208.4,
+      215.2,
+      238.9,
+      249.4,
+      256.3,
+      263.1,
+      270.0,
+      276.8,
+      283.6,
+      290.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.5,
+   "end": 592.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.2,
+      38.0,
+      50.5,
+      57.4,
+      64.2,
+      71.1,
+      77.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Neighbors 12:2",
+   "anchors": [
+    "Bava Batra 12b:9",
+    "Bava Batra 12b:10"
+   ],
+   "label": "משנה תורה, הלכות שכנים יב:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 12b:9",
+    "Bava Batra 12b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 174",
+   "anchors": [
+    "Bava Batra 12b:9",
+    "Bava Batra 12b:10",
+    "Bava Batra 12b:11",
+    "Bava Batra 12b:12",
+    "Bava Batra 12b:13"
+   ],
+   "label": "טור, חושן משפט קעד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 174:2",
+   "anchors": [
+    "Bava Batra 12b:9",
+    "Bava Batra 12b:10"
+   ],
+   "label": "שולחן ערוך, חושן משפט קעד:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 12:1",
+   "anchors": [
+    "Bava Batra 12b:11",
+    "Bava Batra 12b:12",
+    "Bava Batra 12b:13"
+   ],
+   "label": "משנה תורה, הלכות שכנים יב:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 174:1",
+   "anchors": [
+    "Bava Batra 12b:11",
+    "Bava Batra 12b:12",
+    "Bava Batra 12b:13"
+   ],
+   "label": "שולחן ערוך, חושן משפט קעד:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Job 11:12",
+   "anchors": [
+    "Bava Batra 12b:7"
+   ],
+   "text": "ואיש נבוב ילבב ועיר פרא אדם יולד",
+   "label": "איוב יא:יב"
+  },
+  {
+   "ref": "Exodus 27:8",
+   "anchors": [
+    "Bava Batra 12b:7"
+   ],
+   "text": "נבוב לחת תעשה אתו כאשר הראה אתך בהר כן יעשו",
+   "label": "שמות כז:ח"
+  },
+  {
+   "ref": "Zechariah 9:17",
+   "anchors": [
+    "Bava Batra 12b:8"
+   ],
+   "text": "כי מה טובו ומה יפיו דגן בחורים ותירוש ינובב בתלות",
+   "label": "זכריה ט:יז"
+  },
+  {
+   "ref": "Deuteronomy 25:6",
+   "anchors": [
+    "Bava Batra 12b:10"
+   ],
+   "text": "והיה הבכור אשר תלד יקום על שם אחיו המת ולא ימחה שמו מישראל",
+   "label": "דברים כה:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 11,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 22,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 26,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 8,
+   "word": 15,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 10,
+   "word": 13,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

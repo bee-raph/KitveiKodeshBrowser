@@ -1,0 +1,266 @@
+{
+ "ref": "Gittin 6a",
+ "scan": {
+  "width": 641.9,
+  "height": 859.0,
+  "left": {
+   "x": 50.3,
+   "end": 109.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.5,
+      38.4,
+      51.8,
+      59.3,
+      66.9,
+      74.6,
+      82.1,
+      89.7,
+      97.2,
+      104.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.0,
+   "end": 594.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.9,
+      52.0,
+      59.5,
+      67.0,
+      74.6,
+      82.1,
+      89.7,
+      97.2,
+      104.7,
+      112.3,
+      119.8,
+      127.4,
+      134.9,
+      142.4,
+      150.0,
+      157.5,
+      165.1,
+      172.6,
+      180.2,
+      187.7,
+      195.2,
+      202.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      230.7,
+      240.5,
+      247.8,
+      255.2,
+      263.7,
+      291.0,
+      300.8,
+      308.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 7:12",
+   "anchors": [
+    "Gittin 6a:1",
+    "Gittin 6a:5"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 6a:1",
+    "Gittin 6a:5",
+    "Gittin 6a:18"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 142",
+   "anchors": [
+    "Gittin 6a:1",
+    "Gittin 6a:5",
+    "Gittin 6a:18"
+   ],
+   "label": "טור, אבן העזר קמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 142:15",
+   "anchors": [
+    "Gittin 6a:1",
+    "Gittin 6a:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמב:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 7:10",
+   "anchors": [
+    "Gittin 6a:6",
+    "Gittin 6a:13"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 7:8",
+   "anchors": [
+    "Gittin 6a:18"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 142:1",
+   "anchors": [
+    "Gittin 6a:18"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמב:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 4a:8-9",
+   "anchors": [
+    "Gittin 6a:7-8"
+   ],
+   "label": "גיטין ד."
+  },
+  {
+   "ref": "Mishnah Gittin 1:2",
+   "anchors": [
+    "Gittin 6a:11"
+   ],
+   "label": "משנה גיטין א:ב"
+  },
+  {
+   "ref": "Kiddushin 72a:2",
+   "anchors": [
+    "Gittin 6a:13"
+   ],
+   "label": "קידושין עב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Jeremiah 1:14",
+   "anchors": [
+    "Gittin 6a:11"
+   ],
+   "text": "ויאמר יהוה אלי מצפון תפתח הרעה על כל ישבי הארץ",
+   "label": "ירמיהו א:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 18,
+   "word": 9,
+   "items": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 11,
+   "word": 27,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

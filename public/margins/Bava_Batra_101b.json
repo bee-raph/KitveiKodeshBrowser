@@ -1,0 +1,123 @@
+{
+ "ref": "Bava Batra 101b",
+ "scan": {
+  "width": 619.7,
+  "height": 853.0,
+  "left": {
+   "x": 33.1,
+   "end": 101.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.8,
+      56.3,
+      63.2,
+      70.0,
+      76.8,
+      83.7,
+      90.5,
+      97.4,
+      104.2,
+      111.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.2,
+   "end": 583.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.2,
+      43.8,
+      56.7,
+      63.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 8a:4",
+   "anchors": [
+    "Bava Batra 101b"
+   ],
+   "label": "סוכה ח."
+  },
+  {
+   "ref": "Mishnah Oholot 12:6",
+   "anchors": [
+    "Bava Batra 101b:6"
+   ],
+   "label": "משנה אהלות יב:ו"
+  },
+  {
+   "ref": "Mishnah Nazir 9:3",
+   "anchors": [
+    "Bava Batra 101b:8-102a:1"
+   ],
+   "label": "משנה נזיר ט:ג"
+  },
+  {
+   "ref": "Nazir 64b:11-65a:1",
+   "anchors": [
+    "Bava Batra 101b:8-102a:1"
+   ],
+   "label": "נזיר סד:"
+  },
+  {
+   "ref": "Mishnah Oholot 16:3",
+   "anchors": [
+    "Bava Batra 101b:8-102a:1"
+   ],
+   "label": "משנה אהלות טז:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 9:3",
+   "anchors": [
+    "Bava Batra 101b:8"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ט:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

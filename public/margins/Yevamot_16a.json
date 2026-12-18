@@ -1,0 +1,256 @@
+{
+ "ref": "Yevamot 16a",
+ "scan": {
+  "width": 625.3,
+  "height": 849.8,
+  "left": {
+   "x": 43.7,
+   "end": 109.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.3,
+      53.4,
+      60.9,
+      68.5,
+      76.1,
+      83.6,
+      91.2,
+      98.7,
+      106.3,
+      113.9,
+      121.4,
+      129.0,
+      136.5,
+      144.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.6,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.7,
+      52.8,
+      60.4,
+      68.0,
+      75.5,
+      83.1,
+      90.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      118.5,
+      128.3,
+      135.8,
+      143.4,
+      151.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:5",
+   "anchors": [
+    "Yevamot 16a:13",
+    "Yevamot 16a:14"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 4:27",
+   "anchors": [
+    "Yevamot 16a:13"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ד:כז"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 6:16",
+   "anchors": [
+    "Yevamot 16a:13"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ו:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 4:10",
+   "anchors": [
+    "Yevamot 16a:17"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב ד:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Vayikra Rabbah 35:2",
+   "anchors": [
+    "Yevamot 16a:6"
+   ],
+   "label": "ויקרא רבה לה:ב"
+  },
+  {
+   "ref": "Mishnah Yadayim 4:3",
+   "anchors": [
+    "Yevamot 16a:10-14"
+   ],
+   "label": "משנה ידים ד:ג"
+  },
+  {
+   "ref": "Zevachim 60b:7",
+   "anchors": [
+    "Yevamot 16a:13"
+   ],
+   "label": "זבחים ס:"
+  },
+  {
+   "ref": "Chullin 7a:5-6",
+   "anchors": [
+    "Yevamot 16a:13-14"
+   ],
+   "label": "חולין ז."
+  },
+  {
+   "ref": "Chagigah 3b:9-10",
+   "anchors": [
+    "Yevamot 16a:13-14"
+   ],
+   "label": "חגיגה ג:"
+  },
+  {
+   "ref": "Megillah 10a:7",
+   "anchors": [
+    "Yevamot 16a:13"
+   ],
+   "label": "מגילה י."
+  },
+  {
+   "ref": "Shevuot 16a:11",
+   "anchors": [
+    "Yevamot 16a:13"
+   ],
+   "label": "שבועות טז."
+  },
+  {
+   "ref": "Bava Kamma 38b:11-12",
+   "anchors": [
+    "Yevamot 16a:17-18"
+   ],
+   "label": "בבא קמא לח:"
+  },
+  {
+   "ref": "Mishnah Niddah 7:3",
+   "anchors": [
+    "Yevamot 16a:17-18"
+   ],
+   "label": "משנה נדה ז:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Psalms 37:25",
+   "anchors": [
+    "Yevamot 16a:6"
+   ],
+   "text": "נער הייתי גם זקנתי ולא ראיתי צדיק נעזב וזרעו מבקש לחם",
+   "label": "תהילים לז:כה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

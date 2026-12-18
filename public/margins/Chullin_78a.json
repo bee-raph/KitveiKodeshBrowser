@@ -1,0 +1,310 @@
+{
+ "ref": "Chullin 78a",
+ "scan": {
+  "width": 624.1,
+  "height": 848.9,
+  "left": {
+   "x": 40.7,
+   "end": 98.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.3,
+      36.2,
+      49.2,
+      56.8,
+      64.3,
+      71.9,
+      79.4,
+      87.0,
+      94.6,
+      102.1,
+      109.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.5,
+   "end": 583.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.7,
+      49.4,
+      56.8,
+      64.1,
+      71.5,
+      78.9,
+      86.3,
+      93.7,
+      101.0,
+      108.4,
+      115.8,
+      123.2,
+      130.6,
+      137.9,
+      145.3,
+      152.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      183.1,
+      193.2,
+      200.8,
+      208.3,
+      215.9,
+      223.4,
+      230.8,
+      238.2,
+      245.6,
+      253.0,
+      260.3,
+      268.1,
+      275.5,
+      282.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Niddah 66a:14",
+   "anchors": [
+    "Chullin 78a:2"
+   ],
+   "label": "נדה סו."
+  },
+  {
+   "ref": "Moed Katan 5a:17",
+   "anchors": [
+    "Chullin 78a:2"
+   ],
+   "label": "מועד קטן ה."
+  },
+  {
+   "ref": "Chullin 80a:21",
+   "anchors": [
+    "Chullin 78a:7"
+   ],
+   "label": "חולין פ."
+  },
+  {
+   "ref": "Chullin 80b:9-10",
+   "anchors": [
+    "Chullin 78a:13"
+   ],
+   "label": "חולין פ:"
+  },
+  {
+   "ref": "Bereshit Rabbah 75:13",
+   "anchors": [
+    "Chullin 78a:15"
+   ],
+   "label": "בראשית רבה עה:יג"
+  },
+  {
+   "ref": "Bereshit Rabbah 76:6",
+   "anchors": [
+    "Chullin 78a:15"
+   ],
+   "label": "בראשית רבה עו:ו"
+  },
+  {
+   "ref": "Bava Kamma 77b:13-15",
+   "anchors": [
+    "Chullin 78a:19-78b:2"
+   ],
+   "label": "בבא קמא עז:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 10:6",
+   "anchors": [
+    "Chullin 78a:2"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת י:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 235",
+   "anchors": [
+    "Chullin 78a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין רלה"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 12:2",
+   "anchors": [
+    "Chullin 78a:5"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יב:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 149",
+   "anchors": [
+    "Chullin 78a:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 13:45",
+   "anchors": [
+    "Chullin 78a:2"
+   ],
+   "text": "והצרוע אשר בו הנגע בגדיו יהיו פרמים וראשו יהיה פרוע ועל שפם יעטה וטמא טמא יקרא",
+   "label": "ויקרא יג:מה"
+  },
+  {
+   "ref": "Leviticus 22:28",
+   "anchors": [
+    "Chullin 78a:15",
+    "Chullin 78a:6",
+    "Chullin 78a:5"
+   ],
+   "text": "ושור או שה אתו ואת בנו לא תשחטו ביום אחד",
+   "label": "ויקרא כב:כח"
+  },
+  {
+   "ref": "Leviticus 22:27",
+   "anchors": [
+    "Chullin 78a:15"
+   ],
+   "text": "שור או כשב או עז כי יולד והיה שבעת ימים תחת אמו ומיום השמיני והלאה ירצה לקרבן אשה ליהוה",
+   "label": "ויקרא כב:כז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 4,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 1,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 15,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 15,
+   "word": 20,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

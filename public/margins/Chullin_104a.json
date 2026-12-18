@@ -1,0 +1,262 @@
+{
+ "ref": "Chullin 104a",
+ "scan": {
+  "width": 626.8,
+  "height": 849.8,
+  "left": {
+   "x": 43.4,
+   "end": 99.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.9,
+      40.9,
+      53.3,
+      60.9,
+      68.5,
+      76.0,
+      83.6,
+      91.1,
+      98.7,
+      106.3,
+      113.8,
+      121.7,
+      129.3,
+      136.9,
+      144.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.4,
+   "end": 583.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.5,
+      61.1,
+      68.6,
+      76.2,
+      83.8,
+      91.3,
+      98.9,
+      106.4,
+      114.0,
+      121.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 3:5",
+   "anchors": [
+    "Chullin 104a:1"
+   ],
+   "label": "תוספתא נדרים ג:ה"
+  },
+  {
+   "ref": "Mishnah Chullin 8:4",
+   "anchors": [
+    "Chullin 104a:2"
+   ],
+   "label": "משנה חולין ח:ד"
+  },
+  {
+   "ref": "Sukkah 6b:3",
+   "anchors": [
+    "Chullin 104a:3"
+   ],
+   "label": "סוכה ו:"
+  },
+  {
+   "ref": "Nedarim 54a:1-2",
+   "anchors": [
+    "Chullin 104a:4-5"
+   ],
+   "label": "נדרים נד."
+  },
+  {
+   "ref": "Mishnah Nedarim 7:1",
+   "anchors": [
+    "Chullin 104a:4"
+   ],
+   "label": "משנה נדרים ז:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 9:6",
+   "anchors": [
+    "Chullin 104a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:ו"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Chullin 104a:1",
+    "Chullin 104a:4"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:8",
+   "anchors": [
+    "Chullin 104a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 9:10",
+   "anchors": [
+    "Chullin 104a:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:4",
+   "anchors": [
+    "Chullin 104a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 9:3",
+   "anchors": [
+    "Chullin 104a:7"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ט:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 141",
+   "anchors": [
+    "Chullin 104a:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 87",
+   "anchors": [
+    "Chullin 104a:7"
+   ],
+   "label": "טור, יורה דעה פז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 87:2",
+   "anchors": [
+    "Chullin 104a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה פז:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 9:4",
+   "anchors": [
+    "Chullin 104a:7"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ט:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 9:5",
+   "anchors": [
+    "Chullin 104a:7"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ט:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 87:3",
+   "anchors": [
+    "Chullin 104a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה פז:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 14,
+   "items": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

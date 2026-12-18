@@ -1,0 +1,172 @@
+{
+ "ref": "Bava Batra 104b",
+ "scan": {
+  "width": 621.4,
+  "height": 850.1,
+  "left": {
+   "x": 40.7,
+   "end": 96.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.8,
+      48.6,
+      55.4,
+      62.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.6,
+   "end": 579.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.3,
+      35.9,
+      48.6,
+      55.4,
+      62.3,
+      69.3,
+      76.1,
+      83.1,
+      90.0,
+      96.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 28:10",
+   "anchors": [
+    "Bava Batra 104b:5"
+   ],
+   "label": "משנה תורה, הלכות מכירה כח:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 22",
+   "anchors": [
+    "Bava Batra 104b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין כב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 218",
+   "anchors": [
+    "Bava Batra 104b:5",
+    "Bava Batra 104b:6",
+    "Bava Batra 104b:8"
+   ],
+   "label": "טור, חושן משפט ריח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 218:13",
+   "anchors": [
+    "Bava Batra 104b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריח:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 28:7",
+   "anchors": [
+    "Bava Batra 104b:6",
+    "Bava Batra 104b:8"
+   ],
+   "label": "משנה תורה, הלכות מכירה כח:ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 218:9",
+   "anchors": [
+    "Bava Batra 104b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריח:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 218:10",
+   "anchors": [
+    "Bava Batra 104b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט ריח:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 83b:1",
+   "anchors": [
+    "Bava Batra 104b:7"
+   ],
+   "label": "בבא בתרא פג:"
+  },
+  {
+   "ref": "Bava Batra 94b:12",
+   "anchors": [
+    "Bava Batra 104b:8"
+   ],
+   "label": "בבא בתרא צד:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

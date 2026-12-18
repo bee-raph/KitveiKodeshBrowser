@@ -1,0 +1,226 @@
+{
+ "ref": "Nedarim 83b",
+ "scan": {
+  "width": 625.7,
+  "height": 848.0,
+  "left": {
+   "x": 38.9,
+   "end": 108.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.9,
+      53.8,
+      61.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      119.6,
+      129.2,
+      136.6,
+      144.0,
+      151.4,
+      158.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 514.3,
+   "end": 579.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.0,
+      40.8,
+      54.0,
+      61.5,
+      68.9,
+      76.5,
+      83.9,
+      91.2,
+      98.6,
+      106.0,
+      114.3,
+      121.7,
+      129.2,
+      136.6,
+      144.7,
+      152.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Yoreh De'ah 403",
+   "anchors": [
+    "Nedarim 83b:2"
+   ],
+   "label": "טור, יורה דעה תג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 403:10",
+   "anchors": [
+    "Nedarim 83b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה תג:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:10",
+   "anchors": [
+    "Nedarim 83b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 12:8",
+   "anchors": [
+    "Nedarim 83b:3",
+    "Nedarim 83b:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 83b:3",
+    "Nedarim 83b:4",
+    "Nedarim 83b:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 83b:3",
+    "Nedarim 83b:8"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:64",
+   "anchors": [
+    "Nedarim 83b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:סד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:65",
+   "anchors": [
+    "Nedarim 83b:3",
+    "Nedarim 83b:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:סה"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:11",
+   "anchors": [
+    "Nedarim 83b:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:יא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 227",
+   "anchors": [
+    "Nedarim 83b:4"
+   ],
+   "label": "טור, יורה דעה רכז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 227:3",
+   "anchors": [
+    "Nedarim 83b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכז:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 7:5",
+   "anchors": [
+    "Nedarim 83b:3"
+   ],
+   "label": "תוספתא נדרים ז:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ecclesiastes 7:2",
+   "anchors": [
+    "Nedarim 83b:2"
+   ],
+   "text": "טוב ללכת אל־בית־אבל מלכת אל־בית משתה באשר הוא סוף כל־האדם והחי יתן אל־לבו",
+   "label": "קהלת ז:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

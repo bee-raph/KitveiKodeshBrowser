@@ -1,0 +1,232 @@
+{
+ "ref": "Arakhin 34a",
+ "scan": {
+  "width": 624.6,
+  "height": 850.3,
+  "left": {
+   "x": 50.8,
+   "end": 116.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      40.0,
+      64.9,
+      71.9,
+      79.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      102.4,
+      113.0,
+      119.8,
+      126.7,
+      133.5,
+      140.5,
+      147.4,
+      154.2,
+      161.0,
+      167.9,
+      174.7,
+      199.1,
+      208.6,
+      215.4,
+      222.2,
+      229.1,
+      235.9,
+      242.8,
+      249.6,
+      256.4,
+      263.3,
+      270.1,
+      277.0,
+      283.8,
+      290.6,
+      297.5,
+      304.3,
+      311.2,
+      318.0,
+      324.8,
+      331.7,
+      338.5,
+      345.4,
+      352.2,
+      359.0,
+      447.8,
+      454.6,
+      461.5,
+      468.3,
+      475.1,
+      482.0,
+      488.8,
+      495.7,
+      502.5,
+      509.3,
+      516.2,
+      529.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 593.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.9,
+      64.6,
+      71.4,
+      78.2,
+      85.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Arakhin 29a:3-4",
+   "anchors": [
+    "Arakhin 34a:2-3"
+   ],
+   "label": "ערכין כט."
+  },
+  {
+   "ref": "Arakhin 25b:15",
+   "anchors": [
+    "Arakhin 34a:2-3"
+   ],
+   "label": "ערכין כה:"
+  },
+  {
+   "ref": "Bava Kamma 109b:7",
+   "anchors": [
+    "Arakhin 34a:2-3"
+   ],
+   "label": "בבא קמא קט:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:6",
+   "anchors": [
+    "Arakhin 34a:3",
+    "Arakhin 34a:2"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:21",
+   "anchors": [
+    "Arakhin 34a:2",
+    "Arakhin 34a:3"
+   ],
+   "text": "והיה השדה בצאתו ביבל קדש ליהוה כשדה החרם לכהן תהיה אחזתו",
+   "label": "ויקרא כז:כא"
+  },
+  {
+   "ref": "Numbers 5:10",
+   "anchors": [
+    "Arakhin 34a:6"
+   ],
+   "text": "ואיש את קדשיו לו יהיו איש אשר יתן לכהן לו יהיה",
+   "label": "במדבר ה:י"
+  },
+  {
+   "ref": "Leviticus 25:34",
+   "anchors": [
+    "Arakhin 34a:8"
+   ],
+   "text": "ושדה מגרש עריהם לא ימכר כי אחזת עולם הוא להם",
+   "label": "ויקרא כה:לד"
+  },
+  {
+   "ref": "Leviticus 27:31",
+   "anchors": [
+    "Arakhin 34a:8"
+   ],
+   "text": "ואם גאל יגאל איש ממעשרו חמשיתו יסף עליו",
+   "label": "ויקרא כז:לא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 10,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 8,
+   "word": 10,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

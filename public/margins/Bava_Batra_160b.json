@@ -1,0 +1,234 @@
+{
+ "ref": "Bava Batra 160b",
+ "scan": {
+  "width": 626.9,
+  "height": 848.9,
+  "left": {
+   "x": 28.4,
+   "end": 95.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.1,
+      46.6,
+      53.4,
+      60.3,
+      67.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 504.4,
+   "end": 567.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      21.8,
+      32.6,
+      46.6,
+      53.8,
+      60.6,
+      67.5,
+      74.3,
+      81.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      104.6,
+      114.8,
+      121.5,
+      128.1,
+      135.0,
+      142.0,
+      148.8,
+      155.7,
+      162.5,
+      169.3,
+      176.2,
+      183.0,
+      189.9,
+      196.7,
+      203.5,
+      210.4,
+      217.2,
+      224.1,
+      230.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Choshen Mishpat 44",
+   "anchors": [
+    "Bava Batra 160b:17",
+    "Bava Batra 160b:18"
+   ],
+   "label": "טור, חושן משפט מד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 44:9",
+   "anchors": [
+    "Bava Batra 160b:17"
+   ],
+   "label": "שולחן ערוך, חושן משפט מד:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:8",
+   "anchors": [
+    "Bava Batra 160b:18"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 160b:18"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 44:5",
+   "anchors": [
+    "Bava Batra 160b:18"
+   ],
+   "label": "שולחן ערוך, חושן משפט מד:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Makkot 1:6",
+   "anchors": [
+    "Bava Batra 160b"
+   ],
+   "label": "משנה מכות א:ו"
+  },
+  {
+   "ref": "Bava Batra 164b:13",
+   "anchors": [
+    "Bava Batra 160b:13"
+   ],
+   "label": "בבא בתרא קסד:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Jeremiah 32:11",
+   "anchors": [
+    "Bava Batra 160b:3",
+    "Bava Batra 160b:8"
+   ],
+   "text": "ואקח את ספר המקנה את החתום המצוה והחקים ואת הגלוי",
+   "label": "ירמיהו לב:יא"
+  },
+  {
+   "ref": "Deuteronomy 19:15",
+   "anchors": [
+    "Bava Batra 160b:6",
+    "Bava Batra 160b:8"
+   ],
+   "text": "לא יקום עד אחד באיש לכל עון ולכל חטאת בכל חטא אשר יחטא על פי שני עדים או על פי שלשה עדים יקום דבר",
+   "label": "דברים יט:טו"
+  },
+  {
+   "ref": "Jeremiah 32:44",
+   "anchors": [
+    "Bava Batra 160b:8"
+   ],
+   "text": "שדות בכסף יקנו וכתוב בספר וחתום והעד עדים בארץ בנימן ובסביבי ירושלם ובערי יהודה ובערי ההר ובערי השפלה ובערי הנגב כי אשיב את שבותם נאם יהוה",
+   "label": "ירמיהו לב:מד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 17,
+   "word": 10,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 8,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 8,
+   "word": 22,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 8,
+   "word": 32,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

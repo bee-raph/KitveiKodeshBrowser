@@ -1,0 +1,185 @@
+{
+ "ref": "Nedarim 43a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 49.0,
+   "end": 112.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.1,
+      44.9,
+      58.3,
+      65.8,
+      73.4,
+      81.0,
+      88.5,
+      96.1,
+      103.6,
+      111.2,
+      118.8,
+      126.3,
+      133.9,
+      141.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.1,
+   "end": 590.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.0,
+      57.7,
+      65.3,
+      72.9,
+      80.4,
+      88.2,
+      95.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 6:16",
+   "anchors": [
+    "Nedarim 43a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ו:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:12",
+   "anchors": [
+    "Nedarim 43a:3",
+    "Nedarim 43a:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:יב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 218",
+   "anchors": [
+    "Nedarim 43a:3"
+   ],
+   "label": "טור, יורה דעה ריח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 218:5",
+   "anchors": [
+    "Nedarim 43a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריח:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 43a:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 221",
+   "anchors": [
+    "Nedarim 43a:4",
+    "Nedarim 43a:6"
+   ],
+   "label": "טור, יורה דעה רכא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 221:8",
+   "anchors": [
+    "Nedarim 43a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכא:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:14",
+   "anchors": [
+    "Nedarim 43a:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:יד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 221:9",
+   "anchors": [
+    "Nedarim 43a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכא:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 70b:14",
+   "anchors": [
+    "Nedarim 43a:4"
+   ],
+   "label": "כתובות ע:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 1,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

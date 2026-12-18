@@ -1,0 +1,285 @@
+{
+ "ref": "Sanhedrin 61b",
+ "scan": {
+  "width": 626.6,
+  "height": 852.7,
+  "left": {
+   "x": 34.0,
+   "end": 90.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.5,
+      64.6,
+      71.8,
+      79.0,
+      86.1,
+      93.3,
+      100.6,
+      107.7,
+      115.0,
+      122.2,
+      129.3,
+      136.6,
+      143.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      172.3,
+      181.2,
+      188.4,
+      195.6,
+      202.8,
+      210.2,
+      217.6,
+      224.8,
+      232.0,
+      239.2,
+      246.4,
+      253.5,
+      260.7,
+      268.7,
+      276.3,
+      283.5,
+      290.7,
+      297.6,
+      305.1,
+      312.8,
+      320.0,
+      327.2,
+      334.4,
+      341.6,
+      348.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.3,
+   "end": 573.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      41.6,
+      52.2,
+      64.5,
+      71.8,
+      79.0,
+      86.4,
+      93.6,
+      100.9,
+      108.3,
+      115.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 5:5",
+   "anchors": [
+    "Sanhedrin 61b:3"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ה:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 3:6",
+   "anchors": [
+    "Sanhedrin 61b:16"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ג:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 15:3",
+   "anchors": [
+    "Sanhedrin 61b:22",
+    "Sanhedrin 61b:23"
+   ],
+   "label": "משנה תורה, הלכות שגגות טו:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Horayot 7b:16",
+   "anchors": [
+    "Sanhedrin 61b:22-23"
+   ],
+   "label": "הוריות ז:"
+  },
+  {
+   "ref": "Keritot 3a:29-31",
+   "anchors": [
+    "Sanhedrin 61b:24-62a:1"
+   ],
+   "label": "כריתות ג."
+  },
+  {
+   "ref": "Shabbat 72b:5-6",
+   "anchors": [
+    "Sanhedrin 61b:24-62a:1"
+   ],
+   "label": "שבת עב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 13:9",
+   "anchors": [
+    "Sanhedrin 61b:3",
+    "Sanhedrin 61b:9"
+   ],
+   "text": "לא תאבה לו ולא תשמע אליו ולא תחוס עינך עליו ולא תחמל ולא תכסה עליו",
+   "label": "דברים יג:ט"
+  },
+  {
+   "ref": "Deuteronomy 13:7",
+   "anchors": [
+    "Sanhedrin 61b:4"
+   ],
+   "text": "כי יסיתך אחיך בן אמך או בנך או בתך או אשת חיקך או רעך אשר כנפשך בסתר לאמר נלכה ונעבדה אלהים אחרים אשר לא ידעת אתה ואבתיך",
+   "label": "דברים יג:ז"
+  },
+  {
+   "ref": "Deuteronomy 13:8",
+   "anchors": [
+    "Sanhedrin 61b:11"
+   ],
+   "text": "מאלהי העמים אשר סביבתיכם הקרבים אליך או הרחקים ממך מקצה הארץ ועד קצה הארץ",
+   "label": "דברים יג:ח"
+  },
+  {
+   "ref": "Exodus 20:4",
+   "anchors": [
+    "Sanhedrin 61b:20"
+   ],
+   "text": "לא תעשה לך פסל וכל תמונה אשר בשמים ממעל ואשר בארץ מתחת ואשר במים מתחת לארץ",
+   "label": "שמות כ:ד"
+  },
+  {
+   "ref": "Exodus 20:5",
+   "anchors": [
+    "Sanhedrin 61b:20"
+   ],
+   "text": "לא תשתחוה להם ולא תעבדם כי אנכי יהוה אלהיך אל קנא פקד עון אבת על בנים על שלשים ועל רבעים לשנאי",
+   "label": "שמות כ:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 16,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 23,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 24,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 10,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 11,
+   "word": 6,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 20,
+   "word": 6,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  }
+ ]
+}

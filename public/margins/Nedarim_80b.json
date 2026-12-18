@@ -1,0 +1,189 @@
+{
+ "ref": "Nedarim 80b",
+ "scan": {
+  "width": 628.7,
+  "height": 852.1,
+  "left": {
+   "x": 44.3,
+   "end": 106.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.0,
+      53.3,
+      60.8,
+      68.4,
+      75.9,
+      83.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      111.4,
+      120.9,
+      128.3,
+      135.7,
+      143.1,
+      150.5,
+      157.8,
+      166.3,
+      173.7,
+      181.1,
+      188.4,
+      196.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.2,
+   "end": 583.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      40.1,
+      53.1,
+      60.6,
+      68.2,
+      75.8,
+      83.3,
+      90.9,
+      98.4,
+      106.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 12:5",
+   "anchors": [
+    "Nedarim 80b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים יב:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 80b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 80b:3"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:59",
+   "anchors": [
+    "Nedarim 80b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:נט"
+  },
+  {
+   "ref": "Mishneh Torah, Rest on the Tenth of Tishrei 1:5",
+   "anchors": [
+    "Nedarim 80b:5"
+   ],
+   "label": "משנה תורה, הלכות שביתת עשור א:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Metzia 11:14",
+   "anchors": [
+    "Nedarim 80b:7-8"
+   ],
+   "label": "תוספתא בבא מציעא יא:יד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 23:29",
+   "anchors": [
+    "Nedarim 80b:5"
+   ],
+   "text": "כי כל הנפש אשר לא תענה בעצם היום הזה ונכרתה מעמיה",
+   "label": "ויקרא כג:כט"
+  },
+  {
+   "ref": "Leviticus 16:29",
+   "anchors": [
+    "Nedarim 80b:6"
+   ],
+   "text": "והיתה לכם לחקת עולם בחדש השביעי בעשור לחדש תענו את נפשתיכם וכל מלאכה לא תעשו האזרח והגר הגר בתוככם",
+   "label": "ויקרא טז:כט"
+  },
+  {
+   "ref": "Numbers 30:14",
+   "anchors": [
+    "Nedarim 80b:6"
+   ],
+   "text": "כל נדר וכל שבעת אסר לענת נפש אישה יקימנו ואישה יפרנו",
+   "label": "במדבר ל:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 23,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

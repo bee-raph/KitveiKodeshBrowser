@@ -1,0 +1,209 @@
+{
+ "ref": "Gittin 17a",
+ "scan": {
+  "width": 628.1,
+  "height": 848.9,
+  "left": {
+   "x": 54.0,
+   "end": 113.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.3,
+      38.2,
+      51.6,
+      59.0,
+      66.9,
+      74.2,
+      81.8,
+      89.1,
+      96.7,
+      104.0,
+      112.1,
+      119.5,
+      126.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      154.8,
+      164.4,
+      172.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.2,
+   "end": 595.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.2,
+      51.4,
+      59.0,
+      66.5,
+      74.0,
+      81.6,
+      89.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 7:15",
+   "anchors": [
+    "Gittin 17a:8"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 17a:8",
+    "Gittin 17a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 142",
+   "anchors": [
+    "Gittin 17a:8"
+   ],
+   "label": "טור, אבן העזר קמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 142:19",
+   "anchors": [
+    "Gittin 17a:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמב:יט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 43",
+   "anchors": [
+    "Gittin 17a:9"
+   ],
+   "label": "טור, חושן משפט מג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 43:16",
+   "anchors": [
+    "Gittin 17a:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט מג:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 1:25",
+   "anchors": [
+    "Gittin 17a:9"
+   ],
+   "label": "משנה תורה, הלכות גירושין א:כה"
+  },
+  {
+   "ref": "Tur, Even HaEzer 127",
+   "anchors": [
+    "Gittin 17a:9"
+   ],
+   "label": "טור, אבן העזר קכז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 127:2",
+   "anchors": [
+    "Gittin 17a:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר קכז:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 1:24",
+   "anchors": [
+    "Gittin 17a:11"
+   ],
+   "label": "משנה תורה, הלכות גירושין א:כד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Pesachim 87b:20",
+   "anchors": [
+    "Gittin 17a:2-3"
+   ],
+   "label": "פסחים פז:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Job 28:23",
+   "anchors": [
+    "Gittin 17a:2"
+   ],
+   "text": "אלהים הבין דרכה והוא ידע את מקומה",
+   "label": "איוב כח:כג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 11,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 8,
+   "items": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

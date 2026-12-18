@@ -1,0 +1,141 @@
+{
+ "ref": "Avodah Zarah 58a",
+ "scan": {
+  "width": 625.3,
+  "height": 852.7,
+  "left": {
+   "x": 54.0,
+   "end": 110.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.0,
+      49.6,
+      61.8,
+      69.0,
+      76.2,
+      83.4,
+      90.6,
+      98.4,
+      105.6,
+      113.0,
+      120.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.8,
+   "end": 595.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.2,
+      61.7,
+      68.9,
+      76.1,
+      83.3,
+      91.4,
+      98.6,
+      105.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 12:1",
+   "anchors": [
+    "Avodah Zarah 58a:2"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יב:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 148",
+   "anchors": [
+    "Avodah Zarah 58a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 124",
+   "anchors": [
+    "Avodah Zarah 58a:2",
+    "Avodah Zarah 58a:5",
+    "Avodah Zarah 58a:6"
+   ],
+   "label": "טור, יורה דעה קכד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 124:12",
+   "anchors": [
+    "Avodah Zarah 58a:2",
+    "Avodah Zarah 58a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה קכד:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 12:15",
+   "anchors": [
+    "Avodah Zarah 58a:5"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יב:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 124:11",
+   "anchors": [
+    "Avodah Zarah 58a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה קכד:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 12:5",
+   "anchors": [
+    "Avodah Zarah 58a:6"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יב:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 22,
+   "items": [
+    2,
+    3,
+    6
+   ],
+   "method": "scan"
+  }
+ ]
+}

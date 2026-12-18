@@ -1,0 +1,220 @@
+{
+ "ref": "Nedarim 84b",
+ "scan": {
+  "width": 630.2,
+  "height": 853.2,
+  "left": {
+   "x": 43.9,
+   "end": 111.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.7,
+      61.2,
+      69.3,
+      76.7,
+      84.1,
+      91.5,
+      98.9,
+      106.2,
+      113.6,
+      121.0,
+      128.4,
+      135.8,
+      143.1,
+      151.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      179.5,
+      189.4,
+      196.8,
+      204.2,
+      211.5,
+      218.9,
+      226.3,
+      234.6,
+      242.0,
+      249.3,
+      256.7,
+      264.1,
+      272.4,
+      300.5,
+      310.4,
+      317.9,
+      325.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.6,
+   "end": 583.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.5,
+      53.5,
+      60.9,
+      68.8,
+      76.2,
+      83.6,
+      90.9,
+      98.7,
+      106.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 9:2",
+   "anchors": [
+    "Nedarim 84b:1"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 9:3",
+   "anchors": [
+    "Nedarim 84b:1"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ט:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 136",
+   "anchors": [
+    "Nedarim 84b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין קלו"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:10",
+   "anchors": [
+    "Nedarim 84b:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Theft 2:4",
+   "anchors": [
+    "Nedarim 84b:9"
+   ],
+   "label": "משנה תורה, הלכות גניבה ב:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Pesachim 46b:2-3",
+   "anchors": [
+    "Nedarim 84b:9-85a:2"
+   ],
+   "label": "פסחים מו:"
+  },
+  {
+   "ref": "Kiddushin 58b:2-3",
+   "anchors": [
+    "Nedarim 84b:9-85a:2"
+   ],
+   "label": "קידושין נח:"
+  },
+  {
+   "ref": "Tosefta Maaser Sheni 3:9",
+   "anchors": [
+    "Nedarim 84b:9"
+   ],
+   "label": "תוספתא מעשר שני ג:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 26:12",
+   "anchors": [
+    "Nedarim 84b:5"
+   ],
+   "text": "כי תכלה לעשר את כל מעשר תבואתך בשנה השלישת שנת המעשר ונתתה ללוי לגר ליתום ולאלמנה ואכלו בשעריך ושבעו",
+   "label": "דברים כו:יב"
+  },
+  {
+   "ref": "Deuteronomy 14:28",
+   "anchors": [
+    "Nedarim 84b:6"
+   ],
+   "text": "מקצה שלש שנים תוציא את כל מעשר תבואתך בשנה ההוא והנחת בשעריך",
+   "label": "דברים יד:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 9,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

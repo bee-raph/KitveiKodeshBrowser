@@ -1,0 +1,177 @@
+{
+ "ref": "Bava Batra 34b",
+ "scan": {
+  "width": 627.7,
+  "height": 849.4,
+  "left": {
+   "x": 35.5,
+   "end": 91.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.1,
+      46.3,
+      53.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.9,
+   "end": 575.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.5,
+      33.3,
+      46.6,
+      53.5,
+      60.3,
+      67.3,
+      74.2,
+      81.0,
+      87.8,
+      94.7,
+      101.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 10:6",
+   "anchors": [
+    "Bava Batra 34b:1",
+    "Bava Batra 34b:2"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען י:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Batra 34b:1",
+    "Bava Batra 34b:2",
+    "Bava Batra 34b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 139",
+   "anchors": [
+    "Bava Batra 34b:1",
+    "Bava Batra 34b:2",
+    "Bava Batra 34b:3"
+   ],
+   "label": "טור, חושן משפט קלט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 139:3",
+   "anchors": [
+    "Bava Batra 34b:1",
+    "Bava Batra 34b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט קלט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 15:4",
+   "anchors": [
+    "Bava Batra 34b:3"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען טו:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 139:1",
+   "anchors": [
+    "Bava Batra 34b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט קלט:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 146",
+   "anchors": [
+    "Bava Batra 34b:3"
+   ],
+   "label": "טור, חושן משפט קמו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 146:22",
+   "anchors": [
+    "Bava Batra 34b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמו:כב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 6b:1",
+   "anchors": [
+    "Bava Batra 34b:1"
+   ],
+   "label": "בבא מציעא ו:"
+  },
+  {
+   "ref": "Bava Kamma 117a:17",
+   "anchors": [
+    "Bava Batra 34b:1"
+   ],
+   "label": "בבא קמא קיז."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 37,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 11,
+   "items": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "ref": "Bava Batra 72b",
+ "scan": {
+  "width": 619.2,
+  "height": 850.7,
+  "left": {
+   "x": 33.3,
+   "end": 99.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.5,
+      57.4,
+      64.0,
+      70.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      94.8,
+      104.9,
+      111.5,
+      118.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 504.4,
+   "end": 573.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.3,
+      44.9,
+      57.4,
+      64.0,
+      70.7,
+      77.3,
+      84.0,
+      90.7,
+      97.3,
+      105.2,
+      111.9,
+      118.7,
+      125.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 4:28",
+   "anchors": [
+    "Bava Batra 72b:5",
+    "Bava Batra 72b:7"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ד:כח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 131",
+   "anchors": [
+    "Bava Batra 72b:5",
+    "Bava Batra 72b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין קלא"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 4:17",
+   "anchors": [
+    "Bava Batra 72b:10"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ד:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 26:3",
+   "anchors": [
+    "Bava Batra 72b:10"
+   ],
+   "label": "משנה תורה, הלכות מכירה כו:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 72b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 215",
+   "anchors": [
+    "Bava Batra 72b:10"
+   ],
+   "label": "טור, חושן משפט רטו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 215:5",
+   "anchors": [
+    "Bava Batra 72b:10"
+   ],
+   "label": "שולחן ערוך, חושן משפט רטו:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Gifts to the Poor 5:14",
+   "anchors": [
+    "Bava Batra 72b:11"
+   ],
+   "label": "משנה תורה, הלכות מתנות עניים ה:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Gifts to the Poor 5:18",
+   "anchors": [
+    "Bava Batra 72b:12"
+   ],
+   "label": "משנה תורה, הלכות מתנות עניים ה:יח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Bechukotai, Chapter 11 4",
+   "anchors": [
+    "Bava Batra 72b:5"
+   ],
+   "label": "ספרא ד"
+  },
+  {
+   "ref": "Arakhin 26b:15",
+   "anchors": [
+    "Bava Batra 72b:5"
+   ],
+   "label": "ערכין כו:"
+  },
+  {
+   "ref": "Mishnah Arakhin 7:5",
+   "anchors": [
+    "Bava Batra 72b:5"
+   ],
+   "label": "משנה ערכין ז:ה"
+  },
+  {
+   "ref": "Gittin 48a:8-9",
+   "anchors": [
+    "Bava Batra 72b:5"
+   ],
+   "label": "גיטין מח."
+  },
+  {
+   "ref": "Arakhin 27a:1",
+   "anchors": [
+    "Bava Batra 72b:9"
+   ],
+   "label": "ערכין כז."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:22",
+   "anchors": [
+    "Bava Batra 72b:5",
+    "Bava Batra 72b:9"
+   ],
+   "text": "ואם את שדה מקנתו אשר לא משדה אחזתו יקדיש ליהוה",
+   "label": "ויקרא כז:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 11,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 23,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

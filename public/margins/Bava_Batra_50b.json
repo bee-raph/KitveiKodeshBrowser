@@ -1,0 +1,214 @@
+{
+ "ref": "Bava Batra 50b",
+ "scan": {
+  "width": 625.9,
+  "height": 851.2,
+  "left": {
+   "x": 28.6,
+   "end": 89.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.6,
+      52.3,
+      59.2,
+      66.0,
+      72.9,
+      79.7,
+      86.5,
+      93.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      117.2,
+      127.8,
+      134.6,
+      141.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.9,
+   "end": 567.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.5,
+      52.3,
+      59.2,
+      66.0,
+      72.9,
+      79.7,
+      86.5,
+      93.4,
+      100.6,
+      107.4,
+      114.4,
+      121.3,
+      128.1,
+      135.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 2:15",
+   "anchors": [
+    "Bava Batra 50b:2"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ב:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 14:11",
+   "anchors": [
+    "Bava Batra 50b:4",
+    "Bava Batra 50b:9"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען יד:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Batra 50b:4",
+    "Bava Batra 50b:9"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 149",
+   "anchors": [
+    "Bava Batra 50b:4",
+    "Bava Batra 50b:5"
+   ],
+   "label": "טור, חושן משפט קמט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:11",
+   "anchors": [
+    "Bava Batra 50b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמט:יא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 87",
+   "anchors": [
+    "Bava Batra 50b:4",
+    "Bava Batra 50b:9"
+   ],
+   "label": "טור, אבן העזר פז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 87:2",
+   "anchors": [
+    "Bava Batra 50b:4",
+    "Bava Batra 50b:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר פז:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:9",
+   "anchors": [
+    "Bava Batra 50b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמט:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 135b:11",
+   "anchors": [
+    "Bava Batra 50b:1"
+   ],
+   "label": "שבת קלה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:21",
+   "anchors": [
+    "Bava Batra 50b:3"
+   ],
+   "text": "אך אם יום או יומים יעמד לא יקם כי כספו הוא",
+   "label": "שמות כא:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 4,
+   "items": [
+    3,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

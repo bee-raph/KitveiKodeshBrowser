@@ -1,0 +1,237 @@
+{
+ "ref": "Chullin 70b",
+ "scan": {
+  "width": 622.4,
+  "height": 851.0,
+  "left": {
+   "x": 40.7,
+   "end": 98.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      52.0,
+      59.4,
+      66.8,
+      74.2,
+      81.5,
+      88.9,
+      97.4,
+      104.8,
+      112.1,
+      119.5,
+      126.9,
+      135.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      162.0,
+      172.4,
+      179.8,
+      187.2,
+      194.6,
+      202.7,
+      210.1,
+      217.4,
+      224.8,
+      232.2,
+      240.5,
+      247.9,
+      255.2,
+      262.6,
+      270.0,
+      277.4,
+      285.5,
+      314.8,
+      324.7,
+      332.3,
+      339.8,
+      347.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.0,
+   "end": 582.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.7,
+      38.7,
+      52.2,
+      59.8,
+      67.3,
+      74.9,
+      82.4,
+      110.5,
+      119.9,
+      127.3,
+      134.6,
+      142.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Sanhedrin 11:3",
+   "anchors": [
+    "Chullin 70b:14"
+   ],
+   "label": "תוספתא סנהדרין יא:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 2:2",
+   "anchors": [
+    "Chullin 70b:1"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:2",
+   "anchors": [
+    "Chullin 70b:15"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:39",
+   "anchors": [
+    "Chullin 70b:3",
+    "Chullin 70b:15",
+    "Chullin 70b:12"
+   ],
+   "text": "וכי ימות מן הבהמה אשר היא לכם לאכלה הנגע בנבלתה יטמא עד הערב",
+   "label": "ויקרא יא:לט"
+  },
+  {
+   "ref": "Leviticus 11:27",
+   "anchors": [
+    "Chullin 70b:4",
+    "Chullin 70b:13",
+    "Chullin 70b:11"
+   ],
+   "text": "וכל הולך על כפיו בכל החיה ההלכת על ארבע טמאים הם לכם כל הנגע בנבלתם יטמא עד הערב",
+   "label": "ויקרא יא:כז"
+  },
+  {
+   "ref": "Leviticus 5:1",
+   "anchors": [
+    "Chullin 70b:9"
+   ],
+   "text": "ונפש כי תחטא ושמעה קול אלה והוא עד או ראה או ידע אם לוא יגיד ונשא עונו",
+   "label": "ויקרא ה:א"
+  },
+  {
+   "ref": "Leviticus 5:2",
+   "anchors": [
+    "Chullin 70b:9",
+    "Chullin 70b:12"
+   ],
+   "text": "או נפש אשר תגע בכל דבר טמא או בנבלת חיה טמאה או בנבלת בהמה טמאה או בנבלת שרץ טמא ונעלם ממנו והוא טמא ואשם",
+   "label": "ויקרא ה:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 10,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 11,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 12,
+   "word": 14,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 13,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 15,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

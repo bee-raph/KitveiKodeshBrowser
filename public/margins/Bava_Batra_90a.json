@@ -1,0 +1,271 @@
+{
+ "ref": "Bava Batra 90a",
+ "scan": {
+  "width": 619.0,
+  "height": 848.5,
+  "left": {
+   "x": 50.8,
+   "end": 108.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.1,
+      42.7,
+      55.2,
+      62.0,
+      68.9,
+      75.9,
+      82.7,
+      89.6,
+      96.4,
+      103.2,
+      110.1,
+      116.9,
+      123.8,
+      130.6,
+      137.4,
+      144.3,
+      151.1,
+      158.0,
+      164.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      188.5,
+      198.8,
+      205.5,
+      212.1,
+      218.8,
+      225.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.1,
+   "end": 594.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      54.8,
+      61.7,
+      68.5,
+      75.3,
+      82.2,
+      89.0,
+      95.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Theft 7:7",
+   "anchors": [
+    "Bava Batra 90a:1",
+    "Bava Batra 90a:2",
+    "Bava Batra 90a:4"
+   ],
+   "label": "משנה תורה, הלכות גניבה ז:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 152",
+   "anchors": [
+    "Bava Batra 90a:1",
+    "Bava Batra 90a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין קנב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 231",
+   "anchors": [
+    "Bava Batra 90a:1",
+    "Bava Batra 90a:2",
+    "Bava Batra 90a:5"
+   ],
+   "label": "טור, חושן משפט רלא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 231:4",
+   "anchors": [
+    "Bava Batra 90a:1",
+    "Bava Batra 90a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלא:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Theft 8:17",
+   "anchors": [
+    "Bava Batra 90a:5"
+   ],
+   "label": "משנה תורה, הלכות גניבה ח:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 72",
+   "anchors": [
+    "Bava Batra 90a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין עב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 231:15",
+   "anchors": [
+    "Bava Batra 90a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלא:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 14:1",
+   "anchors": [
+    "Bava Batra 90a:5"
+   ],
+   "label": "משנה תורה, הלכות מכירה יד:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 170",
+   "anchors": [
+    "Bava Batra 90a:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין קע"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 231:20",
+   "anchors": [
+    "Bava Batra 90a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלא:כ"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 77a:6",
+   "anchors": [
+    "Bava Batra 90a:5"
+   ],
+   "label": "מנחות עז."
+  },
+  {
+   "ref": "Kiddushin 42b:5",
+   "anchors": [
+    "Bava Batra 90a:6"
+   ],
+   "label": "קידושין מב:"
+  },
+  {
+   "ref": "Bava Metzia 56b:10-11",
+   "anchors": [
+    "Bava Batra 90a:6-7"
+   ],
+   "label": "בבא מציעא נו:"
+  },
+  {
+   "ref": "Menachot 69a:8-9",
+   "anchors": [
+    "Bava Batra 90a:6-7"
+   ],
+   "label": "מנחות סט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ezekiel 45:12",
+   "anchors": [
+    "Bava Batra 90a:9"
+   ],
+   "text": "והשקל עשרים גרה עשרים שקלים חמשה ועשרים שקלים עשרה וחמשה שקל המנה יהיה לכם",
+   "label": "יחזקאל מה:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

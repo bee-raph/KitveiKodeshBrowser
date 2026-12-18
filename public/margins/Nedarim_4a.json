@@ -1,0 +1,207 @@
+{
+ "ref": "Nedarim 4a",
+ "scan": {
+  "width": 630.2,
+  "height": 853.6,
+  "left": {
+   "x": 41.5,
+   "end": 106.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.1,
+      43.2,
+      56.1,
+      63.7,
+      71.1,
+      79.1,
+      86.5,
+      94.0,
+      101.4,
+      108.8,
+      116.1,
+      123.5,
+      130.8,
+      138.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      167.3,
+      177.1,
+      184.7,
+      192.2,
+      199.8,
+      207.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.0,
+   "end": 582.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      56.0,
+      63.5,
+      71.1,
+      78.6,
+      86.1,
+      93.7,
+      101.2,
+      108.8,
+      116.3,
+      123.8,
+      131.4,
+      138.9,
+      146.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:8",
+   "anchors": [
+    "Nedarim 4a:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 220",
+   "anchors": [
+    "Nedarim 4a:2",
+    "Nedarim 4a:3",
+    "Nedarim 4a:10"
+   ],
+   "label": "ספר מצוות גדול, לאוין רכ"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 5:21",
+   "anchors": [
+    "Nedarim 4a:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ה:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:5",
+   "anchors": [
+    "Nedarim 4a:5"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 127",
+   "anchors": [
+    "Nedarim 4a:5",
+    "Nedarim 4a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין קכז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:8",
+   "anchors": [
+    "Nedarim 4a:9"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:9",
+   "anchors": [
+    "Nedarim 4a:10"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:18",
+   "anchors": [
+    "Nedarim 4a:4"
+   ],
+   "text": "וגלח הנזיר פתח אהל מועד את ראש נזרו ולקח את שער ראש נזרו ונתן על האש אשר תחת זבח השלמים",
+   "label": "במדבר ו:יח"
+  },
+  {
+   "ref": "Deuteronomy 23:22",
+   "anchors": [
+    "Nedarim 4a:7"
+   ],
+   "text": "כי תדר נדר ליהוה אלהיך לא תאחר לשלמו כי דרש ידרשנו יהוה אלהיך מעמך והיה בך חטא",
+   "label": "דברים כג:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

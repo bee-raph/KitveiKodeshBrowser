@@ -1,0 +1,200 @@
+{
+ "ref": "Ketubot 74b",
+ "scan": {
+  "width": 629.1,
+  "height": 850.5,
+  "left": {
+   "x": 34.6,
+   "end": 90.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.6,
+      47.8,
+      55.0,
+      62.2,
+      69.4,
+      76.6,
+      83.8,
+      91.0,
+      98.2,
+      105.4,
+      113.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.0,
+   "end": 573.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.4,
+      34.8,
+      47.8,
+      55.0,
+      62.2,
+      69.8,
+      77.0,
+      84.4,
+      91.6,
+      98.8,
+      106.0,
+      113.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 7:8",
+   "anchors": [
+    "Ketubot 74b:2"
+   ],
+   "label": "משנה תורה, הלכות אישות ז:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 74b:2",
+    "Ketubot 74b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 39",
+   "anchors": [
+    "Ketubot 74b:2"
+   ],
+   "label": "טור, אבן העזר לט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 39:2",
+   "anchors": [
+    "Ketubot 74b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר לט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 7:9",
+   "anchors": [
+    "Ketubot 74b:2"
+   ],
+   "label": "משנה תורה, הלכות אישות ז:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 39:6",
+   "anchors": [
+    "Ketubot 74b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר לט:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 10:12",
+   "anchors": [
+    "Ketubot 74b:4"
+   ],
+   "label": "משנה תורה, הלכות גירושין י:יב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 10",
+   "anchors": [
+    "Ketubot 74b:4"
+   ],
+   "label": "טור, אבן העזר י"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 10:3",
+   "anchors": [
+    "Ketubot 74b:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר י:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 46a:11-12",
+   "anchors": [
+    "Ketubot 74b:3"
+   ],
+   "label": "גיטין מו."
+  },
+  {
+   "ref": "Ketubot 97b:1-2",
+   "anchors": [
+    "Ketubot 74b:3-4"
+   ],
+   "label": "כתובות צז:"
+  },
+  {
+   "ref": "Mishnah Gittin 4:7",
+   "anchors": [
+    "Ketubot 74b:4-6"
+   ],
+   "label": "משנה גיטין ד:ז"
+  },
+  {
+   "ref": "Gittin 45b:13-14",
+   "anchors": [
+    "Ketubot 74b:4-6"
+   ],
+   "label": "גיטין מה:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

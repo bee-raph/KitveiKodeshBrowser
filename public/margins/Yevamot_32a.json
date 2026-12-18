@@ -1,0 +1,262 @@
+{
+ "ref": "Yevamot 32a",
+ "scan": {
+  "width": 626.0,
+  "height": 849.4,
+  "left": {
+   "x": 44.3,
+   "end": 100.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.1,
+      44.1,
+      56.2,
+      63.8,
+      71.3,
+      79.1,
+      86.6,
+      94.2,
+      101.7,
+      109.3,
+      116.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.8,
+   "end": 586.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.3,
+      55.8,
+      63.2,
+      70.6,
+      78.0,
+      85.4,
+      92.7,
+      100.1,
+      107.5,
+      114.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      143.6,
+      154.5,
+      162.0,
+      169.6,
+      177.2,
+      184.7,
+      192.3,
+      199.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 6:29",
+   "anchors": [
+    "Yevamot 32a:5"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ו:כט"
+  },
+  {
+   "ref": "Tur, Even HaEzer 174",
+   "anchors": [
+    "Yevamot 32a:5"
+   ],
+   "label": "טור, אבן העזר קעד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 174:5",
+   "anchors": [
+    "Yevamot 32a:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעד:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 7:12",
+   "anchors": [
+    "Yevamot 32a:6"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ז:יב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 175",
+   "anchors": [
+    "Yevamot 32a:6"
+   ],
+   "label": "טור, אבן העזר קעה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 175:1",
+   "anchors": [
+    "Yevamot 32a:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעה:א"
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 14:4",
+   "anchors": [
+    "Yevamot 32a:12"
+   ],
+   "label": "משנה תורה, הלכות סנהדרין והעונשין המסורין להם יד:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Yevamot 3:7",
+   "anchors": [
+    "Yevamot 32a:6"
+   ],
+   "label": "משנה יבמות ג:ז"
+  },
+  {
+   "ref": "Tosefta Yevamot 5:5",
+   "anchors": [
+    "Yevamot 32a:6"
+   ],
+   "label": "תוספתא יבמות ה:ה"
+  },
+  {
+   "ref": "Beitzah 36a:2-3",
+   "anchors": [
+    "Yevamot 32a:7"
+   ],
+   "label": "ביצה לו."
+  },
+  {
+   "ref": "Sanhedrin 81a:2",
+   "anchors": [
+    "Yevamot 32a:12"
+   ],
+   "label": "סנהדרין פא."
+  },
+  {
+   "ref": "Mishnah Sanhedrin 9:4",
+   "anchors": [
+    "Yevamot 32a:12"
+   ],
+   "label": "משנה סנהדרין ט:ד"
+  },
+  {
+   "ref": "Keritot 14b:9-12",
+   "anchors": [
+    "Yevamot 32a:12-32b:1"
+   ],
+   "label": "כריתות יד:"
+  },
+  {
+   "ref": "Tosefta Sanhedrin 12:3",
+   "anchors": [
+    "Yevamot 32a:13"
+   ],
+   "label": "תוספתא סנהדרין יב:ג"
+  },
+  {
+   "ref": "Sanhedrin 81a:12",
+   "anchors": [
+    "Yevamot 32a:13"
+   ],
+   "label": "סנהדרין פא."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 25:9",
+   "anchors": [
+    "Yevamot 32a:3"
+   ],
+   "text": "ונגשה יבמתו אליו לעיני הזקנים וחלצה נעלו מעל רגלו וירקה בפניו וענתה ואמרה ככה יעשה לאיש אשר לא יבנה את בית אחיו",
+   "label": "דברים כה:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

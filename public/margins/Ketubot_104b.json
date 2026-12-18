@@ -1,0 +1,243 @@
+{
+ "ref": "Ketubot 104b",
+ "scan": {
+  "width": 625.7,
+  "height": 851.0,
+  "left": {
+   "x": 38.9,
+   "end": 99.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      51.4,
+      58.6,
+      65.8,
+      73.0,
+      80.2,
+      87.4,
+      94.6,
+      101.8,
+      109.0,
+      116.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.2,
+   "end": 577.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.8,
+      51.6,
+      58.8,
+      66.0,
+      73.2,
+      81.0,
+      88.5,
+      95.7,
+      102.9,
+      110.1,
+      117.7,
+      124.9,
+      132.3,
+      139.5,
+      146.7,
+      153.9,
+      161.1,
+      168.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 16:23",
+   "anchors": [
+    "Ketubot 104b:5",
+    "Ketubot 104b:11"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:כג"
+  },
+  {
+   "ref": "Tur, Even HaEzer 101",
+   "anchors": [
+    "Ketubot 104b:5",
+    "Ketubot 104b:11"
+   ],
+   "label": "טור, אבן העזר קא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 101:3",
+   "anchors": [
+    "Ketubot 104b:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קא:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 101:2",
+   "anchors": [
+    "Ketubot 104b:11"
+   ],
+   "label": "שולחן ערוך, אבן העזר קא:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 12:9",
+   "anchors": [
+    "Ketubot 104b:13",
+    "Ketubot 104b:14"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה יב:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Ketubot 104b:13",
+    "Ketubot 104b:14"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 109",
+   "anchors": [
+    "Ketubot 104b:13",
+    "Ketubot 104b:14"
+   ],
+   "label": "טור, חושן משפט קט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 109:2",
+   "anchors": [
+    "Ketubot 104b:13",
+    "Ketubot 104b:14"
+   ],
+   "label": "שולחן ערוך, חושן משפט קט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 22:12",
+   "anchors": [
+    "Ketubot 104b:14"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כב:יב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 98",
+   "anchors": [
+    "Ketubot 104b:14"
+   ],
+   "label": "טור, חושן משפט צח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 98:9",
+   "anchors": [
+    "Ketubot 104b:14"
+   ],
+   "label": "שולחן ערוך, חושן משפט צח:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 65b:15",
+   "anchors": [
+    "Ketubot 104b:9"
+   ],
+   "label": "יבמות סה:"
+  },
+  {
+   "ref": "Ketubot 107a:6",
+   "anchors": [
+    "Ketubot 104b:19-105a:1"
+   ],
+   "label": "כתובות קז."
+  },
+  {
+   "ref": "Ketubot 88b:1-2",
+   "anchors": [
+    "Ketubot 104b:19-105a:1"
+   ],
+   "label": "כתובות פח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 28,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

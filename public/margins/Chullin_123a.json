@@ -1,0 +1,209 @@
+{
+ "ref": "Chullin 123a",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 43.6,
+   "end": 99.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.8,
+      51.8,
+      59.1,
+      66.7,
+      74.1,
+      81.8,
+      111.6,
+      122.1,
+      129.5,
+      136.9,
+      144.3,
+      151.7,
+      159.0,
+      166.4,
+      173.8,
+      181.2,
+      188.6,
+      195.9,
+      203.3,
+      210.7,
+      218.1,
+      225.5,
+      232.8,
+      240.4,
+      247.8,
+      255.2,
+      262.5,
+      269.9,
+      277.3,
+      284.7,
+      293.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.0,
+   "end": 586.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.4,
+      51.9,
+      59.3,
+      66.7,
+      74.1,
+      81.5,
+      88.8,
+      96.2,
+      103.6,
+      111.0,
+      118.4,
+      125.7,
+      133.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Berakhot 15a:5",
+   "anchors": [
+    "Chullin 123a:2"
+   ],
+   "label": "ברכות טו."
+  },
+  {
+   "ref": "Tosefta Chullin 8:6",
+   "anchors": [
+    "Chullin 123a:4-6"
+   ],
+   "label": "תוספתא חולין ח:ו"
+  },
+  {
+   "ref": "Mishnah Kelim 28:8",
+   "anchors": [
+    "Chullin 123a:16-123b:3"
+   ],
+   "label": "משנה כלים כח:ח"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 1:10",
+   "anchors": [
+    "Chullin 123a:4",
+    "Chullin 123a:7",
+    "Chullin 123a:9",
+    "Chullin 123a:15"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות א:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels 23:11",
+   "anchors": [
+    "Chullin 123a:16",
+    "Chullin 123a:17"
+   ],
+   "label": "משנה תורה, הלכות כלים כג:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

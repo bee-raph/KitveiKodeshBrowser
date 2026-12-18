@@ -1,0 +1,204 @@
+{
+ "ref": "Meilah 14b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 44.2,
+   "end": 106.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      86.5,
+      93.7,
+      101.0,
+      108.2,
+      115.4,
+      122.6,
+      129.8,
+      137.1,
+      144.3,
+      151.5,
+      194.9,
+      238.2,
+      259.9,
+      274.3,
+      310.4,
+      350.4,
+      353.7,
+      407.7,
+      455.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 553.9,
+   "end": 578.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      282.1,
+      289.4,
+      311.0,
+      347.1,
+      419.3,
+      477.2,
+      549.3,
+      592.6,
+      599.8,
+      621.6,
+      636.0,
+      643.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Shekalim 4:6",
+   "anchors": [
+    "Meilah 14b:1-2"
+   ],
+   "label": "משנה שקלים ד:ו"
+  },
+  {
+   "ref": "Mishnah Shekalim 4:5",
+   "anchors": [
+    "Meilah 14b:1-2"
+   ],
+   "label": "משנה שקלים ד:ה"
+  },
+  {
+   "ref": "Tosefta Meilah 1:11",
+   "anchors": [
+    "Meilah 14b:1-2"
+   ],
+   "label": "תוספתא מעילה א:יא"
+  },
+  {
+   "ref": "Tosefta Shekalim 2:9",
+   "anchors": [
+    "Meilah 14b:1-2"
+   ],
+   "label": "תוספתא שקלים ב:ט"
+  },
+  {
+   "ref": "Shevuot 10b:9-10",
+   "anchors": [
+    "Meilah 14b:1-3"
+   ],
+   "label": "שבועות י:"
+  },
+  {
+   "ref": "Tosefta Meilah 1:12",
+   "anchors": [
+    "Meilah 14b:7"
+   ],
+   "label": "תוספתא מעילה א:יב"
+  },
+  {
+   "ref": "Mishnah Meilah 3:8",
+   "anchors": [
+    "Meilah 14b:7"
+   ],
+   "label": "משנה מעילה ג:ח"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:12",
+   "anchors": [
+    "Meilah 14b:1"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:8",
+   "anchors": [
+    "Meilah 14b:5"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 8:4",
+   "anchors": [
+    "Meilah 14b:6",
+    "Meilah 14b:9"
+   ],
+   "label": "משנה תורה, הלכות מעילה ח:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

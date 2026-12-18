@@ -1,0 +1,290 @@
+{
+ "ref": "Chullin 96a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 44.5,
+   "end": 105.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.8,
+      43.8,
+      56.8,
+      64.1,
+      71.5,
+      79.8,
+      87.2,
+      94.6,
+      101.9,
+      109.3,
+      116.7,
+      145.5,
+      154.7,
+      162.1,
+      169.4,
+      176.8,
+      184.2,
+      191.6,
+      199.0,
+      206.3,
+      213.7,
+      221.1,
+      228.5,
+      235.9,
+      243.2,
+      250.6,
+      258.0,
+      265.4,
+      272.8,
+      280.1,
+      287.5,
+      294.9,
+      302.3,
+      309.7,
+      317.0,
+      324.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 589.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.3,
+      56.6,
+      64.0,
+      71.3,
+      78.7,
+      86.1,
+      93.5,
+      100.9,
+      108.2,
+      115.6,
+      123.0,
+      130.4,
+      137.8,
+      145.1,
+      174.8,
+      184.7,
+      192.3,
+      199.9,
+      207.4,
+      215.0,
+      222.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Gittin 23a:17",
+   "anchors": [
+    "Chullin 96a:2"
+   ],
+   "label": "גיטין כג."
+  },
+  {
+   "ref": "Tosefta Makkot 3:4",
+   "anchors": [
+    "Chullin 96a:6",
+    "Chullin 96a:12"
+   ],
+   "label": "תוספתא מכות ג:ד"
+  },
+  {
+   "ref": "Chullin 82b:13-14",
+   "anchors": [
+    "Chullin 96a:6"
+   ],
+   "label": "חולין פב:"
+  },
+  {
+   "ref": "Chullin 91a:3",
+   "anchors": [
+    "Chullin 96a:6"
+   ],
+   "label": "חולין צא."
+  },
+  {
+   "ref": "Chullin 83a:5",
+   "anchors": [
+    "Chullin 96a:12"
+   ],
+   "label": "חולין פג."
+  },
+  {
+   "ref": "Tosefta Chullin 7:2",
+   "anchors": [
+    "Chullin 96a:12"
+   ],
+   "label": "תוספתא חולין ז:ב"
+  },
+  {
+   "ref": "Chullin 91a:11",
+   "anchors": [
+    "Chullin 96a:12"
+   ],
+   "label": "חולין צא."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:7",
+   "anchors": [
+    "Chullin 96a:5"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 139",
+   "anchors": [
+    "Chullin 96a:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין קלט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 65",
+   "anchors": [
+    "Chullin 96a:5"
+   ],
+   "label": "טור, יורה דעה סה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 65:8",
+   "anchors": [
+    "Chullin 96a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה סה:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:2",
+   "anchors": [
+    "Chullin 96a:6",
+    "Chullin 96a:11"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:3",
+   "anchors": [
+    "Chullin 96a:6"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:ג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 100",
+   "anchors": [
+    "Chullin 96a:11"
+   ],
+   "label": "טור, יורה דעה ק"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 100:1",
+   "anchors": [
+    "Chullin 96a:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה ק:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 32:33",
+   "anchors": [
+    "Chullin 96a:11"
+   ],
+   "text": "על כן לא יאכלו בני ישראל את גיד הנשה אשר על כף הירך עד היום הזה כי נגע בכף ירך יעקב בגיד הנשה",
+   "label": "בראשית לב:לג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 11,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

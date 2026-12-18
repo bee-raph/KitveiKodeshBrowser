@@ -1,0 +1,174 @@
+{
+ "ref": "Nedarim 11b",
+ "scan": {
+  "width": 631.8,
+  "height": 847.7,
+  "left": {
+   "x": 41.8,
+   "end": 100.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.3,
+      53.6,
+      61.0,
+      68.4,
+      75.7,
+      83.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.5,
+   "end": 582.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.7,
+      39.7,
+      53.3,
+      60.6,
+      68.0,
+      75.4,
+      82.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:20",
+   "anchors": [
+    "Nedarim 11b:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:כ"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 204",
+   "anchors": [
+    "Nedarim 11b:1"
+   ],
+   "label": "טור, יורה דעה רד"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:19",
+   "anchors": [
+    "Nedarim 11b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:15",
+   "anchors": [
+    "Nedarim 11b:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:טו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 1:7",
+   "anchors": [
+    "Nedarim 11b:1"
+   ],
+   "label": "תוספתא נדרים א:ז"
+  },
+  {
+   "ref": "Nedarim 16a:2",
+   "anchors": [
+    "Nedarim 11b:3"
+   ],
+   "label": "נדרים טז."
+  },
+  {
+   "ref": "Shabbat 44a:5",
+   "anchors": [
+    "Nedarim 11b:5"
+   ],
+   "label": "שבת מד."
+  },
+  {
+   "ref": "Eruvin 14a:10",
+   "anchors": [
+    "Nedarim 11b:5"
+   ],
+   "label": "עירובין יד."
+  },
+  {
+   "ref": "Shabbat 37a:5",
+   "anchors": [
+    "Nedarim 11b:5"
+   ],
+   "label": "שבת לז."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 5,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

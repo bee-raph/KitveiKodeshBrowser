@@ -1,0 +1,267 @@
+{
+ "ref": "Sanhedrin 109b",
+ "scan": {
+  "width": 623.0,
+  "height": 847.1,
+  "left": {
+   "x": 33.7,
+   "end": 90.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.6,
+      60.6,
+      67.8,
+      75.0,
+      82.2,
+      89.4,
+      96.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.5,
+   "end": 574.5,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      45.6,
+      60.3,
+      67.5,
+      74.7,
+      82.2,
+      89.6,
+      96.8,
+      104.0,
+      111.2,
+      118.4,
+      125.6,
+      132.8,
+      140.4,
+      147.9,
+      155.1,
+      162.5,
+      170.2,
+      177.4,
+      184.4,
+      191.8,
+      199.0,
+      206.2,
+      213.4,
+      220.6,
+      228.2,
+      235.4,
+      242.6,
+      249.8,
+      257.4,
+      264.6,
+      271.8,
+      278.9,
+      286.2,
+      293.3,
+      301.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sanhedrin 108a:2-3",
+   "anchors": [
+    "Sanhedrin 109b:10-11"
+   ],
+   "label": "סנהדרין קח."
+  },
+  {
+   "ref": "Bamidbar Rabbah 18:5",
+   "anchors": [
+    "Sanhedrin 109b:14"
+   ],
+   "label": "במדבר רבה יח:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 18:20",
+   "anchors": [
+    "Sanhedrin 109b:9"
+   ],
+   "text": "ויאמר יהוה זעקת סדם ועמרה כי רבה וחטאתם כי כבדה מאד",
+   "label": "בראשית יח:כ"
+  },
+  {
+   "ref": "Numbers 14:37",
+   "anchors": [
+    "Sanhedrin 109b:10"
+   ],
+   "text": "וימתו האנשים מוצאי דבת הארץ רעה במגפה לפני יהוה",
+   "label": "במדבר יד:לז"
+  },
+  {
+   "ref": "Numbers 16:33",
+   "anchors": [
+    "Sanhedrin 109b:11",
+    "Sanhedrin 109b:12"
+   ],
+   "text": "וירדו הם וכל אשר להם חיים שאלה ותכס עליהם הארץ ויאבדו מתוך הקהל",
+   "label": "במדבר טז:לג"
+  },
+  {
+   "ref": "I Samuel 2:6",
+   "anchors": [
+    "Sanhedrin 109b:11"
+   ],
+   "text": "יהוה ממית ומחיה מוריד שאול ויעל",
+   "label": "שמואל א ב:ו"
+  },
+  {
+   "ref": "Psalms 119:176",
+   "anchors": [
+    "Sanhedrin 109b:12"
+   ],
+   "text": "תעיתי כשה אבד בקש עבדך כי מצותיך לא שכחתי",
+   "label": "תהילים קיט:קעו"
+  },
+  {
+   "ref": "Numbers 16:1",
+   "anchors": [
+    "Sanhedrin 109b:13",
+    "Sanhedrin 109b:15"
+   ],
+   "text": "ויקח קרח בן יצהר בן קהת בן לוי ודתן ואבירם בני אליאב ואון בן פלת בני ראובן",
+   "label": "במדבר טז:א"
+  },
+  {
+   "ref": "Genesis 49:6",
+   "anchors": [
+    "Sanhedrin 109b:14"
+   ],
+   "text": "בסדם אל תבא נפשי בקהלם אל תחד כבדי כי באפם הרגו איש וברצנם עקרו שור",
+   "label": "בראשית מט:ו"
+  },
+  {
+   "ref": "Numbers 16:3",
+   "anchors": [
+    "Sanhedrin 109b:16"
+   ],
+   "text": "ויקהלו על משה ועל אהרן ויאמרו אלהם רב לכם כי כל העדה כלם קדשים ובתוכם יהוה ומדוע תתנשאו על קהל יהוה",
+   "label": "במדבר טז:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 24,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 8,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 11,
+   "word": 28,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 12,
+   "word": 10,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 12,
+   "word": 33,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "7",
+   "segment": 13,
+   "word": 13,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "8",
+   "segment": 14,
+   "word": 20,
+   "items": [
+    6
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "9",
+   "segment": 16,
+   "word": 40,
+   "items": [
+    7
+   ],
+   "method": "quotation"
+  }
+ ]
+}

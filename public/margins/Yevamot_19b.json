@@ -1,0 +1,177 @@
+{
+ "ref": "Yevamot 19b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 44.5,
+   "end": 102.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.9,
+      51.6,
+      59.0,
+      66.4,
+      73.8,
+      81.7,
+      89.3,
+      96.8,
+      104.4,
+      111.9,
+      119.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      146.6,
+      156.9,
+      164.3,
+      171.7,
+      179.1,
+      186.5,
+      193.8,
+      202.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.3,
+   "end": 586.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.8,
+      52.4,
+      59.9,
+      67.5,
+      75.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 2:1",
+   "anchors": [
+    "Yevamot 19b:6"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ב:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Yevamot 19b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 166",
+   "anchors": [
+    "Yevamot 19b:6"
+   ],
+   "label": "טור, אבן העזר קסו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 166:3",
+   "anchors": [
+    "Yevamot 19b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסו:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 18a:6",
+   "anchors": [
+    "Yevamot 19b:5"
+   ],
+   "label": "יבמות יח."
+  },
+  {
+   "ref": "Kiddushin 44a:3-4",
+   "anchors": [
+    "Yevamot 19b:6-7"
+   ],
+   "label": "קידושין מד."
+  },
+  {
+   "ref": "Ketubot 82a:12",
+   "anchors": [
+    "Yevamot 19b:13-20a:1"
+   ],
+   "label": "כתובות פב."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 25:5",
+   "anchors": [
+    "Yevamot 19b:13"
+   ],
+   "text": "כי ישבו אחים יחדו ומת אחד מהם ובן אין לו לא תהיה אשת המת החוצה לאיש זר יבמה יבא עליה ולקחה לו לאשה ויבמה",
+   "label": "דברים כה:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 13,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "ref": "Nedarim 29a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 44.5,
+   "end": 101.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.4,
+      39.4,
+      52.8,
+      60.3,
+      67.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.3,
+   "end": 584.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      52.0,
+      59.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 15:7",
+   "anchors": [
+    "Nedarim 29a:3",
+    "Nedarim 29a:4"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טו:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bekhorot 5b:15-16",
+   "anchors": [
+    "Nedarim 29a:2"
+   ],
+   "label": "בכורות ה:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "ref": "Shabbat 9a",
+ "scan": {
+  "width": 631.8,
+  "height": 854.8,
+  "left": {
+   "x": 49.7,
+   "end": 105.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.9,
+      48.3,
+      63.4,
+      70.4,
+      95.0,
+      105.2,
+      112.2,
+      119.2,
+      126.2,
+      133.2,
+      140.2,
+      147.3,
+      154.3,
+      161.3,
+      168.3,
+      175.3,
+      182.3,
+      189.3,
+      196.3,
+      203.3,
+      210.3,
+      217.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.3,
+   "end": 592.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.3,
+      62.2,
+      69.2,
+      76.2,
+      83.2
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      334.2,
+      344.6,
+      351.6,
+      358.6,
+      365.6,
+      372.6,
+      379.6,
+      386.6,
+      393.6
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Shabbat 9a:1",
+   "text": "ואמרי' נימא תהוי תיובתא דרבא ושנינן הא דרבא (בדנח) [בדלא נח] לפיכך חייב והא (בדלא נח) [בדנח]. פי' דרך עליו שהעבירו על עצמו מימינו ומשמאלו. הא דאחרים דאמרי אסקופה משמשת ב' רשויות פשוטה היא:",
+   "anchors": []
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Tur, Orach Chayim 346",
+   "anchors": [
+    "Shabbat 9a:2"
+   ],
+   "label": "טור, אורח חיים שמו"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 346:3",
+   "anchors": [
+    "Shabbat 9a:2"
+   ],
+   "label": "שולחן ערוך, אורח חיים שמו:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 6a:15",
+   "anchors": [
+    "Shabbat 9a:2"
+   ],
+   "label": "שבת ו."
+  },
+  {
+   "ref": "Eruvin 89a:8",
+   "anchors": [
+    "Shabbat 9a:7"
+   ],
+   "label": "עירובין פט."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

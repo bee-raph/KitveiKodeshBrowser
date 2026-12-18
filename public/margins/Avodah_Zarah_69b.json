@@ -1,0 +1,111 @@
+{
+ "ref": "Avodah Zarah 69b",
+ "scan": {
+  "width": 626.9,
+  "height": 851.9,
+  "left": {
+   "x": 31.5,
+   "end": 87.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.5,
+      58.1,
+      65.3,
+      72.5,
+      79.7,
+      86.9,
+      94.1,
+      101.3,
+      108.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.5,
+   "end": 570.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.0,
+      45.6,
+      58.1,
+      65.5,
+      72.7,
+      79.9,
+      87.1,
+      94.3,
+      101.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Yoreh De'ah 129",
+   "anchors": [
+    "Avodah Zarah 69b:4",
+    "Avodah Zarah 69b:12"
+   ],
+   "label": "טור, יורה דעה קכט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 129:1",
+   "anchors": [
+    "Avodah Zarah 69b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה קכט:א"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 12:26",
+   "anchors": [
+    "Avodah Zarah 69b:12"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יב:כו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 148",
+   "anchors": [
+    "Avodah Zarah 69b:12"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 129:14",
+   "anchors": [
+    "Avodah Zarah 69b:12"
+   ],
+   "label": "שולחן ערוך, יורה דעה קכט:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "ref": "Yevamot 49a",
+ "scan": {
+  "width": 625.7,
+  "height": 851.9,
+  "left": {
+   "x": 49.9,
+   "end": 109.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.8,
+      44.0,
+      55.9,
+      63.5,
+      71.0,
+      78.6,
+      86.1,
+      93.7,
+      101.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.7,
+   "end": 591.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      55.5,
+      63.1,
+      70.7,
+      78.2,
+      85.8,
+      93.3,
+      100.9,
+      108.5,
+      116.0,
+      123.6,
+      131.1,
+      138.7,
+      146.3,
+      153.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      181.5,
+      192.2,
+      199.7,
+      207.3,
+      214.8,
+      222.4,
+      230.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 15:1",
+   "anchors": [
+    "Yevamot 49a:1"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה טו:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 117",
+   "anchors": [
+    "Yevamot 49a:1",
+    "Yevamot 49a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קיז"
+  },
+  {
+   "ref": "Tur, Even HaEzer 4",
+   "anchors": [
+    "Yevamot 49a:1"
+   ],
+   "label": "טור, אבן העזר ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 4:13",
+   "anchors": [
+    "Yevamot 49a:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר ד:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 2:9",
+   "anchors": [
+    "Yevamot 49a:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ב:ט"
+  },
+  {
+   "ref": "Tur, Even HaEzer 15",
+   "anchors": [
+    "Yevamot 49a:3"
+   ],
+   "label": "טור, אבן העזר טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 15:27",
+   "anchors": [
+    "Yevamot 49a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר טו:כז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 74b:10-11",
+   "anchors": [
+    "Yevamot 49a:1"
+   ],
+   "label": "קידושין עד:"
+  },
+  {
+   "ref": "Yevamot 44a:19",
+   "anchors": [
+    "Yevamot 49a:1"
+   ],
+   "label": "יבמות מד."
+  },
+  {
+   "ref": "Tosefta Yevamot 12:1",
+   "anchors": [
+    "Yevamot 49a:4"
+   ],
+   "label": "תוספתא יבמות יב:א"
+  },
+  {
+   "ref": "Yevamot 4a:14",
+   "anchors": [
+    "Yevamot 49a:4"
+   ],
+   "label": "יבמות ד."
+  },
+  {
+   "ref": "Arakhin 26b:9-10",
+   "anchors": [
+    "Yevamot 49a:10"
+   ],
+   "label": "ערכין כו:"
+  },
+  {
+   "ref": "Arakhin 26a:14-15",
+   "anchors": [
+    "Yevamot 49a:10"
+   ],
+   "label": "ערכין כו."
+  },
+  {
+   "ref": "Kiddushin 68a:1",
+   "anchors": [
+    "Yevamot 49a:11-49b:1"
+   ],
+   "label": "קידושין סח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 23:1",
+   "anchors": [
+    "Yevamot 49a:4",
+    "Yevamot 49a:8"
+   ],
+   "text": "לא יקח איש את אשת אביו ולא יגלה כנף אביו",
+   "label": "דברים כג:א"
+  },
+  {
+   "ref": "Deuteronomy 23:3",
+   "anchors": [
+    "Yevamot 49a:6",
+    "Yevamot 49a:9"
+   ],
+   "text": "לא יבא ממזר בקהל יהוה גם דור עשירי לא יבא לו בקהל יהוה",
+   "label": "דברים כג:ג"
+  },
+  {
+   "ref": "Deuteronomy 23:9",
+   "anchors": [
+    "Yevamot 49a:7"
+   ],
+   "text": "בנים אשר יולדו להם דור שלישי יבא להם בקהל יהוה",
+   "label": "דברים כג:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 9,
+   "word": 18,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

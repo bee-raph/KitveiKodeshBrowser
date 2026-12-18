@@ -1,0 +1,82 @@
+{
+ "ref": "Bava Batra 74a",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 51.7,
+   "end": 113.1,
+   "regions": []
+  },
+  "right": {
+   "x": 534.6,
+   "end": 596.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      55.7,
+      62.6,
+      69.8,
+      76.6,
+      83.5,
+      90.3,
+      97.1,
+      104.0,
+      110.8,
+      117.7,
+      124.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sanhedrin 110a:17",
+   "anchors": [
+    "Bava Batra 74a:5"
+   ],
+   "label": "סנהדרין קי."
+  },
+  {
+   "ref": "Bamidbar Rabbah 18:20",
+   "anchors": [
+    "Bava Batra 74a:5"
+   ],
+   "label": "במדבר רבה יח:כ"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Isaiah 54:9",
+   "anchors": [
+    "Bava Batra 74a:4"
+   ],
+   "text": "כי מי נח זאת לי אשר נשבעתי מעבר מי נח עוד על הארץ כן נשבעתי מקצף עליך ומגער בך",
+   "label": "ישעיהו נד:ט"
+  },
+  {
+   "ref": "Numbers 16:32",
+   "anchors": [
+    "Bava Batra 74a:5"
+   ],
+   "text": "ותפתח הארץ את פיה ותבלע אתם ואת בתיהם ואת כל האדם אשר לקרח ואת כל הרכוש",
+   "label": "במדבר טז:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

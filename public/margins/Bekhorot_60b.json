@@ -1,0 +1,259 @@
+{
+ "ref": "Bekhorot 60b",
+ "scan": {
+  "width": 630.5,
+  "height": 858.6,
+  "left": {
+   "x": 33.5,
+   "end": 115.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      56.4,
+      72.1,
+      78.9,
+      85.8,
+      92.6,
+      95.9,
+      99.5,
+      106.3,
+      113.3,
+      120.2,
+      127.0,
+      137.3,
+      145.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      151.8,
+      161.6,
+      168.2,
+      174.9,
+      180.1,
+      195.2,
+      203.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 509.6,
+   "end": 570.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      49.4,
+      59.7,
+      73.2,
+      80.0,
+      86.9,
+      93.9,
+      100.7,
+      107.6,
+      114.4,
+      121.2,
+      146.1,
+      155.6,
+      162.5,
+      169.3,
+      176.2,
+      183.0,
+      189.8,
+      196.7,
+      203.5,
+      210.4,
+      217.2,
+      224.0,
+      230.9,
+      237.7,
+      244.6,
+      251.4,
+      258.2,
+      265.1,
+      271.9,
+      278.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Bechukotai, Chapter 13 3",
+   "anchors": [
+    "Bekhorot 60b:12",
+    "Bekhorot 60b:1"
+   ],
+   "label": "ספרא ג"
+  },
+  {
+   "ref": "Eruvin 50a:12",
+   "anchors": [
+    "Bekhorot 60b:1"
+   ],
+   "label": "עירובין נ."
+  },
+  {
+   "ref": "Tosefta Bekhorot 7:7",
+   "anchors": [
+    "Bekhorot 60b:1",
+    "Bekhorot 60b:12",
+    "Bekhorot 60b:19"
+   ],
+   "label": "תוספתא בכורות ז:ז"
+  },
+  {
+   "ref": "Nazir 32a:10",
+   "anchors": [
+    "Bekhorot 60b:1"
+   ],
+   "label": "נזיר לב."
+  },
+  {
+   "ref": "Kiddushin 51a:4",
+   "anchors": [
+    "Bekhorot 60b:1"
+   ],
+   "label": "קידושין נא."
+  },
+  {
+   "ref": "Eruvin 50a:10-11",
+   "anchors": [
+    "Bekhorot 60b:7"
+   ],
+   "label": "עירובין נ."
+  },
+  {
+   "ref": "Mishnah Bekhorot 9:8",
+   "anchors": [
+    "Bekhorot 60b:19"
+   ],
+   "label": "משנה בכורות ט:ח"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Firstlings 8:4",
+   "anchors": [
+    "Bekhorot 60b:7"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 8:12",
+   "anchors": [
+    "Bekhorot 60b:15"
+   ],
+   "label": "משנה תורה, הלכות בכורות ח:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 6:12",
+   "anchors": [
+    "Bekhorot 60b:21"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ו:יב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:32",
+   "anchors": [
+    "Bekhorot 60b:2"
+   ],
+   "text": "וכל מעשר בקר וצאן כל אשר יעבר תחת השבט העשירי יהיה קדש ליהוה",
+   "label": "ויקרא כז:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 21,
+   "word": 8,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    2,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

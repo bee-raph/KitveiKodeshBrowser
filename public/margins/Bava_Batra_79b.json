@@ -1,0 +1,123 @@
+{
+ "ref": "Bava Batra 79b",
+ "scan": {
+  "width": 619.7,
+  "height": 850.0,
+  "left": {
+   "x": 40.0,
+   "end": 97.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.1,
+      51.8,
+      58.5,
+      65.1,
+      71.8,
+      78.5,
+      85.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.1,
+   "end": 580.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.7,
+      39.5,
+      52.0,
+      58.8,
+      65.7,
+      72.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 27:10",
+   "anchors": [
+    "Bava Batra 79b:7"
+   ],
+   "label": "משנה תורה, הלכות מכירה כז:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 79b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 220",
+   "anchors": [
+    "Bava Batra 79b:7"
+   ],
+   "label": "טור, חושן משפט רכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 220:16",
+   "anchors": [
+    "Bava Batra 79b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכ:טז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 47b:12",
+   "anchors": [
+    "Bava Batra 79b:2"
+   ],
+   "label": "קידושין מז:"
+  },
+  {
+   "ref": "Gittin 42b:18",
+   "anchors": [
+    "Bava Batra 79b:3-4"
+   ],
+   "label": "גיטין מב:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 14,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

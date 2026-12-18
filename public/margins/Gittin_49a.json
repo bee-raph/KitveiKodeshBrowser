@@ -1,0 +1,262 @@
+{
+ "ref": "Gittin 49a",
+ "scan": {
+  "width": 628.1,
+  "height": 848.9,
+  "left": {
+   "x": 55.1,
+   "end": 111.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      39.0,
+      52.7,
+      60.4,
+      68.0,
+      75.5,
+      83.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.3,
+   "end": 594.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      52.3,
+      59.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      87.7,
+      97.6,
+      105.1,
+      112.7,
+      120.2,
+      127.7,
+      135.5,
+      143.0,
+      150.6,
+      158.1,
+      165.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Choshen Mishpat 419",
+   "anchors": [
+    "Gittin 49a:1"
+   ],
+   "label": "טור, חושן משפט תיט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 419:1",
+   "anchors": [
+    "Gittin 49a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט תיט:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 66",
+   "anchors": [
+    "Gittin 49a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין סו"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 8:1",
+   "anchors": [
+    "Gittin 49a:6"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון ח:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Makkot 2b:11-12",
+   "anchors": [
+    "Gittin 49a:1-2"
+   ],
+   "label": "מכות ב:"
+  },
+  {
+   "ref": "Bava Kamma 40a:9-10",
+   "anchors": [
+    "Gittin 49a:1-2"
+   ],
+   "label": "בבא קמא מ."
+  },
+  {
+   "ref": "Bava Kamma 6b:19-22",
+   "anchors": [
+    "Gittin 49a:2-4"
+   ],
+   "label": "בבא קמא ו:"
+  },
+  {
+   "ref": "Bava Kamma 6b:25-7a:3",
+   "anchors": [
+    "Gittin 49a:6-9"
+   ],
+   "label": "בבא קמא ו:"
+  },
+  {
+   "ref": "Bava Metzia 77b:9",
+   "anchors": [
+    "Gittin 49a:7-8"
+   ],
+   "label": "בבא מציעא עז:"
+  },
+  {
+   "ref": "Ketubot 41a:10",
+   "anchors": [
+    "Gittin 49a:9"
+   ],
+   "label": "כתובות מא."
+  },
+  {
+   "ref": "Bava Kamma 15a:20",
+   "anchors": [
+    "Gittin 49a:9"
+   ],
+   "label": "בבא קמא טו."
+  },
+  {
+   "ref": "Mishnah Bava Kamma 4:3",
+   "anchors": [
+    "Gittin 49a:9"
+   ],
+   "label": "משנה בבא קמא ד:ג"
+  },
+  {
+   "ref": "Tosefta Bava Kamma 4:2",
+   "anchors": [
+    "Gittin 49a:9"
+   ],
+   "label": "תוספתא בבא קמא ד:ב"
+  },
+  {
+   "ref": "Bava Kamma 37b:12",
+   "anchors": [
+    "Gittin 49a:9"
+   ],
+   "label": "בבא קמא לז:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:4",
+   "anchors": [
+    "Gittin 49a:2"
+   ],
+   "text": "כי יבער איש שדה או כרם ושלח את בעירה [בעירו] ובער בשדה אחר מיטב שדהו ומיטב כרמו ישלם",
+   "label": "שמות כב:ד"
+  },
+  {
+   "ref": "Exodus 22:5",
+   "anchors": [
+    "Gittin 49a:2"
+   ],
+   "text": "כי תצא אש ומצאה קצים ונאכל גדיש או הקמה או השדה שלם ישלם המבער את הבערה",
+   "label": "שמות כב:ה"
+  },
+  {
+   "ref": "Exodus 21:35",
+   "anchors": [
+    "Gittin 49a:6"
+   ],
+   "text": "וכי יגף שור איש את שור רעהו ומת ומכרו את השור החי וחצו את כספו וגם את המת יחצון",
+   "label": "שמות כא:לה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

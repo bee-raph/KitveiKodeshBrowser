@@ -1,0 +1,228 @@
+{
+ "ref": "Bava Kamma 42a",
+ "scan": {
+  "width": 630.4,
+  "height": 850.7,
+  "left": {
+   "x": 49.7,
+   "end": 105.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.0,
+      43.0,
+      57.0,
+      64.6,
+      72.1,
+      79.7,
+      87.2,
+      94.9,
+      102.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.4,
+   "end": 588.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.0,
+      57.0,
+      64.6,
+      72.1,
+      79.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      107.1,
+      117.5,
+      124.9,
+      132.3,
+      139.6,
+      147.0,
+      154.9,
+      162.3,
+      169.6,
+      177.0,
+      184.3,
+      191.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 11:3",
+   "anchors": [
+    "Bava Kamma 42a:3",
+    "Bava Kamma 42a:4"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יא:ג"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 4:5",
+   "anchors": [
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:13"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ד:ה"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 4:6",
+   "anchors": [
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:13"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ד:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 70",
+   "anchors": [
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:13"
+   ],
+   "label": "ספר מצוות גדול, עשין ע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 423",
+   "anchors": [
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:13"
+   ],
+   "label": "טור, חושן משפט תכג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 423:1",
+   "anchors": [
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:13"
+   ],
+   "label": "שולחן ערוך, חושן משפט תכג:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 423:4",
+   "anchors": [
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:13"
+   ],
+   "label": "שולחן ערוך, חושן משפט תכג:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:22",
+   "anchors": [
+    "Bava Kamma 42a:4",
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:3"
+   ],
+   "text": "וכי ינצו אנשים ונגפו אשה הרה ויצאו ילדיה ולא יהיה אסון ענוש יענש כאשר ישית עליו בעל האשה ונתן בפללים",
+   "label": "שמות כא:כב"
+  },
+  {
+   "ref": "Exodus 21:28",
+   "anchors": [
+    "Bava Kamma 42a:3"
+   ],
+   "text": "וכי יגח שור את איש או את אשה ומת סקול יסקל השור ולא יאכל את בשרו ובעל השור נקי",
+   "label": "שמות כא:כח"
+  },
+  {
+   "ref": "Deuteronomy 25:11",
+   "anchors": [
+    "Bava Kamma 42a:9"
+   ],
+   "text": "כי ינצו אנשים יחדו איש ואחיו וקרבה אשת האחד להציל את אישה מיד מכהו ושלחה ידה והחזיקה במבשיו",
+   "label": "דברים כה:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 2,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 21,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

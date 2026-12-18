@@ -1,0 +1,217 @@
+{
+ "ref": "Gittin 4a",
+ "scan": {
+  "width": 632.0,
+  "height": 852.9,
+  "left": {
+   "x": 53.7,
+   "end": 115.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.9,
+      46.7,
+      60.0,
+      67.6,
+      75.1,
+      82.7,
+      90.2,
+      97.7,
+      105.3,
+      112.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.6,
+   "end": 598.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.4,
+      59.7,
+      67.2,
+      74.8,
+      82.3,
+      89.8,
+      97.4,
+      104.9,
+      112.5,
+      140.4,
+      150.0,
+      157.5,
+      165.1,
+      172.6,
+      180.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 130",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "טור, אבן העזר קל"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 130:7",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קל:ז"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 51",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "טור, חושן משפט נא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 51:3",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט נא:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 51:7",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט נא:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 1:17",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "משנה תורה, הלכות גירושין א:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 4:10",
+   "anchors": [
+    "Gittin 4a:2"
+   ],
+   "label": "משנה תורה, הלכות גירושין ד:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Gittin 1:1",
+   "anchors": [
+    "Gittin 4a:6"
+   ],
+   "label": "משנה גיטין א:א"
+  },
+  {
+   "ref": "Gittin 6a:7-8",
+   "anchors": [
+    "Gittin 4a:8-9"
+   ],
+   "label": "גיטין ו."
+  },
+  {
+   "ref": "Gittin 16b:7",
+   "anchors": [
+    "Gittin 4a:8"
+   ],
+   "label": "גיטין טז:"
+  },
+  {
+   "ref": "Berakhot 46a:10-11",
+   "anchors": [
+    "Gittin 4a:9"
+   ],
+   "label": "ברכות מו."
+  },
+  {
+   "ref": "Bava Metzia 22b:15-16",
+   "anchors": [
+    "Gittin 4a:9"
+   ],
+   "label": "בבא מציעא כב:"
+  },
+  {
+   "ref": "Tosefta Gittin 1:1-2",
+   "anchors": [
+    "Gittin 4a:13"
+   ],
+   "label": "תוספתא גיטין א:א-ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 22,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

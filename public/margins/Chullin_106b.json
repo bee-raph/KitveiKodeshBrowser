@@ -1,0 +1,136 @@
+{
+ "ref": "Chullin 106b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 40.7,
+   "end": 96.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      57.4,
+      64.8,
+      72.2,
+      79.5,
+      86.9,
+      94.3,
+      101.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.6,
+   "end": 579.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.6,
+      45.6,
+      57.8,
+      65.3,
+      72.9,
+      80.8,
+      88.4,
+      95.9,
+      103.5,
+      111.0,
+      118.6,
+      126.2,
+      133.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Immersion Pools 11:2",
+   "anchors": [
+    "Chullin 106b:1"
+   ],
+   "label": "משנה תורה, הלכות מקואות יא:ב"
+  },
+  {
+   "ref": "Tur, Orach Chayim 161",
+   "anchors": [
+    "Chullin 106b:1"
+   ],
+   "label": "טור, אורח חיים קסא"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 161:1",
+   "anchors": [
+    "Chullin 106b:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים קסא:א"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 5:16",
+   "anchors": [
+    "Chullin 106b:1"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ה:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Blessings 6:17",
+   "anchors": [
+    "Chullin 106b:4"
+   ],
+   "label": "משנה תורה, הלכות ברכות ו:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 27",
+   "anchors": [
+    "Chullin 106b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין כז"
+  },
+  {
+   "ref": "Tur, Orach Chayim 164",
+   "anchors": [
+    "Chullin 106b:4"
+   ],
+   "label": "טור, אורח חיים קסד"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 164:1",
+   "anchors": [
+    "Chullin 106b:4"
+   ],
+   "label": "שולחן ערוך, אורח חיים קסד:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

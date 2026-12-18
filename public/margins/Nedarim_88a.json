@@ -1,0 +1,193 @@
+{
+ "ref": "Nedarim 88a",
+ "scan": {
+  "width": 628.9,
+  "height": 850.3,
+  "left": {
+   "x": 48.4,
+   "end": 106.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.8,
+      42.8,
+      55.6,
+      63.0,
+      70.4,
+      77.7,
+      85.1,
+      92.5,
+      99.9,
+      107.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.6,
+   "end": 587.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.2,
+      55.4,
+      62.8,
+      70.2,
+      77.6,
+      84.9,
+      92.3,
+      99.7,
+      107.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      136.0,
+      145.8,
+      153.3,
+      160.9,
+      168.5,
+      176.0,
+      183.6,
+      191.1,
+      198.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 7:17",
+   "anchors": [
+    "Nedarim 88a:2",
+    "Nedarim 88a:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:יז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 222",
+   "anchors": [
+    "Nedarim 88a:2",
+    "Nedarim 88a:3"
+   ],
+   "label": "טור, יורה דעה רכב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 222:1",
+   "anchors": [
+    "Nedarim 88a:2",
+    "Nedarim 88a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 3:14",
+   "anchors": [
+    "Nedarim 88a:3"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ג:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 88a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Nedarim 88a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 85",
+   "anchors": [
+    "Nedarim 88a:3"
+   ],
+   "label": "טור, אבן העזר פה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 85:11",
+   "anchors": [
+    "Nedarim 88a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר פה:יא"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 19:5",
+   "anchors": [
+    "Nedarim 88a:1"
+   ],
+   "text": "ואשר יבא את רעהו ביער לחטב עצים ונדחה ידו בגרזן לכרת העץ ונשל הברזל מן העץ ומצא את רעהו ומת הוא ינוס אל אחת הערים האלה וחי",
+   "label": "דברים יט:ה"
+  },
+  {
+   "ref": "Deuteronomy 19:4",
+   "anchors": [
+    "Nedarim 88a:2",
+    "Nedarim 88a:1"
+   ],
+   "text": "וזה דבר הרצח אשר ינוס שמה וחי אשר יכה את רעהו בבלי דעת והוא לא שנא לו מתמל שלשם",
+   "label": "דברים יט:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "ref": "Temurah 20b",
+ "scan": {
+  "width": 619.7,
+  "height": 851.9,
+  "left": {
+   "x": 27.2,
+   "end": 97.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      48.3,
+      64.8,
+      71.7,
+      78.5,
+      85.3,
+      92.2,
+      99.0,
+      105.9,
+      112.7,
+      119.5,
+      126.4,
+      133.2,
+      140.1,
+      146.9,
+      153.7,
+      160.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.2,
+   "end": 581.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      40.4,
+      50.5,
+      65.2,
+      72.2,
+      79.0,
+      85.9,
+      92.7,
+      99.6,
+      106.4,
+      113.2,
+      120.1,
+      126.9,
+      133.8,
+      140.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Temurah 3:2",
+   "anchors": [
+    "Temurah 20b:4"
+   ],
+   "label": "משנה תמורה ג:ב"
+  },
+  {
+   "ref": "Pesachim 73a:12",
+   "anchors": [
+    "Temurah 20b:5"
+   ],
+   "label": "פסחים עג."
+  },
+  {
+   "ref": "Shevuot 12a:14",
+   "anchors": [
+    "Temurah 20b:5"
+   ],
+   "label": "שבועות יב."
+  },
+  {
+   "ref": "Tosefta Temurah 2:5",
+   "anchors": [
+    "Temurah 20b:5-6"
+   ],
+   "label": "תוספתא תמורה ב:ה"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Section 5 4",
+   "anchors": [
+    "Temurah 20b:6-7"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרשה ה ד"
+  },
+  {
+   "ref": "Temurah 18b:1",
+   "anchors": [
+    "Temurah 20b:13"
+   ],
+   "label": "תמורה יח:"
+  },
+  {
+   "ref": "Temurah 18b:20-19a:1",
+   "anchors": [
+    "Temurah 20b:17"
+   ],
+   "label": "תמורה יח:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Substitution 3:1",
+   "anchors": [
+    "Temurah 20b:4"
+   ],
+   "label": "משנה תורה, הלכות תמורה ג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 4:4",
+   "anchors": [
+    "Temurah 20b:4",
+    "Temurah 20b:14",
+    "Temurah 20b:16"
+   ],
+   "label": "משנה תורה, הלכות תמורה ד:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:14",
+   "anchors": [
+    "Temurah 20b:5"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Vessels of the Sanctuary and Those Who Serve Therein 4:7",
+   "anchors": [
+    "Temurah 20b:6"
+   ],
+   "label": "משנה תורה, הלכות כלי המקדש והעובדין בו ד:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 3:7",
+   "anchors": [
+    "Temurah 20b:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ג:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 14,
+   "word": 21,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

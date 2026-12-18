@@ -1,0 +1,136 @@
+{
+ "ref": "Bava Batra 117a",
+ "scan": {
+  "width": 620.6,
+  "height": 852.5,
+  "left": {
+   "x": 50.9,
+   "end": 107.1,
+   "regions": []
+  },
+  "right": {
+   "x": 534.4,
+   "end": 595.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.9,
+      53.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      77.4,
+      87.8,
+      94.6,
+      101.5,
+      108.5,
+      115.3,
+      122.2,
+      129.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifrei Bamidbar 132:1",
+   "anchors": [
+    "Bava Batra 117a:1-2"
+   ],
+   "label": "ספרי במדבר קלב:א"
+  },
+  {
+   "ref": "Bava Batra 11a:13",
+   "anchors": [
+    "Bava Batra 117a:4"
+   ],
+   "label": "בבא בתרא יא."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 26:55",
+   "anchors": [
+    "Bava Batra 117a:2",
+    "Bava Batra 117a:3"
+   ],
+   "text": "אך בגורל יחלק את הארץ לשמות מטות אבתם ינחלו",
+   "label": "במדבר כו:נה"
+  },
+  {
+   "ref": "Numbers 26:53",
+   "anchors": [
+    "Bava Batra 117a:2",
+    "Bava Batra 117a:3"
+   ],
+   "text": "לאלה תחלק הארץ בנחלה במספר שמות",
+   "label": "במדבר כו:נג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 17,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 3,
+   "word": 16,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "ref": "Niddah 39b",
+ "scan": {
+  "width": 589.0,
+  "height": 850.0,
+  "left": {
+   "x": 21.3,
+   "end": 118.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      26.3,
+      57.2,
+      67.4,
+      77.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 480.5,
+   "end": 542.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.2,
+      34.6,
+      54.1,
+      62.1,
+      98.1,
+      107.5,
+      129.4,
+      138.7,
+      446.8,
+      508.2,
+      519.2,
+      539.7,
+      549.7,
+      560.3,
+      570.2,
+      590.5,
+      611.5,
+      622.1,
+      632.1,
+      638.9,
+      662.6,
+      673.1,
+      683.3,
+      693.7,
+      703.5,
+      723.7,
+      731.9,
+      739.3,
+      746.4,
+      753.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Niddah 11a:11",
+   "anchors": [
+    "Niddah 39b:7"
+   ],
+   "label": "נדה יא."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 8:9",
+   "anchors": [
+    "Niddah 39b:2"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 8:10",
+   "anchors": [
+    "Niddah 39b:2"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ח:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 111",
+   "anchors": [
+    "Niddah 39b:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין קיא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 189",
+   "anchors": [
+    "Niddah 39b:10",
+    "Niddah 39b:11"
+   ],
+   "label": "טור, יורה דעה קפט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 189:6",
+   "anchors": [
+    "Niddah 39b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה קפט:ו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 189:14",
+   "anchors": [
+    "Niddah 39b:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה קפט:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

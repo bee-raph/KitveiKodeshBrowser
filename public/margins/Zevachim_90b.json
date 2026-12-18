@@ -1,0 +1,243 @@
+{
+ "ref": "Zevachim 90b",
+ "scan": {
+  "width": 621.2,
+  "height": 856.1,
+  "left": {
+   "x": 36.7,
+   "end": 101.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      54.7,
+      61.6,
+      68.4,
+      75.3,
+      82.1,
+      88.9,
+      95.8,
+      102.6,
+      109.5,
+      116.3,
+      123.1,
+      130.0,
+      136.8,
+      143.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 508.5,
+   "end": 575.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.9,
+      41.8,
+      55.7,
+      62.5,
+      69.4,
+      76.2,
+      83.0,
+      89.9,
+      96.7,
+      103.6,
+      110.4,
+      117.2,
+      124.1,
+      130.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      155.2,
+      165.8,
+      172.6,
+      179.5,
+      186.3,
+      193.2,
+      200.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 9:7",
+   "anchors": [
+    "Zevachim 90b:2",
+    "Zevachim 90b:6"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ט:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 9:8",
+   "anchors": [
+    "Zevachim 90b:9",
+    "Zevachim 90b:10"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ט:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:22",
+   "anchors": [
+    "Zevachim 90b:11"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:כב"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 9:12",
+   "anchors": [
+    "Zevachim 90b:12"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ט:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 10:10",
+   "anchors": [
+    "Zevachim 90b:13"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות י:י"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 9:2",
+   "anchors": [
+    "Zevachim 90b:14"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ט:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 76a:1",
+   "anchors": [
+    "Zevachim 90b:13"
+   ],
+   "label": "זבחים עו."
+  },
+  {
+   "ref": "Tosefta Zevachim 10:4",
+   "anchors": [
+    "Zevachim 90b:13"
+   ],
+   "label": "תוספתא זבחים י:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 15:24",
+   "anchors": [
+    "Zevachim 90b:6"
+   ],
+   "text": "והיה אם מעיני העדה נעשתה לשגגה ועשו כל העדה פר בן בקר אחד לעלה לריח ניחח ליהוה ומנחתו ונסכו כמשפט ושעיר עזים אחד לחטת",
+   "label": "במדבר טו:כד"
+  },
+  {
+   "ref": "Numbers 29:33",
+   "anchors": [
+    "Zevachim 90b:7"
+   ],
+   "text": "ומנחתם ונסכהם לפרים לאילם ולכבשים במספרם כמשפטם",
+   "label": "במדבר כט:לג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

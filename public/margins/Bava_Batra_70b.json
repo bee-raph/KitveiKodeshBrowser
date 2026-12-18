@@ -1,0 +1,167 @@
+{
+ "ref": "Bava Batra 70b",
+ "scan": {
+  "width": 620.6,
+  "height": 851.6,
+  "left": {
+   "x": 34.7,
+   "end": 91.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      57.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.0,
+   "end": 573.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.3,
+      44.9,
+      57.2,
+      64.0,
+      70.9,
+      77.7,
+      84.5,
+      91.4,
+      98.2,
+      105.1,
+      111.9,
+      118.7,
+      125.6,
+      132.4,
+      139.3,
+      146.1,
+      152.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Hiring 2:12",
+   "anchors": [
+    "Bava Batra 70b:1"
+   ],
+   "label": "משנה תורה, הלכות שכירות ב:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 89",
+   "anchors": [
+    "Bava Batra 70b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין פט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 296",
+   "anchors": [
+    "Bava Batra 70b:1"
+   ],
+   "label": "טור, חושן משפט רצו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 296:2",
+   "anchors": [
+    "Bava Batra 70b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רצו:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 7:1",
+   "anchors": [
+    "Bava Batra 70b:2",
+    "Bava Batra 70b:3"
+   ],
+   "label": "משנה תורה, הלכות שלוחין ושותפין ז:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 69",
+   "anchors": [
+    "Bava Batra 70b:2",
+    "Bava Batra 70b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין סט"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 108",
+   "anchors": [
+    "Bava Batra 70b:2",
+    "Bava Batra 70b:3"
+   ],
+   "label": "טור, חושן משפט קח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 108:4",
+   "anchors": [
+    "Bava Batra 70b:2",
+    "Bava Batra 70b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט קח:ד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 177",
+   "anchors": [
+    "Bava Batra 70b:3"
+   ],
+   "label": "טור, יורה דעה קעז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 177:2",
+   "anchors": [
+    "Bava Batra 70b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה קעז:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "ref": "Bava Metzia 74b",
+ "scan": {
+  "width": 620.6,
+  "height": 855.7,
+  "left": {
+   "x": 32.9,
+   "end": 89.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.2,
+      63.7,
+      70.9,
+      78.1,
+      85.3,
+      92.5,
+      99.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.9,
+   "end": 571.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      40.2,
+      51.0,
+      64.2,
+      71.6,
+      79.0,
+      86.4,
+      93.8,
+      101.1,
+      108.5,
+      115.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 9:5",
+   "anchors": [
+    "Bava Metzia 74b:3",
+    "Bava Metzia 74b:4",
+    "Bava Metzia 74b:10"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה ט:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 153",
+   "anchors": [
+    "Bava Metzia 74b:3",
+    "Bava Metzia 74b:4",
+    "Bava Metzia 74b:10",
+    "Bava Metzia 74b:11",
+    "Bava Metzia 74b:13"
+   ],
+   "label": "ספר מצוות גדול, לאוין קנג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 175",
+   "anchors": [
+    "Bava Metzia 74b:3",
+    "Bava Metzia 74b:4",
+    "Bava Metzia 74b:10"
+   ],
+   "label": "טור, יורה דעה קעה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 175:7",
+   "anchors": [
+    "Bava Metzia 74b:3",
+    "Bava Metzia 74b:4",
+    "Bava Metzia 74b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה קעה:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 10:5",
+   "anchors": [
+    "Bava Metzia 74b:11",
+    "Bava Metzia 74b:13"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה י:ה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 162",
+   "anchors": [
+    "Bava Metzia 74b:11",
+    "Bava Metzia 74b:13"
+   ],
+   "label": "טור, יורה דעה קסב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 162:4",
+   "anchors": [
+    "Bava Metzia 74b:11",
+    "Bava Metzia 74b:13"
+   ],
+   "label": "שולחן ערוך, יורה דעה קסב:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 63b:7-8",
+   "anchors": [
+    "Bava Metzia 74b:4"
+   ],
+   "label": "בבא מציעא סג:"
+  },
+  {
+   "ref": "Tosefta Bava Metzia 6:3",
+   "anchors": [
+    "Bava Metzia 74b:12"
+   ],
+   "label": "תוספתא בבא מציעא ו:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 16,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

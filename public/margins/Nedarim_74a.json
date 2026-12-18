@@ -1,0 +1,217 @@
+{
+ "ref": "Nedarim 74a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 43.6,
+   "end": 106.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.3,
+      53.4,
+      61.0,
+      68.6,
+      76.3,
+      83.9,
+      91.4,
+      99.0,
+      106.7,
+      114.3,
+      121.8,
+      129.4,
+      137.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.8,
+   "end": 582.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.1,
+      60.6,
+      68.2,
+      75.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 11:23",
+   "anchors": [
+    "Nedarim 74a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:כג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 74a:1",
+    "Nedarim 74a:6"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:7",
+   "anchors": [
+    "Nedarim 74a:1",
+    "Nedarim 74a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 1:14",
+   "anchors": [
+    "Nedarim 74a:5"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה א:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Nedarim 74a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 159",
+   "anchors": [
+    "Nedarim 74a:5"
+   ],
+   "label": "טור, אבן העזר קנט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 159:5",
+   "anchors": [
+    "Nedarim 74a:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנט:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 11:24",
+   "anchors": [
+    "Nedarim 74a:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:כד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 74a:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 6:5",
+   "anchors": [
+    "Nedarim 74a:1"
+   ],
+   "label": "תוספתא נדרים ו:ה"
+  },
+  {
+   "ref": "Yevamot 29b:12",
+   "anchors": [
+    "Nedarim 74a:1"
+   ],
+   "label": "יבמות כט:"
+  },
+  {
+   "ref": "Gittin 83b:14-15",
+   "anchors": [
+    "Nedarim 74a:9-74b:1"
+   ],
+   "label": "גיטין פג:"
+  },
+  {
+   "ref": "Yevamot 29b:17-30a:1",
+   "anchors": [
+    "Nedarim 74a:9-74b:1"
+   ],
+   "label": "יבמות כט:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 22:24",
+   "anchors": [
+    "Nedarim 74a:4"
+   ],
+   "text": "והוצאתם את שניהם אל שער העיר ההוא וסקלתם אתם באבנים ומתו את הנער [הנערה] על דבר אשר לא צעקה בעיר ואת האיש על דבר אשר ענה את אשת רעהו ובערת הרע מקרבך",
+   "label": "דברים כב:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 23,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 10,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "ref": "Temurah 9b",
+ "scan": {
+  "width": 626.0,
+  "height": 857.5,
+  "left": {
+   "x": 46.1,
+   "end": 102.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.9,
+      64.6,
+      71.4,
+      78.3,
+      85.1,
+      92.0,
+      98.8,
+      105.6,
+      112.5,
+      119.3,
+      126.2,
+      133.0,
+      139.8,
+      146.7,
+      153.5,
+      160.4,
+      167.2,
+      174.0,
+      180.9,
+      187.7,
+      194.6,
+      201.4,
+      208.2,
+      215.1,
+      221.9,
+      228.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.0,
+   "end": 584.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      40.2,
+      50.1,
+      64.4,
+      71.3,
+      78.1,
+      101.6,
+      111.7,
+      118.4,
+      125.1,
+      132.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Metzia 54b:6",
+   "anchors": [
+    "Temurah 9b:11-12"
+   ],
+   "label": "בבא מציעא נד:"
+  },
+  {
+   "ref": "Bava Metzia 55a:2",
+   "anchors": [
+    "Temurah 9b:19-10a:1"
+   ],
+   "label": "בבא מציעא נה."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:5",
+   "anchors": [
+    "Temurah 9b:11"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:6",
+   "anchors": [
+    "Temurah 9b:13"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:15",
+   "anchors": [
+    "Temurah 9b:12"
+   ],
+   "text": "ואם המקדיש יגאל את ביתו ויסף חמישית כסף ערכך עליו והיה לו",
+   "label": "ויקרא כז:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 11,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 12,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

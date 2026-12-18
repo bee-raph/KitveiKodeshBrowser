@@ -1,0 +1,225 @@
+{
+ "ref": "Bava Batra 28a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 47.9,
+   "end": 103.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.7,
+      42.3,
+      55.1,
+      62.0,
+      68.8,
+      75.8,
+      82.7,
+      89.5,
+      96.4,
+      103.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.9,
+   "end": 588.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.5,
+      55.5,
+      62.2,
+      68.8,
+      75.5,
+      82.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 12:1",
+   "anchors": [
+    "Bava Batra 28a:1",
+    "Bava Batra 28a:2"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען יב:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Batra 28a:1",
+    "Bava Batra 28a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 141",
+   "anchors": [
+    "Bava Batra 28a:1",
+    "Bava Batra 28a:2"
+   ],
+   "label": "טור, חושן משפט קמא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 141:1",
+   "anchors": [
+    "Bava Batra 28a:1",
+    "Bava Batra 28a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמא:א"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 6:1",
+   "anchors": [
+    "Bava Batra 28a:6",
+    "Bava Batra 28a:7"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון ו:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 68",
+   "anchors": [
+    "Bava Batra 28a:6",
+    "Bava Batra 28a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין סח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 389",
+   "anchors": [
+    "Bava Batra 28a:6",
+    "Bava Batra 28a:7"
+   ],
+   "label": "טור, חושן משפט שפט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 389:5",
+   "anchors": [
+    "Bava Batra 28a:6",
+    "Bava Batra 28a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט שפט:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Batra 68a:8",
+   "anchors": [
+    "Bava Batra 28a:1"
+   ],
+   "label": "בבא בתרא סח."
+  },
+  {
+   "ref": "Bava Batra 35b:4",
+   "anchors": [
+    "Bava Batra 28a:1"
+   ],
+   "label": "בבא בתרא לה:"
+  },
+  {
+   "ref": "Bekhorot 30b:8",
+   "anchors": [
+    "Bava Batra 28a:3-4"
+   ],
+   "label": "בכורות ל:"
+  },
+  {
+   "ref": "Bava Metzia 29b:11",
+   "anchors": [
+    "Bava Batra 28a:3-4"
+   ],
+   "label": "בבא מציעא כט:"
+  },
+  {
+   "ref": "Vayikra Rabbah 19:5",
+   "anchors": [
+    "Bava Batra 28a:3"
+   ],
+   "label": "ויקרא רבה יט:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

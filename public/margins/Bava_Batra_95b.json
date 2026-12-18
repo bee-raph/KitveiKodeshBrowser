@@ -1,0 +1,204 @@
+{
+ "ref": "Bava Batra 95b",
+ "scan": {
+  "width": 623.9,
+  "height": 855.0,
+  "left": {
+   "x": 37.1,
+   "end": 93.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      53.8,
+      60.6,
+      67.5,
+      74.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.6,
+   "end": 576.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      41.3,
+      53.8,
+      60.5,
+      67.1,
+      74.3,
+      81.0,
+      88.4,
+      95.0,
+      101.9,
+      108.5,
+      115.5,
+      122.2,
+      128.9,
+      135.5,
+      142.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 17:8",
+   "anchors": [
+    "Bava Batra 95b:5",
+    "Bava Batra 95b:6"
+   ],
+   "label": "משנה תורה, הלכות מכירה יז:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 170",
+   "anchors": [
+    "Bava Batra 95b:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין קע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 230",
+   "anchors": [
+    "Bava Batra 95b:5",
+    "Bava Batra 95b:6"
+   ],
+   "label": "טור, חושן משפט רל"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 230:2",
+   "anchors": [
+    "Bava Batra 95b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט רל:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 17:7",
+   "anchors": [
+    "Bava Batra 95b:5",
+    "Bava Batra 95b:6"
+   ],
+   "label": "משנה תורה, הלכות מכירה יז:ז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 230:1",
+   "anchors": [
+    "Bava Batra 95b:5",
+    "Bava Batra 95b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט רל:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 230:3",
+   "anchors": [
+    "Bava Batra 95b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט רל:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Blessings 8:8",
+   "anchors": [
+    "Bava Batra 95b:13"
+   ],
+   "label": "משנה תורה, הלכות ברכות ח:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 27",
+   "anchors": [
+    "Bava Batra 95b:13"
+   ],
+   "label": "ספר מצוות גדול, עשין כז"
+  },
+  {
+   "ref": "Tur, Orach Chayim 204",
+   "anchors": [
+    "Bava Batra 95b:13"
+   ],
+   "label": "טור, אורח חיים רד"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 204:1",
+   "anchors": [
+    "Bava Batra 95b:13"
+   ],
+   "label": "שולחן ערוך, אורח חיים רד:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 204:4",
+   "anchors": [
+    "Bava Batra 95b:13"
+   ],
+   "label": "שולחן ערוך, אורח חיים רד:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Berakhot 40b:14",
+   "anchors": [
+    "Bava Batra 95b:13"
+   ],
+   "label": "ברכות מ:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

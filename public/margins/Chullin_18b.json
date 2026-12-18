@@ -1,0 +1,242 @@
+{
+ "ref": "Chullin 18b",
+ "scan": {
+  "width": 625.0,
+  "height": 850.5,
+  "left": {
+   "x": 36.7,
+   "end": 94.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      54.1,
+      61.5,
+      68.8,
+      76.2,
+      83.6,
+      91.0,
+      98.4,
+      105.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      134.3,
+      144.5,
+      151.9,
+      159.2,
+      167.2,
+      174.5,
+      181.9,
+      189.3,
+      217.3,
+      227.1,
+      234.6,
+      242.2,
+      249.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 576.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      40.1,
+      53.9,
+      61.5,
+      69.0,
+      76.6,
+      84.1,
+      111.8,
+      121.6,
+      129.0,
+      136.4,
+      143.8,
+      151.1,
+      158.5,
+      165.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Gittin 67a:5",
+   "anchors": [
+    "Chullin 18b:2"
+   ],
+   "label": "גיטין סז."
+  },
+  {
+   "ref": "Bekhorot 36b:20",
+   "anchors": [
+    "Chullin 18b:5"
+   ],
+   "label": "בכורות לו:"
+  },
+  {
+   "ref": "Pesachim 51a:10",
+   "anchors": [
+    "Chullin 18b:6-7"
+   ],
+   "label": "פסחים נא."
+  },
+  {
+   "ref": "Chullin 110a:7",
+   "anchors": [
+    "Chullin 18b:6"
+   ],
+   "label": "חולין קי."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:7",
+   "anchors": [
+    "Chullin 18b:1",
+    "Chullin 18b:12"
+   ],
+   "label": "משנה תורה, הלכות שחיטה א:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 3:12",
+   "anchors": [
+    "Chullin 18b:1",
+    "Chullin 18b:12"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ג:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 18b:1",
+    "Chullin 18b:12"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 20",
+   "anchors": [
+    "Chullin 18b:1",
+    "Chullin 18b:12"
+   ],
+   "label": "טור, יורה דעה כ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 20:1",
+   "anchors": [
+    "Chullin 18b:1",
+    "Chullin 18b:12"
+   ],
+   "label": "שולחן ערוך, יורה דעה כ:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 32:2",
+   "anchors": [
+    "Chullin 18b:11"
+   ],
+   "text": "ויעקב הלך לדרכו ויפגעו בו מלאכי אלהים",
+   "label": "בראשית לב:ב"
+  },
+  {
+   "ref": "I Kings 2:25",
+   "anchors": [
+    "Chullin 18b:11"
+   ],
+   "text": "וישלח המלך שלמה ביד בניהו בן יהוידע ויפגע בו וימת",
+   "label": "מלכים א ב:כה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 18,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 11,
+   "word": 6,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 11,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

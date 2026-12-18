@@ -1,0 +1,260 @@
+{
+ "ref": "Ketubot 106b",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 37.8,
+   "end": 94.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.5,
+      49.3,
+      56.5,
+      63.7,
+      70.9,
+      78.1,
+      85.3,
+      92.5,
+      100.4,
+      107.6,
+      114.8,
+      122.2,
+      129.4,
+      138.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      163.6,
+      173.5,
+      180.7,
+      187.9,
+      195.1,
+      202.3,
+      209.5,
+      216.7,
+      223.9,
+      231.8,
+      239.4,
+      246.6,
+      253.8,
+      261.0,
+      268.2,
+      275.4,
+      282.6,
+      290.3,
+      297.5,
+      304.7,
+      311.9,
+      319.1,
+      326.3,
+      333.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 576.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.3,
+      36.7,
+      49.5,
+      56.8,
+      64.0,
+      71.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:1",
+   "anchors": [
+    "Ketubot 106b:8"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:9",
+   "anchors": [
+    "Ketubot 106b:11"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 4:11",
+   "anchors": [
+    "Ketubot 106b:11"
+   ],
+   "label": "משנה תורה, הלכות שקלים ד:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 2b:7-8",
+   "anchors": [
+    "Ketubot 106b:4"
+   ],
+   "label": "קידושין ב:"
+  },
+  {
+   "ref": "Menachot 79b:2",
+   "anchors": [
+    "Ketubot 106b:5"
+   ],
+   "label": "מנחות עט:"
+  },
+  {
+   "ref": "Shevuot 11a:8",
+   "anchors": [
+    "Ketubot 106b:5"
+   ],
+   "label": "שבועות יא."
+  },
+  {
+   "ref": "Mishnah Shekalim 4:4-5",
+   "anchors": [
+    "Ketubot 106b:10-12"
+   ],
+   "label": "משנה שקלים ד:ד-ה"
+  },
+  {
+   "ref": "Mishnah Shekalim 4:3",
+   "anchors": [
+    "Ketubot 106b:13"
+   ],
+   "label": "משנה שקלים ד:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "II Chronicles 24:14",
+   "anchors": [
+    "Ketubot 106b:2",
+    "Ketubot 106b:6",
+    "Ketubot 106b:7"
+   ],
+   "text": "וככלותם הביאו לפני המלך ויהוידע את שאר הכסף ויעשהו כלים לבית יהוה כלי שרת והעלות וכפות וכלי זהב וכסף ויהיו מעלים עלות בבית יהוה תמיד כל ימי יהוידע",
+   "label": "דברי הימים ב כד:יד"
+  },
+  {
+   "ref": "II Kings 12:14",
+   "anchors": [
+    "Ketubot 106b:3"
+   ],
+   "text": "אך לא יעשה בית יהוה ספות כסף מזמרות מזרקות חצצרות כל כלי זהב וכלי כסף מן הכסף המובא בית יהוה",
+   "label": "מלכים ב יב:יד"
+  },
+  {
+   "ref": "Leviticus 6:5",
+   "anchors": [
+    "Ketubot 106b:7"
+   ],
+   "text": "והאש על המזבח תוקד בו לא תכבה ובער עליה הכהן עצים בבקר בבקר וערך עליה העלה והקטיר עליה חלבי השלמים",
+   "label": "ויקרא ו:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

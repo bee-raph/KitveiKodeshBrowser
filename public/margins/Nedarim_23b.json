@@ -1,0 +1,205 @@
+{
+ "ref": "Nedarim 23b",
+ "scan": {
+  "width": 628.1,
+  "height": 848.9,
+  "left": {
+   "x": 45.2,
+   "end": 114.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.5,
+      51.6,
+      59.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.0,
+   "end": 591.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.1,
+      37.9,
+      51.4,
+      59.0,
+      66.5,
+      74.0,
+      81.6,
+      89.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 2:4",
+   "anchors": [
+    "Nedarim 23b:1",
+    "Nedarim 23b:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 23b:1",
+    "Nedarim 23b:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 211",
+   "anchors": [
+    "Nedarim 23b:1",
+    "Nedarim 23b:2",
+    "Nedarim 23b:3"
+   ],
+   "label": "טור, יורה דעה ריא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 211:2",
+   "anchors": [
+    "Nedarim 23b:1",
+    "Nedarim 23b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריא:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 2:5",
+   "anchors": [
+    "Nedarim 23b:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 211:3",
+   "anchors": [
+    "Nedarim 23b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריא:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Keritot 15b:21",
+   "anchors": [
+    "Nedarim 23b:3"
+   ],
+   "label": "כריתות טו:"
+  },
+  {
+   "ref": "Keritot 17b:3",
+   "anchors": [
+    "Nedarim 23b:3"
+   ],
+   "label": "כריתות יז:"
+  },
+  {
+   "ref": "Mishnah Keritot 4:2",
+   "anchors": [
+    "Nedarim 23b:3"
+   ],
+   "label": "משנה כריתות ד:ב"
+  },
+  {
+   "ref": "Mishnah Nedarim 8:7",
+   "anchors": [
+    "Nedarim 23b:5-24a:1"
+   ],
+   "label": "משנה נדרים ח:ז"
+  },
+  {
+   "ref": "Shabbat 136a:10",
+   "anchors": [
+    "Nedarim 23b:5"
+   ],
+   "label": "שבת קלו."
+  },
+  {
+   "ref": "Nedarim 63b:5",
+   "anchors": [
+    "Nedarim 23b:5-24a:1"
+   ],
+   "label": "נדרים סג:"
+  },
+  {
+   "ref": "Tosefta Nedarim 4:7",
+   "anchors": [
+    "Nedarim 23b:5-24a:1"
+   ],
+   "label": "תוספתא נדרים ד:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 23,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 19,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

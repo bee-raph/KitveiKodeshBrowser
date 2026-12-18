@@ -1,0 +1,228 @@
+{
+ "ref": "Gittin 34a",
+ "scan": {
+  "width": 634.2,
+  "height": 853.4,
+  "left": {
+   "x": 46.0,
+   "end": 107.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.5,
+      44.4,
+      57.7,
+      65.1,
+      72.4,
+      79.8,
+      87.1,
+      94.5,
+      103.1,
+      110.5,
+      117.8,
+      125.2,
+      132.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.9,
+   "end": 596.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      57.9,
+      65.2,
+      72.6,
+      80.0,
+      87.3,
+      94.7,
+      102.0,
+      109.4,
+      116.8,
+      124.1,
+      131.5,
+      138.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 10:4",
+   "anchors": [
+    "Gittin 34a:1"
+   ],
+   "label": "משנה תורה, הלכות נחלות י:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Gittin 34a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 289",
+   "anchors": [
+    "Gittin 34a:1"
+   ],
+   "label": "טור, חושן משפט רפט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 289:1",
+   "anchors": [
+    "Gittin 34a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רפט:א"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 6:25",
+   "anchors": [
+    "Gittin 34a:4",
+    "Gittin 34a:5"
+   ],
+   "label": "משנה תורה, הלכות גירושין ו:כה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 34a:4",
+    "Gittin 34a:5",
+    "Gittin 34a:13"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 141",
+   "anchors": [
+    "Gittin 34a:4",
+    "Gittin 34a:5"
+   ],
+   "label": "טור, אבן העזר קמא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:62",
+   "anchors": [
+    "Gittin 34a:4",
+    "Gittin 34a:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמא:סב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 144:1",
+   "anchors": [
+    "Gittin 34a:13"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 9:8",
+   "anchors": [
+    "Gittin 34a:13"
+   ],
+   "label": "משנה תורה, הלכות גירושין ט:ח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 144",
+   "anchors": [
+    "Gittin 34a:13"
+   ],
+   "label": "טור, אבן העזר קמד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 27b:2",
+   "anchors": [
+    "Gittin 34a:10"
+   ],
+   "label": "נדרים כז:"
+  },
+  {
+   "ref": "Ketubot 2b:12",
+   "anchors": [
+    "Gittin 34a:10"
+   ],
+   "label": "כתובות ב:"
+  },
+  {
+   "ref": "Gittin 30a:2",
+   "anchors": [
+    "Gittin 34a:10"
+   ],
+   "label": "גיטין ל."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

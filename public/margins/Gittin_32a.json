@@ -1,0 +1,275 @@
+{
+ "ref": "Gittin 32a",
+ "scan": {
+  "width": 628.1,
+  "height": 848.9,
+  "left": {
+   "x": 49.7,
+   "end": 105.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.7,
+      38.7,
+      52.0,
+      59.5,
+      67.0,
+      74.6,
+      82.5,
+      90.0,
+      97.7,
+      105.3,
+      112.8,
+      120.4,
+      127.9,
+      135.4,
+      143.0,
+      150.5,
+      158.1,
+      165.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.3,
+   "end": 589.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.6,
+      51.8,
+      59.3,
+      66.9,
+      74.4,
+      81.9,
+      89.5,
+      97.0,
+      104.6,
+      112.1,
+      119.6,
+      127.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 6:16",
+   "anchors": [
+    "Gittin 32a:3",
+    "Gittin 32a:4",
+    "Gittin 32a:9"
+   ],
+   "label": "משנה תורה, הלכות גירושין ו:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 32a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 141",
+   "anchors": [
+    "Gittin 32a:3",
+    "Gittin 32a:4",
+    "Gittin 32a:9",
+    "Gittin 32a:10"
+   ],
+   "label": "טור, אבן העזר קמא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:59",
+   "anchors": [
+    "Gittin 32a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמא:נט"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:60",
+   "anchors": [
+    "Gittin 32a:4"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמא:ס"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:62",
+   "anchors": [
+    "Gittin 32a:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמא:סב"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 6:22",
+   "anchors": [
+    "Gittin 32a:10"
+   ],
+   "label": "משנה תורה, הלכות גירושין ו:כב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:63",
+   "anchors": [
+    "Gittin 32a:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמא:סג"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 4:1",
+   "anchors": [
+    "Gittin 32a:11"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ד:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 245",
+   "anchors": [
+    "Gittin 32a:11"
+   ],
+   "label": "טור, חושן משפט רמה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 245:10",
+   "anchors": [
+    "Gittin 32a:11"
+   ],
+   "label": "שולחן ערוך, חושן משפט רמה:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Gittin 32a:11"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 3:5",
+   "anchors": [
+    "Gittin 32a:3"
+   ],
+   "label": "תוספתא גיטין ג:ה"
+  },
+  {
+   "ref": "Kiddushin 59a:14",
+   "anchors": [
+    "Gittin 32a:3"
+   ],
+   "label": "קידושין נט."
+  },
+  {
+   "ref": "Eruvin 70a:16-17",
+   "anchors": [
+    "Gittin 32a:7-8"
+   ],
+   "label": "עירובין ע."
+  },
+  {
+   "ref": "Keritot 24a:16",
+   "anchors": [
+    "Gittin 32a:11"
+   ],
+   "label": "כריתות כד."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 8,
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 8,
+   "items": [
+    0,
+    2,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 18,
+   "items": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

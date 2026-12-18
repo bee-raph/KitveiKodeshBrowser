@@ -1,0 +1,251 @@
+{
+ "ref": "Gittin 27b",
+ "scan": {
+  "width": 634.0,
+  "height": 852.5,
+  "left": {
+   "x": 39.0,
+   "end": 100.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.5,
+      57.5,
+      64.9,
+      72.2,
+      79.6,
+      87.0,
+      94.3,
+      102.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.7,
+   "end": 588.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.7,
+      43.6,
+      56.8,
+      64.3,
+      71.9,
+      79.4,
+      87.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 3:9",
+   "anchors": [
+    "Gittin 27b:2",
+    "Gittin 27b:5",
+    "Gittin 27b:7",
+    "Gittin 27b:11",
+    "Gittin 27b:12"
+   ],
+   "label": "משנה תורה, הלכות גירושין ג:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 3:11",
+   "anchors": [
+    "Gittin 27b:2",
+    "Gittin 27b:5",
+    "Gittin 27b:7",
+    "Gittin 27b:11",
+    "Gittin 27b:12"
+   ],
+   "label": "משנה תורה, הלכות גירושין ג:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 27b:2",
+    "Gittin 27b:5",
+    "Gittin 27b:7",
+    "Gittin 27b:11",
+    "Gittin 27b:12"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 132",
+   "anchors": [
+    "Gittin 27b:2",
+    "Gittin 27b:5",
+    "Gittin 27b:7",
+    "Gittin 27b:11",
+    "Gittin 27b:12"
+   ],
+   "label": "טור, אבן העזר קלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 132:4",
+   "anchors": [
+    "Gittin 27b:2",
+    "Gittin 27b:5",
+    "Gittin 27b:7",
+    "Gittin 27b:11",
+    "Gittin 27b:12"
+   ],
+   "label": "שולחן ערוך, אבן העזר קלב:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 18b:10-11",
+   "anchors": [
+    "Gittin 27b:3-4"
+   ],
+   "label": "בבא מציעא יח:"
+  },
+  {
+   "ref": "Bava Metzia 107a:10",
+   "anchors": [
+    "Gittin 27b:6"
+   ],
+   "label": "בבא מציעא קז."
+  },
+  {
+   "ref": "Bava Metzia 19a:1",
+   "anchors": [
+    "Gittin 27b:9"
+   ],
+   "label": "בבא מציעא יט."
+  },
+  {
+   "ref": "Yevamot 120a:13",
+   "anchors": [
+    "Gittin 27b:12-28a:1"
+   ],
+   "label": "יבמות קכ."
+  },
+  {
+   "ref": "Bava Metzia 27b:10",
+   "anchors": [
+    "Gittin 27b:12-28a:1"
+   ],
+   "label": "בבא מציעא כז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 3,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

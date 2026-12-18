@@ -1,0 +1,211 @@
+{
+ "ref": "Avodah Zarah 59a",
+ "scan": {
+  "width": 624.6,
+  "height": 852.1,
+  "left": {
+   "x": 49.7,
+   "end": 105.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.8,
+      50.3,
+      62.3,
+      69.5,
+      76.7,
+      83.9,
+      91.8,
+      99.0,
+      106.2,
+      113.4,
+      120.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.8,
+   "end": 590.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.8,
+      62.4,
+      69.6,
+      76.8,
+      84.0,
+      91.2,
+      98.4,
+      105.6,
+      112.8,
+      120.0,
+      127.2,
+      134.4,
+      141.6,
+      148.8,
+      156.0,
+      163.2,
+      170.4,
+      177.6,
+      184.8,
+      192.0,
+      199.2,
+      206.4,
+      213.6,
+      220.8,
+      228.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 13:6",
+   "anchors": [
+    "Avodah Zarah 59a:7"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יג:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 116",
+   "anchors": [
+    "Avodah Zarah 59a:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין קטז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 268",
+   "anchors": [
+    "Avodah Zarah 59a:7"
+   ],
+   "label": "טור, יורה דעה רסח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 268:1",
+   "anchors": [
+    "Avodah Zarah 59a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסח:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 268:3",
+   "anchors": [
+    "Avodah Zarah 59a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 13:13",
+   "anchors": [
+    "Avodah Zarah 59a:11"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יג:יג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 45",
+   "anchors": [
+    "Avodah Zarah 59a:11"
+   ],
+   "label": "ספר מצוות גדול, לאוין מה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 125",
+   "anchors": [
+    "Avodah Zarah 59a:11"
+   ],
+   "label": "טור, יורה דעה קכה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 125:6",
+   "anchors": [
+    "Avodah Zarah 59a:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה קכה:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 45a:4",
+   "anchors": [
+    "Avodah Zarah 59a:7"
+   ],
+   "label": "יבמות מה."
+  },
+  {
+   "ref": "Berakhot 47b:12",
+   "anchors": [
+    "Avodah Zarah 59a:7"
+   ],
+   "label": "ברכות מז:"
+  },
+  {
+   "ref": "Avodah Zarah 38a:2",
+   "anchors": [
+    "Avodah Zarah 59a:9"
+   ],
+   "label": "עבודה זרה לח."
+  },
+  {
+   "ref": "Moed Katan 12b:13",
+   "anchors": [
+    "Avodah Zarah 59a:9"
+   ],
+   "label": "מועד קטן יב:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 10,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

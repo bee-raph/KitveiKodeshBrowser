@@ -1,0 +1,262 @@
+{
+ "ref": "Keritot 16a",
+ "scan": {
+  "width": 617.0,
+  "height": 851.0,
+  "left": {
+   "x": 62.3,
+   "end": 126.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.2,
+      44.3,
+      56.8,
+      63.1,
+      69.2,
+      75.5,
+      81.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 498.8,
+   "end": 563.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.4,
+      57.5,
+      63.6,
+      69.7,
+      75.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 54b:2",
+   "anchors": [
+    "Keritot 16a:5"
+   ],
+   "label": "סוכה נד:"
+  },
+  {
+   "ref": "Sukkah 33b:14",
+   "anchors": [
+    "Keritot 16a:5"
+   ],
+   "label": "סוכה לג:"
+  },
+  {
+   "ref": "Mishnah Meilah 4:2",
+   "anchors": [
+    "Keritot 16a:6"
+   ],
+   "label": "משנה מעילה ד:ב"
+  },
+  {
+   "ref": "Mishnah Keritot 3:7",
+   "anchors": [
+    "Keritot 16a:8"
+   ],
+   "label": "משנה כריתות ג:ז"
+  },
+  {
+   "ref": "Keritot 15a:6-7",
+   "anchors": [
+    "Keritot 16a:8-9"
+   ],
+   "label": "כריתות טו."
+  },
+  {
+   "ref": "Mishnah Keritot 3:9",
+   "anchors": [
+    "Keritot 16a:8-9"
+   ],
+   "label": "משנה כריתות ג:ט"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 1 13",
+   "anchors": [
+    "Keritot 16a:8"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק א יג"
+  },
+  {
+   "ref": "Keritot 9a:29",
+   "anchors": [
+    "Keritot 16a:8-9"
+   ],
+   "label": "כריתות ט."
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 1 10",
+   "anchors": [
+    "Keritot 16a:8-9"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק א י"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 1 8",
+   "anchors": [
+    "Keritot 16a:8-9"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק א ח"
+  },
+  {
+   "ref": "Makkot 14a:7-8",
+   "anchors": [
+    "Keritot 16a:8-9"
+   ],
+   "label": "מכות יד."
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 1 11",
+   "anchors": [
+    "Keritot 16a:8-9"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק א יא"
+  },
+  {
+   "ref": "Shabbat 70b:1",
+   "anchors": [
+    "Keritot 16a:19"
+   ],
+   "label": "שבת ע:"
+  },
+  {
+   "ref": "Keritot 3a:26-27",
+   "anchors": [
+    "Keritot 16a:19"
+   ],
+   "label": "כריתות ג."
+  },
+  {
+   "ref": "Sanhedrin 62a:15",
+   "anchors": [
+    "Keritot 16a:19"
+   ],
+   "label": "סנהדרין סב."
+  },
+  {
+   "ref": "Shabbat 103b:11",
+   "anchors": [
+    "Keritot 16a:19"
+   ],
+   "label": "שבת קג:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 11:2",
+   "anchors": [
+    "Keritot 16a:6"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יא:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 7:8",
+   "anchors": [
+    "Keritot 16a:8"
+   ],
+   "label": "משנה תורה, הלכות שגגות ז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 5:4",
+   "anchors": [
+    "Keritot 16a:13"
+   ],
+   "label": "משנה תורה, הלכות שגגות ה:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "method": "segment"
+  }
+ ]
+}

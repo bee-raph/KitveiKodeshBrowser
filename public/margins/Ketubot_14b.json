@@ -1,0 +1,80 @@
+{
+ "ref": "Ketubot 14b",
+ "scan": {
+  "width": 633.3,
+  "height": 851.8,
+  "left": {
+   "x": 46.9,
+   "end": 102.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.1,
+      57.3,
+      64.6,
+      72.0,
+      79.3,
+      86.5,
+      93.7,
+      101.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.7,
+   "end": 585.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.4,
+      45.1,
+      56.9,
+      64.3,
+      71.6,
+      79.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 19:22",
+   "anchors": [
+    "Ketubot 14b:7"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יט:כב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 2",
+   "anchors": [
+    "Ketubot 14b:7"
+   ],
+   "label": "טור, אבן העזר ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 2:4",
+   "anchors": [
+    "Ketubot 14b:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר ב:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 12,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

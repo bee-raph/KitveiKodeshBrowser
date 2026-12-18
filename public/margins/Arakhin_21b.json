@@ -1,0 +1,217 @@
+{
+ "ref": "Arakhin 21b",
+ "scan": {
+  "width": 625.5,
+  "height": 853.9,
+  "left": {
+   "x": 36.9,
+   "end": 100.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      46.1,
+      62.3,
+      69.5,
+      76.2,
+      82.8,
+      89.5,
+      96.1,
+      102.8,
+      109.5,
+      116.1,
+      123.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.6,
+   "end": 578.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.9,
+      49.0,
+      62.8,
+      69.7,
+      76.5,
+      83.4,
+      90.2,
+      97.0,
+      103.9,
+      110.7,
+      117.6,
+      124.4,
+      131.2,
+      138.1,
+      144.9,
+      151.8,
+      158.6,
+      165.4,
+      172.3,
+      179.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 100b:5",
+   "anchors": [
+    "Arakhin 21b:13"
+   ],
+   "label": "כתובות ק:"
+  },
+  {
+   "ref": "Arakhin 23b:8-9",
+   "anchors": [
+    "Arakhin 21b:16-17"
+   ],
+   "label": "ערכין כג:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:10",
+   "anchors": [
+    "Arakhin 21b:3"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:י"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 2:20",
+   "anchors": [
+    "Arakhin 21b:9"
+   ],
+   "label": "משנה תורה, הלכות גירושין ב:כ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 134",
+   "anchors": [
+    "Arakhin 21b:9"
+   ],
+   "label": "טור, אבן העזר קלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 134:1",
+   "anchors": [
+    "Arakhin 21b:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר קלד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 12:8",
+   "anchors": [
+    "Arakhin 21b:13",
+    "Arakhin 21b:15"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה יב:ח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 109",
+   "anchors": [
+    "Arakhin 21b:13",
+    "Arakhin 21b:15"
+   ],
+   "label": "טור, חושן משפט קט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 109:1",
+   "anchors": [
+    "Arakhin 21b:13",
+    "Arakhin 21b:15"
+   ],
+   "label": "שולחן ערוך, חושן משפט קט:א"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 4:27",
+   "anchors": [
+    "Arakhin 21b:13",
+    "Arakhin 21b:14"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ד:כז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

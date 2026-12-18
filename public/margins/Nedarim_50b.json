@@ -1,0 +1,145 @@
+{
+ "ref": "Nedarim 50b",
+ "scan": {
+  "width": 628.4,
+  "height": 851.0,
+  "left": {
+   "x": 47.9,
+   "end": 104.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.4,
+      50.9,
+      58.3,
+      66.0,
+      73.4,
+      81.2,
+      88.7,
+      96.1,
+      103.5,
+      111.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.4,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.4,
+      50.6,
+      58.1,
+      65.7,
+      73.2,
+      80.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Hiring 12:10",
+   "anchors": [
+    "Nedarim 50b:8"
+   ],
+   "label": "משנה תורה, הלכות שכירות יב:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 31",
+   "anchors": [
+    "Nedarim 50b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין לא"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 337",
+   "anchors": [
+    "Nedarim 50b:8"
+   ],
+   "label": "טור, חושן משפט שלז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 337:9",
+   "anchors": [
+    "Nedarim 50b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט שלז:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Taanit 7a:17",
+   "anchors": [
+    "Nedarim 50b:3"
+   ],
+   "label": "תענית ז."
+  },
+  {
+   "ref": "Mishnah Maasrot 2:8",
+   "anchors": [
+    "Nedarim 50b:8"
+   ],
+   "label": "משנה מעשרות ב:ח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 23:25-26",
+   "anchors": [
+    "Nedarim 50b:8"
+   ],
+   "text": "כי תבא בכרם רעך ואכלת ענבים כנפשך שבעך ואל כליך לא תתן כי תבא בקמת רעך וקטפת מלילת בידך וחרמש לא תניף על קמת רעך",
+   "label": "דברים כג:כה-כו"
+  },
+  {
+   "ref": "Lamentations 3:17",
+   "anchors": [
+    "Nedarim 50b:9"
+   ],
+   "text": "ותזנח משלום נפשי נשיתי טובה",
+   "label": "איכה ג:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

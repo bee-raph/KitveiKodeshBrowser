@@ -1,0 +1,211 @@
+{
+ "ref": "Temurah 12b",
+ "scan": {
+  "width": 619.4,
+  "height": 853.7,
+  "left": {
+   "x": 23.4,
+   "end": 88.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      50.7,
+      67.0,
+      73.8,
+      80.7,
+      87.5,
+      94.4,
+      101.2,
+      108.0,
+      114.9,
+      121.7,
+      128.6,
+      135.4,
+      142.2,
+      149.1,
+      155.9,
+      162.8,
+      169.6,
+      176.4,
+      183.3,
+      190.1,
+      197.0,
+      203.8,
+      210.6,
+      217.5,
+      224.3,
+      248.7,
+      258.7,
+      265.5,
+      272.4,
+      279.2,
+      286.1,
+      292.9,
+      299.7,
+      323.9,
+      334.1,
+      341.0,
+      347.8,
+      354.6,
+      361.5,
+      368.3,
+      375.2,
+      382.0,
+      388.8,
+      395.7,
+      402.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.0,
+   "end": 579.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      43.7,
+      53.7,
+      67.5,
+      74.2,
+      80.9,
+      87.5,
+      94.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sotah 16b:14-17",
+   "anchors": [
+    "Temurah 12b:6-9"
+   ],
+   "label": "סוטה טז:"
+  },
+  {
+   "ref": "Sifrei Bamidbar 10:1",
+   "anchors": [
+    "Temurah 12b:8"
+   ],
+   "label": "ספרי במדבר י:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Immersion Pools 5:1",
+   "anchors": [
+    "Temurah 12b:4"
+   ],
+   "label": "משנה תורה, הלכות מקואות ה:א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 201",
+   "anchors": [
+    "Temurah 12b:4"
+   ],
+   "label": "טור, יורה דעה רא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 201:15",
+   "anchors": [
+    "Temurah 12b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רא:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Red Heifer 9:1",
+   "anchors": [
+    "Temurah 12b:6"
+   ],
+   "label": "משנה תורה, הלכות פרה אדומה ט:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:17",
+   "anchors": [
+    "Temurah 12b:8",
+    "Temurah 12b:6"
+   ],
+   "text": "ולקח הכהן מים קדשים בכלי חרש ומן העפר אשר יהיה בקרקע המשכן יקח הכהן ונתן אל המים",
+   "label": "במדבר ה:יז"
+  },
+  {
+   "ref": "Numbers 19:17",
+   "anchors": [
+    "Temurah 12b:7",
+    "Temurah 12b:9"
+   ],
+   "text": "ולקחו לטמא מעפר שרפת החטאת ונתן עליו מים חיים אל כלי",
+   "label": "במדבר יט:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

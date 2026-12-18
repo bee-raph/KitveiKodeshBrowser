@@ -1,0 +1,269 @@
+{
+ "ref": "Menachot 55a",
+ "scan": {
+  "width": 625.1,
+  "height": 852.7,
+  "left": {
+   "x": 46.6,
+   "end": 102.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.1,
+      38.7,
+      53.7,
+      60.7,
+      67.7,
+      74.9,
+      81.9,
+      88.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.4,
+   "end": 585.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      53.7,
+      60.7,
+      67.7,
+      74.7,
+      81.7,
+      88.8,
+      95.8,
+      102.8,
+      109.8,
+      116.8,
+      123.9,
+      130.9,
+      137.9,
+      144.9,
+      151.9,
+      159.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      182.9,
+      194.1,
+      201.1,
+      208.1,
+      215.1,
+      222.1,
+      229.3,
+      236.4,
+      243.4,
+      250.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:1",
+   "anchors": [
+    "Menachot 55a:4",
+    "Menachot 55a:6",
+    "Menachot 55a:7"
+   ],
+   "label": "משנה תורה, הלכות תרומות ה:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 12:21",
+   "anchors": [
+    "Menachot 55a:10"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יב:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 12:14",
+   "anchors": [
+    "Menachot 55a:10"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יב:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 12:15",
+   "anchors": [
+    "Menachot 55a:10"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יב:טו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yoma 41b:12-13",
+   "anchors": [
+    "Menachot 55a:2"
+   ],
+   "label": "יומא מא:"
+  },
+  {
+   "ref": "Mishnah Terumot 2:4",
+   "anchors": [
+    "Menachot 55a:7"
+   ],
+   "label": "משנה תרומות ב:ד"
+  },
+  {
+   "ref": "Berakhot 39b:5",
+   "anchors": [
+    "Menachot 55a:7"
+   ],
+   "label": "ברכות לט:"
+  },
+  {
+   "ref": "Kiddushin 63b:2",
+   "anchors": [
+    "Menachot 55a:9"
+   ],
+   "label": "קידושין סג:"
+  },
+  {
+   "ref": "Sotah 15a:6",
+   "anchors": [
+    "Menachot 55a:11"
+   ],
+   "label": "סוטה טו."
+  },
+  {
+   "ref": "Yevamot 40a:8",
+   "anchors": [
+    "Menachot 55a:11"
+   ],
+   "label": "יבמות מ."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 2:11",
+   "anchors": [
+    "Menachot 55a:10"
+   ],
+   "text": "כל המנחה אשר תקריבו ליהוה לא תעשה חמץ כי כל שאר וכל דבש לא תקטירו ממנו אשה ליהוה",
+   "label": "ויקרא ב:יא"
+  },
+  {
+   "ref": "Leviticus 6:10",
+   "anchors": [
+    "Menachot 55a:11"
+   ],
+   "text": "לא תאפה חמץ חלקם נתתי אתה מאשי קדש קדשים הוא כחטאת וכאשם",
+   "label": "ויקרא ו:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 22,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 11,
+   "word": 9,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

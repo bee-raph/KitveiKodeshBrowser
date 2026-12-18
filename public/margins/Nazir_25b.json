@@ -1,0 +1,213 @@
+{
+ "ref": "Nazir 25b",
+ "scan": {
+  "width": 631.1,
+  "height": 851.3,
+  "left": {
+   "x": 48.8,
+   "end": 105.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.8,
+      52.4,
+      60.0,
+      67.5,
+      75.1,
+      82.6,
+      90.2,
+      97.7,
+      105.2,
+      112.8,
+      120.3,
+      127.9,
+      135.4,
+      142.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.7,
+   "end": 587.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.7,
+      37.3,
+      52.8,
+      60.2,
+      67.5,
+      74.9,
+      83.0,
+      90.3,
+      97.9,
+      105.2,
+      112.6,
+      120.0,
+      148.5,
+      158.4,
+      165.7,
+      173.3,
+      180.8,
+      188.4,
+      195.9,
+      203.4,
+      211.0,
+      218.5,
+      226.1,
+      233.6,
+      241.2,
+      248.7,
+      256.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:1",
+   "anchors": [
+    "Nazir 25b:2"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 4:2",
+   "anchors": [
+    "Nazir 25b:2"
+   ],
+   "label": "משנה תורה, הלכות תמורה ד:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:14",
+   "anchors": [
+    "Nazir 25b:3"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:15",
+   "anchors": [
+    "Nazir 25b:6"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:11",
+   "anchors": [
+    "Nazir 25b:8"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ה:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 110b:20-21",
+   "anchors": [
+    "Nazir 25b:3-4"
+   ],
+   "label": "בבא קמא קי:"
+  },
+  {
+   "ref": "Temurah 18a:2-3",
+   "anchors": [
+    "Nazir 25b:3-4"
+   ],
+   "label": "תמורה יח."
+  },
+  {
+   "ref": "Tosefta Meilah 1:6",
+   "anchors": [
+    "Nazir 25b:8-26a:1"
+   ],
+   "label": "תוספתא מעילה א:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 12:26",
+   "anchors": [
+    "Nazir 25b:2",
+    "Nazir 25b:4"
+   ],
+   "text": "רק קדשיך אשר יהיו לך ונדריך תשא ובאת אל המקום אשר יבחר יהוה",
+   "label": "דברים יב:כו"
+  },
+  {
+   "ref": "Leviticus 5:19",
+   "anchors": [
+    "Nazir 25b:5"
+   ],
+   "text": "אשם הוא אשם אשם ליהוה",
+   "label": "ויקרא ה:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 14,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 11,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

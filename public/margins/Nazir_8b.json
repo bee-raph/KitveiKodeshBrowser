@@ -1,0 +1,168 @@
+{
+ "ref": "Nazir 8b",
+ "scan": {
+  "width": 628.0,
+  "height": 848.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:11",
+   "anchors": [
+    "Nazir 8b:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:8",
+   "anchors": [
+    "Nazir 8b:9"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 14:6",
+   "anchors": [
+    "Nazir 8b:11"
+   ],
+   "label": "משנה תורה, הלכות טומאת צרעת יד:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Arakhin 9b:14",
+   "anchors": [
+    "Nazir 8b:6"
+   ],
+   "label": "ערכין ט:"
+  },
+  {
+   "ref": "Shabbat 44a:5",
+   "anchors": [
+    "Nazir 8b:7"
+   ],
+   "label": "שבת מד."
+  },
+  {
+   "ref": "Eruvin 14a:10-11",
+   "anchors": [
+    "Nazir 8b:7"
+   ],
+   "label": "עירובין יד."
+  },
+  {
+   "ref": "Bava Batra 164b:10-11",
+   "anchors": [
+    "Nazir 8b:10-11"
+   ],
+   "label": "בבא בתרא קסד:"
+  },
+  {
+   "ref": "Sifra, Metzora, Section 6 2",
+   "anchors": [
+    "Nazir 8b:11"
+   ],
+   "label": "ספרא ב"
+  },
+  {
+   "ref": "Mishnah Negaim 12:1",
+   "anchors": [
+    "Nazir 8b:11"
+   ],
+   "label": "משנה נגעים יב:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 14:37",
+   "anchors": [
+    "Nazir 8b:11"
+   ],
+   "text": "וראה את הנגע והנה הנגע בקירת הבית שקערורת ירקרקת או אדמדמת ומראיהן שפל מן הקיר",
+   "label": "ויקרא יד:לז"
+  },
+  {
+   "ref": "Leviticus 14:39",
+   "anchors": [
+    "Nazir 8b:11"
+   ],
+   "text": "ושב הכהן ביום השביעי וראה והנה פשה הנגע בקירת הבית",
+   "label": "ויקרא יד:לט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

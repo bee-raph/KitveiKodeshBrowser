@@ -1,0 +1,237 @@
+{
+ "ref": "Bava Batra 45a",
+ "scan": {
+  "width": 619.9,
+  "height": 851.9,
+  "left": {
+   "x": 46.8,
+   "end": 103.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.6,
+      41.3,
+      54.1,
+      60.9,
+      67.7,
+      74.8,
+      81.6,
+      88.4,
+      95.3,
+      102.3,
+      109.1,
+      116.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.1,
+   "end": 585.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.0,
+      53.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      77.3,
+      87.9,
+      94.7,
+      101.8,
+      108.6,
+      115.4,
+      122.3,
+      129.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 19:4",
+   "anchors": [
+    "Bava Batra 45a:6"
+   ],
+   "label": "משנה תורה, הלכות מכירה יט:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 170",
+   "anchors": [
+    "Bava Batra 45a:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין קע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 225",
+   "anchors": [
+    "Bava Batra 45a:6"
+   ],
+   "label": "טור, חושן משפט רכה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 225:2",
+   "anchors": [
+    "Bava Batra 45a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט רכה:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 9:1",
+   "anchors": [
+    "Bava Batra 45a:7"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ט:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Batra 45a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 134",
+   "anchors": [
+    "Bava Batra 45a:7",
+    "Bava Batra 45a:8"
+   ],
+   "label": "טור, חושן משפט קלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 134:1",
+   "anchors": [
+    "Bava Batra 45a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט קלד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 9:2",
+   "anchors": [
+    "Bava Batra 45a:8"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ט:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 134:2",
+   "anchors": [
+    "Bava Batra 45a:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט קלד:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 113b:21",
+   "anchors": [
+    "Bava Batra 45a:4"
+   ],
+   "label": "בבא קמא קיג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Psalms 37:21",
+   "anchors": [
+    "Bava Batra 45a:2",
+    "Bava Batra 45a:3"
+   ],
+   "text": "לוה רשע ולא ישלם וצדיק חונן ונותן",
+   "label": "תהילים לז:כא"
+  },
+  {
+   "ref": "Psalms 144:8",
+   "anchors": [
+    "Bava Batra 45a:6"
+   ],
+   "text": "אשר פיהם דבר שוא וימינם ימין שקר",
+   "label": "תהילים קמד:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    6,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 16,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

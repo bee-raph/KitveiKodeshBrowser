@@ -1,0 +1,91 @@
+{
+ "ref": "Nedarim 6a",
+ "scan": {
+  "width": 635.6,
+  "height": 853.6,
+  "left": {
+   "x": 45.8,
+   "end": 109.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.5,
+      38.5,
+      52.1,
+      59.6,
+      67.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.1,
+   "end": 585.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      52.4,
+      59.8,
+      67.3,
+      74.9,
+      82.4,
+      90.0,
+      97.5,
+      105.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:8",
+   "anchors": [
+    "Nedarim 6a:5"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 186",
+   "anchors": [
+    "Nedarim 6a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין קפו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Temurah 3:6",
+   "anchors": [
+    "Nedarim 6a:5"
+   ],
+   "label": "תוספתא תמורה ג:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

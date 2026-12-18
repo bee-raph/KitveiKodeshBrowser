@@ -1,0 +1,220 @@
+{
+ "ref": "Ketubot 102a",
+ "scan": {
+  "width": 626.9,
+  "height": 852.8,
+  "left": {
+   "x": 52.9,
+   "end": 108.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.6,
+      41.2,
+      53.8,
+      61.0,
+      68.2,
+      75.7,
+      82.9,
+      90.1,
+      97.3,
+      104.5,
+      111.7,
+      118.9,
+      126.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.4,
+   "end": 597.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      54.0,
+      61.2,
+      68.4,
+      75.6,
+      82.8,
+      90.0,
+      97.2,
+      104.4,
+      111.6,
+      118.8,
+      126.0,
+      133.2,
+      140.4,
+      147.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 23:13",
+   "anchors": [
+    "Ketubot 102a:3"
+   ],
+   "label": "משנה תורה, הלכות אישות כג:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 6:17",
+   "anchors": [
+    "Ketubot 102a:3"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ו:יז"
+  },
+  {
+   "ref": "Tur, Even HaEzer 51",
+   "anchors": [
+    "Ketubot 102a:3"
+   ],
+   "label": "טור, אבן העזר נא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 51:1",
+   "anchors": [
+    "Ketubot 102a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר נא:א"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 26:1",
+   "anchors": [
+    "Ketubot 102a:6"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כו:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Ketubot 102a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 129",
+   "anchors": [
+    "Ketubot 102a:6"
+   ],
+   "label": "טור, חושן משפט קכט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 129:4",
+   "anchors": [
+    "Ketubot 102a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט קכט:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Moed Katan 18b:7-8",
+   "anchors": [
+    "Ketubot 102a:1-2"
+   ],
+   "label": "מועד קטן יח:"
+  },
+  {
+   "ref": "Kiddushin 9b:5-6",
+   "anchors": [
+    "Ketubot 102a:1-2"
+   ],
+   "label": "קידושין ט:"
+  },
+  {
+   "ref": "Bekhorot 51b:2",
+   "anchors": [
+    "Ketubot 102a:5"
+   ],
+   "label": "בכורות נא:"
+  },
+  {
+   "ref": "Gittin 21a:2",
+   "anchors": [
+    "Ketubot 102a:6"
+   ],
+   "label": "גיטין כא."
+  },
+  {
+   "ref": "Mishnah Bava Batra 10:8",
+   "anchors": [
+    "Ketubot 102a:6-7"
+   ],
+   "label": "משנה בבא בתרא י:ח"
+  },
+  {
+   "ref": "Bava Batra 176a:6",
+   "anchors": [
+    "Ketubot 102a:6"
+   ],
+   "label": "בבא בתרא קעו."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

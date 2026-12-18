@@ -1,0 +1,161 @@
+{
+ "ref": "Avodah Zarah 67a",
+ "scan": {
+  "width": 624.6,
+  "height": 852.3,
+  "left": {
+   "x": 58.5,
+   "end": 115.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      40.0,
+      50.6,
+      63.5,
+      70.7,
+      77.9,
+      85.1,
+      92.6,
+      100.0,
+      107.2,
+      114.8,
+      122.0,
+      129.2,
+      136.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 542.2,
+   "end": 599.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.6,
+      62.9,
+      70.1,
+      77.3,
+      84.5,
+      91.7,
+      98.9,
+      106.1,
+      113.3,
+      120.5,
+      127.7,
+      134.9,
+      142.1,
+      149.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Yoreh De'ah 134",
+   "anchors": [
+    "Avodah Zarah 67a:3"
+   ],
+   "label": "טור, יורה דעה קלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 134:12",
+   "anchors": [
+    "Avodah Zarah 67a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה קלד:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 15:28",
+   "anchors": [
+    "Avodah Zarah 67a:3"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טו:כח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 141",
+   "anchors": [
+    "Avodah Zarah 67a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 103",
+   "anchors": [
+    "Avodah Zarah 67a:3",
+    "Avodah Zarah 67a:6"
+   ],
+   "label": "טור, יורה דעה קג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 103:2",
+   "anchors": [
+    "Avodah Zarah 67a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה קג:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 103:3",
+   "anchors": [
+    "Avodah Zarah 67a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה קג:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 15:2",
+   "anchors": [
+    "Avodah Zarah 67a:7"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טו:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 15:3",
+   "anchors": [
+    "Avodah Zarah 67a:7"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טו:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

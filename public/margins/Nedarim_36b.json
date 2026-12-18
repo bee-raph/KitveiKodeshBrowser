@@ -1,0 +1,250 @@
+{
+ "ref": "Nedarim 36b",
+ "scan": {
+  "width": 627.3,
+  "height": 855.2,
+  "left": {
+   "x": 47.2,
+   "end": 111.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.8,
+      59.3,
+      66.7,
+      74.0,
+      81.4,
+      88.8,
+      96.2,
+      103.6,
+      110.9,
+      118.3,
+      125.7,
+      133.1,
+      140.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      169.9,
+      179.7,
+      187.1,
+      194.5,
+      201.8,
+      209.2,
+      216.6,
+      224.0,
+      231.4,
+      238.7,
+      247.6,
+      254.9,
+      262.3,
+      269.7,
+      277.1,
+      284.5,
+      291.8,
+      299.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.2,
+   "end": 586.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.4,
+      45.5,
+      58.9,
+      66.5,
+      74.0,
+      81.8,
+      89.3,
+      96.9,
+      104.5,
+      112.0,
+      119.6,
+      127.1,
+      134.7,
+      142.3,
+      149.8,
+      157.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 4:2",
+   "anchors": [
+    "Nedarim 36b:1",
+    "Nedarim 36b:8"
+   ],
+   "label": "משנה תורה, הלכות תרומות ד:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 134",
+   "anchors": [
+    "Nedarim 36b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין קלד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Nedarim 36b:1"
+   ],
+   "label": "טור, יורה דעה שלא"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 6:6",
+   "anchors": [
+    "Nedarim 36b:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים ו:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 36b:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:4",
+   "anchors": [
+    "Nedarim 36b:8"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:4",
+   "anchors": [
+    "Nedarim 36b:8"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 6a:6",
+   "anchors": [
+    "Nedarim 36b:8"
+   ],
+   "label": "זבחים ו."
+  },
+  {
+   "ref": "Yoma 50b:5-6",
+   "anchors": [
+    "Nedarim 36b:8"
+   ],
+   "label": "יומא נ:"
+  },
+  {
+   "ref": "Temurah 10a:8-9",
+   "anchors": [
+    "Nedarim 36b:8"
+   ],
+   "label": "תמורה י."
+  },
+  {
+   "ref": "Temurah 2b:12-3a:2",
+   "anchors": [
+    "Nedarim 36b:8"
+   ],
+   "label": "תמורה ב:"
+  },
+  {
+   "ref": "Nedarim 39a:1-2",
+   "anchors": [
+    "Nedarim 36b:9-37a:1"
+   ],
+   "label": "נדרים לט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 14:22",
+   "anchors": [
+    "Nedarim 36b:6"
+   ],
+   "text": "עשר תעשר את כל תבואת זרעך היצא השדה שנה שנה",
+   "label": "דברים יד:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 17,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 9,
+   "items": [
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

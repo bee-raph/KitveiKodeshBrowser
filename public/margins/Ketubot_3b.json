@@ -1,0 +1,54 @@
+{
+ "ref": "Ketubot 3b",
+ "scan": {
+  "width": 630.2,
+  "height": 847.7,
+  "left": {
+   "x": 40.5,
+   "end": 95.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.0,
+      47.2,
+      55.3,
+      62.6,
+      70.0,
+      96.5,
+      107.9,
+      115.2,
+      122.6,
+      129.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.8,
+   "end": 577.3,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Ketubot 1:1",
+   "anchors": [
+    "Ketubot 3b:1"
+   ],
+   "label": "תוספתא כתובות א:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

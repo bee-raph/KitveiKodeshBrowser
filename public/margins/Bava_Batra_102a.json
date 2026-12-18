@@ -1,0 +1,93 @@
+{
+ "ref": "Bava Batra 102a",
+ "scan": {
+  "width": 619.6,
+  "height": 851.8,
+  "left": {
+   "x": 45.7,
+   "end": 106.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.5,
+      37.3,
+      49.7,
+      56.7,
+      63.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.0,
+   "end": 589.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.6,
+      49.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 9:3",
+   "anchors": [
+    "Bava Batra 102a:1"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 9:1",
+   "anchors": [
+    "Bava Batra 102a:3"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ט:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Oholot 16:2",
+   "anchors": [
+    "Bava Batra 102a:3"
+   ],
+   "label": "תוספתא אהלות טז:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

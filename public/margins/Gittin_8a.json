@@ -1,0 +1,274 @@
+{
+ "ref": "Gittin 8a",
+ "scan": {
+  "width": 630.9,
+  "height": 850.2,
+  "left": {
+   "x": 51.0,
+   "end": 107.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.7,
+      36.6,
+      50.2,
+      57.7,
+      65.2,
+      72.8,
+      80.3,
+      87.9,
+      95.4,
+      103.1,
+      110.7,
+      118.4,
+      125.9,
+      133.5,
+      141.0,
+      148.6,
+      156.1,
+      163.6,
+      171.2,
+      178.7,
+      186.3,
+      193.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      221.4,
+      231.0,
+      238.5,
+      246.0,
+      253.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.3,
+   "end": 590.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      50.0,
+      57.5,
+      65.1,
+      72.6,
+      80.1,
+      87.9,
+      95.4,
+      102.9,
+      110.5,
+      118.0,
+      125.4,
+      132.8,
+      140.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 7:10",
+   "anchors": [
+    "Gittin 8a:3",
+    "Gittin 8a:10"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:7",
+   "anchors": [
+    "Gittin 8a:4",
+    "Gittin 8a:10"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 8:6",
+   "anchors": [
+    "Gittin 8a:9"
+   ],
+   "label": "משנה תורה, הלכות עבדים ח:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 87",
+   "anchors": [
+    "Gittin 8a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין פז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 267",
+   "anchors": [
+    "Gittin 8a:9"
+   ],
+   "label": "טור, יורה דעה רסז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:82",
+   "anchors": [
+    "Gittin 8a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:פב"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 11:6",
+   "anchors": [
+    "Gittin 8a:10",
+    "Gittin 8a:11"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת יא:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:8",
+   "anchors": [
+    "Gittin 8a:10"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:4",
+   "anchors": [
+    "Gittin 8a:11"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:15",
+   "anchors": [
+    "Gittin 8a:11"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:טו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Challah 2:9",
+   "anchors": [
+    "Gittin 8a:4-6"
+   ],
+   "label": "תוספתא חלה ב:ט"
+  },
+  {
+   "ref": "Tosefta Terumot 2:11",
+   "anchors": [
+    "Gittin 8a:4-6"
+   ],
+   "label": "תוספתא תרומות ב:יא"
+  },
+  {
+   "ref": "Tosefta Kelim Kamma 1:5",
+   "anchors": [
+    "Gittin 8a:10-11"
+   ],
+   "label": "תוספתא כלים קמא א:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 34:6",
+   "anchors": [
+    "Gittin 8a:5"
+   ],
+   "text": "וגבול ים והיה לכם הים הגדול וגבול זה יהיה לכם גבול ים",
+   "label": "במדבר לד:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "ref": "Bava Batra 105b",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 27.9,
+   "end": 83.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      49.5,
+      56.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.4,
+   "end": 569.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.8,
+      36.3,
+      49.1,
+      55.8,
+      62.4,
+      69.1,
+      75.8,
+      82.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:16",
+   "anchors": [
+    "Bava Batra 105b:3"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 105b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 42",
+   "anchors": [
+    "Bava Batra 105b:3"
+   ],
+   "label": "טור, חושן משפט מב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 42:5",
+   "anchors": [
+    "Bava Batra 105b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט מב:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 102b:5",
+   "anchors": [
+    "Bava Batra 105b:3"
+   ],
+   "label": "בבא מציעא קב:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 4,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

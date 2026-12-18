@@ -1,0 +1,275 @@
+{
+ "ref": "Yevamot 18a",
+ "scan": {
+  "width": 625.9,
+  "height": 850.1,
+  "left": {
+   "x": 43.4,
+   "end": 102.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.4,
+      51.1,
+      58.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.6,
+   "end": 585.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.1,
+      50.9,
+      58.3,
+      65.7,
+      73.0,
+      80.4,
+      87.8,
+      95.2,
+      123.3,
+      133.5,
+      141.1,
+      148.6,
+      156.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Even HaEzer 173",
+   "anchors": [
+    "Yevamot 18a:3"
+   ],
+   "label": "טור, אבן העזר קעג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 173:12",
+   "anchors": [
+    "Yevamot 18a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעג:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 30a:1-2",
+   "anchors": [
+    "Yevamot 18a:3"
+   ],
+   "label": "יבמות ל."
+  },
+  {
+   "ref": "Yevamot 30a:14-30b:1",
+   "anchors": [
+    "Yevamot 18a:4-5"
+   ],
+   "label": "יבמות ל."
+  },
+  {
+   "ref": "Mishnah Yevamot 2:1",
+   "anchors": [
+    "Yevamot 18a:6"
+   ],
+   "label": "משנה יבמות ב:א"
+  },
+  {
+   "ref": "Yevamot 19b:5",
+   "anchors": [
+    "Yevamot 18a:6"
+   ],
+   "label": "יבמות יט:"
+  },
+  {
+   "ref": "Mishnah Yevamot 2:2",
+   "anchors": [
+    "Yevamot 18a:6"
+   ],
+   "label": "משנה יבמות ב:ב"
+  },
+  {
+   "ref": "Tosefta Yevamot 2:1",
+   "anchors": [
+    "Yevamot 18a:6"
+   ],
+   "label": "תוספתא יבמות ב:א"
+  },
+  {
+   "ref": "Yevamot 27b:8",
+   "anchors": [
+    "Yevamot 18a:7"
+   ],
+   "label": "יבמות כז:"
+  },
+  {
+   "ref": "Yevamot 23b:14",
+   "anchors": [
+    "Yevamot 18a:7"
+   ],
+   "label": "יבמות כג:"
+  },
+  {
+   "ref": "Yevamot 26a:15",
+   "anchors": [
+    "Yevamot 18a:7"
+   ],
+   "label": "יבמות כו."
+  },
+  {
+   "ref": "Tosefta Yevamot 5:1",
+   "anchors": [
+    "Yevamot 18a:7"
+   ],
+   "label": "תוספתא יבמות ה:א"
+  },
+  {
+   "ref": "Mishnah Eduyot 5:5",
+   "anchors": [
+    "Yevamot 18a:7"
+   ],
+   "label": "משנה עדיות ה:ה"
+  },
+  {
+   "ref": "Tosefta Eduyot 2:8",
+   "anchors": [
+    "Yevamot 18a:7"
+   ],
+   "label": "תוספתא עדויות ב:ח"
+  },
+  {
+   "ref": "Mishnah Yevamot 3:1",
+   "anchors": [
+    "Yevamot 18a:7"
+   ],
+   "label": "משנה יבמות ג:א"
+  },
+  {
+   "ref": "Mishnah Yevamot 13:7",
+   "anchors": [
+    "Yevamot 18a:11"
+   ],
+   "label": "משנה יבמות יג:ז"
+  },
+  {
+   "ref": "Yevamot 109a:15",
+   "anchors": [
+    "Yevamot 18a:11"
+   ],
+   "label": "יבמות קט."
+  },
+  {
+   "ref": "Tosefta Yevamot 13:5",
+   "anchors": [
+    "Yevamot 18a:11"
+   ],
+   "label": "תוספתא יבמות יג:ה"
+  },
+  {
+   "ref": "Yevamot 79b:16-17",
+   "anchors": [
+    "Yevamot 18a:11"
+   ],
+   "label": "יבמות עט:"
+  },
+  {
+   "ref": "Megillah 18b:4-5",
+   "anchors": [
+    "Yevamot 18a:13-18b:1"
+   ],
+   "label": "מגילה יח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ו",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    17
+   ],
+   "method": "segment"
+  }
+ ]
+}

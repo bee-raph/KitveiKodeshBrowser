@@ -1,0 +1,159 @@
+{
+ "ref": "Bava Kamma 52b",
+ "scan": {
+  "width": 632.4,
+  "height": 852.2,
+  "left": {
+   "x": 46.0,
+   "end": 102.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.7,
+      59.7,
+      67.1,
+      74.5,
+      81.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 583.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.2,
+      45.3,
+      59.6,
+      67.1,
+      74.6,
+      82.2,
+      89.7,
+      97.3,
+      104.8,
+      112.3,
+      119.9,
+      147.7,
+      158.3,
+      165.8,
+      173.4,
+      180.9,
+      188.5,
+      195.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 12:4",
+   "anchors": [
+    "Bava Kamma 52b:6"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יב:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 68",
+   "anchors": [
+    "Bava Kamma 52b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין סח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 410",
+   "anchors": [
+    "Bava Kamma 52b:6",
+    "Bava Kamma 52b:14"
+   ],
+   "label": "טור, חושן משפט תי"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 410:23",
+   "anchors": [
+    "Bava Kamma 52b:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט תי:כג"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 12:16",
+   "anchors": [
+    "Bava Kamma 52b:14"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יב:טז"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 410:19",
+   "anchors": [
+    "Bava Kamma 52b:14"
+   ],
+   "label": "שולחן ערוך, חושן משפט תי:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 12:5",
+   "anchors": [
+    "Bava Kamma 52b:14"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יב:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 410:24",
+   "anchors": [
+    "Bava Kamma 52b:14"
+   ],
+   "label": "שולחן ערוך, חושן משפט תי:כד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Kamma 6:4",
+   "anchors": [
+    "Bava Kamma 52b:14"
+   ],
+   "label": "תוספתא בבא קמא ו:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

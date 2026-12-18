@@ -1,0 +1,186 @@
+{
+ "ref": "Gittin 10a",
+ "scan": {
+  "width": 642.6,
+  "height": 859.5,
+  "left": {
+   "x": 50.8,
+   "end": 111.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.2,
+      39.1,
+      53.1,
+      60.6,
+      68.1,
+      75.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.5,
+   "end": 591.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      53.2,
+      60.8,
+      68.3,
+      75.9,
+      83.6,
+      91.1,
+      98.7,
+      106.2,
+      113.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Slaves 6:6",
+   "anchors": [
+    "Gittin 10a:5",
+    "Gittin 10a:11"
+   ],
+   "label": "משנה תורה, הלכות עבדים ו:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 87",
+   "anchors": [
+    "Gittin 10a:5",
+    "Gittin 10a:11"
+   ],
+   "label": "ספר מצוות גדול, עשין פז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 267",
+   "anchors": [
+    "Gittin 10a:5",
+    "Gittin 10a:11"
+   ],
+   "label": "טור, יורה דעה רסז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:47",
+   "anchors": [
+    "Gittin 10a:5",
+    "Gittin 10a:11"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:מז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 1:8",
+   "anchors": [
+    "Gittin 10a:5"
+   ],
+   "label": "תוספתא גיטין א:ח"
+  },
+  {
+   "ref": "Megillah 6b:15",
+   "anchors": [
+    "Gittin 10a:6-7"
+   ],
+   "label": "מגילה ו:"
+  },
+  {
+   "ref": "Berakhot 47b:5",
+   "anchors": [
+    "Gittin 10a:7"
+   ],
+   "label": "ברכות מז:"
+  },
+  {
+   "ref": "Tosefta Pesachim 2:2",
+   "anchors": [
+    "Gittin 10a:7"
+   ],
+   "label": "תוספתא פסחים ב:ב"
+  },
+  {
+   "ref": "Kiddushin 76a:3",
+   "anchors": [
+    "Gittin 10a:7"
+   ],
+   "label": "קידושין עו."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 12:18",
+   "anchors": [
+    "Gittin 10a:7"
+   ],
+   "text": "בראשן בארבעה עשר יום לחדש בערב תאכלו מצת עד יום האחד ועשרים לחדש בערב",
+   "label": "שמות יב:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

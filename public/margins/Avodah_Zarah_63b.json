@@ -1,0 +1,199 @@
+{
+ "ref": "Avodah Zarah 63b",
+ "scan": {
+  "width": 625.7,
+  "height": 851.0,
+  "left": {
+   "x": 41.0,
+   "end": 97.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      44.3,
+      60.2,
+      67.4,
+      74.6,
+      81.8,
+      89.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.2,
+   "end": 580.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.1,
+      47.7,
+      60.2,
+      67.4,
+      74.6,
+      81.8,
+      89.4,
+      96.6,
+      103.8,
+      111.0,
+      118.2,
+      125.4,
+      133.5,
+      140.7,
+      147.9,
+      155.1,
+      162.3,
+      169.5,
+      176.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 1:6",
+   "anchors": [
+    "Avodah Zarah 63b:7"
+   ],
+   "label": "משנה תורה, הלכות מכירה א:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 22",
+   "anchors": [
+    "Avodah Zarah 63b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין כב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 190",
+   "anchors": [
+    "Avodah Zarah 63b:7"
+   ],
+   "label": "טור, חושן משפט קצ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 190:3",
+   "anchors": [
+    "Avodah Zarah 63b:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט קצ:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 13:25",
+   "anchors": [
+    "Avodah Zarah 63b:9"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יג:כה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 148",
+   "anchors": [
+    "Avodah Zarah 63b:9",
+    "Avodah Zarah 63b:13"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 132",
+   "anchors": [
+    "Avodah Zarah 63b:9"
+   ],
+   "label": "טור, יורה דעה קלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 132:4",
+   "anchors": [
+    "Avodah Zarah 63b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה קלב:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 13:17",
+   "anchors": [
+    "Avodah Zarah 63b:13"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות יג:יז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 133",
+   "anchors": [
+    "Avodah Zarah 63b:13"
+   ],
+   "label": "טור, יורה דעה קלג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 133:7",
+   "anchors": [
+    "Avodah Zarah 63b:13"
+   ],
+   "label": "שולחן ערוך, יורה דעה קלג:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Diverse Species 5:5",
+   "anchors": [
+    "Avodah Zarah 63b:13"
+   ],
+   "label": "משנה תורה, הלכות כלאים ה:ה"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 296",
+   "anchors": [
+    "Avodah Zarah 63b:13"
+   ],
+   "label": "טור, יורה דעה רצו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 296:1",
+   "anchors": [
+    "Avodah Zarah 63b:13"
+   ],
+   "label": "שולחן ערוך, יורה דעה רצו:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 9,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 3,
+   "items": [
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "method": "scan"
+  }
+ ]
+}

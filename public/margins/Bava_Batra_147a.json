@@ -1,0 +1,263 @@
+{
+ "ref": "Bava Batra 147a",
+ "scan": {
+  "width": 620.3,
+  "height": 850.3,
+  "left": {
+   "x": 54.5,
+   "end": 110.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.7,
+      40.1,
+      54.3,
+      61.2,
+      68.2,
+      75.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.8,
+   "end": 593.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.9,
+      53.8,
+      60.6,
+      67.5,
+      74.3,
+      81.1,
+      88.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      111.9,
+      122.2,
+      129.0,
+      135.9,
+      142.7,
+      149.9,
+      156.7,
+      163.6,
+      170.4,
+      177.3,
+      184.1,
+      190.9,
+      197.8,
+      204.6,
+      211.5,
+      218.3,
+      225.1,
+      232.0,
+      238.8,
+      245.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 48a:7",
+   "anchors": [
+    "Bava Batra 147a"
+   ],
+   "label": "סוכה מח."
+  },
+  {
+   "ref": "Bava Batra 109b:3",
+   "anchors": [
+    "Bava Batra 147a:6"
+   ],
+   "label": "בבא בתרא קט:"
+  },
+  {
+   "ref": "Berakhot 10a:27",
+   "anchors": [
+    "Bava Batra 147a:8"
+   ],
+   "label": "ברכות י."
+  },
+  {
+   "ref": "Otzar Midrashim, Chuppah of Eliyahu, Chuppat Eliyahu Rabbah 142",
+   "anchors": [
+    "Bava Batra 147a:10"
+   ],
+   "label": "אוצר מדרשים, חופת אליהו, חופת אליהו רבה קמב"
+  },
+  {
+   "ref": "Yoma 21b:10-11",
+   "anchors": [
+    "Bava Batra 147a:11-12"
+   ],
+   "label": "יומא כא:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 8:7",
+   "anchors": [
+    "Bava Batra 147a:1"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ח:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 147a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 253",
+   "anchors": [
+    "Bava Batra 147a:1"
+   ],
+   "label": "טור, חושן משפט רנג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 253:5",
+   "anchors": [
+    "Bava Batra 147a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רנג:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 27:8",
+   "anchors": [
+    "Bava Batra 147a:4"
+   ],
+   "text": "ואל בני ישראל תדבר לאמר איש כי ימות ובן אין לו והעברתם את נחלתו לבתו",
+   "label": "במדבר כז:ח"
+  },
+  {
+   "ref": "Numbers 27:9",
+   "anchors": [
+    "Bava Batra 147a:5"
+   ],
+   "text": "ואם אין לו בת ונתתם את נחלתו לאחיו",
+   "label": "במדבר כז:ט"
+  },
+  {
+   "ref": "II Kings 20:1",
+   "anchors": [
+    "Bava Batra 147a:8"
+   ],
+   "text": "בימים ההם חלה חזקיהו למות ויבא אליו ישעיהו בן אמוץ הנביא ויאמר אליו כה אמר יהוה צו לביתך כי מת אתה ולא תחיה",
+   "label": "מלכים ב כ:א"
+  },
+  {
+   "ref": "II Samuel 17:23",
+   "anchors": [
+    "Bava Batra 147a:9"
+   ],
+   "text": "ואחיתפל ראה כי לא נעשתה עצתו ויחבש את החמור ויקם וילך אל ביתו אל עירו ויצו אל ביתו ויחנק וימת ויקבר בקבר אביו",
+   "label": "שמואל ב יז:כג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 37,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 12,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 8,
+   "word": 6,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 9,
+   "word": 5,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

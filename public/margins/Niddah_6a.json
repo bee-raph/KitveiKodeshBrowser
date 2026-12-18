@@ -1,0 +1,269 @@
+{
+ "ref": "Niddah 6a",
+ "scan": {
+  "width": 591.0,
+  "height": 847.1,
+  "left": {
+   "x": 50.5,
+   "end": 111.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.4,
+      33.3,
+      39.5,
+      52.4,
+      58.9,
+      65.2,
+      79.4,
+      84.6,
+      90.8,
+      104.6,
+      110.6,
+      117.6,
+      201.3,
+      220.5,
+      276.4,
+      285.2,
+      296.0,
+      303.7,
+      314.5,
+      323.1,
+      342.0,
+      362.2,
+      368.5,
+      374.3,
+      380.0,
+      388.1,
+      407.6,
+      427.0,
+      437.6,
+      445.7,
+      464.6,
+      473.3,
+      478.0,
+      483.7,
+      492.2,
+      503.1,
+      511.2,
+      521.3,
+      530.3,
+      549.2,
+      559.7,
+      568.1,
+      578.0,
+      587.0,
+      595.8,
+      606.1,
+      614.2,
+      624.6,
+      633.5,
+      641.8,
+      646.6,
+      653.3,
+      660.7,
+      680.0,
+      685.7,
+      691.8,
+      698.4,
+      705.1,
+      711.6,
+      718.1,
+      724.5,
+      731.0,
+      737.5,
+      744.0,
+      750.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 463.7,
+   "end": 523.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.8,
+      61.6,
+      70.1,
+      80.9,
+      89.5,
+      103.2,
+      110.2,
+      117.0,
+      124.1,
+      131.3,
+      138.1,
+      145.1,
+      166.8,
+      173.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Niddah 33a:8",
+   "anchors": [
+    "Niddah 6a:1"
+   ],
+   "label": "נדה לג."
+  },
+  {
+   "ref": "Niddah 54b:15",
+   "anchors": [
+    "Niddah 6a:1"
+   ],
+   "label": "נדה נד:"
+  },
+  {
+   "ref": "Mishnah Niddah 2:3",
+   "anchors": [
+    "Niddah 6a:2"
+   ],
+   "label": "משנה נדה ב:ג"
+  },
+  {
+   "ref": "Tosefta Niddah 9:4",
+   "anchors": [
+    "Niddah 6a:2"
+   ],
+   "label": "תוספתא נדה ט:ד"
+  },
+  {
+   "ref": "Niddah 14a:7",
+   "anchors": [
+    "Niddah 6a:2"
+   ],
+   "label": "נדה יד."
+  },
+  {
+   "ref": "Mishnah Niddah 1:7",
+   "anchors": [
+    "Niddah 6a:9"
+   ],
+   "label": "משנה נדה א:ז"
+  },
+  {
+   "ref": "Eruvin 46a:12-14",
+   "anchors": [
+    "Niddah 6a:12-6b:2"
+   ],
+   "label": "עירובין מו."
+  },
+  {
+   "ref": "Niddah 9b:10-11",
+   "anchors": [
+    "Niddah 6a:12-6b:2"
+   ],
+   "label": "נדה ט:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 3:8",
+   "anchors": [
+    "Niddah 6a:2",
+    "Niddah 6a:3"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב ג:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 9:3",
+   "anchors": [
+    "Niddah 6a:2",
+    "Niddah 6a:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 3:9",
+   "anchors": [
+    "Niddah 6a:4"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב ג:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

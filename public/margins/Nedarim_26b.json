@@ -1,0 +1,140 @@
+{
+ "ref": "Nedarim 26b",
+ "scan": {
+  "width": 628.6,
+  "height": 854.1,
+  "left": {
+   "x": 45.2,
+   "end": 112.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.7,
+      53.0,
+      60.4,
+      67.7,
+      75.1,
+      82.5,
+      89.9,
+      97.3,
+      104.6,
+      112.0,
+      121.2,
+      128.6,
+      136.0,
+      143.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 584.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.0,
+      40.0,
+      53.7,
+      61.1,
+      68.5,
+      75.8,
+      83.4,
+      90.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Yoreh De'ah 229",
+   "anchors": [
+    "Nedarim 26b:3"
+   ],
+   "label": "טור, יורה דעה רכט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 229:3",
+   "anchors": [
+    "Nedarim 26b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 8:7",
+   "anchors": [
+    "Nedarim 26b:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים ח:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 26b:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 232",
+   "anchors": [
+    "Nedarim 26b:7"
+   ],
+   "label": "טור, יורה דעה רלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:9",
+   "anchors": [
+    "Nedarim 26b:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלב:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Nedarim 9:8",
+   "anchors": [
+    "Nedarim 26b:5"
+   ],
+   "label": "משנה נדרים ט:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

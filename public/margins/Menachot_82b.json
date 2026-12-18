@@ -1,0 +1,268 @@
+{
+ "ref": "Menachot 82b",
+ "scan": {
+  "width": 625.7,
+  "height": 853.9,
+  "left": {
+   "x": 48.8,
+   "end": 108.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.7,
+      54.3,
+      61.3,
+      68.3,
+      75.4,
+      82.4,
+      89.4,
+      96.4,
+      103.4,
+      110.5,
+      117.5,
+      124.5,
+      131.5,
+      138.5,
+      145.6,
+      152.6,
+      159.6,
+      166.6,
+      173.6,
+      180.7,
+      187.7,
+      194.7,
+      201.7,
+      208.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      232.9,
+      244.0,
+      251.0,
+      258.1,
+      265.1,
+      272.1,
+      279.1,
+      286.1,
+      293.2,
+      300.2,
+      307.2,
+      314.4,
+      321.4,
+      328.4,
+      335.5,
+      342.5,
+      349.7,
+      356.7,
+      363.7,
+      370.7,
+      377.8,
+      384.8,
+      391.8,
+      398.8,
+      406.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.5,
+   "end": 589.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.2,
+      39.6,
+      53.9,
+      61.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 50b:4",
+   "anchors": [
+    "Menachot 82b"
+   ],
+   "label": "סוכה נ:"
+  },
+  {
+   "ref": "Zevachim 97b:7-8",
+   "anchors": [
+    "Menachot 82b:11-12"
+   ],
+   "label": "זבחים צז:"
+  },
+  {
+   "ref": "Bereshit Rabbah 55:8",
+   "anchors": [
+    "Menachot 82b:13"
+   ],
+   "label": "בראשית רבה נה:ח"
+  },
+  {
+   "ref": "Bereshit Rabbah 56:5",
+   "anchors": [
+    "Menachot 82b:13"
+   ],
+   "label": "בראשית רבה נו:ה"
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 14:6",
+   "anchors": [
+    "Menachot 82b:13"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי יד:ו"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 4:7",
+   "anchors": [
+    "Menachot 82b:13"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ד:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 13:5",
+   "anchors": [
+    "Menachot 82b:2"
+   ],
+   "text": "והיה כי יביאך יהוה אל ארץ הכנעני והחתי והאמרי והחוי והיבוסי אשר נשבע לאבתיך לתת לך ארץ זבת חלב ודבש ועבדת את העבדה הזאת בחדש הזה",
+   "label": "שמות יג:ה"
+  },
+  {
+   "ref": "Leviticus 7:37",
+   "anchors": [
+    "Menachot 82b:11",
+    "Menachot 82b:14"
+   ],
+   "text": "זאת התורה לעלה למנחה ולחטאת ולאשם ולמלואים ולזבח השלמים",
+   "label": "ויקרא ז:לז"
+  },
+  {
+   "ref": "Exodus 24:6",
+   "anchors": [
+    "Menachot 82b:12"
+   ],
+   "text": "ויקח משה חצי הדם וישם באגנת וחצי הדם זרק על המזבח",
+   "label": "שמות כד:ו"
+  },
+  {
+   "ref": "Genesis 22:10",
+   "anchors": [
+    "Menachot 82b:13"
+   ],
+   "text": "וישלח אברהם את ידו ויקח את המאכלת לשחט את בנו",
+   "label": "בראשית כב:י"
+  },
+  {
+   "ref": "Genesis 22:13",
+   "anchors": [
+    "Menachot 82b:13"
+   ],
+   "text": "וישא אברהם את עיניו וירא והנה איל אחר נאחז בסבך בקרניו וילך אברהם ויקח את האיל ויעלהו לעלה תחת בנו",
+   "label": "בראשית כב:יג"
+  },
+  {
+   "ref": "Leviticus 6:9-11",
+   "anchors": [
+    "Menachot 82b:14"
+   ],
+   "text": "והנותרת ממנה יאכלו אהרן ובניו מצות תאכל במקום קדש בחצר אהל מועד יאכלוה לא תאפה חמץ חלקם נתתי אתה מאשי קדש קדשים הוא כחטאת וכאשם כל זכר בבני אהרן יאכלנה חק עולם לדרתיכם מאשי יהוה כל אשר יגע בהם יקדש",
+   "label": "ויקרא ו:ט-יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 11,
+   "word": 18,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 12,
+   "word": 19,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 13,
+   "word": 6,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 13,
+   "word": 20,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  }
+ ]
+}

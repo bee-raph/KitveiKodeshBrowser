@@ -1,0 +1,213 @@
+{
+ "ref": "Sanhedrin 9a",
+ "scan": {
+  "width": 630.2,
+  "height": 849.6,
+  "left": {
+   "x": 55.8,
+   "end": 111.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.7,
+      50.3,
+      63.8,
+      71.2,
+      78.6,
+      85.9,
+      93.3
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      119.9,
+      129.6,
+      136.7,
+      143.9,
+      151.1,
+      158.3,
+      165.5,
+      172.7,
+      179.8,
+      187.0,
+      194.2,
+      201.4,
+      208.6,
+      215.7,
+      222.9,
+      230.1,
+      237.3,
+      244.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.1,
+   "end": 593.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.6,
+      63.7,
+      70.9,
+      78.0,
+      85.2,
+      92.4,
+      119.8,
+      129.6,
+      136.7,
+      143.9,
+      151.1
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Sanhedrin 9a:1",
+   "text": "פשוטות הן רבינא אמר כגון שנמצא אחד מן העדים קרוב או פסול ר' מאיר סבר לה כר' יוסי דאמר בדיני נפשות בטלה העדות כולה ואין שם דיני נפשות כלל אבל יש בה דיני ממונות דהא רבי יוסי הוא דאמר תתקיים העדות בשאר. ורבנן כרבי דאמר תתקיים העדות בשאר ואע\"פ שנמצא אחד מהן קרוב או פסול השאר כשרין לדיני נפשות דהא לא אתרו בהו ואמרי לאסהודי אתינן. ואנו עתידין לפרשו במקומו.",
+   "anchors": [
+    "Sanhedrin 9a:3"
+   ]
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Testimony 5:3",
+   "anchors": [
+    "Sanhedrin 9a:5",
+    "Sanhedrin 9a:6"
+   ],
+   "label": "משנה תורה, הלכות עדות ה:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 5:4",
+   "anchors": [
+    "Sanhedrin 9a:5",
+    "Sanhedrin 9a:6"
+   ],
+   "label": "משנה תורה, הלכות עדות ה:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 213",
+   "anchors": [
+    "Sanhedrin 9a:5",
+    "Sanhedrin 9a:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין ריג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 36",
+   "anchors": [
+    "Sanhedrin 9a:5",
+    "Sanhedrin 9a:6"
+   ],
+   "label": "טור, חושן משפט לו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 36:1",
+   "anchors": [
+    "Sanhedrin 9a:5",
+    "Sanhedrin 9a:6"
+   ],
+   "label": "שולחן ערוך, חושן משפט לו:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sanhedrin 87b:12-13",
+   "anchors": [
+    "Sanhedrin 9a:2-3"
+   ],
+   "label": "סנהדרין פז:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Section 12 11",
+   "anchors": [
+    "Sanhedrin 9a:3-4"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרשה יב יא"
+  },
+  {
+   "ref": "Mishnah Makkot 1:7-8",
+   "anchors": [
+    "Sanhedrin 9a:3-9b:1"
+   ],
+   "label": "משנה מכות א:ז-ח"
+  },
+  {
+   "ref": "Makkot 5b:23-6a:2",
+   "anchors": [
+    "Sanhedrin 9a:3-9b:1"
+   ],
+   "label": "מכות ה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 17:6",
+   "anchors": [
+    "Sanhedrin 9a:3"
+   ],
+   "text": "על פי שנים עדים או שלשה עדים יומת המת לא יומת על פי עד אחד",
+   "label": "דברים יז:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

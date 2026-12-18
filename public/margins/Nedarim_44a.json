@@ -1,0 +1,150 @@
+{
+ "ref": "Nedarim 44a",
+ "scan": {
+  "width": 626.6,
+  "height": 851.8,
+  "left": {
+   "x": 41.4,
+   "end": 112.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      40.3,
+      53.6,
+      61.2,
+      68.7,
+      76.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 517.5,
+   "end": 583.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      53.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 2:18",
+   "anchors": [
+    "Nedarim 44a:1",
+    "Nedarim 44a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:יח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 44a:1",
+    "Nedarim 44a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 273",
+   "anchors": [
+    "Nedarim 44a:1",
+    "Nedarim 44a:2"
+   ],
+   "label": "טור, חושן משפט רעג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 273:10",
+   "anchors": [
+    "Nedarim 44a:1",
+    "Nedarim 44a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעג:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 14b:1",
+   "anchors": [
+    "Nedarim 44a:1"
+   ],
+   "label": "בבא מציעא יד:"
+  },
+  {
+   "ref": "Tosefta Bava Batra 8:3",
+   "anchors": [
+    "Nedarim 44a:1"
+   ],
+   "label": "תוספתא בבא בתרא ח:ג"
+  },
+  {
+   "ref": "Bava Kamma 9a:1",
+   "anchors": [
+    "Nedarim 44a:1"
+   ],
+   "label": "בבא קמא ט."
+  },
+  {
+   "ref": "Tosefta Maasrot 3:12",
+   "anchors": [
+    "Nedarim 44a:1"
+   ],
+   "label": "תוספתא מעשרות ג:יב"
+  },
+  {
+   "ref": "Ketubot 93a:1",
+   "anchors": [
+    "Nedarim 44a:1"
+   ],
+   "label": "כתובות צג."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

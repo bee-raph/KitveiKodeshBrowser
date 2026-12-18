@@ -1,0 +1,180 @@
+{
+ "ref": "Gittin 3b",
+ "scan": {
+  "width": 636.5,
+  "height": 855.2,
+  "left": {
+   "x": 46.3,
+   "end": 105.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      54.1,
+      61.5,
+      68.8,
+      76.2,
+      104.6,
+      114.3,
+      121.8,
+      129.3,
+      136.9,
+      144.4,
+      152.0,
+      159.5,
+      167.0,
+      174.6,
+      182.1,
+      189.7,
+      197.2,
+      204.8,
+      212.3,
+      219.8,
+      227.4,
+      234.9,
+      242.5,
+      250.0,
+      257.5,
+      265.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.7,
+   "end": 589.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.7,
+      40.7,
+      53.7,
+      61.3,
+      68.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Gittin 2:4",
+   "anchors": [
+    "Gittin 3b:1"
+   ],
+   "label": "משנה גיטין ב:ד"
+  },
+  {
+   "ref": "Gittin 21b:10",
+   "anchors": [
+    "Gittin 3b:1"
+   ],
+   "label": "גיטין כא:"
+  },
+  {
+   "ref": "Mishnah Gittin 9:4",
+   "anchors": [
+    "Gittin 3b:3"
+   ],
+   "label": "משנה גיטין ט:ד"
+  },
+  {
+   "ref": "Bava Batra 176a:3-5",
+   "anchors": [
+    "Gittin 3b:3-4"
+   ],
+   "label": "בבא בתרא קעו."
+  },
+  {
+   "ref": "Gittin 86a:4-6",
+   "anchors": [
+    "Gittin 3b:3-4"
+   ],
+   "label": "גיטין פו."
+  },
+  {
+   "ref": "Yevamot 30b:8",
+   "anchors": [
+    "Gittin 3b:3"
+   ],
+   "label": "יבמות ל:"
+  },
+  {
+   "ref": "Gittin 86b:10",
+   "anchors": [
+    "Gittin 3b:3"
+   ],
+   "label": "גיטין פו:"
+  },
+  {
+   "ref": "Mishnah Yevamot 3:8",
+   "anchors": [
+    "Gittin 3b:3"
+   ],
+   "label": "משנה יבמות ג:ח"
+  },
+  {
+   "ref": "Ketubot 85a:17",
+   "anchors": [
+    "Gittin 3b:5-4a:1"
+   ],
+   "label": "כתובות פה."
+  },
+  {
+   "ref": "Gittin 23a:5",
+   "anchors": [
+    "Gittin 3b:5-4a:1"
+   ],
+   "label": "גיטין כג."
+  },
+  {
+   "ref": "Gittin 26b:13",
+   "anchors": [
+    "Gittin 3b:5-4a:1"
+   ],
+   "label": "גיטין כו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

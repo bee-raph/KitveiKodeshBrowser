@@ -1,0 +1,229 @@
+{
+ "ref": "Yevamot 97b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 74.2,
+   "end": 103.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      51.3,
+      59.0,
+      66.8,
+      74.5,
+      82.2,
+      90.0
+     ]
+    }
+   ]
+  },
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 1:8",
+   "anchors": [
+    "Yevamot 97b:8",
+    "Yevamot 97b:18"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה א:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 14:11",
+   "anchors": [
+    "Yevamot 97b:8"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יד:יא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 157",
+   "anchors": [
+    "Yevamot 97b:8",
+    "Yevamot 97b:18"
+   ],
+   "label": "טור, אבן העזר קנז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 157:3",
+   "anchors": [
+    "Yevamot 97b:8",
+    "Yevamot 97b:18"
+   ],
+   "label": "שולחן ערוך, אבן העזר קנז:ג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 269",
+   "anchors": [
+    "Yevamot 97b:8",
+    "Yevamot 97b:9",
+    "Yevamot 97b:10",
+    "Yevamot 97b:18"
+   ],
+   "label": "טור, יורה דעה רסט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 269:3",
+   "anchors": [
+    "Yevamot 97b:8",
+    "Yevamot 97b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסט:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 14:12",
+   "anchors": [
+    "Yevamot 97b:9"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יד:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 269:1",
+   "anchors": [
+    "Yevamot 97b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסט:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 269:2",
+   "anchors": [
+    "Yevamot 97b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 14:13",
+   "anchors": [
+    "Yevamot 97b:10",
+    "Yevamot 97b:18"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יד:יג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 269:4",
+   "anchors": [
+    "Yevamot 97b:18"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסט:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 14:14",
+   "anchors": [
+    "Yevamot 97b:18"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יד:יד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Yevamot 12:1",
+   "anchors": [
+    "Yevamot 97b:8"
+   ],
+   "label": "תוספתא יבמות יב:א"
+  },
+  {
+   "ref": "Sifra, Kedoshim, Chapter 11 12",
+   "anchors": [
+    "Yevamot 97b:10"
+   ],
+   "label": "ספרא יב"
+  },
+  {
+   "ref": "Shabbat 39a:3",
+   "anchors": [
+    "Yevamot 97b:10-11"
+   ],
+   "label": "שבת לט."
+  },
+  {
+   "ref": "Shabbat 146b:4",
+   "anchors": [
+    "Yevamot 97b:10-11"
+   ],
+   "label": "שבת קמו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

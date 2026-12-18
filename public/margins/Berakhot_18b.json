@@ -1,0 +1,227 @@
+{
+ "ref": "Berakhot 18b",
+ "scan": {
+  "width": 627.7,
+  "height": 854.5,
+  "left": {
+   "x": 39.8,
+   "end": 97.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.1,
+      58.8,
+      65.7,
+      72.5,
+      79.3,
+      86.2,
+      93.0,
+      99.9,
+      106.7,
+      113.5,
+      120.4,
+      127.2,
+      134.1,
+      140.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.6,
+   "end": 581.5,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      41.6,
+      58.5,
+      65.1,
+      71.8,
+      79.0,
+      85.6,
+      92.3,
+      99.3,
+      106.2,
+      112.8,
+      119.8,
+      127.2,
+      133.9,
+      140.5,
+      147.4,
+      154.0,
+      160.7,
+      167.4,
+      174.0,
+      180.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Avot DeRabbi Natan 3:8",
+   "anchors": [
+    "Berakhot 18b:7"
+   ],
+   "label": "אבות דרבי נתן ג:ח"
+  },
+  {
+   "ref": "Bamidbar Rabbah 23:5",
+   "anchors": [
+    "Berakhot 18b:17"
+   ],
+   "label": "במדבר רבה כג:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Isaiah 29:1",
+   "anchors": [
+    "Berakhot 18b:1"
+   ],
+   "text": "הוי אריאל אריאל קרית חנה דוד ספו שנה על שנה חגים ינקפו",
+   "label": "ישעיהו כט:א"
+  },
+  {
+   "ref": "Ecclesiastes 9:5",
+   "anchors": [
+    "Berakhot 18b:3"
+   ],
+   "text": "כי החיים יודעים שימתו והמתים אינם יודעים מאומה ואין־עוד להם שכר כי נשכח זכרם",
+   "label": "קהלת ט:ה"
+  },
+  {
+   "ref": "Ezekiel 21:30",
+   "anchors": [
+    "Berakhot 18b:3"
+   ],
+   "text": "ואתה חלל רשע נשיא ישראל אשר בא יומו בעת עון קץ",
+   "label": "יחזקאל כא:ל"
+  },
+  {
+   "ref": "Deuteronomy 17:6",
+   "anchors": [
+    "Berakhot 18b:3"
+   ],
+   "text": "על פי שנים עדים או שלשה עדים יומת המת לא יומת על פי עד אחד",
+   "label": "דברים יז:ו"
+  },
+  {
+   "ref": "Job 14:21",
+   "anchors": [
+    "Berakhot 18b:4"
+   ],
+   "text": "יכבדו בניו ולא ידע ויצערו ולא יבין למו",
+   "label": "איוב יד:כא"
+  },
+  {
+   "ref": "Job 14:22",
+   "anchors": [
+    "Berakhot 18b:5"
+   ],
+   "text": "אך בשרו עליו יכאב ונפשו עליו תאבל",
+   "label": "איוב יד:כב"
+  },
+  {
+   "ref": "Psalms 94:17",
+   "anchors": [
+    "Berakhot 18b:13"
+   ],
+   "text": "לולי יהוה עזרתה לי כמעט שכנה דומה נפשי",
+   "label": "תהילים צד:יז"
+  },
+  {
+   "ref": "Deuteronomy 34:4",
+   "anchors": [
+    "Berakhot 18b:17"
+   ],
+   "text": "ויאמר יהוה אליו זאת הארץ אשר נשבעתי לאברהם ליצחק וליעקב לאמר לזרעך אתננה הראיתיך בעיניך ושמה לא תעבר",
+   "label": "דברים לד:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 10,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 19,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 4,
+   "word": 27,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 5,
+   "word": 7,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 17,
+   "word": 22,
+   "items": [
+    7
+   ],
+   "method": "quotation"
+  }
+ ]
+}

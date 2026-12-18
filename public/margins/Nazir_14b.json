@@ -1,0 +1,128 @@
+{
+ "ref": "Nazir 14b",
+ "scan": {
+  "width": 628.0,
+  "height": 848.0,
+  "left": null,
+  "right": null
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 7:10",
+   "anchors": [
+    "Nazir 14b:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:5",
+   "anchors": [
+    "Nazir 14b:5"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 8:5",
+   "anchors": [
+    "Nazir 14b:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ח:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:4",
+   "anchors": [
+    "Nazir 14b:8"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:6",
+   "anchors": [
+    "Nazir 14b:9"
+   ],
+   "text": "כל ימי הזירו ליהוה על נפש מת לא יבא",
+   "label": "במדבר ו:ו"
+  },
+  {
+   "ref": "Numbers 6:5",
+   "anchors": [
+    "Nazir 14b:10"
+   ],
+   "text": "כל ימי נדר נזרו תער לא יעבר על ראשו עד מלאת הימם אשר יזיר ליהוה קדש יהיה גדל פרע שער ראשו",
+   "label": "במדבר ו:ה"
+  },
+  {
+   "ref": "Numbers 6:4",
+   "anchors": [
+    "Nazir 14b:10"
+   ],
+   "text": "כל ימי נזרו מכל אשר יעשה מגפן היין מחרצנים ועד זג לא יאכל",
+   "label": "במדבר ו:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 25,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 10,
+   "word": 25,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

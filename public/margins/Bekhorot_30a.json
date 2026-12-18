@@ -1,0 +1,204 @@
+{
+ "ref": "Bekhorot 30a",
+ "scan": {
+  "width": 627.1,
+  "height": 852.1,
+  "left": {
+   "x": 50.9,
+   "end": 107.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.3,
+      45.4,
+      59.3,
+      66.5,
+      73.4,
+      80.2,
+      87.1,
+      93.9,
+      100.7,
+      107.6,
+      114.4,
+      121.3,
+      128.1,
+      134.9,
+      141.8,
+      148.6,
+      155.5,
+      162.3,
+      176.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.6,
+   "end": 590.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.9,
+      59.3,
+      66.2,
+      73.2,
+      80.0,
+      86.9,
+      93.7,
+      100.6,
+      107.4,
+      114.2,
+      121.1,
+      127.9,
+      134.8,
+      141.6,
+      148.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Bekhorot 3:5",
+   "anchors": [
+    "Bekhorot 30a:3"
+   ],
+   "label": "תוספתא בכורות ג:ה"
+  },
+  {
+   "ref": "Megillah 26a:4",
+   "anchors": [
+    "Bekhorot 30a:10"
+   ],
+   "label": "מגילה כו."
+  },
+  {
+   "ref": "Chullin 29b:16-30a:1",
+   "anchors": [
+    "Bekhorot 30a:10"
+   ],
+   "label": "חולין כט:"
+  },
+  {
+   "ref": "Megillah 2a:22",
+   "anchors": [
+    "Bekhorot 30a:12"
+   ],
+   "label": "מגילה ב."
+  },
+  {
+   "ref": "Bekhorot 35b:16",
+   "anchors": [
+    "Bekhorot 30a:12"
+   ],
+   "label": "בכורות לה:"
+  },
+  {
+   "ref": "Eruvin 69a:10",
+   "anchors": [
+    "Bekhorot 30a:12"
+   ],
+   "label": "עירובין סט."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 8:15",
+   "anchors": [
+    "Bekhorot 30a:3",
+    "Bekhorot 30a:4"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ח:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 8:16",
+   "anchors": [
+    "Bekhorot 30a:3"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ח:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 8:17",
+   "anchors": [
+    "Bekhorot 30a:3"
+   ],
+   "label": "משנה תורה, הלכות שמיטה ויובל ח:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 12:17",
+   "anchors": [
+    "Bekhorot 30a:3"
+   ],
+   "label": "משנה תורה, הלכות מעשרות יב:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 2:1",
+   "anchors": [
+    "Bekhorot 30a:4"
+   ],
+   "label": "משנה תורה, הלכות מעשר שני ונטע רבעי ב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

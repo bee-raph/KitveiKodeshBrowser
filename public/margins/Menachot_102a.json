@@ -1,0 +1,210 @@
+{
+ "ref": "Menachot 102a",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 46.8,
+   "end": 112.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.1,
+      54.5,
+      61.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.7,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.7,
+      53.2,
+      60.1,
+      66.9,
+      73.7,
+      80.6,
+      87.4,
+      94.3,
+      101.1,
+      107.9,
+      114.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 3:1",
+   "anchors": [
+    "Menachot 102a:17"
+   ],
+   "label": "משנה תורה, הלכות מעילה ג:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Meilah 4b:11",
+   "anchors": [
+    "Menachot 102a:7"
+   ],
+   "label": "מעילה ד:"
+  },
+  {
+   "ref": "Mishnah Meilah 1:1",
+   "anchors": [
+    "Menachot 102a:7-9"
+   ],
+   "label": "משנה מעילה א:א"
+  },
+  {
+   "ref": "Tosefta Meilah 1:1",
+   "anchors": [
+    "Menachot 102a:7"
+   ],
+   "label": "תוספתא מעילה א:א"
+  },
+  {
+   "ref": "Mishnah Zevachim 11:2",
+   "anchors": [
+    "Menachot 102a:8-9"
+   ],
+   "label": "משנה זבחים יא:ב"
+  },
+  {
+   "ref": "Zevachim 92a:7",
+   "anchors": [
+    "Menachot 102a:9"
+   ],
+   "label": "זבחים צב."
+  },
+  {
+   "ref": "Zevachim 27b:4",
+   "anchors": [
+    "Menachot 102a:9"
+   ],
+   "label": "זבחים כז:"
+  },
+  {
+   "ref": "Meilah 2a:3",
+   "anchors": [
+    "Menachot 102a:13"
+   ],
+   "label": "מעילה ב."
+  },
+  {
+   "ref": "Keritot 23b:12-14",
+   "anchors": [
+    "Menachot 102a:17-102b:3"
+   ],
+   "label": "כריתות כג:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Chapter 21 4",
+   "anchors": [
+    "Menachot 102a:17-102b:1"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרק כא ד"
+  },
+  {
+   "ref": "Mishnah Keritot 6:1",
+   "anchors": [
+    "Menachot 102a:17-102b:3"
+   ],
+   "label": "משנה כריתות ו:א"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 2 5",
+   "anchors": [
+    "Menachot 102a:17-102b:1"
+   ],
+   "label": "ספרא, אחרי מות, פרק ב ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:17-19",
+   "anchors": [
+    "Menachot 102a:17"
+   ],
+   "text": "ואם נפש כי תחטא ועשתה אחת מכל מצות יהוה אשר לא תעשינה ולא ידע ואשם ונשא עונו והביא איל תמים מן הצאן בערכך לאשם אל הכהן וכפר עליו הכהן על שגגתו אשר שגג והוא לא ידע ונסלח לו אשם הוא אשם אשם ליהוה",
+   "label": "ויקרא ה:יז-יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

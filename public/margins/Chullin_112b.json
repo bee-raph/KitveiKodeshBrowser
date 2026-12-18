@@ -1,0 +1,183 @@
+{
+ "ref": "Chullin 112b",
+ "scan": {
+  "width": 627.3,
+  "height": 851.2,
+  "left": {
+   "x": 46.3,
+   "end": 105.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      55.4,
+      63.5,
+      70.9,
+      78.3,
+      85.7,
+      93.0,
+      100.4,
+      107.8,
+      115.2,
+      122.6,
+      130.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      159.2,
+      169.7,
+      177.1,
+      184.5,
+      191.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.7,
+   "end": 587.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.1,
+      43.1,
+      55.1,
+      62.4,
+      69.8,
+      77.2,
+      84.6,
+      92.0,
+      99.3,
+      129.7,
+      140.2,
+      147.6,
+      155.0,
+      162.3,
+      169.7,
+      177.1,
+      184.5,
+      191.9,
+      199.2,
+      206.6,
+      214.0,
+      221.4,
+      228.8,
+      236.1,
+      243.5,
+      250.9,
+      258.3,
+      265.7,
+      273.0,
+      280.4,
+      287.8,
+      295.2,
+      302.6,
+      309.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 6:16",
+   "anchors": [
+    "Chullin 112b:3"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ו:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 137",
+   "anchors": [
+    "Chullin 112b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קלז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 141",
+   "anchors": [
+    "Chullin 112b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 70",
+   "anchors": [
+    "Chullin 112b:3",
+    "Chullin 112b:6"
+   ],
+   "label": "טור, יורה דעה ע"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 70:1",
+   "anchors": [
+    "Chullin 112b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה ע:א"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 15:34",
+   "anchors": [
+    "Chullin 112b:6"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות טו:לד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 70:3",
+   "anchors": [
+    "Chullin 112b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה ע:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:26",
+   "anchors": [
+    "Chullin 112b:6"
+   ],
+   "text": "לכל הבהמה אשר הוא מפרסת פרסה ושסע איננה שסעת וגרה איננה מעלה טמאים הם לכם כל הנגע בהם יטמא",
+   "label": "ויקרא יא:כו"
+  },
+  {
+   "ref": "Leviticus 11:31",
+   "anchors": [
+    "Chullin 112b:6"
+   ],
+   "text": "אלה הטמאים לכם בכל השרץ כל הנגע בהם במתם יטמא עד הערב",
+   "label": "ויקרא יא:לא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 3,
+   "items": [
+    3,
+    5,
+    6
+   ],
+   "method": "scan"
+  }
+ ]
+}

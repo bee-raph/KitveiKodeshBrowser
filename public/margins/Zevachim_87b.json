@@ -1,0 +1,58 @@
+{
+ "ref": "Zevachim 87b",
+ "scan": {
+  "width": 621.2,
+  "height": 853.9,
+  "left": {
+   "x": 47.3,
+   "end": 110.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.2,
+      56.2,
+      63.1,
+      69.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.3,
+      42.3,
+      56.2,
+      63.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 3:12",
+   "anchors": [
+    "Zevachim 87b:12"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ג:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 12,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

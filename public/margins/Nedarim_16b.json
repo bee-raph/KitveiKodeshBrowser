@@ -1,0 +1,192 @@
+{
+ "ref": "Nedarim 16b",
+ "scan": {
+  "width": 631.6,
+  "height": 852.3,
+  "left": {
+   "x": 47.5,
+   "end": 111.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.2,
+      48.4,
+      55.9,
+      63.5,
+      71.1,
+      78.6,
+      86.2,
+      93.7,
+      101.3,
+      108.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      136.6,
+      146.8,
+      154.2,
+      161.6,
+      168.9,
+      176.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.3,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      23.9,
+      35.1,
+      48.4,
+      55.9,
+      63.5,
+      71.1,
+      78.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 3:6",
+   "anchors": [
+    "Nedarim 16b:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים ג:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 3:7",
+   "anchors": [
+    "Nedarim 16b:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים ג:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 16b:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 215",
+   "anchors": [
+    "Nedarim 16b:5"
+   ],
+   "label": "טור, יורה דעה רטו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 215:1",
+   "anchors": [
+    "Nedarim 16b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטו:א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 239",
+   "anchors": [
+    "Nedarim 16b:5"
+   ],
+   "label": "טור, יורה דעה רלט"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 239:4",
+   "anchors": [
+    "Nedarim 16b:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלט:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Section 9 3",
+   "anchors": [
+    "Nedarim 16b:7-17a:1"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרשה ט ג"
+  },
+  {
+   "ref": "Shevuot 27a:4",
+   "anchors": [
+    "Nedarim 16b:7-17a:1"
+   ],
+   "label": "שבועות כז."
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Section 9 6",
+   "anchors": [
+    "Nedarim 16b:7-17a:1"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרשה ט ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:3",
+   "anchors": [
+    "Nedarim 16b:3",
+    "Nedarim 16b:4"
+   ],
+   "text": "איש כי ידר נדר ליהוה או השבע שבעה לאסר אסר על נפשו לא יחל דברו ככל היצא מפיו יעשה",
+   "label": "במדבר ל:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 29,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

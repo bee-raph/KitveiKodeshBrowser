@@ -1,0 +1,230 @@
+{
+ "ref": "Nedarim 85a",
+ "scan": {
+  "width": 627.8,
+  "height": 849.6,
+  "left": {
+   "x": 46.4,
+   "end": 107.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.7,
+      37.8,
+      50.8,
+      58.5,
+      66.1,
+      73.7,
+      81.2,
+      88.8,
+      96.3,
+      103.9,
+      111.5,
+      119.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.5,
+   "end": 586.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.4,
+      50.8,
+      58.2,
+      65.6,
+      72.9,
+      80.3,
+      87.7,
+      95.1,
+      102.5,
+      109.8,
+      117.2,
+      124.6,
+      132.0,
+      139.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 5:6",
+   "anchors": [
+    "Nedarim 85a:2"
+   ],
+   "label": "משנה תורה, הלכות אישות ה:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 11:11",
+   "anchors": [
+    "Nedarim 85a:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 85a:6",
+    "Nedarim 85a:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 85a:6",
+    "Nedarim 85a:8"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:70",
+   "anchors": [
+    "Nedarim 85a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:ע"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 11:10",
+   "anchors": [
+    "Nedarim 85a:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:71",
+   "anchors": [
+    "Nedarim 85a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:עא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 81",
+   "anchors": [
+    "Nedarim 85a:8"
+   ],
+   "label": "טור, אבן העזר פא"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 81:2",
+   "anchors": [
+    "Nedarim 85a:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר פא:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 59a:7",
+   "anchors": [
+    "Nedarim 85a:6-7"
+   ],
+   "label": "כתובות נט."
+  },
+  {
+   "ref": "Yevamot 93a:1-2",
+   "anchors": [
+    "Nedarim 85a:6-7"
+   ],
+   "label": "יבמות צג."
+  },
+  {
+   "ref": "Ketubot 66a:2",
+   "anchors": [
+    "Nedarim 85a:6-7"
+   ],
+   "label": "כתובות סו."
+  },
+  {
+   "ref": "Kiddushin 63a:5-6",
+   "anchors": [
+    "Nedarim 85a:6-7"
+   ],
+   "label": "קידושין סג."
+  },
+  {
+   "ref": "Mishnah Ketubot 5:4",
+   "anchors": [
+    "Nedarim 85a:9-85b:1"
+   ],
+   "label": "משנה כתובות ה:ד"
+  },
+  {
+   "ref": "Ketubot 58b:3",
+   "anchors": [
+    "Nedarim 85a:9-85b:1"
+   ],
+   "label": "כתובות נח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

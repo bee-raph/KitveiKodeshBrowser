@@ -1,0 +1,192 @@
+{
+ "ref": "Ketubot 78a",
+ "scan": {
+  "width": 629.8,
+  "height": 851.0,
+  "left": {
+   "x": 53.1,
+   "end": 109.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.9,
+      37.5,
+      50.3,
+      57.3,
+      64.3,
+      71.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.1,
+   "end": 592.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.3,
+      50.5,
+      57.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 22:7",
+   "anchors": [
+    "Ketubot 78a:1"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 22:8",
+   "anchors": [
+    "Ketubot 78a:1"
+   ],
+   "label": "משנה תורה, הלכות אישות כב:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 81",
+   "anchors": [
+    "Ketubot 78a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין פא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 90",
+   "anchors": [
+    "Ketubot 78a:1"
+   ],
+   "label": "טור, אבן העזר צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:11",
+   "anchors": [
+    "Ketubot 78a:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 38b:2-3",
+   "anchors": [
+    "Ketubot 78a:1"
+   ],
+   "label": "יבמות לח:"
+  },
+  {
+   "ref": "Tosefta Ketubot 8:2",
+   "anchors": [
+    "Ketubot 78a:2"
+   ],
+   "label": "תוספתא כתובות ח:ב"
+  },
+  {
+   "ref": "Tosefta Ketubot 8:1",
+   "anchors": [
+    "Ketubot 78a:2"
+   ],
+   "label": "תוספתא כתובות ח:א"
+  },
+  {
+   "ref": "Chullin 86a:8",
+   "anchors": [
+    "Ketubot 78a:5"
+   ],
+   "label": "חולין פו."
+  },
+  {
+   "ref": "Bava Metzia 78a:7",
+   "anchors": [
+    "Ketubot 78a:5"
+   ],
+   "label": "בבא מציעא עח."
+  },
+  {
+   "ref": "Meilah 11a:2",
+   "anchors": [
+    "Ketubot 78a:5"
+   ],
+   "label": "מעילה יא."
+  },
+  {
+   "ref": "Yevamot 38a:12",
+   "anchors": [
+    "Ketubot 78a:5"
+   ],
+   "label": "יבמות לח."
+  },
+  {
+   "ref": "Niddah 61a:7",
+   "anchors": [
+    "Ketubot 78a:5"
+   ],
+   "label": "נדה סא."
+  },
+  {
+   "ref": "Gittin 65a:13",
+   "anchors": [
+    "Ketubot 78a:5"
+   ],
+   "label": "גיטין סה."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

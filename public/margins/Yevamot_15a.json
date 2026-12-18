@@ -1,0 +1,252 @@
+{
+ "ref": "Yevamot 15a",
+ "scan": {
+  "width": 630.2,
+  "height": 851.6,
+  "left": {
+   "x": 45.2,
+   "end": 105.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.2,
+      44.1,
+      56.3,
+      63.8,
+      71.4,
+      78.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.0,
+   "end": 588.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.5,
+      55.8,
+      63.3,
+      70.8,
+      78.4,
+      85.9,
+      93.8,
+      101.4,
+      108.9,
+      117.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      144.1,
+      154.0,
+      161.5,
+      169.6,
+      198.5,
+      207.5,
+      215.0,
+      222.6,
+      230.1,
+      237.6,
+      245.2,
+      252.7,
+      260.7,
+      267.8,
+      275.3,
+      282.9,
+      290.4,
+      298.4,
+      305.5,
+      313.1,
+      320.6,
+      328.1,
+      335.7,
+      343.2,
+      350.8,
+      358.3,
+      365.8,
+      373.4,
+      380.9,
+      388.9,
+      395.8,
+      403.2,
+      410.5,
+      418.8,
+      425.3,
+      432.6,
+      440.0,
+      447.4,
+      454.7,
+      462.1,
+      469.4,
+      477.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 28a:9",
+   "anchors": [
+    "Yevamot 15a",
+    "Yevamot 15a:16"
+   ],
+   "label": "סוכה כח."
+  },
+  {
+   "ref": "Eruvin 7a:10-11",
+   "anchors": [
+    "Yevamot 15a:13-15"
+   ],
+   "label": "עירובין ז."
+  },
+  {
+   "ref": "Rosh Hashanah 14a:11-14b:1",
+   "anchors": [
+    "Yevamot 15a:13-14"
+   ],
+   "label": "ראש השנה יד."
+  },
+  {
+   "ref": "Mishnah Sukkah 2:8",
+   "anchors": [
+    "Yevamot 15a:16"
+   ],
+   "label": "משנה סוכה ב:ח"
+  },
+  {
+   "ref": "Mishnah Mikvaot 4:5",
+   "anchors": [
+    "Yevamot 15a:17"
+   ],
+   "label": "משנה מקואות ד:ה"
+  },
+  {
+   "ref": "Mishnah Mikvaot 6:7",
+   "anchors": [
+    "Yevamot 15a:18"
+   ],
+   "label": "משנה מקואות ו:ז"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Immersion Pools 8:1",
+   "anchors": [
+    "Yevamot 15a:18"
+   ],
+   "label": "משנה תורה, הלכות מקואות ח:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 248",
+   "anchors": [
+    "Yevamot 15a:18"
+   ],
+   "label": "ספר מצוות גדול, עשין רמח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 201",
+   "anchors": [
+    "Yevamot 15a:18"
+   ],
+   "label": "טור, יורה דעה רא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 201:40",
+   "anchors": [
+    "Yevamot 15a:18"
+   ],
+   "label": "שולחן ערוך, יורה דעה רא:מ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 201:52",
+   "anchors": [
+    "Yevamot 15a:18"
+   ],
+   "label": "שולחן ערוך, יורה דעה רא:נב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Proverbs 3:17",
+   "anchors": [
+    "Yevamot 15a:5"
+   ],
+   "text": "דרכיה דרכי נעם וכל נתיבותיה שלום",
+   "label": "משלי ג:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    0,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

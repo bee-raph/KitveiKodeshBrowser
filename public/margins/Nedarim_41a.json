@@ -1,0 +1,283 @@
+{
+ "ref": "Nedarim 41a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 47.3,
+   "end": 106.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      41.4,
+      54.8,
+      62.4,
+      69.9,
+      77.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.4,
+   "end": 590.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.7,
+      54.8,
+      62.4,
+      69.9,
+      77.5,
+      85.1,
+      92.6,
+      100.2,
+      107.7,
+      115.3,
+      122.9,
+      130.4,
+      138.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      165.8,
+      175.4,
+      183.0,
+      190.5,
+      198.1,
+      205.7,
+      213.2,
+      220.8,
+      228.3,
+      235.9,
+      243.5,
+      251.0,
+      258.4,
+      266.0,
+      273.3,
+      280.7,
+      289.0,
+      296.4,
+      303.8,
+      311.1,
+      318.5,
+      326.3,
+      333.6,
+      341.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Mourning 14:5",
+   "anchors": [
+    "Nedarim 41a:10"
+   ],
+   "label": "משנה תורה, הלכות אבל יד:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Rabbinic Commandments, Laws of Mourning 1",
+   "anchors": [
+    "Nedarim 41a:10"
+   ],
+   "label": "ספר מצוות גדול, עשין דרבנן, הלכות אבילות א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 335",
+   "anchors": [
+    "Nedarim 41a:10"
+   ],
+   "label": "טור, יורה דעה שלה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 335:8",
+   "anchors": [
+    "Nedarim 41a:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה שלה:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Eruvin 89b:5",
+   "anchors": [
+    "Nedarim 41a:4"
+   ],
+   "label": "עירובין פט:"
+  },
+  {
+   "ref": "Eruvin 73a:4",
+   "anchors": [
+    "Nedarim 41a:4"
+   ],
+   "label": "עירובין עג."
+  },
+  {
+   "ref": "Eruvin 41a:10",
+   "anchors": [
+    "Nedarim 41a:4"
+   ],
+   "label": "עירובין מא."
+  },
+  {
+   "ref": "Eruvin 10a:6-7",
+   "anchors": [
+    "Nedarim 41a:4"
+   ],
+   "label": "עירובין י."
+  },
+  {
+   "ref": "Eruvin 66b:2",
+   "anchors": [
+    "Nedarim 41a:4"
+   ],
+   "label": "עירובין סו:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 28:48",
+   "anchors": [
+    "Nedarim 41a:1"
+   ],
+   "text": "ועבדת את איביך אשר ישלחנו יהוה בך ברעב ובצמא ובעירם ובחסר כל ונתן על ברזל על צוארך עד השמידו אתך",
+   "label": "דברים כח:מח"
+  },
+  {
+   "ref": "Psalms 103:3",
+   "anchors": [
+    "Nedarim 41a:3"
+   ],
+   "text": "הסלח לכל עונכי הרפא לכל תחלאיכי",
+   "label": "תהילים קג:ג"
+  },
+  {
+   "ref": "Job 33:25",
+   "anchors": [
+    "Nedarim 41a:3"
+   ],
+   "text": "רטפש בשרו מנער ישוב לימי עלומיו",
+   "label": "איוב לג:כה"
+  },
+  {
+   "ref": "Psalms 41:4",
+   "anchors": [
+    "Nedarim 41a:3"
+   ],
+   "text": "יהוה יסעדנו על ערש דוי כל משכבו הפכת בחליו",
+   "label": "תהילים מא:ד"
+  },
+  {
+   "ref": "Genesis 4:14",
+   "anchors": [
+    "Nedarim 41a:7"
+   ],
+   "text": "הן גרשת אתי היום מעל פני האדמה ומפניך אסתר והייתי נע ונד בארץ והיה כל מצאי יהרגני",
+   "label": "בראשית ד:יד"
+  },
+  {
+   "ref": "Psalms 119:91",
+   "anchors": [
+    "Nedarim 41a:7"
+   ],
+   "text": "למשפטיך עמדו היום כי הכל עבדיך",
+   "label": "תהילים קיט:צא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 23,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 19,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 32,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 3,
+   "word": 38,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 7,
+   "word": 24,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 7,
+   "word": 33,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  }
+ ]
+}

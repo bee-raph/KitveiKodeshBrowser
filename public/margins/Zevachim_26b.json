@@ -1,0 +1,266 @@
+{
+ "ref": "Zevachim 26b",
+ "scan": {
+  "width": 624.1,
+  "height": 852.7,
+  "left": {
+   "x": 45.4,
+   "end": 109.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.5,
+      53.0,
+      59.8,
+      66.6,
+      73.5,
+      80.3,
+      87.2,
+      94.0,
+      100.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.8,
+   "end": 585.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.0,
+      38.9,
+      53.2,
+      59.8,
+      66.5,
+      73.1,
+      79.8,
+      87.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      118.3,
+      128.2,
+      134.9,
+      141.5,
+      148.2,
+      155.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 2:10",
+   "anchors": [
+    "Zevachim 26b:1",
+    "Zevachim 26b:3",
+    "Zevachim 26b:5"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ב:י"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 14:2",
+   "anchors": [
+    "Zevachim 26b:8",
+    "Zevachim 26b:11"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יד:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Zevachim 3:4",
+   "anchors": [
+    "Zevachim 26b:3"
+   ],
+   "label": "תוספתא זבחים ג:ד"
+  },
+  {
+   "ref": "Zevachim 32a:1-2",
+   "anchors": [
+    "Zevachim 26b:6"
+   ],
+   "label": "זבחים לב."
+  },
+  {
+   "ref": "Menachot 5b:5",
+   "anchors": [
+    "Zevachim 26b:8"
+   ],
+   "label": "מנחות ה:"
+  },
+  {
+   "ref": "Tosefta Menachot 5:7",
+   "anchors": [
+    "Zevachim 26b:12-27a:1"
+   ],
+   "label": "תוספתא מנחות ה:ז"
+  },
+  {
+   "ref": "Menachot 59b:15",
+   "anchors": [
+    "Zevachim 26b:12-27a:1"
+   ],
+   "label": "מנחות נט:"
+  },
+  {
+   "ref": "Zevachim 36b:6-7",
+   "anchors": [
+    "Zevachim 26b:12-27a:2"
+   ],
+   "label": "זבחים לו:"
+  },
+  {
+   "ref": "Menachot 26b:2",
+   "anchors": [
+    "Zevachim 26b:12-27a:1"
+   ],
+   "label": "מנחות כו:"
+  },
+  {
+   "ref": "Tosefta Zevachim 3:1",
+   "anchors": [
+    "Zevachim 26b:12-27a:1"
+   ],
+   "label": "תוספתא זבחים ג:א"
+  },
+  {
+   "ref": "Tosefta Menachot 5:8",
+   "anchors": [
+    "Zevachim 26b:12-27a:1"
+   ],
+   "label": "תוספתא מנחות ה:ח"
+  },
+  {
+   "ref": "Tosefta Menachot 5:9",
+   "anchors": [
+    "Zevachim 26b:12-27a:1"
+   ],
+   "label": "תוספתא מנחות ה:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 17:11",
+   "anchors": [
+    "Zevachim 26b:1"
+   ],
+   "text": "כי נפש הבשר בדם הוא ואני נתתיו לכם על המזבח לכפר על נפשתיכם כי הדם הוא בנפש יכפר",
+   "label": "ויקרא יז:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

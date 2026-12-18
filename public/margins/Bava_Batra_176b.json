@@ -1,0 +1,142 @@
+{
+ "ref": "Bava Batra 176b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 37.3,
+   "end": 121.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.1,
+      51.6,
+      72.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 503.3,
+   "end": 576.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.8,
+      38.4,
+      51.3,
+      58.1,
+      65.0,
+      72.0,
+      78.8,
+      85.7,
+      92.5,
+      99.3,
+      208.9,
+      255.0,
+      269.9,
+      303.6,
+      318.5,
+      352.4,
+      367.3,
+      382.2,
+      416.4,
+      431.6,
+      446.7,
+      461.8,
+      495.8,
+      510.8,
+      525.7,
+      540.6,
+      555.6,
+      570.5,
+      585.5,
+      600.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 25:2",
+   "anchors": [
+    "Bava Batra 176b:2"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כה:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 176b:2"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 129",
+   "anchors": [
+    "Bava Batra 176b:2"
+   ],
+   "label": "טור, חושן משפט קכט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 129:2",
+   "anchors": [
+    "Bava Batra 176b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט קכט:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 25:1",
+   "anchors": [
+    "Bava Batra 176b:2"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כה:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 129:1",
+   "anchors": [
+    "Bava Batra 176b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט קכט:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 66a:7",
+   "anchors": [
+    "Bava Batra 176b:2"
+   ],
+   "label": "בבא מציעא סו."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

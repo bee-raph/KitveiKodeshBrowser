@@ -1,0 +1,123 @@
+{
+ "ref": "Nazir 39a",
+ "scan": {
+  "width": 633.8,
+  "height": 852.3,
+  "left": {
+   "x": 47.0,
+   "end": 106.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.2,
+      39.8,
+      55.8,
+      63.3,
+      70.9,
+      78.4,
+      85.9,
+      93.7,
+      101.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.0,
+   "end": 586.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.3,
+      55.4,
+      63.1,
+      70.9,
+      78.4,
+      85.8,
+      113.2,
+      123.5,
+      131.0,
+      138.5,
+      146.1,
+      153.6,
+      161.2,
+      168.7,
+      176.2,
+      183.8,
+      191.3,
+      198.9,
+      206.4,
+      214.0,
+      221.5,
+      229.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 3:1",
+   "anchors": [
+    "Nazir 39a:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ג:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 243",
+   "anchors": [
+    "Nazir 39a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמג"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 6:1",
+   "anchors": [
+    "Nazir 39a:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 5:11",
+   "anchors": [
+    "Nazir 39a:3"
+   ],
+   "label": "משנה תורה, הלכות נזירות ה:יא"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:4",
+   "anchors": [
+    "Nazir 39a:2"
+   ],
+   "text": "כל ימי נזרו מכל אשר יעשה מגפן היין מחרצנים ועד זג לא יאכל",
+   "label": "במדבר ו:ד"
+  },
+  {
+   "ref": "Leviticus 27:32",
+   "anchors": [
+    "Nazir 39a:9"
+   ],
+   "text": "וכל מעשר בקר וצאן כל אשר יעבר תחת השבט העשירי יהיה קדש ליהוה",
+   "label": "ויקרא כז:לב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

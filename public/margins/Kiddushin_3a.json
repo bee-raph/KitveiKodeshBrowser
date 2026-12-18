@@ -1,0 +1,147 @@
+{
+ "ref": "Kiddushin 3a",
+ "scan": {
+  "width": 628.1,
+  "height": 848.0,
+  "left": {
+   "x": 50.1,
+   "end": 105.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.2,
+      40.3,
+      52.2,
+      59.9,
+      67.5,
+      75.0,
+      82.6,
+      90.1,
+      97.6,
+      126.5,
+      137.0,
+      144.3,
+      151.7,
+      159.1,
+      166.4,
+      173.8,
+      181.1,
+      188.5,
+      195.9,
+      203.2,
+      210.6,
+      217.9,
+      225.3,
+      232.7,
+      240.0,
+      247.4,
+      254.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.4,
+   "end": 586.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      52.6,
+      59.9,
+      67.7,
+      75.0,
+      82.4,
+      89.7,
+      97.1,
+      104.5,
+      111.8,
+      119.2,
+      126.6,
+      133.9,
+      141.3,
+      148.6,
+      156.0,
+      165.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:10",
+   "anchors": [
+    "Kiddushin 3a:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bikkurim 2:2",
+   "anchors": [
+    "Kiddushin 3a:2"
+   ],
+   "label": "תוספתא ביכורים ב:ב"
+  },
+  {
+   "ref": "Mishnah Bikkurim 2:8",
+   "anchors": [
+    "Kiddushin 3a:2"
+   ],
+   "label": "משנה ביכורים ב:ח"
+  },
+  {
+   "ref": "Chullin 132a:11",
+   "anchors": [
+    "Kiddushin 3a:2"
+   ],
+   "label": "חולין קלב."
+  },
+  {
+   "ref": "Mishnah Bikkurim 4:1",
+   "anchors": [
+    "Kiddushin 3a:2"
+   ],
+   "label": "משנה ביכורים ד:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Ruth 4:7",
+   "anchors": [
+    "Kiddushin 3a:6"
+   ],
+   "text": "וזאת לפנים בישראל על הגאולה ועל התמורה לקים כל דבר שלף איש נעלו ונתן לרעהו וזאת התעודה בישראל",
+   "label": "רות ד:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

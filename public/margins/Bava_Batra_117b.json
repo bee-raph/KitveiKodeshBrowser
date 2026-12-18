@@ -1,0 +1,103 @@
+{
+ "ref": "Bava Batra 117b",
+ "scan": {
+  "width": 622.6,
+  "height": 853.9,
+  "left": {
+   "x": 35.1,
+   "end": 91.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.9,
+      52.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      76.6,
+      86.3,
+      93.2,
+      100.0,
+      107.2,
+      114.1,
+      120.9,
+      127.7,
+      134.6,
+      141.4,
+      148.3,
+      155.1,
+      161.9,
+      168.8,
+      175.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.6,
+   "end": 574.1,
+   "regions": []
+  }
+ },
+ "verses": [
+  {
+   "ref": "Numbers 26:55",
+   "anchors": [
+    "Bava Batra 117b:3"
+   ],
+   "text": "אך בגורל יחלק את הארץ לשמות מטות אבתם ינחלו",
+   "label": "במדבר כו:נה"
+  },
+  {
+   "ref": "Exodus 6:8",
+   "anchors": [
+    "Bava Batra 117b:3"
+   ],
+   "text": "והבאתי אתכם אל הארץ אשר נשאתי את ידי לתת אתה לאברהם ליצחק וליעקב ונתתי אתה לכם מורשה אני יהוה",
+   "label": "שמות ו:ח"
+  },
+  {
+   "ref": "Numbers 26:54",
+   "anchors": [
+    "Bava Batra 117b:5"
+   ],
+   "text": "לרב תרבה נחלתו ולמעט תמעיט נחלתו איש לפי פקדיו יתן נחלתו",
+   "label": "במדבר כו:נד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 14,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 5,
+   "word": 14,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

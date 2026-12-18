@@ -1,0 +1,296 @@
+{
+ "ref": "Ketubot 33b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 32.2,
+   "end": 88.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.2,
+      52.7,
+      59.9,
+      67.1,
+      74.3,
+      81.5,
+      88.7,
+      95.9,
+      103.1,
+      110.3,
+      117.5,
+      124.7,
+      131.9,
+      139.1,
+      146.3,
+      153.5,
+      160.7
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      188.5,
+      198.9,
+      206.1,
+      213.3,
+      220.5,
+      227.7,
+      235.1,
+      242.3,
+      249.5,
+      256.7,
+      263.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.7,
+   "end": 571.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      40.9,
+      52.9,
+      60.1,
+      67.3,
+      74.9,
+      82.1,
+      89.4,
+      104.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Ketubot 37a:11",
+   "anchors": [
+    "Ketubot 33b"
+   ],
+   "label": "כתובות לז."
+  },
+  {
+   "ref": "Tosefta Bava Kamma 9:2",
+   "anchors": [
+    "Ketubot 33b:3"
+   ],
+   "label": "תוספתא בבא קמא ט:ב"
+  },
+  {
+   "ref": "Sanhedrin 78a:19-78b:1",
+   "anchors": [
+    "Ketubot 33b:3"
+   ],
+   "label": "סנהדרין עח."
+  },
+  {
+   "ref": "Bava Kamma 71a:3-23",
+   "anchors": [
+    "Ketubot 33b:8-34a:6"
+   ],
+   "label": "בבא קמא עא."
+  },
+  {
+   "ref": "Kiddushin 43a:1-2",
+   "anchors": [
+    "Ketubot 33b:11-12"
+   ],
+   "label": "קידושין מג."
+  },
+  {
+   "ref": "Bava Kamma 79a:3",
+   "anchors": [
+    "Ketubot 33b:11-12"
+   ],
+   "label": "בבא קמא עט."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 4:3",
+   "anchors": [
+    "Ketubot 33b:3"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Theft 3:6",
+   "anchors": [
+    "Ketubot 33b:9",
+    "Ketubot 33b:10"
+   ],
+   "label": "משנה תורה, הלכות גניבה ג:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Theft 2:10",
+   "anchors": [
+    "Ketubot 33b:11"
+   ],
+   "label": "משנה תורה, הלכות גניבה ב:י"
+  },
+  {
+   "ref": "Mishneh Torah, Theft 3:3",
+   "anchors": [
+    "Ketubot 33b:13"
+   ],
+   "label": "משנה תורה, הלכות גניבה ג:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:23",
+   "anchors": [
+    "Ketubot 33b:2"
+   ],
+   "text": "ואם אסון יהיה ונתתה נפש תחת נפש",
+   "label": "שמות כא:כג"
+  },
+  {
+   "ref": "Exodus 21:19",
+   "anchors": [
+    "Ketubot 33b:3",
+    "Ketubot 33b:4"
+   ],
+   "text": "אם יקום והתהלך בחוץ על משענתו ונקה המכה רק שבתו יתן ורפא ירפא",
+   "label": "שמות כא:יט"
+  },
+  {
+   "ref": "Exodus 21:37",
+   "anchors": [
+    "Ketubot 33b:11",
+    "Ketubot 33b:9"
+   ],
+   "text": "כי יגנב איש שור או שה וטבחו או מכרו חמשה בקר ישלם תחת השור וארבע צאן תחת השה",
+   "label": "שמות כא:לז"
+  },
+  {
+   "ref": "Exodus 21:28",
+   "anchors": [
+    "Ketubot 33b:9"
+   ],
+   "text": "וכי יגח שור את איש או את אשה ומת סקול יסקל השור ולא יאכל את בשרו ובעל השור נקי",
+   "label": "שמות כא:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 26,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 9,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 20,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 9,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

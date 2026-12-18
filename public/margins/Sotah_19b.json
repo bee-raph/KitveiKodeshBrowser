@@ -1,0 +1,200 @@
+{
+ "ref": "Sotah 19b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 47.7,
+   "end": 106.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.1,
+      53.6,
+      61.0,
+      68.6,
+      76.1,
+      83.5,
+      90.9,
+      98.3,
+      105.6,
+      113.0,
+      120.4,
+      127.8,
+      136.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.9,
+   "end": 589.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      38.4,
+      54.2,
+      61.5,
+      69.1,
+      76.5,
+      83.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 4:4",
+   "anchors": [
+    "Sotah 19b:1"
+   ],
+   "label": "משנה תורה, הלכות סוטה ד:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 4:10",
+   "anchors": [
+    "Sotah 19b:4"
+   ],
+   "label": "משנה תורה, הלכות סוטה ד:י"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 3:10",
+   "anchors": [
+    "Sotah 19b:4"
+   ],
+   "label": "משנה תורה, הלכות סוטה ג:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifrei Bamidbar 17:1",
+   "anchors": [
+    "Sotah 19b:1-2"
+   ],
+   "label": "ספרי במדבר יז:א"
+  },
+  {
+   "ref": "Mishnah Sotah 3:3",
+   "anchors": [
+    "Sotah 19b:1"
+   ],
+   "label": "משנה סוטה ג:ג"
+  },
+  {
+   "ref": "Bamidbar Rabbah 9:40",
+   "anchors": [
+    "Sotah 19b:8"
+   ],
+   "label": "במדבר רבה ט:מ"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:24",
+   "anchors": [
+    "Sotah 19b:1",
+    "Sotah 19b:2",
+    "Sotah 19b:6"
+   ],
+   "text": "והשקה את האשה את מי המרים המאררים ובאו בה המים המאררים למרים",
+   "label": "במדבר ה:כד"
+  },
+  {
+   "ref": "Numbers 5:27",
+   "anchors": [
+    "Sotah 19b:1",
+    "Sotah 19b:6"
+   ],
+   "text": "והשקה את המים והיתה אם נטמאה ותמעל מעל באישה ובאו בה המים המאררים למרים וצבתה בטנה ונפלה ירכה והיתה האשה לאלה בקרב עמה",
+   "label": "במדבר ה:כז"
+  },
+  {
+   "ref": "Numbers 5:26",
+   "anchors": [
+    "Sotah 19b:6",
+    "Sotah 19b:8",
+    "Sotah 19b:2"
+   ],
+   "text": "וקמץ הכהן מן המנחה את אזכרתה והקטיר המזבחה ואחר ישקה את האשה את המים",
+   "label": "במדבר ה:כו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 11,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 7,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 8,
+   "word": 3,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

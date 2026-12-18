@@ -1,0 +1,154 @@
+{
+ "ref": "Nedarim 67b",
+ "scan": {
+  "width": 624.4,
+  "height": 850.1,
+  "left": {
+   "x": 38.0,
+   "end": 105.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      54.9,
+      62.4,
+      70.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      97.5,
+      108.2,
+      115.7,
+      123.3,
+      130.8,
+      138.4,
+      146.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.6,
+   "end": 577.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.5,
+      43.5,
+      55.4,
+      63.0,
+      70.5,
+      78.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 11:14",
+   "anchors": [
+    "Nedarim 67b:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 67b:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 67b:7"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:5",
+   "anchors": [
+    "Nedarim 67b:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 30:11",
+   "anchors": [
+    "Nedarim 67b:6",
+    "Nedarim 67b:5",
+    "Nedarim 67b:1"
+   ],
+   "text": "ואם בית אישה נדרה או אסרה אסר על נפשה בשבעה",
+   "label": "במדבר ל:יא"
+  },
+  {
+   "ref": "Numbers 30:7",
+   "anchors": [
+    "Nedarim 67b:2"
+   ],
+   "text": "ואם היו תהיה לאיש ונדריה עליה או מבטא שפתיה אשר אסרה על נפשה",
+   "label": "במדבר ל:ז"
+  },
+  {
+   "ref": "Numbers 30:4",
+   "anchors": [
+    "Nedarim 67b:3"
+   ],
+   "text": "ואשה כי תדר נדר ליהוה ואסרה אסר בבית אביה בנעריה",
+   "label": "במדבר ל:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

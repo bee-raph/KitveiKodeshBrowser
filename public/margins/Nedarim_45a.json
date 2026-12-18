@@ -1,0 +1,73 @@
+{
+ "ref": "Nedarim 45a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 49.0,
+   "end": 115.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.5,
+      37.4,
+      58.5,
+      66.0,
+      73.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 593.0,
+   "regions": []
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 2:16",
+   "anchors": [
+    "Nedarim 45a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים ב:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 45a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 273",
+   "anchors": [
+    "Nedarim 45a:2"
+   ],
+   "label": "טור, חושן משפט רעג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 273:7",
+   "anchors": [
+    "Nedarim 45a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעג:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

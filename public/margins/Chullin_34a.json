@@ -1,0 +1,219 @@
+{
+ "ref": "Chullin 34a",
+ "scan": {
+  "width": 617.0,
+  "height": 850.0,
+  "left": {
+   "x": 46.8,
+   "end": 102.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.3,
+      45.5,
+      58.2,
+      65.8,
+      73.3,
+      81.0,
+      88.4,
+      96.0,
+      124.3,
+      133.9,
+      141.2,
+      148.6,
+      156.0,
+      163.4,
+      170.8,
+      178.1,
+      185.5,
+      192.9,
+      200.3,
+      207.7,
+      215.0,
+      222.4,
+      229.8,
+      237.2,
+      244.6,
+      251.9,
+      259.3,
+      266.7,
+      274.1,
+      281.5,
+      288.8,
+      296.2,
+      303.6,
+      311.0,
+      318.4,
+      325.7,
+      333.1,
+      340.5,
+      347.9,
+      355.3,
+      362.6,
+      370.0,
+      377.4,
+      384.8,
+      392.2,
+      399.5,
+      406.9,
+      414.3,
+      421.7,
+      429.1,
+      436.4,
+      443.8,
+      451.2,
+      458.6,
+      466.0,
+      473.3,
+      480.7,
+      488.1,
+      495.5,
+      502.9,
+      510.2,
+      517.6,
+      525.0,
+      532.4,
+      539.8,
+      547.1,
+      554.5,
+      561.9,
+      569.3,
+      576.7,
+      584.0,
+      591.4,
+      598.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.9,
+   "end": 585.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.9,
+      58.2,
+      66.1,
+      73.5,
+      80.9,
+      88.2,
+      95.7,
+      103.0,
+      110.4,
+      117.8,
+      126.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Tahorot 2:1",
+   "anchors": [
+    "Chullin 34a:8"
+   ],
+   "label": "תוספתא טהרות ב:א"
+  },
+  {
+   "ref": "Pesachim 14b:7-8",
+   "anchors": [
+    "Chullin 34a:10"
+   ],
+   "label": "פסחים יד:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 8:10",
+   "anchors": [
+    "Chullin 34a:10"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ח:י"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 10:4",
+   "anchors": [
+    "Chullin 34a:10"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות י:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 10:10",
+   "anchors": [
+    "Chullin 34a:10"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות י:י"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 7:5",
+   "anchors": [
+    "Chullin 34a:10"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ז:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 10:3",
+   "anchors": [
+    "Chullin 34a:10"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות י:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:12",
+   "anchors": [
+    "Chullin 34a:12"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "ref": "Zevachim 30a",
+ "scan": {
+  "width": 624.4,
+  "height": 853.0,
+  "left": {
+   "x": 46.1,
+   "end": 109.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.4,
+      38.5,
+      53.1,
+      60.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.0,
+   "end": 586.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      53.0,
+      59.6,
+      66.3,
+      72.9,
+      79.6,
+      86.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Substitution 2:4",
+   "anchors": [
+    "Zevachim 30a:4"
+   ],
+   "label": "משנה תורה, הלכות תמורה ב:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Zevachim 2:3",
+   "anchors": [
+    "Zevachim 30a:2"
+   ],
+   "label": "תוספתא זבחים ב:ג"
+  },
+  {
+   "ref": "Temurah 25b:17-18",
+   "anchors": [
+    "Zevachim 30a:3-4"
+   ],
+   "label": "תמורה כה:"
+  },
+  {
+   "ref": "Tosefta Temurah 3:2",
+   "anchors": [
+    "Zevachim 30a:3-4"
+   ],
+   "label": "תוספתא תמורה ג:ב"
+  },
+  {
+   "ref": "Bava Kamma 73b:2-3",
+   "anchors": [
+    "Zevachim 30a:3-4"
+   ],
+   "label": "בבא קמא עג:"
+  },
+  {
+   "ref": "Nedarim 69b:1",
+   "anchors": [
+    "Zevachim 30a:3-4"
+   ],
+   "label": "נדרים סט:"
+  },
+  {
+   "ref": "Tosefta Temurah 3:3",
+   "anchors": [
+    "Zevachim 30a:3-4"
+   ],
+   "label": "תוספתא תמורה ג:ג"
+  },
+  {
+   "ref": "Mishnah Temurah 5:3-4",
+   "anchors": [
+    "Zevachim 30a:3-4"
+   ],
+   "label": "משנה תמורה ה:ג-ד"
+  },
+  {
+   "ref": "Temurah 25a:13",
+   "anchors": [
+    "Zevachim 30a:4"
+   ],
+   "label": "תמורה כה."
+  },
+  {
+   "ref": "Bava Kamma 72a:4-5",
+   "anchors": [
+    "Zevachim 30a:8"
+   ],
+   "label": "בבא קמא עב."
+  },
+  {
+   "ref": "Chullin 29b:3",
+   "anchors": [
+    "Zevachim 30a:8"
+   ],
+   "label": "חולין כט:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    8,
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

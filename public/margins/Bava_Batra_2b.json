@@ -1,0 +1,226 @@
+{
+ "ref": "Bava Batra 2b",
+ "scan": {
+  "width": 631.7,
+  "height": 850.7,
+  "left": {
+   "x": 36.1,
+   "end": 106.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.7,
+      45.7,
+      52.3,
+      58.9,
+      65.6,
+      72.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      95.6,
+      106.2,
+      112.8,
+      119.5,
+      126.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 513.3,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.3,
+      32.9,
+      45.7,
+      52.5,
+      59.3,
+      66.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Neighbors 3:6",
+   "anchors": [
+    "Bava Batra 2b:17"
+   ],
+   "label": "משנה תורה, הלכות שכנים ג:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 2b:17"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 159",
+   "anchors": [
+    "Bava Batra 2b:17"
+   ],
+   "label": "טור, חושן משפט קנט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 159:2",
+   "anchors": [
+    "Bava Batra 2b:17"
+   ],
+   "label": "שולחן ערוך, חושן משפט קנט:ב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 160",
+   "anchors": [
+    "Bava Batra 2b:17"
+   ],
+   "label": "טור, חושן משפט קס"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 160:1",
+   "anchors": [
+    "Bava Batra 2b:17"
+   ],
+   "label": "שולחן ערוך, חושן משפט קס:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 107a:11-12",
+   "anchors": [
+    "Bava Batra 2b:9"
+   ],
+   "label": "בבא מציעא קז."
+  },
+  {
+   "ref": "Sukkah 3b:10",
+   "anchors": [
+    "Bava Batra 2b:14"
+   ],
+   "label": "סוכה ג:"
+  },
+  {
+   "ref": "Bava Batra 11a:7",
+   "anchors": [
+    "Bava Batra 2b:14"
+   ],
+   "label": "בבא בתרא יא."
+  },
+  {
+   "ref": "Mishnah Bava Batra 1:6",
+   "anchors": [
+    "Bava Batra 2b:14"
+   ],
+   "label": "משנה בבא בתרא א:ו"
+  },
+  {
+   "ref": "Bava Batra 22b:5",
+   "anchors": [
+    "Bava Batra 2b:15"
+   ],
+   "label": "בבא בתרא כב:"
+  },
+  {
+   "ref": "Bava Batra 6b:8",
+   "anchors": [
+    "Bava Batra 2b:17"
+   ],
+   "label": "בבא בתרא ו:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 22:9",
+   "anchors": [
+    "Bava Batra 2b:1"
+   ],
+   "text": "לא תזרע כרמך כלאים פן תקדש המלאה הזרע אשר תזרע ותבואת הכרם",
+   "label": "דברים כב:ט"
+  },
+  {
+   "ref": "Numbers 31:43",
+   "anchors": [
+    "Bava Batra 2b:3"
+   ],
+   "text": "ותהי מחצת העדה מן הצאן שלש מאות אלף ושלשים אלף שבעת אלפים וחמש מאות",
+   "label": "במדבר לא:מג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 17,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

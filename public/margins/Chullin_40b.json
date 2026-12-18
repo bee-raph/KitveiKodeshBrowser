@@ -1,0 +1,136 @@
+{
+ "ref": "Chullin 40b",
+ "scan": {
+  "width": 622.1,
+  "height": 851.6,
+  "left": {
+   "x": 41.9,
+   "end": 97.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.5,
+      56.8,
+      64.2,
+      71.6,
+      79.0,
+      86.4,
+      95.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.1,
+   "end": 580.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.0,
+      43.0,
+      56.5,
+      64.0,
+      71.6,
+      79.2,
+      86.7,
+      94.3,
+      101.8,
+      109.4,
+      117.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:1",
+   "anchors": [
+    "Chullin 40b:3",
+    "Chullin 40b:5"
+   ],
+   "label": "משנה תורה, הלכות שגגות ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 8:2",
+   "anchors": [
+    "Chullin 40b:9"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ח:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 1",
+   "anchors": [
+    "Chullin 40b:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 4",
+   "anchors": [
+    "Chullin 40b:9"
+   ],
+   "label": "טור, יורה דעה ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 4:4",
+   "anchors": [
+    "Chullin 40b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה ד:ד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 145",
+   "anchors": [
+    "Chullin 40b:9"
+   ],
+   "label": "טור, יורה דעה קמה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 145:8",
+   "anchors": [
+    "Chullin 40b:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה קמה:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 10,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 9,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "ref": "Chullin 127b",
+ "scan": {
+  "width": 629.3,
+  "height": 850.7,
+  "left": {
+   "x": 43.7,
+   "end": 102.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.8,
+      53.4,
+      60.9,
+      68.5,
+      76.1,
+      83.6,
+      91.2,
+      98.7,
+      106.3,
+      113.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      142.2,
+      152.9,
+      160.5,
+      168.0,
+      194.3,
+      204.9,
+      212.5,
+      220.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.9,
+   "end": 586.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.7,
+      40.5,
+      52.8,
+      60.4,
+      68.0,
+      75.7,
+      83.3,
+      90.8,
+      98.4,
+      105.9,
+      113.5,
+      121.1,
+      128.6,
+      136.2,
+      165.6,
+      175.8,
+      183.2,
+      190.6,
+      197.9,
+      205.3,
+      212.7,
+      220.1,
+      227.5,
+      234.8,
+      242.2,
+      249.6,
+      257.0,
+      264.4,
+      271.7,
+      279.1,
+      286.5,
+      293.9,
+      301.3,
+      309.0,
+      316.4,
+      324.3,
+      331.7,
+      339.1,
+      346.4,
+      353.8,
+      361.2,
+      368.6,
+      376.0,
+      383.3,
+      390.7,
+      398.1,
+      407.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chullin 129b:4",
+   "anchors": [
+    "Chullin 127b:1"
+   ],
+   "label": "חולין קכט:"
+  },
+  {
+   "ref": "Chullin 73b:7",
+   "anchors": [
+    "Chullin 127b:2"
+   ],
+   "label": "חולין עג:"
+  },
+  {
+   "ref": "Mishnah Chullin 9:8",
+   "anchors": [
+    "Chullin 127b:2"
+   ],
+   "label": "משנה חולין ט:ח"
+  },
+  {
+   "ref": "Chullin 129b:10-11",
+   "anchors": [
+    "Chullin 127b:2-3"
+   ],
+   "label": "חולין קכט:"
+  },
+  {
+   "ref": "Tosefta Oktsin 2:3",
+   "anchors": [
+    "Chullin 127b:8"
+   ],
+   "label": "תוספתא עוקצין ב:ג"
+  },
+  {
+   "ref": "Mishnah Tevul Yom 3:1",
+   "anchors": [
+    "Chullin 127b:20"
+   ],
+   "label": "משנה טבול יום ג:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 2:5",
+   "anchors": [
+    "Chullin 127b:1",
+    "Chullin 127b:2",
+    "Chullin 127b:5"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ב:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:5",
+   "anchors": [
+    "Chullin 127b:7"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 8:4",
+   "anchors": [
+    "Chullin 127b:7"
+   ],
+   "label": "משנה תורה, הלכות שבת ח:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:3",
+   "anchors": [
+    "Chullin 127b:8",
+    "Chullin 127b:9"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:4",
+   "anchors": [
+    "Chullin 127b:13"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 2:6",
+   "anchors": [
+    "Chullin 127b:16"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים ב:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:37",
+   "anchors": [
+    "Chullin 127b:5"
+   ],
+   "text": "וכי יפל מנבלתם על כל זרע זרוע אשר יזרע טהור הוא",
+   "label": "ויקרא יא:לז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

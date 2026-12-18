@@ -1,0 +1,200 @@
+{
+ "ref": "Bava Batra 142a",
+ "scan": {
+  "width": 627.7,
+  "height": 851.4,
+  "left": {
+   "x": 51.1,
+   "end": 109.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.8,
+      39.4,
+      53.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.0,
+   "end": 592.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.7,
+      53.5,
+      60.4,
+      67.2,
+      74.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 21:8",
+   "anchors": [
+    "Bava Batra 142a:1"
+   ],
+   "label": "משנה תורה, הלכות מכירה כא:ח"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 210",
+   "anchors": [
+    "Bava Batra 142a:1"
+   ],
+   "label": "טור, חושן משפט רי"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 210:1",
+   "anchors": [
+    "Bava Batra 142a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רי:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 2:18",
+   "anchors": [
+    "Bava Batra 142a:3"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ב:יח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 142a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 275",
+   "anchors": [
+    "Bava Batra 142a:3"
+   ],
+   "label": "טור, חושן משפט רעה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 275:30",
+   "anchors": [
+    "Bava Batra 142a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעה:ל"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:13",
+   "anchors": [
+    "Bava Batra 142a:7"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:יג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 27",
+   "anchors": [
+    "Bava Batra 142a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין כז"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 276",
+   "anchors": [
+    "Bava Batra 142a:7"
+   ],
+   "label": "טור, חושן משפט רעו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 276:5",
+   "anchors": [
+    "Bava Batra 142a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעו:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Eruvin 32a:1-2",
+   "anchors": [
+    "Bava Batra 142a:2-3"
+   ],
+   "label": "עירובין לב."
+  },
+  {
+   "ref": "Arakhin 7a:17-18",
+   "anchors": [
+    "Bava Batra 142a:7-142b:1"
+   ],
+   "label": "ערכין ז."
+  },
+  {
+   "ref": "Mishnah Niddah 5:3",
+   "anchors": [
+    "Bava Batra 142a:7"
+   ],
+   "label": "משנה נדה ה:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 10,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 7,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 18,
+   "items": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

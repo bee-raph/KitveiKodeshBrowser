@@ -1,0 +1,153 @@
+{
+ "ref": "Bava Batra 126a",
+ "scan": {
+  "width": 623.7,
+  "height": 854.8,
+  "left": {
+   "x": 52.7,
+   "end": 111.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.0,
+      35.6,
+      49.2,
+      56.1,
+      62.9,
+      69.7,
+      76.8,
+      83.6,
+      90.4,
+      97.5,
+      104.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.4,
+   "end": 591.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.8,
+      49.2,
+      56.1,
+      62.9,
+      69.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 3:5",
+   "anchors": [
+    "Bava Batra 126a:1"
+   ],
+   "label": "משנה תורה, הלכות נחלות ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 126a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 278",
+   "anchors": [
+    "Bava Batra 126a:1",
+    "Bava Batra 126a:2",
+    "Bava Batra 126a:3",
+    "Bava Batra 126a:7"
+   ],
+   "label": "טור, חושן משפט רעח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:7",
+   "anchors": [
+    "Bava Batra 126a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 3:6",
+   "anchors": [
+    "Bava Batra 126a:2",
+    "Bava Batra 126a:3",
+    "Bava Batra 126a:7"
+   ],
+   "label": "משנה תורה, הלכות נחלות ג:ו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:9",
+   "anchors": [
+    "Bava Batra 126a:2",
+    "Bava Batra 126a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 278:8",
+   "anchors": [
+    "Bava Batra 126a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעח:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

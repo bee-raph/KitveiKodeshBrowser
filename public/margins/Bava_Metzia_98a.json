@@ -1,0 +1,152 @@
+{
+ "ref": "Bava Metzia 98a",
+ "scan": {
+  "width": 619.9,
+  "height": 855.2,
+  "left": {
+   "x": 54.4,
+   "end": 110.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.1,
+      43.1,
+      57.6,
+      65.1,
+      72.7,
+      80.4,
+      88.0,
+      95.6,
+      103.1,
+      110.7,
+      118.2,
+      125.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 537.1,
+   "end": 599.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.7,
+      57.6,
+      65.0,
+      72.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 4:7",
+   "anchors": [
+    "Bava Metzia 98a:1"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ד:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Metzia 98a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 75",
+   "anchors": [
+    "Bava Metzia 98a:1"
+   ],
+   "label": "טור, חושן משפט עה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 75:13",
+   "anchors": [
+    "Bava Metzia 98a:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט עה:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 3:4",
+   "anchors": [
+    "Bava Metzia 98a:4",
+    "Bava Metzia 98a:5"
+   ],
+   "label": "משנה תורה, הלכות שאלה ופיקדון ג:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 92",
+   "anchors": [
+    "Bava Metzia 98a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין צב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 345",
+   "anchors": [
+    "Bava Metzia 98a:4",
+    "Bava Metzia 98a:5"
+   ],
+   "label": "טור, חושן משפט שמה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 345:1",
+   "anchors": [
+    "Bava Metzia 98a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט שמה:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 345:2",
+   "anchors": [
+    "Bava Metzia 98a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט שמה:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    6,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

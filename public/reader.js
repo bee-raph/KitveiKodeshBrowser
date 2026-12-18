@@ -1,0 +1,1086 @@
+const titles = {}
+const catalog = new Map()
+const allPages = []
+function hebrew(n){
+  let text=''
+  for(const [v,c] of [[100,'ק'],[90,'צ'],[80,'פ'],[70,'ע'],[60,'ס'],[50,'נ'],[40,'מ'],[30,'ל'],[20,'כ'],[10,'י'],[9,'ט'],[8,'ח'],[7,'ז'],[6,'ו'],[5,'ה'],[4,'ד'],[3,'ג'],[2,'ב'],[1,'א']]){
+    if(n>=v){text+=c;n-=v}
+  }
+  return text.replace('יה','טו').replace('יו','טז')
+}
+const $ = s => document.querySelector(s)
+const tractate=$('#tractate'), daf=$('#daf'), amud=$('#amud'), paper=$('#paper'), sheet=$('#sheet'), view=$('#viewport')
+const links=$('#links'), message=$('#message')
+let entries=[], zoom=1, controller, selected, bounds
+function node(tag,cls,text){
+  const e=document.createElement(tag)
+  if(cls)e.className=cls
+  if(text)e.textContent=text
+  return e
+}
+let entityDecoder
+function words(raw){
+  let plain=raw.replace(/<[^>]*>/g,'')
+  if(plain.includes('&')){
+    entityDecoder??=document.createElement('textarea')
+    entityDecoder.innerHTML=plain
+    plain=entityDecoder.value
+  }
+  return plain.split(/\s+/).filter(w=>/[א-ת]/.test(w.normalize('NFKD')))
+}
+function button(el,fn){
+  el.tabIndex=0
+  el.setAttribute('role','button')
+  el.onclick=fn
+  el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn()}}
+}
+function unpointed(text){
+  return text.normalize('NFKD').replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/g,'')
+}
+function display(text){
+  return $('#vowels').checked ? text : unpointed(text)
+}
+
+// Some editions include a section marker only in the base text. Reuse
+// that token in Rashi without shifting the API's Sefaria word offsets.
+function markGemaraTransitions(){
+  const inner=entries.filter(r=>r.k===1 && r.i>=0 && r.i<10000)
+  let pending=null
+  for(const section of entries){
+    if(section.k)break
+    const first=unpointed(section.text[0])
+    if(/^מתני[׳'’]/.test(first))pending=null
+    if(/^גמ[׳'’]$/.test(first))pending=section.text[0]
+    if(!pending)continue
+    const comment=inner.find(r=>r.i===section.i)
+    if(!comment)continue
+    if(!/^גמ[׳'’]/.test(unpointed(comment.text[0]))){
+      comment.marker=pending
+      comment.elements[0]?.prepend(node('b','section-marker',display(pending)))
+    }
+    pending=null
+  }
+}
+$('#vowels').checked=false
+$('#vowels').onchange=()=>{
+  if(!entries.length)return
+  for(const r of entries)for(const el of r.elements){
+    for(const word of el.children)word.textContent=display(word.classList.contains('section-marker') ? r.marker : r.text[+word.dataset.n])
+  }
+  for(const cue of sheet.querySelectorAll('.catchword'))cue.textContent=display(cue.dataset.word)
+  choose(selected)
+  size()
+}
+const passageMenu=$('#passageMenu')
+// Line fragments use independent, positioned spans. Preserve actual spaces
+// and RTL source order for selections that cross a scanned line boundary.
+function selectedText(){
+  const selection=getSelection()
+  if(!selection.rangeCount||selection.isCollapsed)return ''
+  const range=selection.getRangeAt(0)
+  if(!sheet.contains(range.commonAncestorContainer))return selection.toString()
+  const nodes=[...sheet.querySelectorAll('[data-n]')].filter(el=>range.intersectsNode(el))
+  return nodes.map(el=>{
+    const part=range.cloneRange()
+    if(!el.contains(range.startContainer))part.setStartBefore(el)
+    if(!el.contains(range.endContainer))part.setEndAfter(el)
+    return part.toString()
+  }).filter(Boolean).join(' ')||selection.toString()
+}
+document.addEventListener('copy',event=>{
+  const selection=getSelection()
+  if(!selection.isCollapsed&&sheet.contains(selection.anchorNode)&&sheet.contains(selection.focusNode)&&event.clipboardData){
+    event.clipboardData.setData('text/plain',selectedText())
+    event.preventDefault()
+  }
+})
+sheet.addEventListener('contextmenu',event=>{
+  const line=event.target.closest('.line')
+  if(!line||!passageMenu.showPopover)return
+  event.preventDefault()
+  const link=passageMenu.querySelector('a')
+  const selection=selectedText()
+  const copy=passageMenu.querySelector('.copy')
+  copy.textContent=selection?'העתקת הבחירה':'העתקת הקטע'
+  copy.onclick=()=>{
+    closePassageMenu()
+    copyText(selection||display(line.entry.text.join(' ')))
+  }
+  const ref=line.entry.ref.replaceAll(' ','_').replace(/_(\d+[ab]):(\d+)$/,'.$1.$2')
+  link.href='https://www.sefaria.org/'+ref+'?lang=he&with=Commentary'
+  passageMenu.showPopover()
+  const rect=line.getBoundingClientRect()
+  const x=event.clientX||rect.right,y=event.clientY||rect.bottom
+  passageMenu.style.left=Math.max(6,Math.min(x,innerWidth-passageMenu.offsetWidth-6))+'px'
+  passageMenu.style.top=Math.max(6,Math.min(y,innerHeight-passageMenu.offsetHeight-6))+'px'
+  copy.focus({preventScroll:true})
+})
+function closePassageMenu(){
+  if(passageMenu.showPopover&&passageMenu.matches(':popover-open'))passageMenu.hidePopover()
+}
+view.addEventListener('scroll',closePassageMenu)
+window.addEventListener('resize',closePassageMenu)
+const authorLabels={Rashi:'רש״י',Rashbam:'רשב״ם',Mefaresh:'המפרש',Tosafot:'תוספות',Ran:'ר״ן'}
+let pageLinks=[]
+function appendReferences(item,family){
+  const refs=new Set(family.map(r=>r.ref))
+  const targets=new Set()
+  for(const {refs:pair} of pageLinks){
+    if(!pair.some(ref=>ref===item.ref||ref===item.anchor))continue
+    for(const ref of pair)if(!refs.has(ref))targets.add(ref)
+  }
+  if(item.anchor&&!refs.has(item.anchor))targets.add(item.anchor)
+  for(const target of targets){
+    const match=target.match(/^(?:(.+?) on )?(.+? \d+[ab])(?::(\d+))?(?::(\d+))?/)
+    if(!match||!Object.hasOwn(titles,match[2]))continue
+    const [,author,name,segment,comment]=match
+    const title=[authorLabels[author],titles[name],segment&&'קטע '+segment,comment&&'פירוש '+comment].filter(Boolean)
+    const button=node('button','more reference',title.join(' · '))
+    button.onclick=async()=>{
+      if(name!==currentPage())await setPage(name)
+      if(name!==currentPage()||paper.hidden)return
+      const other=entries.find(r=>r.ref===target)||entries.find(r=>!r.k&&r.i===Number(segment)-1)
+      choose(other)
+      other?.elements[0]?.scrollIntoView({block:'center',inline:'nearest'})
+    }
+    links.append(button)
+  }
+}
+function choose(item){
+  closePassageMenu()
+  selected=item
+  const paint=highlight.checked&&item
+  Margins.mark(paint?.anchor)
+  links.replaceChildren()
+  const family=entries.filter(r=>r.anchor===item?.anchor)
+  for(const r of entries){
+    for(const el of r.elements){
+      el.classList.toggle('active',!!paint&&family.includes(r))
+      el.classList.toggle('picked',!!paint&&r===item && !!r.k)
+      if(!r.k)for(const word of el.children){
+        const [a,b]=item?.phrase||[]
+        word.style.background=paint&&family.includes(r)&&+word.dataset.n>=a&&+word.dataset.n<b?'color-mix(in srgb, var(--color) 74%, #734300)':''
+      }
+    }
+  }
+  const missing=entries.filter(r=>!r.elements.length)
+  if(!item){
+    links.append(node('p','',entries.length+' קטעים'+(missing.length?' · ללא מיקום בדף: '+missing.length:'')))
+    if(missing.length)links.append(node('h3','','קטעים נוספים'))
+  }
+  for(const r of item?family:missing){
+    const box=node('div','entry '+r.type)
+    box.append(node('div','label',r.label+(r.partial?' · פירוש מלא':r.elements.length?'':' · בחלונית בלבד')))
+    const excerpt=node('div','excerpt',display((r.marker ? r.marker+' ' : '')+r.text.join(' ')))
+    excerpt.dir='rtl'
+    excerpt.lang='he'
+    const copy=node('button','copy','העתקה')
+    copy.onclick=event=>{event.stopPropagation();copyText(excerpt.textContent)}
+    copy.onkeydown=event=>event.stopPropagation()
+    box.append(excerpt,copy)
+    button(box,()=>{
+      choose(r)
+      const el=r.elements[0]||entries.find(g=>!g.k&&g.ref===r.anchor)?.elements[0]
+      el?.scrollIntoView({block:'center',inline:'nearest'})
+    })
+    const destination=r.k===2&&!r.elements.length&&(
+      VilnaLayout.printedOn[r.ref]|| (r.ref==='Tosafot on Nazir 34a:4:1'?'Nazir 33a':VilnaLayout.destinations[currentPage()]))
+    if(destination){
+      const jump=node('button','more','למיקום בדפוס וילנא · '+titles[destination])
+      jump.onclick=async event=>{
+        event.stopPropagation()
+        await setPage(destination)
+        const placed=entries.find(e=>e.ref===r.ref)
+        if(placed){choose(placed);placed.elements[0]?.scrollIntoView({block:'center'})}
+      }
+      box.append(jump)
+    }
+    links.append(box)
+  }
+  if(item)appendReferences(item,family)
+  if(item&&missing.some(r=>r.i!==item.i)){
+    const b=node('button','more','הצגת קטעים ללא מיקום בדף')
+    b.onclick=()=>choose(null)
+    links.append(b)
+  }
+  $('aside').scrollTop=0
+}
+function fragment(r,chunk){
+  const el=node('span','line '+r.type)
+  el.entry=r
+  el.chunk=chunk
+  el.dataset.ref=r.ref
+  el.title=r.label
+  button(el,()=>choose(itemOrClear(r)))
+  if(r.elements.length)el.tabIndex=-1
+  r.elements.push(el)
+  return el
+}
+
+// Use the actual glyph widths for rows that the endpoint matcher overfilled.
+// Backward limits reserve room for the remaining words. The forward pass
+// keeps every original cut that still fits and moves only whole words.
+function balanceColumn(lines,scale,w,bottom){
+  lines.sort((a,b)=>a[0].chunk[7]-b[0].chunk[7])
+  const words=[],slots=[]
+  const unit=parseFloat(lines[0][0].style.fontSize)
+  const gap=unit*.25
+  for(const row of lines){
+    row.sort((a,b)=>b.chunk[0]-a.chunk[0])
+    const [left,top,,fs,,,,index]=row[0].chunk
+    const width=left+row[0].chunk[2]-row.at(-1).chunk[0]
+    for(const el of row){
+      let marker
+      for(const word of el.children){
+        if(word.classList.contains('section-marker')){marker=word;continue}
+        const width=word.getBoundingClientRect().width+gap+(marker?marker.getBoundingClientRect().width+gap:0)
+        words.push({word,marker,width,entry:el.entry})
+        marker=null
+      }
+    }
+    slots.push({left:row.at(-1).chunk[0],top,width,fs,index,end:words.length,extra:row[0].classList.contains("continuation")})
+  }
+  function reserve(limit){
+    let n=words.length
+    for(let i=slots.length-1;i>=0;i--){
+      const slot=slots[i]
+      let free=slot.width*scale/limit+gap
+      while(n>0&&words[n-1].width<=free)free-=words[--n].width
+      slot.start=n
+    }
+    return n
+  }
+  let limit=.74
+  while(reserve(limit)&&limit>.61)limit-=.04
+  // Some source columns are only fragments. Add readable continuation
+  // lines after the printed area instead of crushing text into the last box.
+  if(reserve(limit)){
+    const last=slots.at(-1)
+    let n=0
+    for(const slot of slots){
+      let free=slot.width*scale/limit+gap
+      while(n<words.length&&words[n].width<=free)free-=words[n++].width
+      slot.end=n
+    }
+    while(n<words.length){
+      const start=n
+      let free=w*scale+gap
+      while(n<words.length&&words[n].width<=free)free-=words[n++].width
+      if(n===start)n++
+      bottom+=unit*1.5/scale
+      slots.push({left:bounds[0],top:bottom,width:w,fs:last.fs,index:slots.length,end:n,extra:true})
+    }
+    reserve(limit)
+  }
+  const touched=new Set(words.map(v=>v.entry))
+  for(const r of touched){
+    for(const el of r.elements)if(!el.chunk[8])el.remove()
+    r.elements=r.elements.filter(el=>el.chunk[8])
+  }
+  let n=0
+  for(const [i,slot] of slots.entries()){
+    const min=slots[i+1]?.start??words.length
+    const cap=slot.width*scale/limit+gap
+    let used=0,end=n
+    while(end<words.length&&used+words[end].width<=cap){
+      if(end>=min&&end>=slot.end&&used>cap*.49)break
+      used+=words[end++].width
+    }
+    if(n===end)continue
+    let right=slot.left+slot.width
+    while(n<end){
+      const r=words[n].entry,first=+words[n].word.dataset.n
+      const chunk=[0,slot.top,0,slot.fs,first,first,first,slot.index]
+      const el=fragment(r,chunk)
+      let width=0
+      while(n<end&&words[n].entry===r){
+        const item=words[n++]
+        if(item.marker)el.append(item.marker)
+        el.append(item.word)
+        width+=item.width
+        chunk[5]++
+        if(item.word.tagName==='B')chunk[6]=chunk[5]
+      }
+      chunk[2]=slot.width*width/used
+      chunk[0]=right-=chunk[2]
+      if(slot.extra)el.classList.add('continuation')
+      sheet.append(el)
+    }
+  }
+  if(n!==words.length)throw Error('Incomplete word flow')
+  return bottom
+}
+
+// Fit the entire physical line as one unit. Each segment remains clickable.
+function fitRows(scale,x,y,w,sizes){
+  const rows=new Map()
+  for(const entry of entries)for(const el of entry.elements){
+    if(el.chunk[8]){
+      const [left,top,width,,,,,,height]=el.chunk
+      el.classList.add('opening')
+      el.style.cssText='right:'+((x+w-left-width)*scale)+'px;top:'+((top-y)*scale)+'px;'+
+        'width:'+width*scale+'px;height:'+height*scale+'px;font-size:'+height*scale*.49+'px'
+      el.firstElementChild.style.transform='none'
+      continue
+    }
+    const key=entry.k+','+el.chunk[1]+','+(el.chunk[7]??0)
+    if(!rows.has(key))rows.set(key,[])
+    rows.get(key).push(el)
+  }
+  // Measure pitch separately for the main text and the commentary.
+  // Keep every line on its scanned center, even when the font changes.
+  const main=[],side=[]
+  for(const k of [0,1,2,3,4]){
+    const lines=[...rows.values()].map(row=>row[0]).filter(el=>el.entry.k===k)
+      .sort((a,b)=>a.chunk[1]-b.chunk[1])
+    const pitches=k ? side : main
+    for(let i=1;i<lines.length;i++){
+      const delta=lines[i].chunk[1]-lines[i-1].chunk[1]
+      const fs=lines[i].chunk[3]
+      if(delta>.65*fs && delta<1.55*fs)pitches.push(delta)
+    }
+  }
+  const medianPitch=a=>a.sort((a,b)=>a-b)[Math.floor(a.length/2)]
+  const mainPitch=medianPitch(main),sidePitch=medianPitch(side)
+  // Mekorot Vilna uses 15 units of type per 17 units of line height.
+  // Leave more white space around Rashi letters without moving baselines.
+  const mainSize=sizes?.mainSize??mainPitch*15/17
+  const sideSize=sizes?.sideSize??sidePitch*.72
+  for(const row of rows.values())for(const el of row){
+    const {type,k}=el.entry
+    const [,top,,fs]=el.chunk
+    const font=prefs[type].font
+    const factor={Vilna:1,Romm:1.04,Rashi:.95,LegacyRashi:.95,Frank:1,Arial:.92}[font]
+    const size=k ? Math.min(sideSize || fs*.72,fs*.74)*factor/.95
+                 : font==='Vilna' && mainSize ? mainSize : fs*factor
+    el.style.cssText='display:flex;width:max-content;transform:none;top:'+((top-y)*scale)+'px;font-size:'+size*scale+'px'
+  }
+  // Read sizes before writing positions to avoid repeated browser layouts.
+  const widths=new Map()
+  for(const row of rows.values())for(const el of row)widths.set(el,el.getBoundingClientRect().width)
+  for(const el of sheet.querySelectorAll('.opening')){
+    const word=el.firstElementChild
+    const fit=el.getBoundingClientRect().width*.77/word.getBoundingClientRect().width
+    word.style.transform='scale('+Math.min(1,fit)+')'
+  }
+  if(!sizes){
+    const dense=new Set()
+    for(const row of rows.values()){
+      const room=scale*row.reduce((n,el)=>n+el.chunk[2],0)
+      const gaps=row.reduce((n,el)=>n+el.children.length,0)-1
+      const need=row.reduce((n,el)=>n+widths.get(el),0)+gaps*parseFloat(row[0].style.fontSize)*.25
+      if(room<need*.63)dense.add(row[0].entry.k)
+    }
+    if(dense.size){
+      let bottom=Math.max(y+bounds[3],...[...rows.values()].map(row=>row[0].chunk[1]))+12
+      for(const k of dense)bottom=balanceColumn([...rows.values()].filter(row=>row[0].entry.k===k),scale,w,bottom)
+      return fitRows(scale,x,y,w,{mainSize,sideSize})
+    }
+  }
+  const continued=[...sheet.querySelectorAll('.continuation')]
+  if(continued.length){
+    sheet.style.height=(Math.max(...continued.map(el=>el.chunk[1]))-y+14)*scale+'px'
+  }
+  // Establish a single Gemara glyph width from full lines on this amud.
+  // Reserve space for word gaps before measuring the common scale.
+  const fits=[]
+  for(const row of rows.values()){
+    if(row[0].entry.k)continue
+    const count=row.reduce((sum,el)=>sum+el.children.length,0)
+    if(count<4)continue
+    const available=row.reduce((sum,el)=>sum+el.chunk[2],0)*scale
+    const natural=row.reduce((sum,el)=>sum+widths.get(el),0)
+    fits.push((available-(count-1)*parseFloat(row[0].style.fontSize)*.16)/natural)
+  }
+  fits.sort((a,b)=>a-b)
+  const common=Math.max(.9,Math.min(1,fits[Math.floor(fits.length*.23)]||1))
+  for(const row of rows.values()){
+    row.sort((a,b)=>b.chunk[0]-a.chunk[0])
+    const right=row[0].chunk[0]+row[0].chunk[2]
+    const width=(right-row.at(-1).chunk[0])*scale
+    const natural=row.reduce((sum,el)=>sum+widths.get(el),0)
+    const spaces=row.reduce((sum,el)=>sum+el.children.length,0)-1
+    const gemara=row[0].entry.k===0
+    const unit=parseFloat(row[0].style.fontSize)
+    const base=gemara?common:1
+    // Justify the complete physical line, including gaps across separate
+    // clickable comments. A single word stays at its measured right edge.
+    const paragraphEnd=!gemara && /[:׃][\s\u200e\u200f]*$/.test(row.at(-1).lastElementChild.textContent)
+    const gap=paragraphEnd ? unit*.25
+      : spaces ? Math.max(unit*(gemara ? .09 : .12),(width/base-natural)/spaces) : 0
+    const stretch=Math.min(base,width/Math.max(.01,natural+gap*spaces))
+    let offset=(x+w-right)*scale
+    for(const el of row){
+      el.style.gap=gap+'px'
+      el.style.right=offset+'px'
+      el.style.transform='translateY(-50%) scaleX('+stretch+')'
+      offset+=(widths.get(el)+el.children.length*gap)*stretch
+    }
+  }
+}
+function positionCatchwords(scale,x,y,w){
+  for(const cue of sheet.querySelectorAll('.catchword')){
+    const [left,top,width]=cue.box
+    const line=sheet.querySelector('.line.'+cue.dataset.type+':not(.opening)')
+    if(!line)continue
+    cue.style.cssText='right:'+((x+w-left-width)*scale)+'px;top:'+((top-y)*scale)+
+      'px;font-size:'+parseFloat(line.style.fontSize)*.9+'px'
+    const fit=width*scale/cue.getBoundingClientRect().width
+    cue.style.transform='translateY(-50%) scaleX('+Math.min(1,fit)+')'
+  }
+  separateBaselines(scale,y)
+}
+
+// Keep fragments on the same baseline together. Resolve only rows with
+// overlapping horizontal spans, including late-arriving next-page cues.
+function separateBaselines(scale,origin){
+  const groups=new Map()
+  for(const el of sheet.querySelectorAll('.line,.catchword')){
+    const top=el.chunk?.[1]??el.box[1]
+    const key=el.chunk?el.entry.k+','+top+','+el.chunk[7]:el
+    if(!groups.has(key))groups.set(key,{y:(top-origin)*scale,h:0,els:[],left:Infinity,right:-Infinity})
+    const row=groups.get(key),b=el.getBoundingClientRect()
+    row.left=Math.min(row.left,b.left)
+    row.right=Math.max(row.right,b.right)
+    row.h=Math.max(row.h,b.height)
+    // Rashi descenders can paint beyond a line-height of one em.
+    row.guard=el.entry?.k===0 ? .025 : .085
+    row.els.push(el)
+  }
+  const rows=[...groups.values()].sort((a,b)=>a.y-b.y)
+  const maxAscent=Math.max(0,...rows.map(r=>r.h*r.guard))
+  let bottom=0
+  for(let i=0;i<rows.length;i++){
+    const a=rows[i]
+    a.top=a.y-a.h/2
+    for(let j=i-1;j>=0&&rows[j].lowest>a.top;j--){
+      const b=rows[j]
+      if(Math.min(a.right,b.right)-Math.max(a.left,b.left)>.6)
+        a.top=Math.max(a.top,b.top+b.h+b.h*b.guard+a.h*a.guard)
+    }
+    a.lowest=bottom=Math.max(bottom,a.top+a.h+a.h*a.guard+maxAscent)
+  }
+  for(const row of rows){
+    const center=row.top+row.h/2
+    for(const el of row.els)el.style.top=center+'px'
+  }
+  if(bottom>sheet.clientHeight)sheet.style.height=Math.ceil(bottom+scale*2)+'px'
+}
+
+async function addCatchwords(d,boxes,next,signal){
+  if(!boxes||!Object.keys(boxes).length||!d.next||d.next!==allPages[allPages.indexOf(d.ref)+1]||
+     d.next.replace(/ \d+[ab]$/,'')!==d.ref.replace(/ \d+[ab]$/,''))return
+  const commentary=Object.keys(boxes).some(k=>+k>0)
+  function append(k,word){
+    if(!word||signal.aborted||currentPage()!==d.ref)return
+    const type='grttrr'[k]
+    const cue=node('span','catchword '+type,display(word))
+    cue.dataset.type=type
+    cue.dataset.word=word
+    cue.box=boxes[k]
+    cue.title='המילה הראשונה בעמוד הבא · '+['גמרא',$('#author').textContent,'תוספות','ר״ן','רש״י'][k]
+    sheet.append(cue)
+  }
+  try{
+    next=next||await loadText(d.next,signal)
+    if(signal.aborted||next.ref!==d.next||currentPage()!==d.ref)return
+    if(boxes[0]){
+      append(0,next.he.map(words).find(part=>part.length)?.[0])
+      positionCatchwords(sheet.clientWidth/bounds[2],...bounds)
+    }
+    if(!commentary)return
+    const page=await loadLayout(d.next,signal)
+    let following
+    const {result}=await matchLayout(page,VilnaLayout.sections(next,words),async delta=>{
+      if(delta===-1)return VilnaLayout.sections(d,words)
+      if(!next.next||next.next!==allPages[allPages.indexOf(next.ref)+1])return []
+      following??=await loadText(next.next,signal)
+      return VilnaLayout.sections(following,words)
+    },signal)
+    const current=VilnaLayout.sections(next,words,w=>w)
+    const previous=VilnaLayout.sections(d,words,w=>w)
+    for(const k of [1,2,3,4]){
+      if(boxes[k])append(k,VilnaLayout.firstPrinted(result,current,previous,k,following?VilnaLayout.sections(following,words,w=>w):[]))
+    }
+    positionCatchwords(sheet.clientWidth/bounds[2],...bounds)
+  }catch{
+    // A missing preview must never prevent reading the current amud.
+  }
+}
+function size(){
+  if(!bounds||paper.hidden)return
+  zoomMotion?.cancel()
+  const [x,y,w,h]=bounds
+  paper.style.width=Math.min(1050,view.clientWidth-(innerWidth<=800?16:48))*zoom+'px'
+  const scale=sheet.clientWidth/w
+  sheet.style.height=h*scale+'px'
+  Margins.annotate()
+  fitRows(scale,x,y,w)
+  positionCatchwords(scale,x,y,w)
+  Margins.fit(scale,bounds)
+  for(const r of entries.filter(r=>r.k))for(const el of r.elements){
+    el.classList.toggle('active',highlight.checked&&r.anchor===selected?.anchor)
+    el.classList.toggle('picked',highlight.checked&&r===selected)
+  }
+}
+function render(d,coords,adjacent,margins){
+  const name=d.ref
+  const author=VilnaLayout.innerAuthor(name)
+  pageLinks=d.links
+  const anchors=new Map()
+  for(const {refs,type} of pageLinks){
+    if(type!=='commentary')continue
+    const base=refs.find(ref=>ref.startsWith(name+':'))
+    const comment=refs.find(ref=>ref.includes(' on '+name+':'))
+    if(base&&comment&&comment.endsWith(' on '+base+':'+comment.split(':').at(-1)))anchors.set(comment,base)
+  }
+  $('#approx').hidden=!coords.approximate&&!coords.uncertain
+  $('#approx').textContent=coords.approximate?'עימוד משוער · אין עימוד וילנא זמין לעמוד זה':'חלק מחלוקת המילים לשורות משוער'
+  $('#author').textContent=authorLabels[author]
+  $('#style-r').textContent=coords.some(row=>row[0]===4)?'רש״י ורשב״ם':$('#author').textContent
+  $('#credit').textContent='גמרא מתוך מהדורת ויליאם דוידסון, תלמוד קורן נואֶה · ניקוד דיקטה · CC BY-NC · פירושי וילנא בסנהדרין CC BY-SA'
+  $('h1').textContent=titles[name]
+  entries=[]
+  sheet.replaceChildren()
+  const map=new Map(coords.filter(a=>!a[6]).map(row=>[row.slice(0,3).join(),row]))
+  function add(k,i,j,raw,ref,extra=null,indexedOnly=false){
+    const text=extra?words(raw).slice(extra[7],extra[8]):words(raw).slice(d.overflow?.[i]?.skip||0)
+    if(!text.length)return
+    const data=!indexedOnly&&(extra||map.get([k,i,j].join()))
+    const type='grttrr'[k]
+    const label=d.overflow?'תוספות · המשך '+(i+1):(k?authorLabels[ref.split(' on ')[0]]:'גמרא')+' · קטע '+(i+1)+(k?' · פירוש '+(j+1):'')
+    const r={k,i:extra?extra[6]*10000+i:i,j,text,ref,type,
+      label:extra?label+(extra[6]<0?' · מהעמוד הקודם':' · מהעמוד הבא'):label,phrase:data?.[4]||[],elements:[]}
+    r.anchor=k?(anchors.get(ref)||ref.split(' on ')[1].split(':').slice(0,2).join(':')):ref
+    entries.push(r)
+    if(!data)return
+    const offset=data[6]===0?data[7]:0
+    if(data[3]!==text.slice(offset,data[6]===0?data[8]:undefined).length)return
+    r.partial=data[3]!==text.length
+    r.range=[offset,offset+data[3]]
+    const emphasis=new Set()
+    if(!k){
+      for(const match of raw.matchAll(/<(strong|b)\b[^>]*>(.*?)<\/\1>/gis)){
+        const first=words(raw.slice(0,match.index)).length
+        const count=words(match[2]).length
+        for(let n=first;n<first+count;n++)emphasis.add(n)
+      }
+    }
+    for(const original of data[5]){
+      const chunk=original.slice()
+      for(const j of [4,5,6])chunk[j]+=offset
+      const [,,,,start,end,bold]=chunk
+      const el=fragment(r,chunk)
+      for(let n=start;n<end;n++){
+        const word=node(chunk[8]||n<bold||emphasis.has(n)?'b':'span','',display(text[n]))
+        word.dataset.n=n
+        el.append(word)
+      }
+      sheet.append(el)
+    }
+  }
+  d.he.forEach((raw,i)=>add(0,i,0,raw,name+':'+(i+1)))
+  d.overflow?.forEach(({ref,he},i)=>add(2,i,0,he,ref))
+  const seen=new Set()
+  d.printedTosafot?.forEach(({he,ref,skip,limit},i)=>{
+    add(2,i,0,words(he).slice(skip,limit).join(' '),ref)
+    seen.add(ref)
+  })
+  for(const c of d.commentary){
+    if(seen.has(c.ref)||typeof c.he!=='string')continue
+    const k=c.ref.startsWith(author+' on '+name+':')?1:c.ref.startsWith('Tosafot on '+name+':')?2:name.startsWith('Nedarim ')&&c.ref.startsWith('Ran on '+name+':')?3:author==='Rashbam'&&c.ref.startsWith('Rashi on '+name+':')?4:5
+    const suffix=c.ref.match(/:(\d+):(\d+)$/)
+    if(!k||!suffix)continue
+    seen.add(c.ref)
+    add(k,+suffix[1]-1,+suffix[2]-1,c.he,c.ref,null,k===2&&!!d.printedTosafot)
+  }
+  for(const extra of coords.filter(x=>x[6])){
+    const [k,i,j]=extra, neighbor=adjacent[extra[6]]
+    if(!neighbor)continue
+    if(k===2&&neighbor.printedTosafot){
+      const c=neighbor.printedTosafot[i]
+      if(c)add(k,i,j,words(c.he).slice(c.skip,c.limit).join(' '),c.ref,extra)
+      continue
+    }
+    const ref=(k===1?VilnaLayout.innerAuthor(neighbor.ref):k===3?'Ran':k===4?'Rashi':'Tosafot')+' on '+neighbor.ref+':'+(i+1)+':'+(j+1)
+    const c=neighbor.commentary.find(x=>x.ref===ref)
+    if(c)add(k,i,j,c.he,ref,extra)
+  }
+  entries.sort((a,b)=>a.k-b.k||a.i-b.i||a.j-b.j)
+  markGemaraTransitions()
+  const rows=entries.flatMap(r=>r.elements.map(e=>e.chunk))
+  if(!rows.length)throw Error('Text edition does not match this layout')
+  const x=Math.min(...rows.map(r=>r[0])),y=Math.min(...rows.map(r=>r[1]))
+  bounds=[x,y-8,Math.max(...rows.map(r=>r[0]+r[2]))-x,Math.max(...rows.map(r=>r[1]))-y+18]
+  Margins.set(margins)
+  window.notePage(name,titles[name])
+  message.hidden=true
+  paper.hidden=false
+  selected=null
+  size()
+  view.scrollTo(0,0)
+  choose(null)
+}
+function itemOrClear(r){return selected===r?null:r}
+const keyboard=$('#keyboard'),pageMotion=$('#pageMotion')
+let pageTurn,printedPage,previewReady
+// The packaged reader gets a different port each launch. Its isolated
+// Electron cookie jar keeps these two booleans across loopback ports.
+const desktopReader=location.hostname==='127.0.0.1'&&navigator.userAgent.includes('Electron/')
+for(const field of [keyboard,pageMotion]){
+  const key='shass-'+field.id
+  try{
+    field.checked=desktopReader?!document.cookie.split(/; */).includes(key+'=0'):localStorage.getItem(key)!=='0'
+  }catch{}
+  field.onchange=()=>{
+    $('#keyboardHint').hidden=!keyboard.checked
+    if(!pageMotion.checked)stopTurn()
+    const value=field.checked?'1':'0'
+    try{
+      if(desktopReader)document.cookie=key+'='+value+'; Path=/; Max-Age=31536000; SameSite=Strict'
+      else localStorage.setItem(key,value)
+    }catch{}
+  }
+}
+$('#keyboardHint').hidden=!keyboard.checked
+const sound=$('#sound'),theme=$('#theme')
+function preference(field,value){
+  const key='shass-'+field.id
+  try{
+    if(value===undefined)return desktopReader
+      ?document.cookie.split(/; */).find(s=>s.startsWith(key+'='))?.slice(key.length+1)
+      :localStorage.getItem(key)
+    if(desktopReader)document.cookie=key+'='+value+'; Path=/; Max-Age=31536000; SameSite=Strict'
+    else localStorage.setItem(key,value)
+  }catch{}
+}
+const highlight=$('#highlight')
+highlight.checked=preference(highlight)!=='0'
+function paintMode(){
+  document.documentElement.classList.toggle('noHighlight',!highlight.checked)
+  if(entries.length)choose(selected)
+}
+highlight.onchange=()=>{
+  preference(highlight,Number(highlight.checked))
+  paintMode()
+}
+paintMode()
+sound.checked=preference(sound)!=='0'
+sound.onchange=()=>{
+  if(!sound.checked)rustle?.stop()
+  preference(sound,Number(sound.checked))
+}
+theme.value=preference(theme)||'classic'
+if(theme.selectedIndex<0)theme.value='classic'
+theme.onchange=()=>{
+  document.documentElement.dataset.theme=theme.value
+  preference(theme,theme.value)
+}
+theme.onchange()
+
+// A filtered burst of paper noise with a softer second pulse at the landing.
+let audioContext,rustle
+function unlockAudio(){
+  if(!sound.checked||!pageMotion.checked||!window.AudioContext)return
+  try{
+    audioContext??=new AudioContext()
+    if(audioContext.state==='suspended')audioContext.resume().catch(()=>{})
+  }catch{}
+}
+document.addEventListener('pointerdown',unlockAudio,{passive:true})
+document.addEventListener('keydown',unlockAudio)
+function swish(){
+  const ctx=audioContext
+  if(!sound.checked||ctx?.state!=='running')return
+  rustle?.stop()
+  const t=ctx.currentTime
+  const clip=ctx.createBuffer(1,Math.floor(ctx.sampleRate*.52),ctx.sampleRate)
+  const samples=clip.getChannelData(0)
+  for(let i=0;i<samples.length;i++){
+    const time=i/ctx.sampleRate
+    samples[i]=(Math.random()*2-1)*(.8+.2*Math.sin(180*time+9*Math.sin(50*time)))
+  }
+  rustle=ctx.createBufferSource()
+  rustle.buffer=clip
+  const filter=ctx.createBiquadFilter(),volume=ctx.createGain()
+  filter.type='bandpass'
+  filter.Q.value=.65
+  filter.frequency.setValueAtTime(650,t)
+  filter.frequency.linearRampToValueAtTime(2700,t+.15)
+  filter.frequency.exponentialRampToValueAtTime(380,t+.46)
+  volume.gain.setValueAtTime(0,t)
+  for(const [time,gain] of [[.06,.024],[.17,.065],[.34,.008],[.4,.04],[.51,0]])
+    volume.gain.linearRampToValueAtTime(gain,t+time)
+  rustle.connect(filter).connect(volume).connect(ctx.destination)
+  rustle.start()
+}
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+let turning,zoomMotion,focusView
+function stopTurn(){
+  pageTurn?.cancel()
+  turning?.remove()
+  turning=null
+  rustle?.stop()
+}
+function liftPage(name){
+  if(!printedPage||printedPage===name||!pageMotion.checked||reduced.matches||paper.hidden)return
+  const rect=paper.getBoundingClientRect(),port=view.getBoundingClientRect()
+  const mask=node('div','turnMask')
+  mask.inert=true
+  mask.setAttribute('aria-hidden','true')
+  Object.assign(mask.style,{left:port.left+'px',top:port.top+'px',width:view.clientWidth+'px',height:view.clientHeight+'px'})
+  const leaf=paper.cloneNode(true)
+  leaf.removeAttribute('id')
+  leaf.querySelector('#sheet').classList.add('facsimile')
+  for(const el of leaf.querySelectorAll('[id]'))el.removeAttribute('id')
+  leaf.className='turnLeaf'
+  Object.assign(leaf.style,{left:rect.left-port.left+'px',top:rect.top-port.top+'px',
+    padding:getComputedStyle(paper).padding,width:rect.width+'px',height:rect.height+'px'})
+  mask.append(leaf)
+  return mask
+}
+function animatePage(name,mask){
+  const previous=printedPage
+  printedPage=name
+  if(!mask||!paper.animate)return
+  turning=mask
+  document.body.append(mask)
+  const leaf=mask.firstChild
+  const forward=allPages.indexOf(name)>allPages.indexOf(previous)
+  mask.classList.toggle('reverse',!forward)
+  const sign=forward?1:-1
+  const transform=(angle,skew)=>'rotateY('+sign*angle+'deg) skewY('+sign*skew+'deg)'
+  pageTurn=leaf.animate([
+    {transform:transform(0,0),filter:'brightness(1)'},
+    {transform:transform(22,-1.8),filter:'brightness(1.05)',offset:.27},
+    {transform:transform(62,-3),filter:'brightness(.89)',offset:.69},
+    {transform:transform(94,0),filter:'brightness(.68)'}
+  ],{duration:510,easing:'cubic-bezier(.3,.05,.2,1)',fill:'forwards'})
+  pageTurn.onfinish=pageTurn.oncancel=()=>mask.remove()
+  pageTurn.finished.then(()=>{if(turning===mask)turning=null},()=>{})
+  swish()
+}
+
+function zoomTo(target,restore=false){
+  if(paper.hidden||paper.inert)return
+  zoomMotion?.cancel()
+  stopTurn()
+  const before=paper.getBoundingClientRect()
+  const port=view.getBoundingClientRect()
+  if(restore){
+    if(!focusView)return
+    zoom=focusView.zoom
+  }else{
+    const rects=target.entry.elements.map(el=>el.getBoundingClientRect())
+    const width=Math.max(...rects.map(b=>b.right))-Math.min(...rects.map(b=>b.left))
+    focusView??={zoom,x:view.scrollLeft,y:view.scrollTop}
+    zoom=Math.min(4,Math.max(zoom*1.4,zoom*(view.clientWidth-72)/Math.max(width,1)))
+  }
+  $('#fit').textContent=Math.round(zoom*100)+'%'
+  const entry=target?.entry,word=target?.chunk[4]
+  size()
+  if(restore){
+    view.scrollTo(focusView.x,focusView.y)
+    focusView=null
+  }else{
+    const clicked=entry.elements.find(el=>el.chunk[4]<=word&&el.chunk[5]>word)||entry.elements[0]
+    const rects=entry.elements.map(el=>el.getBoundingClientRect())
+    const top=Math.min(...rects.map(r=>r.top)),bottom=Math.max(...rects.map(r=>r.bottom))
+    const left=Math.min(...rects.map(r=>r.left)),right=Math.max(...rects.map(r=>r.right))
+    const b=clicked.getBoundingClientRect()
+    const cx=right-left>view.clientWidth?(b.left+b.right)/2:(left+right)/2
+    const cy=bottom-top>view.clientHeight?(b.top+b.bottom)/2:(top+bottom)/2
+    view.scrollBy(cx-port.left-view.clientWidth/2,cy-port.top-view.clientHeight/2)
+    choose(entry)
+  }
+  const after=paper.getBoundingClientRect()
+  if(!reduced.matches)zoomMotion=paper.animate([
+    {transform:'translate('+(before.left-after.left)+'px,'+(before.top-after.top)+'px) scale('+before.width/after.width+')'},
+    {transform:'none'}
+  ],{duration:400,easing:'cubic-bezier(.22,.75,.25,1)'})
+}
+sheet.addEventListener('dblclick',event=>{
+  const el=event.target.closest('.line')
+  if(!el)return
+  event.preventDefault()
+  getSelection()?.removeAllRanges()
+  zoomTo(el,!!focusView&&focusView.entry===el.entry)
+  if(focusView)focusView.entry=el.entry
+})
+async function load(){
+  stopTurn()
+  zoomMotion?.cancel()
+  if(focusView){
+    zoom=focusView.zoom
+    focusView=null
+    $('#fit').textContent=Math.round(zoom*100)+'%'
+  }
+  closePassageMenu()
+  controller?.abort()
+  controller=new AbortController()
+  const {signal}=controller
+  const name=currentPage()
+  if(!titles[name])return
+  const ref=name.replaceAll(' ','_').replace(/_(\d+[ab])$/,'.$1')
+  const query=location.hash.startsWith('#daf=')?location.hash.slice(1):location.search
+  if(new URLSearchParams(query).get('daf')!==ref){
+    try{history.pushState(null,'','?daf='+ref)}catch{location.hash='daf='+ref}
+  }
+  document.title=titles[name]+' · ש״ס'
+  // Keep the last fitted page visible until its replacement is ready.
+  paper.inert=true
+  message.hidden=!paper.hidden
+  message.textContent='טעינת '+titles[name]+' וסידור העמוד…'
+  try{
+    const [d,page,margins]=await Promise.all([
+      loadText(name,signal),
+      loadLayout(name,signal).catch(error=>{
+        signal.throwIfAborted()
+        console.warn(error)
+        return null
+      }),
+      readPageFile('margins',name,signal).catch(()=>null),
+      document.fonts.load('24px Vilna'),document.fonts.load('700 24px Vilna'),document.fonts.load('24px Romm'),document.fonts.load('20px Rashi'),document.fonts.load('20px LegacyRashi'),document.fonts.load('20px Frank')
+    ])
+    if(signal.aborted)return
+    const [coords,adjacent]=await positionPage(page,d,signal)
+    if(!signal.aborted){
+      const mask=liftPage(name)
+      render(d,coords,adjacent,margins)
+      paper.inert=false
+      animatePage(name,mask)
+      previewReady=addCatchwords(d,coords.cues,adjacent[1],signal)
+    }
+  }catch(e){
+    if(signal.aborted)return
+    console.error(e)
+    paper.hidden=true
+    entries=[]
+    links.replaceChildren()
+    message.hidden=false
+    message.textContent='לא ניתן לטעון את הדף. '
+    const retry=node('button','','ניסיון חוזר')
+    retry.onclick=load
+    message.append(retry)
+  }
+}
+function currentPage(){
+  return tractate.value+' '+daf.value+amud.value
+}
+function setPage(name){
+  if(!titles[name])name=allPages[0]
+  const split=name.lastIndexOf(' ')
+  tractate.value=name.slice(0,split)
+  const numbers=catalog.get(tractate.value)
+  if(daf.dataset.tractate!==tractate.value){
+    daf.replaceChildren(...Array.from(numbers.keys(),n=>new Option('דף '+hebrew(n),n)))
+    daf.dataset.tractate=tractate.value
+  }
+  daf.value=parseInt(name.slice(split+1))
+  const sides=numbers.get(+daf.value)
+  amud.replaceChildren(...sides.map(s=>new Option(s==='a'?'עמוד א':'עמוד ב',s)))
+  amud.value=name.at(-1)
+  $('#prev').disabled=name===allPages[0]
+  $('#next').disabled=name===allPages.at(-1)
+  return load()
+}
+function fromURL(){
+  const initial=new URLSearchParams(location.hash.startsWith('#daf=')?location.hash.slice(1):location.search).get('daf')?.replace(/[._]/g,' ')
+  setPage(Object.hasOwn(titles,initial)?initial:allPages[0])
+}
+tractate.onchange=()=>{
+  const [n,sides]=catalog.get(tractate.value).entries().next().value
+  setPage(tractate.value+' '+n+sides[0])
+}
+daf.onchange=()=>{
+  const sides=catalog.get(tractate.value).get(+daf.value)
+  setPage(tractate.value+' '+daf.value+(sides.includes(amud.value)?amud.value:sides[0]))
+}
+amud.onchange=()=>setPage(currentPage())
+for(const [id,step] of [['prev',-1],['next',1]])$('#'+id).onclick=()=>{
+  const target=allPages[allPages.indexOf(currentPage())+step]
+  if(target)setPage(target)
+}
+for(const [id,step] of [['minus',-.25],['fit',0],['plus',.25]])$('#'+id).onclick=()=>{
+  zoomMotion?.cancel()
+  focusView=null
+  zoom=step?Math.min(3,Math.max(.75,zoom+step)):1
+  $('#fit').textContent=zoom*100+'%'
+  size()
+}
+$('#clear').onclick=()=>choose(null)
+document.onkeydown=e=>{
+  if(e.target.isContentEditable||$('#reading').open)return
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='c'&&selected&&!getSelection().toString()){
+    e.preventDefault()
+    copyText(display(selected.text.join(' ')))
+    return
+  }
+  if(e.key==='Escape'&&passageMenu.showPopover&&passageMenu.matches(':popover-open'))return
+  if(e.key==='Escape'&&focusView)return zoomTo(null,true)
+  if(e.key==='Escape')return choose(null)
+  if(!keyboard.checked)return
+  if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return
+  if(paper.hidden||paper.inert||e.defaultPrevented||e.isComposing||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return
+  if(e.target.isContentEditable||e.target.closest?.('input:not([type=checkbox]), select, textarea'))return
+
+  const forward=e.key==='ArrowLeft'
+  const passages=entries.filter(r=>!r.k&&r.elements.length)
+  // A selected commentary shares its passage index with the yellow Gemara.
+  const next=forward
+    ? passages.find(r=>!selected||r.i>selected.i)
+    : passages.findLast(r=>!selected||r.i<selected.i)
+  e.preventDefault()
+  if(!next)return
+  choose(next)
+  const first=next.elements[0]
+  first.focus({preventScroll:true})
+  first.scrollIntoView({block:'nearest',inline:'nearest'})
+}
+window.onresize=size
+function showPanel(open){
+  const toggle=$('#panelToggle')
+  const title=open?'הסתרת חלונית הפירושים':'הצגת חלונית הפירושים'
+  const previous=sheet.clientWidth
+  const position=view.scrollTop
+  $('#studyPanel').hidden=!open
+  $('main').classList.toggle('collapsed',!open)
+  toggle.setAttribute('aria-expanded',String(open))
+  toggle.setAttribute('aria-label',title)
+  toggle.title=title
+  size()
+  if(previous)view.scrollTop=position*sheet.clientWidth/previous
+}
+$('#panelToggle').onclick=()=>{
+  showPanel($('#studyPanel').hidden)
+  try{localStorage.setItem('shass-panel',$('#studyPanel').hidden?'closed':'open')}catch{}
+}
+try{showPanel(localStorage.getItem('shass-panel')!=='closed')}catch{}
+async function initialize(){
+  Margins.init()
+  if(location.protocol==='file:'){
+    await selectReaderFolder(message)
+    const fonts=document.createElement('script')
+    fonts.src='local-fonts.js'
+    await new Promise(resolve=>{
+      fonts.onload=fonts.onerror=resolve
+      document.head.append(fonts)
+    })
+  }
+  const index=leaf=>2*parseInt(leaf)+(leaf.endsWith('b')?1:0)
+  for(const [book,label,first,last] of shassCatalog){
+    tractate.add(new Option(label,book))
+    const numbers=new Map()
+    catalog.set(book,numbers)
+    for(let n=index(first);n<=index(last);n++){
+      const number=Math.floor(n/2),side=n%2?'b':'a'
+      if(!numbers.has(number))numbers.set(number,[])
+      numbers.get(number).push(side)
+      const name=book+' '+number+side
+      allPages.push(name)
+      titles[name]=label+' '+hebrew(number)+(side==='a'?' ע״א':' ע״ב')
+    }
+  }
+  window.onpopstate=fromURL
+  fromURL()
+}
+queueMicrotask(()=>initialize().catch(error=>{
+  console.error(error)
+  message.textContent='לא ניתן לפתוח את הקורא. נסו לרענן את העמוד.'
+}))
+
+const defaults={
+  g:{font:'Vilna',ink:'#191919',color:'#ffe294'},
+  r:{font:'Rashi',ink:'#191919',color:'#a8e3c4'},
+  t:{font:'Rashi',ink:'#191919',color:'#bad8ff'}
+}
+const fonts={Vilna:'מקורות וילנא',Romm:'וילנא ראָם',Rashi:'כתב רש״י',LegacyRashi:'מקורות רגיל',Frank:'פרנק ריהל',Arial:'אריאל'}
+let prefs=structuredClone(defaults)
+try{
+  const saved=JSON.parse(localStorage.getItem('shass-style')||'{}')
+  for(const k of 'grt'){
+    if(Object.hasOwn(fonts,saved[k]?.font))prefs[k].font=saved[k].font
+    for(const key of ['color','ink'])if(/^#[a-f0-9]{6}$/i.test(saved[k]?.[key]))prefs[k][key]=saved[k][key]
+  }
+}catch{}
+function applyStyles(){
+  for(const k of 'grt')for(const [key,value] of Object.entries(prefs[k])){
+    document.documentElement.style.setProperty('--'+k+'-'+key,value)
+  }
+  try{localStorage.setItem('shass-style',JSON.stringify(prefs))}catch{}
+}
+function initStyles(){
+  const grid=$('.controls')
+  for(const k of 'grt'){
+    const label=node('span','',{g:'גמרא',r:'רש״י',t:'תוספות'}[k])
+    label.id='style-'+k
+    grid.append(label)
+    for(const [key,title] of [['font','גופן'],['ink','צבע הכתב'],['color','צבע הסימון']]){
+      const field=node(key==='font'?'select':'input')
+      if(key==='font')for(const [f,name] of Object.entries(fonts))field.add(new Option(name,f))
+      else field.type='color'
+      field.id=k+'-'+key
+      field.setAttribute('aria-label',title+' · '+label.textContent)
+      field.value=prefs[k][key]
+      field.oninput=async()=>{
+        prefs[k][key]=field.value
+        applyStyles()
+        if(key==='font'){
+          await document.fonts.load('20px '+field.value)
+          size()
+        }
+      }
+      grid.append(field)
+    }
+  }
+  $('#resetStyles').onclick=()=>{
+    prefs=structuredClone(defaults)
+    for(const k of 'grt')for(const key in prefs[k])$('#'+k+'-'+key).value=prefs[k][key]
+    applyStyles()
+    size()
+  }
+  applyStyles()
+}
+initStyles()
+
+// Freeze the fitted sheet so print-media reflow cannot change the line breaks.
+function makePrintCopy(){
+  if(paper.hidden||paper.inert||$('#printArea'))return
+  stopTurn()
+  zoomMotion?.cancel()
+  const area=node('div')
+  area.id='printArea'
+  const leaf=paper.cloneNode(true)
+  leaf.removeAttribute('id')
+  leaf.className='printCopy'
+  leaf.querySelector('#sheet').classList.add('facsimile')
+  for(const el of leaf.querySelectorAll('[id]'))el.removeAttribute('id')
+  const rect=paper.getBoundingClientRect()
+  leaf.style.padding=getComputedStyle(paper).padding
+  leaf.style.width=rect.width+'px'
+  leaf.style.height=rect.height+'px'
+  leaf.style.setProperty('--print-scale',Math.min(192/rect.width,279/rect.height)*96/25.4)
+  area.append(leaf)
+  document.body.append(area)
+}
+const clearPrintCopy=()=>$('#printArea')?.remove()
+window.addEventListener('beforeprint',makePrintCopy)
+window.addEventListener('afterprint',clearPrintCopy)
+$('#exportPage').onclick=async()=>{
+  if(paper.hidden||paper.inert)return
+  const control=$('#exportPage')
+  control.disabled=true
+  try{
+    await document.fonts.ready
+    await previewReady
+    makePrintCopy()
+    if(window.desktopPDF)await window.desktopPDF.save()
+    else window.print()
+  }catch(error){
+    console.error(error)
+    alert('לא ניתן לשמור את העמוד. נסו שוב.')
+  }finally{
+    if(window.desktopPDF)clearPrintCopy()
+    control.disabled=false
+  }
+}

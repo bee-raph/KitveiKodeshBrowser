@@ -1,0 +1,247 @@
+{
+ "ref": "Niddah 34b",
+ "scan": {
+  "width": 585.0,
+  "height": 847.1,
+  "left": {
+   "x": 20.5,
+   "end": 77.9,
+   "regions": []
+  },
+  "right": {
+   "x": 485.5,
+   "end": 544.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      23.2,
+      32.7,
+      44.9,
+      51.1,
+      59.0,
+      66.4,
+      73.1,
+      80.6,
+      86.3,
+      96.6,
+      117.3,
+      124.5,
+      128.1,
+      138.2,
+      169.9,
+      180.8,
+      189.7,
+      211.1,
+      221.0,
+      227.5,
+      231.8,
+      241.9,
+      252.1,
+      263.6,
+      272.9,
+      282.2,
+      293.7,
+      303.5,
+      324.8,
+      334.4,
+      356.0,
+      365.5,
+      386.9,
+      396.9,
+      418.7,
+      426.6,
+      444.6,
+      451.8,
+      500.2,
+      581.1,
+      740.3,
+      746.9,
+      753.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Shabbat 86b:4",
+   "anchors": [
+    "Niddah 34b:5"
+   ],
+   "label": "שבת פו:"
+  },
+  {
+   "ref": "Niddah 28b:11",
+   "anchors": [
+    "Niddah 34b:6"
+   ],
+   "label": "נדה כח:"
+  },
+  {
+   "ref": "Pesachim 24a:13",
+   "anchors": [
+    "Niddah 34b:9-10"
+   ],
+   "label": "פסחים כד."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 2:6",
+   "anchors": [
+    "Niddah 34b:1"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב ב:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 2:10",
+   "anchors": [
+    "Niddah 34b:1"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב ב:י"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 5:17",
+   "anchors": [
+    "Niddah 34b:2"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות ה:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 1:12",
+   "anchors": [
+    "Niddah 34b:16"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב א:יב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 15:33",
+   "anchors": [
+    "Niddah 34b:6"
+   ],
+   "text": "והדוה בנדתה והזב את זובו לזכר ולנקבה ולאיש אשר ישכב עם טמאה",
+   "label": "ויקרא טו:לג"
+  },
+  {
+   "ref": "Leviticus 13:45",
+   "anchors": [
+    "Niddah 34b:8"
+   ],
+   "text": "והצרוע אשר בו הנגע בגדיו יהיו פרמים וראשו יהיה פרוע ועל שפם יעטה וטמא טמא יקרא",
+   "label": "ויקרא יג:מה"
+  },
+  {
+   "ref": "Leviticus 15:32",
+   "anchors": [
+    "Niddah 34b:14",
+    "Niddah 34b:13"
+   ],
+   "text": "זאת תורת הזב ואשר תצא ממנו שכבת זרע לטמאה בה",
+   "label": "ויקרא טו:לב"
+  },
+  {
+   "ref": "Leviticus 15:2",
+   "anchors": [
+    "Niddah 34b:18"
+   ],
+   "text": "דברו אל בני ישראל ואמרתם אלהם איש איש כי יהיה זב מבשרו זובו טמא הוא",
+   "label": "ויקרא טו:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 13,
+   "word": 24,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 14,
+   "word": 20,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 18,
+   "word": 4,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "ref": "Yevamot 118a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": null,
+  "right": {
+   "x": 551.3,
+   "end": 607.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      51.3,
+      59.0,
+      66.8,
+      74.5,
+      82.2,
+      213.4,
+      228.9,
+      337.6,
+      345.2,
+      368.4,
+      461.0,
+      522.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 12:15",
+   "anchors": [
+    "Yevamot 118a:6"
+   ],
+   "label": "משנה תורה, הלכות גירושין יב:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Yevamot 118a:6"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 17",
+   "anchors": [
+    "Yevamot 118a:6"
+   ],
+   "label": "טור, אבן העזר יז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 17:45",
+   "anchors": [
+    "Yevamot 118a:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר יז:מה"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 9:4",
+   "anchors": [
+    "Yevamot 118a:6"
+   ],
+   "label": "משנה תורה, הלכות תרומות ט:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 75a:13-14",
+   "anchors": [
+    "Yevamot 118a:4"
+   ],
+   "label": "יבמות עה."
+  },
+  {
+   "ref": "Yevamot 120a:5",
+   "anchors": [
+    "Yevamot 118a:6"
+   ],
+   "label": "יבמות קכ."
+  },
+  {
+   "ref": "Yevamot 114b:11",
+   "anchors": [
+    "Yevamot 118a:6"
+   ],
+   "label": "יבמות קיד:"
+  },
+  {
+   "ref": "Bava Kamma 103b:3",
+   "anchors": [
+    "Yevamot 118a:6-7"
+   ],
+   "label": "בבא קמא קג:"
+  },
+  {
+   "ref": "Mishnah Yevamot 15:9",
+   "anchors": [
+    "Yevamot 118a:11-12"
+   ],
+   "label": "משנה יבמות טו:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Judges 16:30",
+   "anchors": [
+    "Yevamot 118a:3"
+   ],
+   "text": "ויאמר שמשון תמות נפשי עם פלשתים ויט בכח ויפל הבית על הסרנים ועל כל העם אשר בו ויהיו המתים אשר המית במותו רבים מאשר המית בחייו",
+   "label": "שופטים טז:ל"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 19,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

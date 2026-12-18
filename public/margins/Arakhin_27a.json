@@ -1,0 +1,254 @@
+{
+ "ref": "Arakhin 27a",
+ "scan": {
+  "width": 626.0,
+  "height": 851.2,
+  "left": {
+   "x": 50.2,
+   "end": 114.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      42.8,
+      52.9,
+      66.2,
+      72.9,
+      79.5,
+      86.2,
+      93.4,
+      100.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.2,
+   "end": 591.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.1,
+      65.8,
+      72.5,
+      79.2,
+      85.8,
+      92.5,
+      99.1,
+      105.8,
+      112.5,
+      119.1,
+      125.8,
+      132.4,
+      139.1,
+      145.8,
+      152.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Batra 72b:9",
+   "anchors": [
+    "Arakhin 27a:1"
+   ],
+   "label": "בבא בתרא עב:"
+  },
+  {
+   "ref": "Arakhin 14b:5",
+   "anchors": [
+    "Arakhin 27a:1"
+   ],
+   "label": "ערכין יד:"
+  },
+  {
+   "ref": "Tosefta Arakhin 4:8",
+   "anchors": [
+    "Arakhin 27a:7-8",
+    "Arakhin 27a:15-16"
+   ],
+   "label": "תוספתא ערכין ד:ח"
+  },
+  {
+   "ref": "Sifra, Bechukotai, Section 4 6",
+   "anchors": [
+    "Arakhin 27a:15-16"
+   ],
+   "label": "ספרא ו"
+  },
+  {
+   "ref": "Bava Metzia 53b:11-54a:2",
+   "anchors": [
+    "Arakhin 27a:17-27b:2"
+   ],
+   "label": "בבא מציעא נג:"
+  },
+  {
+   "ref": "Sifra, Bechukotai, Chapter 10 1",
+   "anchors": [
+    "Arakhin 27a:17"
+   ],
+   "label": "ספרא א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 5:1",
+   "anchors": [
+    "Arakhin 27a:7",
+    "Arakhin 27a:9",
+    "Arakhin 27a:11"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ה:א"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:1",
+   "anchors": [
+    "Arakhin 27a:13"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 8:3",
+   "anchors": [
+    "Arakhin 27a:15"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 8:5",
+   "anchors": [
+    "Arakhin 27a:17"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ח:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:22",
+   "anchors": [
+    "Arakhin 27a:1"
+   ],
+   "text": "ואם את שדה מקנתו אשר לא משדה אחזתו יקדיש ליהוה",
+   "label": "ויקרא כז:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 1,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

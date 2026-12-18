@@ -1,0 +1,432 @@
+{
+ "ref": "Beitzah 11b",
+ "scan": {
+  "width": 635.3,
+  "height": 853.2,
+  "left": {
+   "x": 51.2,
+   "end": 110.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.8,
+      55.8,
+      63.2,
+      70.5,
+      78.1,
+      85.6,
+      93.0,
+      100.3,
+      107.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.3,
+   "end": 594.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      40.0,
+      55.1,
+      62.6,
+      70.2,
+      78.1,
+      85.6,
+      93.2,
+      100.7,
+      108.2,
+      115.8,
+      123.3,
+      130.9,
+      138.4,
+      145.9,
+      153.5,
+      161.0,
+      168.6,
+      176.1,
+      183.7,
+      191.2,
+      198.7,
+      206.3
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      234.1,
+      244.2,
+      251.3,
+      258.3,
+      265.7,
+      273.1,
+      280.4,
+      287.8,
+      295.2,
+      302.5,
+      309.9,
+      317.2,
+      324.6,
+      332.3,
+      339.6,
+      346.7,
+      354.0,
+      361.8,
+      369.4,
+      376.1,
+      383.5,
+      390.9,
+      398.2,
+      405.6,
+      412.9,
+      420.3,
+      427.7,
+      435.0,
+      442.4,
+      449.7,
+      457.1,
+      464.5,
+      471.8,
+      479.2,
+      486.6,
+      493.9,
+      501.3,
+      508.6,
+      516.0,
+      523.4,
+      530.7,
+      538.1,
+      545.4,
+      552.8,
+      560.2,
+      567.5,
+      574.9,
+      582.3,
+      589.6
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 11b:1",
+   "text": "אמר רב מתנה הלכתא כר' יהושע איכא דאמרי אין הלכה כו' אמר רב יהודה אמר שמואל מולח אדם כמה חתיכות כאחת אע\"פ שאינו צריך אלא לחתיכה אחת. ורב אדא בר אהבה מערים ומלח ליה גרמא גרמא כגון דמלח האי חתיכה ואימלך ואמר לא בעינא האי אחריתי בעינא: ירושלמי מערים ומלח הכא עד דמלח כולה. כלומר היה ממלח ע\"ג העור מעט מעט.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 11b:2",
+   "text": "וישאל מאי תריסין אמר עולא תריסי חנויות. והני מילי חנויות אבל בתים לא.",
+   "anchors": [
+    "Beitzah 11b:4"
+   ],
+   "inferred": true
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 11b:3",
+   "text": "ג' דברים התירו סופן משום תחלתן ואלו הן תריסי חנויות משום להוציא תבלין ומיני מאכל התירו לו. ואם תאמר לו אסור לסגור בהן כי יש בנין בכלים מתחלה לא יפתח. וכן עור לפני הדריסה. אם לא תתיר לו להניחו במקומו שטוח לא ישחוט תחלה.",
+   "anchors": [
+    "Beitzah 11b:5"
+   ],
+   "inferred": true
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 11b:4",
+   "text": "וכן החזרת רטיה במקדש כמפורש בסוף עירובין ורב יהודה אמר אף עם הארץ הפותח חביתו ברגל והמתחיל עיסתו ברגל יגמור לאחר הרגל כר' יהודה. ואע\"ג דקיי\"ל מגע ע\"ה בחזקת טומאה הוא הכא אם לא תטהר לו לא אתי למיעבד לכתחלה ושקלינן וטרינן בענין תריסי חנויות ואסקה אביי בשיש לה ציר מן הצד דברי הכל אסור. כדתנן מחזירין ציר התחתון במקדש אבל לא במדינה.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Beitzah 11b:5",
+   "text": "בשאין לה ציר כל עיקר דברי הכל מותר.",
+   "anchors": [
+    "Beitzah 11b:16"
+   ],
+   "inferred": true
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 1:10",
+   "anchors": [
+    "Beitzah 11b:2"
+   ],
+   "label": "משנה תורה, הלכות שביתת יום טוב א:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 75",
+   "anchors": [
+    "Beitzah 11b:2",
+    "Beitzah 11b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין עה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 500",
+   "anchors": [
+    "Beitzah 11b:2"
+   ],
+   "label": "טור, אורח חיים תק"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 500:5",
+   "anchors": [
+    "Beitzah 11b:2"
+   ],
+   "label": "שולחן ערוך, אורח חיים תק:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 4:12",
+   "anchors": [
+    "Beitzah 11b:3",
+    "Beitzah 11b:10",
+    "Beitzah 11b:16"
+   ],
+   "label": "משנה תורה, הלכות שביתת יום טוב ד:יב"
+  },
+  {
+   "ref": "Tur, Orach Chayim 519",
+   "anchors": [
+    "Beitzah 11b:3",
+    "Beitzah 11b:10",
+    "Beitzah 11b:16"
+   ],
+   "label": "טור, אורח חיים תקיט"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 519:1",
+   "anchors": [
+    "Beitzah 11b:3",
+    "Beitzah 11b:10",
+    "Beitzah 11b:16"
+   ],
+   "label": "שולחן ערוך, אורח חיים תקיט:א"
+  },
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 3:4",
+   "anchors": [
+    "Beitzah 11b:9"
+   ],
+   "label": "משנה תורה, הלכות שביתת יום טוב ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 21:27",
+   "anchors": [
+    "Beitzah 11b:11"
+   ],
+   "label": "משנה תורה, הלכות שבת כא:כז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 305",
+   "anchors": [
+    "Beitzah 11b:11"
+   ],
+   "label": "ספר מצוות גדול, לאוין שה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 328",
+   "anchors": [
+    "Beitzah 11b:11"
+   ],
+   "label": "טור, אורח חיים שכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 328:25",
+   "anchors": [
+    "Beitzah 11b:11"
+   ],
+   "label": "שולחן ערוך, אורח חיים שכח:כה"
+  },
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 11:10",
+   "anchors": [
+    "Beitzah 11b:12"
+   ],
+   "label": "משנה תורה, הלכות מטמאי משכב ומושב יא:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Eruvin 10:13",
+   "anchors": [
+    "Beitzah 11b:11"
+   ],
+   "label": "משנה עירובין י:יג"
+  },
+  {
+   "ref": "Mishnah Chagigah 3:7",
+   "anchors": [
+    "Beitzah 11b:12"
+   ],
+   "label": "משנה חגיגה ג:ז"
+  },
+  {
+   "ref": "Chagigah 26a:11",
+   "anchors": [
+    "Beitzah 11b:12"
+   ],
+   "label": "חגיגה כו."
+  },
+  {
+   "ref": "Beitzah 17b:11",
+   "anchors": [
+    "Beitzah 11b:14-15"
+   ],
+   "label": "ביצה יז:"
+  },
+  {
+   "ref": "Beitzah 9b:1-2",
+   "anchors": [
+    "Beitzah 11b:15"
+   ],
+   "label": "ביצה ט:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 23:17",
+   "anchors": [
+    "Beitzah 11b:7"
+   ],
+   "text": "שלש פעמים בשנה יראה כל זכורך אל פני האדן יהוה",
+   "label": "שמות כג:יז"
+  },
+  {
+   "ref": "Deuteronomy 16:16",
+   "anchors": [
+    "Beitzah 11b:7"
+   ],
+   "text": "שלוש פעמים בשנה יראה כל זכורך את פני יהוה אלהיך במקום אשר יבחר בחג המצות ובחג השבעות ובחג הסכות ולא יראה את פני יהוה ריקם",
+   "label": "דברים טז:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 12,
+   "word": 19,
+   "items": [
+    12
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

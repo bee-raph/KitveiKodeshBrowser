@@ -1,0 +1,255 @@
+{
+ "ref": "Yevamot 42b",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 39.8,
+   "end": 99.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.5,
+      51.0,
+      58.4,
+      65.7,
+      73.1,
+      80.5,
+      87.9,
+      95.3,
+      102.6,
+      110.0,
+      117.4,
+      124.8,
+      132.2,
+      139.5,
+      146.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.8,
+   "end": 582.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.3,
+      39.2,
+      51.5,
+      59.1,
+      66.6,
+      74.2,
+      81.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 54a:8",
+   "anchors": [
+    "Yevamot 42b"
+   ],
+   "label": "סוכה נד."
+  },
+  {
+   "ref": "Eruvin 47a:17-18",
+   "anchors": [
+    "Yevamot 42b:4-5"
+   ],
+   "label": "עירובין מז."
+  },
+  {
+   "ref": "Bekhorot 3a:19",
+   "anchors": [
+    "Yevamot 42b:4"
+   ],
+   "label": "בכורות ג."
+  },
+  {
+   "ref": "Chullin 128b:22",
+   "anchors": [
+    "Yevamot 42b:4"
+   ],
+   "label": "חולין קכח:"
+  },
+  {
+   "ref": "Tosefta Yevamot 6:7",
+   "anchors": [
+    "Yevamot 42b:5"
+   ],
+   "label": "תוספתא יבמות ו:ז"
+  },
+  {
+   "ref": "Ketubot 60b:8",
+   "anchors": [
+    "Yevamot 42b:5"
+   ],
+   "label": "כתובות ס:"
+  },
+  {
+   "ref": "Yevamot 35a:4",
+   "anchors": [
+    "Yevamot 42b:6"
+   ],
+   "label": "יבמות לה."
+  },
+  {
+   "ref": "Ketubot 37a:2",
+   "anchors": [
+    "Yevamot 42b:6"
+   ],
+   "label": "כתובות לז."
+  },
+  {
+   "ref": "Niddah 11b:1",
+   "anchors": [
+    "Yevamot 42b:9"
+   ],
+   "label": "נדה יא:"
+  },
+  {
+   "ref": "Bava Kamma 102a:14",
+   "anchors": [
+    "Yevamot 42b:9"
+   ],
+   "label": "בבא קמא קב."
+  },
+  {
+   "ref": "Bava Batra 122b:12",
+   "anchors": [
+    "Yevamot 42b:9"
+   ],
+   "label": "בבא בתרא קכב:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 11:25",
+   "anchors": [
+    "Yevamot 42b:1"
+   ],
+   "label": "משנה תורה, הלכות גירושין יא:כה"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 11:20",
+   "anchors": [
+    "Yevamot 42b:5",
+    "Yevamot 42b:7"
+   ],
+   "label": "משנה תורה, הלכות גירושין יא:כ"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Yevamot 42b:5",
+    "Yevamot 42b:7"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 13",
+   "anchors": [
+    "Yevamot 42b:5",
+    "Yevamot 42b:7"
+   ],
+   "label": "טור, אבן העזר יג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 13:1",
+   "anchors": [
+    "Yevamot 42b:5",
+    "Yevamot 42b:7"
+   ],
+   "label": "שולחן ערוך, אבן העזר יג:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

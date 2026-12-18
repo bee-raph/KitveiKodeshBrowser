@@ -1,0 +1,181 @@
+{
+ "ref": "Yevamot 19a",
+ "scan": {
+  "width": 626.0,
+  "height": 850.1,
+  "left": {
+   "x": 43.6,
+   "end": 104.3,
+   "regions": []
+  },
+  "right": {
+   "x": 528.3,
+   "end": 586.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.9,
+      52.0,
+      59.6,
+      67.1,
+      74.7,
+      82.3,
+      89.8,
+      97.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      126.9,
+      136.3,
+      143.7,
+      151.1,
+      158.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Yevamot 3:4",
+   "anchors": [
+    "Yevamot 19a:10"
+   ],
+   "label": "משנה יבמות ג:ד"
+  },
+  {
+   "ref": "Yevamot 28b:21",
+   "anchors": [
+    "Yevamot 19a:10"
+   ],
+   "label": "יבמות כח:"
+  },
+  {
+   "ref": "Kiddushin 51a:11",
+   "anchors": [
+    "Yevamot 19a:10"
+   ],
+   "label": "קידושין נא."
+  },
+  {
+   "ref": "Tosefta Yevamot 5:2",
+   "anchors": [
+    "Yevamot 19a:10"
+   ],
+   "label": "תוספתא יבמות ה:ב"
+  },
+  {
+   "ref": "Kiddushin 50b:12",
+   "anchors": [
+    "Yevamot 19a:15"
+   ],
+   "label": "קידושין נ:"
+  },
+  {
+   "ref": "Mishnah Yevamot 2:1",
+   "anchors": [
+    "Yevamot 19a:19"
+   ],
+   "label": "משנה יבמות ב:א"
+  },
+  {
+   "ref": "Yevamot 17a:11",
+   "anchors": [
+    "Yevamot 19a:19"
+   ],
+   "label": "יבמות יז."
+  },
+  {
+   "ref": "Tosefta Yevamot 2:1",
+   "anchors": [
+    "Yevamot 19a:19-20"
+   ],
+   "label": "תוספתא יבמות ב:א"
+  },
+  {
+   "ref": "Mishnah Yevamot 2:2",
+   "anchors": [
+    "Yevamot 19a:19"
+   ],
+   "label": "משנה יבמות ב:ב"
+  },
+  {
+   "ref": "Yevamot 96b:5-6",
+   "anchors": [
+    "Yevamot 19a:20-19b:1"
+   ],
+   "label": "יבמות צו:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 18:18",
+   "anchors": [
+    "Yevamot 19a:15"
+   ],
+   "text": "ואשה אל אחתה לא תקח לצרר לגלות ערותה עליה בחייה",
+   "label": "ויקרא יח:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 15,
+   "word": 11,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

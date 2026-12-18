@@ -1,0 +1,185 @@
+{
+ "ref": "Yevamot 7b",
+ "scan": {
+  "width": 630.2,
+  "height": 849.6,
+  "left": {
+   "x": 48.1,
+   "end": 108.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.6,
+      52.7,
+      60.2,
+      67.8,
+      75.3,
+      82.9,
+      90.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      118.2,
+      127.9,
+      135.5,
+      143.0,
+      150.6,
+      158.1,
+      165.6,
+      173.2,
+      180.9,
+      188.4,
+      196.0,
+      204.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.1,
+   "end": 593.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.2,
+      41.2,
+      53.1,
+      60.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Paschal Offering 6:5",
+   "anchors": [
+    "Yevamot 7b:5"
+   ],
+   "label": "משנה תורה, הלכות קרבן פסח ו:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Zevachim 32b:4-6",
+   "anchors": [
+    "Yevamot 7b:5-7"
+   ],
+   "label": "זבחים לב:"
+  },
+  {
+   "ref": "Pesachim 92a:14-15",
+   "anchors": [
+    "Yevamot 7b:5"
+   ],
+   "label": "פסחים צב."
+  },
+  {
+   "ref": "Pesachim 59a:12",
+   "anchors": [
+    "Yevamot 7b:6"
+   ],
+   "label": "פסחים נט."
+  },
+  {
+   "ref": "Horayot 5b:14",
+   "anchors": [
+    "Yevamot 7b:7"
+   ],
+   "label": "הוריות ה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 14:13",
+   "anchors": [
+    "Yevamot 7b:1"
+   ],
+   "text": "ושחט את הכבש במקום אשר ישחט את החטאת ואת העלה במקום הקדש כי כחטאת האשם הוא לכהן קדש קדשים הוא",
+   "label": "ויקרא יד:יג"
+  },
+  {
+   "ref": "Leviticus 7:13",
+   "anchors": [
+    "Yevamot 7b:1"
+   ],
+   "text": "על חלת לחם חמץ יקריב קרבנו על זבח תודת שלמיו",
+   "label": "ויקרא ז:יג"
+  },
+  {
+   "ref": "II Chronicles 20:5",
+   "anchors": [
+    "Yevamot 7b:7"
+   ],
+   "text": "ויעמד יהושפט בקהל יהודה וירושלם בבית יהוה לפני החצר החדשה",
+   "label": "דברי הימים ב כ:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 1,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "ref": "Zevachim 54a",
+ "scan": {
+  "width": 617.0,
+  "height": 851.9,
+  "left": {
+   "x": 43.4,
+   "end": 105.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.8,
+      36.9,
+      51.1,
+      57.9,
+      64.8,
+      71.6,
+      78.4,
+      85.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      109.4,
+      119.7,
+      126.4,
+      133.1,
+      140.1,
+      164.2,
+      174.6,
+      181.3,
+      188.0,
+      194.6,
+      201.3,
+      207.9,
+      214.6,
+      221.3,
+      227.9,
+      234.6,
+      241.2,
+      247.9,
+      254.6,
+      261.2,
+      267.9,
+      274.6,
+      300.8,
+      311.8,
+      318.6,
+      325.5,
+      332.3,
+      339.2,
+      346.0,
+      352.8,
+      359.7,
+      366.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.7,
+   "end": 585.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.4,
+      51.7,
+      58.4,
+      65.0,
+      71.7,
+      78.3,
+      85.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 6:20",
+   "anchors": [
+    "Zevachim 54a:2"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ו:כ"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 2:10",
+   "anchors": [
+    "Zevachim 54a:5"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ב:י"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 2:5",
+   "anchors": [
+    "Zevachim 54a:6"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ב:ה"
+  },
+  {
+   "ref": "Mishneh Torah, The Chosen Temple 2:16",
+   "anchors": [
+    "Zevachim 54a:8"
+   ],
+   "label": "משנה תורה, הלכות בית הבחירה ב:טז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sotah 37a:2",
+   "anchors": [
+    "Zevachim 54a:1"
+   ],
+   "label": "סוטה לז."
+  },
+  {
+   "ref": "Zevachim 65a:16",
+   "anchors": [
+    "Zevachim 54a:2"
+   ],
+   "label": "זבחים סה."
+  },
+  {
+   "ref": "Zevachim 64b:13",
+   "anchors": [
+    "Zevachim 54a:2"
+   ],
+   "label": "זבחים סד:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Section 7 8",
+   "anchors": [
+    "Zevachim 54a:2"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרשה ז ח"
+  },
+  {
+   "ref": "Mishnah Zevachim 6:5",
+   "anchors": [
+    "Zevachim 54a:2"
+   ],
+   "label": "משנה זבחים ו:ה"
+  },
+  {
+   "ref": "Mishnah Zevachim 6:4",
+   "anchors": [
+    "Zevachim 54a:2"
+   ],
+   "label": "משנה זבחים ו:ד"
+  },
+  {
+   "ref": "Mishnah Middot 3:1",
+   "anchors": [
+    "Zevachim 54a:5"
+   ],
+   "label": "משנה מדות ג:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 33:12",
+   "anchors": [
+    "Zevachim 54a:1"
+   ],
+   "text": "לבנימן אמר ידיד יהוה ישכן לבטח עליו חפף עליו כל היום ובין כתיפיו שכן",
+   "label": "דברים לג:יב"
+  },
+  {
+   "ref": "Genesis 49:27",
+   "anchors": [
+    "Zevachim 54a:4"
+   ],
+   "text": "בנימין זאב יטרף בבקר יאכל עד ולערב יחלק שלל",
+   "label": "בראשית מט:כז"
+  },
+  {
+   "ref": "Exodus 20:22",
+   "anchors": [
+    "Zevachim 54a:8"
+   ],
+   "text": "ואם מזבח אבנים תעשה לי לא תבנה אתהן גזית כי חרבך הנפת עליה ותחללה",
+   "label": "שמות כ:כב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 2,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

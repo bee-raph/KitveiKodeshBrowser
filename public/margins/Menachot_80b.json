@@ -1,0 +1,185 @@
+{
+ "ref": "Menachot 80b",
+ "scan": {
+  "width": 625.1,
+  "height": 852.7,
+  "left": {
+   "x": 46.3,
+   "end": 108.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.1,
+      50.3,
+      57.2,
+      64.0,
+      70.9,
+      77.7,
+      84.5,
+      91.4,
+      98.2,
+      105.1,
+      111.9,
+      118.7,
+      125.6,
+      132.4,
+      139.3,
+      146.1,
+      152.9,
+      159.8,
+      166.6,
+      173.5,
+      180.3,
+      187.1,
+      195.2,
+      202.1,
+      208.9,
+      215.8,
+      222.6,
+      229.6,
+      236.6,
+      243.5,
+      250.3,
+      257.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.5,
+   "end": 586.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.9,
+      36.2,
+      50.3,
+      57.2,
+      64.0,
+      70.9,
+      95.6,
+      105.2,
+      112.1,
+      118.9,
+      125.8,
+      132.6,
+      139.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 12:9",
+   "anchors": [
+    "Menachot 80b:3"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יב:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:4",
+   "anchors": [
+    "Menachot 80b:5"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 12:13",
+   "anchors": [
+    "Menachot 80b:8"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יב:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 15a:9-10",
+   "anchors": [
+    "Menachot 80b:2"
+   ],
+   "label": "מנחות טו."
+  },
+  {
+   "ref": "Rosh Hashanah 5b:8-9",
+   "anchors": [
+    "Menachot 80b:8"
+   ],
+   "label": "ראש השנה ה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 7:12",
+   "anchors": [
+    "Menachot 80b:2"
+   ],
+   "text": "אם על תודה יקריבנו והקריב על זבח התודה חלות מצות בלולת בשמן ורקיקי מצות משחים בשמן וסלת מרבכת חלת בלולת בשמן",
+   "label": "ויקרא ז:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 3,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

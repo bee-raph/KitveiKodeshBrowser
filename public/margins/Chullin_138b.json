@@ -1,0 +1,267 @@
+{
+ "ref": "Chullin 138b",
+ "scan": {
+  "width": 625.7,
+  "height": 850.0,
+  "left": {
+   "x": 40.9,
+   "end": 97.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      55.7,
+      63.3,
+      70.9,
+      78.4,
+      86.0,
+      93.5,
+      101.1,
+      108.7,
+      116.2,
+      123.8,
+      131.3,
+      138.9,
+      146.5,
+      154.0,
+      161.6,
+      169.1,
+      176.7,
+      184.3,
+      191.8,
+      199.4,
+      206.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      235.2,
+      245.2,
+      252.6,
+      259.9,
+      267.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.9,
+   "end": 580.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.8,
+      43.8,
+      56.1,
+      63.5,
+      70.9,
+      78.2,
+      85.6,
+      93.0,
+      100.4,
+      109.0,
+      116.4,
+      124.0,
+      131.3,
+      138.7,
+      168.2,
+      178.4,
+      186.0,
+      193.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Chullin 135a:1-2",
+   "anchors": [
+    "Chullin 138b:3"
+   ],
+   "label": "חולין קלה."
+  },
+  {
+   "ref": "Chullin 140b:8",
+   "anchors": [
+    "Chullin 138b:4"
+   ],
+   "label": "חולין קמ:"
+  },
+  {
+   "ref": "Tosefta Chullin 10:2",
+   "anchors": [
+    "Chullin 138b:4"
+   ],
+   "label": "תוספתא חולין י:ב"
+  },
+  {
+   "ref": "Chullin 140a:13",
+   "anchors": [
+    "Chullin 138b:11-139a:1"
+   ],
+   "label": "חולין קמ."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 13:20",
+   "anchors": [
+    "Chullin 138b:3"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יג:כ"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 65",
+   "anchors": [
+    "Chullin 138b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין סה"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 13:8",
+   "anchors": [
+    "Chullin 138b:3",
+    "Chullin 138b:4"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יג:ח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 292",
+   "anchors": [
+    "Chullin 138b:3",
+    "Chullin 138b:4"
+   ],
+   "label": "טור, יורה דעה רצב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 292:2",
+   "anchors": [
+    "Chullin 138b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רצב:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 292:1",
+   "anchors": [
+    "Chullin 138b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רצב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 13:10",
+   "anchors": [
+    "Chullin 138b:4"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יג:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 292:7",
+   "anchors": [
+    "Chullin 138b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רצב:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 13:21",
+   "anchors": [
+    "Chullin 138b:11"
+   ],
+   "label": "משנה תורה, הלכות שחיטה יג:כא"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 22:7",
+   "anchors": [
+    "Chullin 138b:10"
+   ],
+   "text": "שלח תשלח את האם ואת הבנים תקח לך למען ייטב לך והארכת ימים",
+   "label": "דברים כב:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

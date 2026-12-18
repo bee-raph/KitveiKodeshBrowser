@@ -1,0 +1,203 @@
+{
+ "ref": "Menachot 106a",
+ "scan": {
+  "width": 623.0,
+  "height": 850.0,
+  "left": {
+   "x": 37.4,
+   "end": 104.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.0,
+      35.4,
+      50.0,
+      57.0,
+      64.0,
+      71.2,
+      78.2,
+      85.3,
+      92.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 512.8,
+   "end": 576.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.3,
+      50.2,
+      57.2,
+      64.2,
+      71.2,
+      78.2,
+      85.3,
+      92.3,
+      99.3,
+      106.3,
+      131.4,
+      141.4,
+      148.4,
+      155.5,
+      162.5,
+      169.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:1",
+   "anchors": [
+    "Menachot 106a:5"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:8",
+   "anchors": [
+    "Menachot 106a:13"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 2:3",
+   "anchors": [
+    "Menachot 106a:16"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ב:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Those with Incomplete Atonement 1:7",
+   "anchors": [
+    "Menachot 106a:16"
+   ],
+   "label": "משנה תורה, הלכות מחוסרי כפרה א:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 4b:3",
+   "anchors": [
+    "Menachot 106a:7-8"
+   ],
+   "label": "מנחות ד:"
+  },
+  {
+   "ref": "Tosefta Menachot 12:5",
+   "anchors": [
+    "Menachot 106a:13"
+   ],
+   "label": "תוספתא מנחות יב:ה"
+  },
+  {
+   "ref": "Mishnah Menachot 13:2",
+   "anchors": [
+    "Menachot 106a:13"
+   ],
+   "label": "משנה מנחות יג:ב"
+  },
+  {
+   "ref": "Berakhot 52b:2-3",
+   "anchors": [
+    "Menachot 106a:15"
+   ],
+   "label": "ברכות נב:"
+  },
+  {
+   "ref": "Menachot 9a:10",
+   "anchors": [
+    "Menachot 106a:22"
+   ],
+   "label": "מנחות ט."
+  },
+  {
+   "ref": "Yoma 47b:4",
+   "anchors": [
+    "Menachot 106a:22"
+   ],
+   "label": "יומא מז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

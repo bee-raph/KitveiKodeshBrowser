@@ -1,0 +1,178 @@
+{
+ "ref": "Chullin 108a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 47.9,
+   "end": 108.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.6,
+      44.6,
+      56.6,
+      64.2,
+      71.8,
+      79.3,
+      86.6,
+      94.6,
+      102.2,
+      131.5,
+      141.6,
+      149.0,
+      156.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.7,
+   "end": 589.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.5,
+      56.3,
+      63.7,
+      71.0,
+      78.4,
+      85.8,
+      93.2,
+      100.6,
+      107.9
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Chullin 8:2",
+   "anchors": [
+    "Chullin 108a:2"
+   ],
+   "label": "תוספתא חולין ח:ב"
+  },
+  {
+   "ref": "Chullin 100a:7-8",
+   "anchors": [
+    "Chullin 108a:6-8"
+   ],
+   "label": "חולין ק."
+  },
+  {
+   "ref": "Menachot 23a:1",
+   "anchors": [
+    "Chullin 108a:8"
+   ],
+   "label": "מנחות כג."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 9:8",
+   "anchors": [
+    "Chullin 108a:2",
+    "Chullin 108a:12"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ט:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 9:10",
+   "anchors": [
+    "Chullin 108a:2"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ט:י"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 148",
+   "anchors": [
+    "Chullin 108a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין קמח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 92",
+   "anchors": [
+    "Chullin 108a:2",
+    "Chullin 108a:12"
+   ],
+   "label": "טור, יורה דעה צב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 92:2",
+   "anchors": [
+    "Chullin 108a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה צב:ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 92:1",
+   "anchors": [
+    "Chullin 108a:12"
+   ],
+   "label": "שולחן ערוך, יורה דעה צב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    0,
+    3,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

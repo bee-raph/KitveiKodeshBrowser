@@ -1,0 +1,127 @@
+{
+ "ref": "Yevamot 32b",
+ "scan": {
+  "width": 627.5,
+  "height": 850.5,
+  "left": {
+   "x": 47.5,
+   "end": 103.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      55.1,
+      62.6,
+      70.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.3,
+   "end": 587.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.8,
+      42.7,
+      54.9,
+      62.3,
+      69.6,
+      77.0,
+      84.8,
+      92.1,
+      99.5,
+      107.4,
+      114.8,
+      122.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 17:8",
+   "anchors": [
+    "Yevamot 32b:1"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:1",
+   "anchors": [
+    "Yevamot 32b:1"
+   ],
+   "label": "משנה תורה, הלכות שגגות ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 9:12",
+   "anchors": [
+    "Yevamot 32b:6",
+    "Yevamot 32b:8"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ט:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 11:9",
+   "anchors": [
+    "Yevamot 32b:10"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יא:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 326",
+   "anchors": [
+    "Yevamot 32b:10"
+   ],
+   "label": "ספר מצוות גדול, לאוין שכו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

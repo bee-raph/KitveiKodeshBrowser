@@ -1,0 +1,180 @@
+{
+ "ref": "Chullin 3b",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 34.7,
+   "end": 90.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.3,
+      47.2,
+      54.5,
+      61.9,
+      69.3,
+      76.7,
+      84.1,
+      91.4,
+      98.8,
+      106.2,
+      113.6,
+      122.4,
+      150.6,
+      159.8,
+      167.3,
+      174.9,
+      182.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.2,
+   "end": 574.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.8,
+      33.7,
+      47.2,
+      54.7,
+      62.3,
+      69.8,
+      77.4,
+      85.0,
+      92.5,
+      100.1,
+      107.7,
+      115.2,
+      122.8,
+      130.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 4:14",
+   "anchors": [
+    "Chullin 3b:1"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ד:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 67",
+   "anchors": [
+    "Chullin 3b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין סז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 2",
+   "anchors": [
+    "Chullin 3b:1"
+   ],
+   "label": "טור, יורה דעה ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 2:2",
+   "anchors": [
+    "Chullin 3b:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה ב:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:9",
+   "anchors": [
+    "Chullin 3b:13"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 4:7",
+   "anchors": [
+    "Chullin 3b:14",
+    "Chullin 3b:15"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ד:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 3b:14",
+    "Chullin 3b:15"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 1",
+   "anchors": [
+    "Chullin 3b:14",
+    "Chullin 3b:15"
+   ],
+   "label": "טור, יורה דעה א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 1:1",
+   "anchors": [
+    "Chullin 3b:14",
+    "Chullin 3b:15"
+   ],
+   "label": "שולחן ערוך, יורה דעה א:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 14,
+   "word": 12,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

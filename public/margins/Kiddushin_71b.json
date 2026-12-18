@@ -1,0 +1,288 @@
+{
+ "ref": "Kiddushin 71b",
+ "scan": {
+  "width": 638.7,
+  "height": 853.9,
+  "left": {
+   "x": 53.5,
+   "end": 109.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.3,
+      53.0,
+      60.4,
+      67.8,
+      75.1,
+      82.5,
+      89.8,
+      97.9,
+      105.3,
+      112.7,
+      120.0,
+      127.4,
+      134.7,
+      142.1,
+      149.5,
+      156.8,
+      164.2,
+      171.5,
+      178.9,
+      186.3,
+      193.6,
+      201.0,
+      208.4,
+      215.7,
+      223.1,
+      230.4,
+      237.8,
+      245.2,
+      252.5,
+      259.9,
+      267.2,
+      274.6,
+      282.0,
+      289.3,
+      296.7,
+      304.1,
+      311.4,
+      318.8,
+      326.1,
+      338.3,
+      345.7,
+      353.1,
+      360.4,
+      367.8,
+      375.7,
+      402.9,
+      413.4,
+      420.8,
+      428.1,
+      435.5,
+      442.8,
+      450.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.3,
+   "end": 589.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.8,
+      38.8,
+      53.0,
+      60.4,
+      67.8,
+      75.1,
+      83.0,
+      90.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      117.6,
+      128.1,
+      135.5,
+      142.8,
+      150.4,
+      157.7,
+      165.1,
+      172.4,
+      180.0,
+      187.9,
+      195.2,
+      202.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Even HaEzer 2",
+   "anchors": [
+    "Kiddushin 71b:9",
+    "Kiddushin 71b:11"
+   ],
+   "label": "טור, אבן העזר ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 2:4",
+   "anchors": [
+    "Kiddushin 71b:9"
+   ],
+   "label": "שולחן ערוך, אבן העזר ב:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 19:17",
+   "anchors": [
+    "Kiddushin 71b:11"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יט:יז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 2:2",
+   "anchors": [
+    "Kiddushin 71b:11"
+   ],
+   "label": "שולחן ערוך, אבן העזר ב:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Megillah 28b:15",
+   "anchors": [
+    "Kiddushin 71b:3"
+   ],
+   "label": "מגילה כח:"
+  },
+  {
+   "ref": "Kiddushin 69b:2",
+   "anchors": [
+    "Kiddushin 71b:4"
+   ],
+   "label": "קידושין סט:"
+  },
+  {
+   "ref": "Shabbat 62b:10-12",
+   "anchors": [
+    "Kiddushin 71b:6-8"
+   ],
+   "label": "שבת סב:"
+  },
+  {
+   "ref": "Bamidbar Rabbah 10:3",
+   "anchors": [
+    "Kiddushin 71b:8"
+   ],
+   "label": "במדבר רבה י:ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Lamentations 5:11",
+   "anchors": [
+    "Kiddushin 71b:5"
+   ],
+   "text": "נשים בציון ענו בתלת בערי יהודה",
+   "label": "איכה ה:יא"
+  },
+  {
+   "ref": "Amos 6:4",
+   "anchors": [
+    "Kiddushin 71b:6"
+   ],
+   "text": "השכבים על מטות שן וסרחים על ערשותם ואכלים כרים מצאן ועגלים מתוך מרבק",
+   "label": "עמוס ו:ד"
+  },
+  {
+   "ref": "Amos 6:7",
+   "anchors": [
+    "Kiddushin 71b:7"
+   ],
+   "text": "לכן עתה יגלו בראש גלים וסר מרזח סרוחים",
+   "label": "עמוס ו:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 26,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 5,
+   "items": [
+    0,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 43,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 14,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 7,
+   "word": 8,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

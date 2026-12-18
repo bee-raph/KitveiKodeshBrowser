@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ש״ס · צורת הדף</title>
+<link rel="stylesheet" href="reader.css?v=15">
+<header>
+<div class="brand"><svg width="33" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6Q10 4 16 9Q22 4 29 6V25Q22 23 16 28Q10 23 3 25ZM16 9V28M7 11L12 12M7 15L12 16M25 11L20 12M25 15L20 16"/></svg>ש״ס</div>
+<div class="group navigation"><button id="prev" aria-label="העמוד הקודם">‹</button><select aria-label="מסכת" id="tractate"></select><select aria-label="דף" id="daf"></select><select aria-label="עמוד" id="amud"></select><button id="next" aria-label="העמוד הבא">›</button></div>
+<div class="group zoom"><button id="panelToggle" aria-expanded="true" aria-controls="studyPanel" title="הסתרת חלונית הפירושים" aria-label="הסתרת חלונית הפירושים"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M9 4v16M17 9l-3 3 3 3"/></svg></button><button id="exportPage" title="שמירה כקובץ PDF או הדפסה" aria-label="שמירה כקובץ PDF או הדפסה">PDF</button><button id="minus" aria-label="הקטנה">−</button><button id="fit" title="התאמה לרוחב המסך">100%</button><button id="plus" aria-label="הגדלה">+</button></div>
+</header>
+<main>
+<div class="readingArea">
+<section id="viewport"><div id="message" role="status"></div><article id="paper" dir="rtl" lang="he" hidden><h1></h1><div id="approx" hidden>עימוד משוער · אין עימוד וילנא זמין לעמוד זה</div><div class="folio"><div class="rail right"></div><div id="sheet"></div><div class="rail left"></div></div></article></section>
+<details id="notes">
+<summary>הערות לעמוד</summary>
+<div class="tools"></div><div class="editor"></div><output aria-live="polite"></output>
+</details>
+</div>
+<aside id="studyPanel">
+<div class="sidehead"><h2>גמרא ומפרשים</h2><button id="clear">ניקוי בחירה</button></div>
+<details id="margins">
+<summary>מפרשים בשולי הדף</summary>
+<div class="choices"></div>
+<p>לפי קישורי ספריא. אותיות עיליות מפנות לעין משפט, אותיות עם סוגר למסורת הש״ס ומספרים לפסוקים. חלק מהסימנים שוחזרו לפי הקטע. ⁎ מסמן מיקום משוער. לחצו על מקור לקריאה מלאה.</p>
+<button class="more" id="allMargins">כל המקורות בעמוד</button>
+</details>
+<p id="hint">לחצו על קטע בגמרא כדי להדגיש את פירושיו. לחצו על פירוש כדי לראות את המילים שהוא מבאר. לחיצה כפולה מגדילה קטע ולחיצה כפולה נוספת מחזירה לגודל הקודם. <span id="keyboardHint">החץ השמאלי עובר לקטע הבא והחץ הימני חוזר לקטע הקודם.</span></p>
+<div class="legend"><span class="g">גמרא</span><span class="r" id="author">רש״י</span><span class="t">תוספות</span></div>
+<label class="vowels"><input type="checkbox" id="highlight" checked autocomplete="off"> הדגשת קטעים ומקורות</label>
+<label class="vowels"><input type="checkbox" id="vowels" autocomplete="off"> הצגת ניקוד</label>
+<label class="vowels"><input type="checkbox" id="keyboard" checked autocomplete="off"> ניווט באמצעות מקשי החצים</label>
+<label class="vowels"><input type="checkbox" id="pageMotion" checked autocomplete="off"> הנפשה במעבר עמוד</label>
+<label class="vowels"><input type="checkbox" id="sound" checked autocomplete="off"> רשרוש דפדוף</label>
+<div class="edition"><label for="theme">מראה הדף</label>
+<select id="theme"><option value="classic">רגיל</option><option value="sepia">ספיה</option><option value="antique">ספר עתיק</option><option value="press">נייר עיתון</option><option value="mono">שחור ולבן</option></select></div>
+<details id="styleMenu">
+<summary>גופנים וצבעים</summary>
+<div class="controls"><span>מדור</span><span>גופן</span><span>כתב</span><span>סימון</span></div>
+<button id="resetStyles">איפוס הגדרות</button>
+</details>
+<div id="links" aria-live="polite"></div>
+<footer>
+<p>הטקסט באדיבות ספריא · עימוד לפי סריקות דפוס וילנא</p>
+<small id="credit"></small></footer>
+</aside>
+</main>
+<div id="passageMenu" popover>
+  <button class="copy">העתקת הקטע</button><a target="_blank" rel="noopener noreferrer">פתיחת הפירושים בספריא ↖</a>
+</div>
+
+<script src="catalog.js"></script>
+<script src="blake.js"></script>
+<script src="alignment.js"></script>
+<script src="static.js"></script>
+<dialog id="reading"><div class="sidehead"><h2>מקורות</h2><button aria-label="סגירה">×</button></div><div class="sources"></div></dialog>
+<div role="status" id="copied" hidden></div>
+<script src="notes.js"></script>
+<script src="margins.js"></script>
+<script src="reader.js"></script>
+</html>

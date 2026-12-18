@@ -1,0 +1,238 @@
+{
+ "ref": "Gittin 2a",
+ "scan": {
+  "width": 638.5,
+  "height": 853.8,
+  "left": {
+   "x": 54.9,
+   "end": 113.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.4,
+      39.3,
+      53.3,
+      60.9,
+      68.4,
+      76.0,
+      83.5,
+      91.1,
+      98.6,
+      106.1,
+      113.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 544.6,
+   "end": 595.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.0,
+      53.9,
+      61.4,
+      69.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 7:5",
+   "anchors": [
+    "Gittin 2a:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 2a:3",
+    "Gittin 2a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 142",
+   "anchors": [
+    "Gittin 2a:3",
+    "Gittin 2a:5"
+   ],
+   "label": "טור, אבן העזר קמב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 142:1",
+   "anchors": [
+    "Gittin 2a:3",
+    "Gittin 2a:5"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 7:1",
+   "anchors": [
+    "Gittin 2a:5"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 7:2",
+   "anchors": [
+    "Gittin 2a:5"
+   ],
+   "label": "משנה תורה, הלכות גירושין ז:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 25a:8",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "יבמות כה."
+  },
+  {
+   "ref": "Gittin 9a:8",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "גיטין ט."
+  },
+  {
+   "ref": "Tosefta Gittin 1:2",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "תוספתא גיטין א:ב"
+  },
+  {
+   "ref": "Gittin 15a:10",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "גיטין טו."
+  },
+  {
+   "ref": "Gittin 86a:19",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "גיטין פו."
+  },
+  {
+   "ref": "Gittin 16b:1",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "גיטין טז:"
+  },
+  {
+   "ref": "Bava Metzia 55b:5",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "בבא מציעא נה:"
+  },
+  {
+   "ref": "Mishnah Yevamot 2:9",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "משנה יבמות ב:ט"
+  },
+  {
+   "ref": "Gittin 4b:18",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "גיטין ד:"
+  },
+  {
+   "ref": "Tosefta Yevamot 4:4",
+   "anchors": [
+    "Gittin 2a:1"
+   ],
+   "label": "תוספתא יבמות ד:ד"
+  },
+  {
+   "ref": "Tosefta Gittin 1:5",
+   "anchors": [
+    "Gittin 2a:5"
+   ],
+   "label": "תוספתא גיטין א:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 16:14",
+   "anchors": [
+    "Gittin 2a:2"
+   ],
+   "text": "על כן קרא לבאר באר לחי ראי הנה בין קדש ובין ברד",
+   "label": "בראשית טז:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

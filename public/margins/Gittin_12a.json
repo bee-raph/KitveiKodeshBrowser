@@ -1,0 +1,304 @@
+{
+ "ref": "Gittin 12a",
+ "scan": {
+  "width": 630.6,
+  "height": 849.8,
+  "left": {
+   "x": 51.4,
+   "end": 113.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.7,
+      43.8,
+      57.2,
+      64.7,
+      72.2,
+      79.8,
+      87.3,
+      94.9,
+      102.4,
+      109.9,
+      117.5,
+      125.0,
+      132.6,
+      140.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.6,
+   "end": 595.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      56.6,
+      64.0,
+      71.3,
+      78.7,
+      86.1,
+      93.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      122.3,
+      131.9,
+      139.4,
+      146.9,
+      154.5,
+      162.0,
+      169.6,
+      177.3,
+      184.8,
+      192.4,
+      199.9,
+      207.4,
+      215.0,
+      222.5,
+      230.1,
+      237.6,
+      265.5,
+      275.3,
+      282.9,
+      290.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Slaves 9:7",
+   "anchors": [
+    "Gittin 12a:4"
+   ],
+   "label": "משנה תורה, הלכות עבדים ט:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Gittin 12a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 267",
+   "anchors": [
+    "Gittin 12a:4",
+    "Gittin 12a:20",
+    "Gittin 12a:21"
+   ],
+   "label": "טור, יורה דעה רסז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:20",
+   "anchors": [
+    "Gittin 12a:4",
+    "Gittin 12a:20",
+    "Gittin 12a:21"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:כ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:21",
+   "anchors": [
+    "Gittin 12a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 7:2",
+   "anchors": [
+    "Gittin 12a:12",
+    "Gittin 12a:20",
+    "Gittin 12a:21",
+    "Gittin 12a:8",
+    "Gittin 12a:14",
+    "Gittin 12a:15"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ז:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 85",
+   "anchors": [
+    "Gittin 12a:12",
+    "Gittin 12a:14",
+    "Gittin 12a:15",
+    "Gittin 12a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין פה"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 6:19",
+   "anchors": [
+    "Gittin 12a:22"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ו:יט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 42b:3-4",
+   "anchors": [
+    "Gittin 12a:6-7"
+   ],
+   "label": "כתובות מב:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 23:22",
+   "anchors": [
+    "Gittin 12a:2"
+   ],
+   "text": "ובקצרכם את קציר ארצכם לא תכלה פאת שדך בקצרך ולקט קצירך לא תלקט לעני ולגר תעזב אתם אני יהוה אלהיכם",
+   "label": "ויקרא כג:כב"
+  },
+  {
+   "ref": "Deuteronomy 4:42",
+   "anchors": [
+    "Gittin 12a:11"
+   ],
+   "text": "לנס שמה רוצח אשר ירצח את רעהו בבלי דעת והוא לא שנא לו מתמול שלשום ונס אל אחת מן הערים האל וחי",
+   "label": "דברים ד:מב"
+  },
+  {
+   "ref": "Psalms 45:14",
+   "anchors": [
+    "Gittin 12a:16"
+   ],
+   "text": "כל כבודה בת מלך פנימה ממשבצות זהב לבושה",
+   "label": "תהילים מה:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 2,
+   "items": [
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 12,
+   "word": 3,
+   "items": [
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 18,
+   "items": [
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 21,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 22,
+   "word": 0,
+   "items": [
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 16,
+   "word": 5,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

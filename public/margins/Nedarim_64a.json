@@ -1,0 +1,213 @@
+{
+ "ref": "Nedarim 64a",
+ "scan": {
+  "width": 629.1,
+  "height": 849.4,
+  "left": {
+   "x": 47.7,
+   "end": 109.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.9,
+      40.9,
+      53.3,
+      60.8,
+      68.6,
+      76.3,
+      83.9,
+      91.4,
+      99.0,
+      106.5,
+      114.1,
+      121.7,
+      129.2,
+      136.8,
+      144.3,
+      151.9,
+      159.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.3,
+   "end": 587.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.8,
+      53.8,
+      61.2,
+      68.6,
+      75.9,
+      83.3,
+      90.7,
+      98.1,
+      105.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Oaths 6:10",
+   "anchors": [
+    "Nedarim 64a:1"
+   ],
+   "label": "משנה תורה, הלכות שבועות ו:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 4:5",
+   "anchors": [
+    "Nedarim 64a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ד:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 64a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 228",
+   "anchors": [
+    "Nedarim 64a:1",
+    "Nedarim 64a:2",
+    "Nedarim 64a:3",
+    "Nedarim 64a:4",
+    "Nedarim 64a:5"
+   ],
+   "label": "טור, יורה דעה רכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:11",
+   "anchors": [
+    "Nedarim 64a:1",
+    "Nedarim 64a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 6:5",
+   "anchors": [
+    "Nedarim 64a:2"
+   ],
+   "label": "משנה תורה, הלכות שבועות ו:ה"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:10",
+   "anchors": [
+    "Nedarim 64a:2",
+    "Nedarim 64a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:י"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 6:12",
+   "anchors": [
+    "Nedarim 64a:3",
+    "Nedarim 64a:4",
+    "Nedarim 64a:5"
+   ],
+   "label": "משנה תורה, הלכות שבועות ו:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:12",
+   "anchors": [
+    "Nedarim 64a:3",
+    "Nedarim 64a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכח:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Nedarim 9:5",
+   "anchors": [
+    "Nedarim 64a:4"
+   ],
+   "label": "משנה נדרים ט:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    3,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "ref": "Meilah 10b",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 41.2,
+   "end": 111.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      86.5,
+      93.7,
+      101.0,
+      115.4,
+      133.3,
+      143.5,
+      151.5,
+      158.7,
+      209.4,
+      218.4,
+      223.8,
+      267.1,
+      288.8,
+      294.1,
+      303.2,
+      397.7,
+      412.1,
+      484.4,
+      534.9,
+      549.4,
+      571.0,
+      614.3,
+      701.1,
+      722.6,
+      744.3
+     ]
+    }
+   ]
+  },
+  "right": null
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 45b:8",
+   "anchors": [
+    "Meilah 10b:2"
+   ],
+   "label": "זבחים מה:"
+  },
+  {
+   "ref": "Sifra, Tzav, Chapter 15 4",
+   "anchors": [
+    "Meilah 10b:2-3"
+   ],
+   "label": "ספרא ד"
+  },
+  {
+   "ref": "Sifra, Tzav, Chapter 15 5",
+   "anchors": [
+    "Meilah 10b:4-5"
+   ],
+   "label": "ספרא ה"
+  },
+  {
+   "ref": "Sifra, Emor, Section 4 7",
+   "anchors": [
+    "Meilah 10b:4-5"
+   ],
+   "label": "ספרא ז"
+  },
+  {
+   "ref": "Beitzah 3b:9",
+   "anchors": [
+    "Meilah 10b:5"
+   ],
+   "label": "ביצה ג:"
+  },
+  {
+   "ref": "Beitzah 39a:1",
+   "anchors": [
+    "Meilah 10b:5"
+   ],
+   "label": "ביצה לט."
+  },
+  {
+   "ref": "Mishnah Temurah 4:1",
+   "anchors": [
+    "Meilah 10b:7-11a:1"
+   ],
+   "label": "משנה תמורה ד:א"
+  },
+  {
+   "ref": "Temurah 21b:15-22a:2",
+   "anchors": [
+    "Meilah 10b:7-11a:2"
+   ],
+   "label": "תמורה כא:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 11:1",
+   "anchors": [
+    "Meilah 10b:3"
+   ],
+   "label": "משנה תורה, הלכות שגגות יא:א"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 10:1",
+   "anchors": [
+    "Meilah 10b:3"
+   ],
+   "label": "משנה תורה, הלכות שגגות י:א"
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 4:10",
+   "anchors": [
+    "Meilah 10b:3"
+   ],
+   "label": "משנה תורה, הלכות ביאת מקדש ד:י"
+  },
+  {
+   "ref": "Mishneh Torah, Paschal Offering 7:1",
+   "anchors": [
+    "Meilah 10b:3"
+   ],
+   "label": "משנה תורה, הלכות קרבן פסח ז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:1",
+   "anchors": [
+    "Meilah 10b:7"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 1:15",
+   "anchors": [
+    "Meilah 10b:8"
+   ],
+   "label": "משנה תורה, הלכות תמורה א:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 1:20",
+   "anchors": [
+    "Meilah 10b:8"
+   ],
+   "label": "משנה תורה, הלכות תמורה א:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 3:4",
+   "anchors": [
+    "Meilah 10b:8"
+   ],
+   "label": "משנה תורה, הלכות מעילה ג:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 22:3",
+   "anchors": [
+    "Meilah 10b:4"
+   ],
+   "text": "אמר אלהם לדרתיכם כל איש אשר יקרב מכל זרעכם אל הקדשים אשר יקדישו בני ישראל ליהוה וטמאתו עליו ונכרתה הנפש ההוא מלפני אני יהוה",
+   "label": "ויקרא כב:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

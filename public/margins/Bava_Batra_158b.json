@@ -1,0 +1,155 @@
+{
+ "ref": "Bava Batra 158b",
+ "scan": {
+  "width": 628.4,
+  "height": 853.9,
+  "left": {
+   "x": 43.4,
+   "end": 100.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.4,
+      56.0,
+      62.6,
+      69.3,
+      76.0,
+      82.6,
+      89.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 526.9,
+   "end": 582.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.1,
+      41.7,
+      55.8,
+      62.6,
+      69.7,
+      76.5,
+      83.3,
+      90.2,
+      97.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 5:6",
+   "anchors": [
+    "Bava Batra 158b:2",
+    "Bava Batra 158b:3",
+    "Bava Batra 158b:4"
+   ],
+   "label": "משנה תורה, הלכות נחלות ה:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 158b:2",
+    "Bava Batra 158b:3",
+    "Bava Batra 158b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 90",
+   "anchors": [
+    "Bava Batra 158b:2"
+   ],
+   "label": "טור, אבן העזר צ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:6",
+   "anchors": [
+    "Bava Batra 158b:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר צ:ו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 280",
+   "anchors": [
+    "Bava Batra 158b:3",
+    "Bava Batra 158b:4"
+   ],
+   "label": "טור, חושן משפט רפ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 280:10",
+   "anchors": [
+    "Bava Batra 158b:3",
+    "Bava Batra 158b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט רפ:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 37b:4",
+   "anchors": [
+    "Bava Batra 158b:3"
+   ],
+   "label": "בבא מציעא לז:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 13,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 13,
+   "items": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

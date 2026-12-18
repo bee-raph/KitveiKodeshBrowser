@@ -1,0 +1,122 @@
+{
+ "ref": "Sanhedrin 77a",
+ "scan": {
+  "width": 626.6,
+  "height": 852.7,
+  "left": {
+   "x": 51.5,
+   "end": 107.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      42.3,
+      53.0,
+      65.1,
+      72.5,
+      79.7,
+      86.8,
+      94.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 535.3,
+   "end": 590.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      50.4,
+      65.2,
+      72.6,
+      79.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      107.7,
+      116.8,
+      124.0,
+      131.2,
+      138.4,
+      145.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 3:10",
+   "anchors": [
+    "Sanhedrin 77a:3",
+    "Sanhedrin 77a:5"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ג:י"
+  },
+  {
+   "ref": "Mishneh Torah, Murderer and the Preservation of Life 3:9",
+   "anchors": [
+    "Sanhedrin 77a:3",
+    "Sanhedrin 77a:7"
+   ],
+   "label": "משנה תורה, הלכות רוצח ושמירת נפש ג:ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 35:21",
+   "anchors": [
+    "Sanhedrin 77a:2"
+   ],
+   "text": "או באיבה הכהו בידו וימת מות יומת המכה רצח הוא גאל הדם ימית את הרצח בפגעו בו",
+   "label": "במדבר לה:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

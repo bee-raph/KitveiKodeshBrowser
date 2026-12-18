@@ -1,0 +1,215 @@
+{
+ "ref": "Nazir 26b",
+ "scan": {
+  "width": 628.1,
+  "height": 846.0,
+  "left": {
+   "x": 60.5,
+   "end": 119.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.6,
+      52.4,
+      59.4,
+      66.4,
+      73.4,
+      98.9,
+      108.4,
+      115.4,
+      122.4,
+      129.4,
+      136.4,
+      143.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 516.0,
+   "end": 574.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      37.9,
+      52.7,
+      59.7,
+      66.7,
+      73.7,
+      80.7,
+      87.7,
+      94.7,
+      101.7,
+      108.7,
+      115.7,
+      122.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 9:6",
+   "anchors": [
+    "Nazir 26b:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות ט:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 4:3",
+   "anchors": [
+    "Nazir 26b:1",
+    "Nazir 26b:2"
+   ],
+   "label": "משנה תורה, הלכות מעילה ד:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 210",
+   "anchors": [
+    "Nazir 26b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין רי"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 9:7",
+   "anchors": [
+    "Nazir 26b:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ט:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 9:5",
+   "anchors": [
+    "Nazir 26b:4",
+    "Nazir 26b:5"
+   ],
+   "label": "משנה תורה, הלכות נזירות ט:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:11",
+   "anchors": [
+    "Nazir 26b:6"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ה:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 8:8",
+   "anchors": [
+    "Nazir 26b:6"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ח:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nazir 3:8",
+   "anchors": [
+    "Nazir 26b:1"
+   ],
+   "label": "תוספתא נזיר ג:ח"
+  },
+  {
+   "ref": "Yoma 41a:2",
+   "anchors": [
+    "Nazir 26b:6"
+   ],
+   "label": "יומא מא."
+  },
+  {
+   "ref": "Eruvin 37a:6-37b:1",
+   "anchors": [
+    "Nazir 26b:6"
+   ],
+   "label": "עירובין לז."
+  },
+  {
+   "ref": "Keritot 28a:9",
+   "anchors": [
+    "Nazir 26b:6"
+   ],
+   "label": "כריתות כח."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 3,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 13,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

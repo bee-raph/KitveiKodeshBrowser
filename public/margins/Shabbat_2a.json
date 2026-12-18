@@ -1,0 +1,210 @@
+{
+ "ref": "Shabbat 2a",
+ "scan": {
+  "width": 644.8,
+  "height": 861.1,
+  "left": {
+   "x": 46.7,
+   "end": 102.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.0,
+      52.5,
+      59.5,
+      66.5,
+      73.5,
+      80.5,
+      87.5,
+      94.5,
+      101.9,
+      108.9,
+      116.0,
+      123.0,
+      130.2,
+      137.2,
+      162.4,
+      173.5,
+      180.5,
+      187.5,
+      194.5,
+      201.5,
+      208.5,
+      215.5,
+      222.5,
+      229.5,
+      236.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.9,
+   "end": 585.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.1,
+      53.2,
+      60.2,
+      67.2,
+      74.2,
+      81.2,
+      88.2,
+      95.2,
+      102.2,
+      109.2,
+      116.2,
+      123.2
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      324.0,
+      334.9,
+      341.9,
+      348.9,
+      355.9
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Shabbat 2a:1",
+   "text": "יציאות השבת שתים שהן ארבע בפנים כו'. גמ' תנן התם בתחלת שבועות. שבועות שתים שהן ארבע. ידיעות הטומאה שתים שהן ארבע. יציאות השבת שתים שהן ארבע. מראות נגעים שתים שהן ארבע. ואקשי' אמאי התם במסכת שבועות לא קתני בענין שבת שתים שהן ארבע בפנים ושתים שהן ארבע בחוץ.",
+   "anchors": [
+    "Shabbat 2a:1"
+   ]
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shevuot 5a",
+   "anchors": [
+    "Shabbat 2a:1-2"
+   ],
+   "label": "שבועות ה."
+  },
+  {
+   "ref": "Shevuot 5a:14",
+   "anchors": [
+    "Shabbat 2a:1"
+   ],
+   "label": "שבועות ה."
+  },
+  {
+   "ref": "Mishnah Shevuot 1:1",
+   "anchors": [
+    "Shabbat 2a:7-2b:2"
+   ],
+   "label": "משנה שבועות א:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 347",
+   "anchors": [
+    "Shabbat 2a:3"
+   ],
+   "label": "שולחן ערוך, אורח חיים שמז"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 12:9",
+   "anchors": [
+    "Shabbat 2a:3"
+   ],
+   "label": "משנה תורה, הלכות שבת יב:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 65",
+   "anchors": [
+    "Shabbat 2a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין סה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 347",
+   "anchors": [
+    "Shabbat 2a:3"
+   ],
+   "label": "טור, אורח חיים שמז"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 347:1",
+   "anchors": [
+    "Shabbat 2a:3"
+   ],
+   "label": "שולחן ערוך, אורח חיים שמז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 13:7",
+   "anchors": [
+    "Shabbat 2a:6"
+   ],
+   "label": "משנה תורה, הלכות שבת יג:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:4",
+   "anchors": [
+    "Shabbat 2a:7"
+   ],
+   "text": "או נפש כי תשבע לבטא בשפתים להרע או להיטיב לכל אשר יבטא האדם בשבעה ונעלם ממנו והוא ידע ואשם לאחת מאלה",
+   "label": "ויקרא ה:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

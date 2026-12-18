@@ -1,0 +1,248 @@
+{
+ "ref": "Bava Batra 115b",
+ "scan": {
+  "width": 619.2,
+  "height": 849.6,
+  "left": {
+   "x": 32.0,
+   "end": 96.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      54.2,
+      60.9,
+      67.5,
+      74.2,
+      80.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      105.3,
+      115.6,
+      122.3,
+      128.9,
+      135.9,
+      142.8,
+      149.4,
+      156.1,
+      162.8,
+      169.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.3,
+   "end": 573.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.1,
+      40.7,
+      54.6,
+      61.4,
+      68.3,
+      75.3,
+      82.1,
+      89.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 1:3",
+   "anchors": [
+    "Bava Batra 115b:1"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 115b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 276",
+   "anchors": [
+    "Bava Batra 115b:1",
+    "Bava Batra 115b:2"
+   ],
+   "label": "טור, חושן משפט רעו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 276:1",
+   "anchors": [
+    "Bava Batra 115b:1"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:4",
+   "anchors": [
+    "Bava Batra 115b:2"
+   ],
+   "label": "משנה תורה, הלכות נחלות א:ד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 276:2",
+   "anchors": [
+    "Bava Batra 115b:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעו:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Megillat Ta'anit, Av 6",
+   "anchors": [
+    "Bava Batra 115b:2-4"
+   ],
+   "label": "מגילת תענית ו"
+  },
+  {
+   "ref": "Menachot 65a:12",
+   "anchors": [
+    "Bava Batra 115b:3"
+   ],
+   "label": "מנחות סה."
+  },
+  {
+   "ref": "Megillat Ta'anit, Nisan 5",
+   "anchors": [
+    "Bava Batra 115b:3"
+   ],
+   "label": "מגילת תענית ה"
+  },
+  {
+   "ref": "Megillat Ta'anit, Cheshvan 6",
+   "anchors": [
+    "Bava Batra 115b:3"
+   ],
+   "label": "מגילת תענית ו"
+  },
+  {
+   "ref": "Pesachim 54a:15-16",
+   "anchors": [
+    "Bava Batra 115b:4-5"
+   ],
+   "label": "פסחים נד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 36:20",
+   "anchors": [
+    "Bava Batra 115b:4"
+   ],
+   "text": "אלה בני שעיר החרי ישבי הארץ לוטן ושובל וצבעון וענה",
+   "label": "בראשית לו:כ"
+  },
+  {
+   "ref": "Genesis 36:24",
+   "anchors": [
+    "Bava Batra 115b:4",
+    "Bava Batra 115b:5"
+   ],
+   "text": "ואלה בני צבעון ואיה וענה הוא ענה אשר מצא את הימם במדבר ברעתו את החמרים לצבעון אביו",
+   "label": "בראשית לו:כד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 16,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 5,
+   "word": 30,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

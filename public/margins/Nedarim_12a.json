@@ -1,0 +1,134 @@
+{
+ "ref": "Nedarim 12a",
+ "scan": {
+  "width": 633.3,
+  "height": 853.8,
+  "left": {
+   "x": 42.6,
+   "end": 111.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.6,
+      44.5,
+      58.0,
+      65.6,
+      73.1,
+      80.6,
+      88.2,
+      95.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 518.7,
+   "end": 582.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      58.2,
+      65.6,
+      73.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 3:5",
+   "anchors": [
+    "Nedarim 12a:5"
+   ],
+   "label": "משנה תורה, הלכות נדרים ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 12a:5",
+    "Nedarim 12a:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 204",
+   "anchors": [
+    "Nedarim 12a:5"
+   ],
+   "label": "טור, יורה דעה רד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 204:1",
+   "anchors": [
+    "Nedarim 12a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה רד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:11",
+   "anchors": [
+    "Nedarim 12a:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shevuot 20a:13",
+   "anchors": [
+    "Nedarim 12a:5"
+   ],
+   "label": "שבועות כ."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 15:20",
+   "anchors": [
+    "Nedarim 12a:8"
+   ],
+   "text": "ראשית ערסתכם חלה תרימו תרומה כתרומת גרן כן תרימו אתה",
+   "label": "במדבר טו:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 5,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

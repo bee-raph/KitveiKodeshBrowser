@@ -1,0 +1,191 @@
+{
+ "ref": "Shabbat 36b",
+ "scan": {
+  "width": 626.9,
+  "height": 852.8,
+  "left": {
+   "x": 43.6,
+   "end": 99.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      58.2,
+      64.9,
+      72.3,
+      79.3,
+      86.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.2,
+   "end": 582.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.9,
+      44.5,
+      58.1,
+      65.1,
+      72.1,
+      79.1
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      478.2,
+      489.2,
+      496.2,
+      503.2,
+      510.2,
+      517.2,
+      524.3,
+      531.3,
+      538.3,
+      545.3,
+      552.3,
+      559.4,
+      566.4,
+      573.4,
+      580.4,
+      587.4,
+      594.5,
+      601.5,
+      608.5,
+      615.5,
+      622.5
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Shabbat 36b:1",
+   "text": "כירה שהסיקוה בבקש ובגבבא וכו'. כירה זו היא מקום שפיתת ב' קדרות.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Shabbat 36b:2",
+   "text": "איבעיא להו הא דתנינן לא יתן עד שיגרוף או עד שיתן האפר על גבי גחלים נתינה זו בע\"ש וקמ\"ל דאסור לשהות ע\"ג כירה אא\"כ גרופה וקטומה או דילמא נתינה זו החזרת הקדירה היא בשבת וקמ\"ל דאסור להחזיר אלא ע\"ג כירה קטומה או גרופה אבל לשהות מותר. ומתני' מני חנניה היא דתניא כל שהוא כמאכל בן דרוסאי מותר לשהותו על גבי כירה אע\"פ שאינה גרופה ולא קטומה.",
+   "anchors": [
+    "Shabbat 36b:3"
+   ]
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbath 3:4",
+   "anchors": [
+    "Shabbat 36b:3",
+    "Shabbat 36b:4",
+    "Shabbat 36b:5"
+   ],
+   "label": "משנה תורה, הלכות שבת ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 3:5",
+   "anchors": [
+    "Shabbat 36b:3",
+    "Shabbat 36b:4",
+    "Shabbat 36b:5"
+   ],
+   "label": "משנה תורה, הלכות שבת ג:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 65",
+   "anchors": [
+    "Shabbat 36b:3",
+    "Shabbat 36b:4",
+    "Shabbat 36b:5"
+   ],
+   "label": "ספר מצוות גדול, לאוין סה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 253",
+   "anchors": [
+    "Shabbat 36b:3",
+    "Shabbat 36b:4",
+    "Shabbat 36b:5"
+   ],
+   "label": "טור, אורח חיים רנג"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 253:1",
+   "anchors": [
+    "Shabbat 36b:3",
+    "Shabbat 36b:4",
+    "Shabbat 36b:5"
+   ],
+   "label": "שולחן ערוך, אורח חיים רנג:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Shabbat 20a:2",
+   "anchors": [
+    "Shabbat 36b:4"
+   ],
+   "label": "שבת כ."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 25,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "ref": "Chullin 6b",
+ "scan": {
+  "width": 627.8,
+  "height": 852.7,
+  "left": {
+   "x": 50.9,
+   "end": 108.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      54.5,
+      61.9,
+      69.3,
+      76.6,
+      84.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      180.0,
+      189.9,
+      197.4,
+      205.0,
+      212.5,
+      220.1,
+      227.7,
+      235.2,
+      242.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.6,
+   "end": 590.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.2,
+      54.1,
+      61.5,
+      69.8,
+      77.2,
+      84.6,
+      91.9,
+      120.6,
+      129.7,
+      137.1,
+      144.5,
+      151.9,
+      159.3,
+      166.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Tahorot 8:3",
+   "anchors": [
+    "Chullin 6b:2-3"
+   ],
+   "label": "תוספתא טהרות ח:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 11:12",
+   "anchors": [
+    "Chullin 6b:1"
+   ],
+   "label": "משנה תורה, הלכות מעשרות יא:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:5",
+   "anchors": [
+    "Chullin 6b:5"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:ה"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "II Kings 18:4",
+   "anchors": [
+    "Chullin 6b:7"
+   ],
+   "text": "הוא הסיר את הבמות ושבר את המצבת וכרת את האשרה וכתת נחש הנחשת אשר עשה משה כי עד הימים ההמה היו בני ישראל מקטרים לו ויקרא לו נחשתן",
+   "label": "מלכים ב יח:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 21,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 4,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

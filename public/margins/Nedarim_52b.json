@@ -1,0 +1,202 @@
+{
+ "ref": "Nedarim 52b",
+ "scan": {
+  "width": 631.3,
+  "height": 854.1,
+  "left": {
+   "x": 47.9,
+   "end": 104.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.9,
+      52.5,
+      59.9,
+      67.3,
+      74.7,
+      82.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 521.9,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.3,
+      40.5,
+      52.2,
+      59.7,
+      67.3,
+      74.9,
+      82.4,
+      90.0,
+      97.5,
+      105.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Nedarim 52b:2"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:11",
+   "anchors": [
+    "Nedarim 52b:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 5:13",
+   "anchors": [
+    "Nedarim 52b:5",
+    "Nedarim 52b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ה:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 9:14",
+   "anchors": [
+    "Nedarim 52b:5",
+    "Nedarim 52b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 52b:5",
+    "Nedarim 52b:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 216",
+   "anchors": [
+    "Nedarim 52b:5",
+    "Nedarim 52b:6"
+   ],
+   "label": "טור, יורה דעה רטז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 216:12",
+   "anchors": [
+    "Nedarim 52b:5",
+    "Nedarim 52b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רטז:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Nedarim 47a:3",
+   "anchors": [
+    "Nedarim 52b:8"
+   ],
+   "label": "נדרים מז."
+  },
+  {
+   "ref": "Nedarim 59a:2",
+   "anchors": [
+    "Nedarim 52b:8"
+   ],
+   "label": "נדרים נט."
+  },
+  {
+   "ref": "Mishnah Nedarim 7:6",
+   "anchors": [
+    "Nedarim 52b:8"
+   ],
+   "label": "משנה נדרים ז:ו"
+  },
+  {
+   "ref": "Nedarim 57a:1",
+   "anchors": [
+    "Nedarim 52b:8"
+   ],
+   "label": "נדרים נז."
+  },
+  {
+   "ref": "Mishnah Nedarim 6:3-4",
+   "anchors": [
+    "Nedarim 52b:13"
+   ],
+   "label": "משנה נדרים ו:ג-ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

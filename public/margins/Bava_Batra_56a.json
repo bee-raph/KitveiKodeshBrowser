@@ -1,0 +1,178 @@
+{
+ "ref": "Bava Batra 56a",
+ "scan": {
+  "width": 626.4,
+  "height": 850.5,
+  "left": {
+   "x": 53.1,
+   "end": 110.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      22.4,
+      33.0,
+      45.8,
+      52.9,
+      59.7,
+      66.5,
+      73.4,
+      80.2,
+      87.1,
+      93.9,
+      100.7,
+      107.6,
+      114.4,
+      121.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.4,
+   "end": 593.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      30.0,
+      45.5,
+      52.3,
+      59.2,
+      66.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbath 18:24",
+   "anchors": [
+    "Bava Batra 56a:2"
+   ],
+   "label": "משנה תורה, הלכות שבת יח:כד"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 1:13",
+   "anchors": [
+    "Bava Batra 56a:4"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה א:יג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 275",
+   "anchors": [
+    "Bava Batra 56a:4"
+   ],
+   "label": "טור, חושן משפט רעה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 275:7",
+   "anchors": [
+    "Bava Batra 56a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט רעה:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 1:1",
+   "anchors": [
+    "Bava Batra 56a:8"
+   ],
+   "label": "משנה תורה, הלכות תרומות א:א"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 21:7",
+   "anchors": [
+    "Bava Batra 56a:10"
+   ],
+   "label": "משנה תורה, הלכות עדות כא:ז"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 38",
+   "anchors": [
+    "Bava Batra 56a:10"
+   ],
+   "label": "טור, חושן משפט לח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 34:1-3",
+   "anchors": [
+    "Bava Batra 56a:8"
+   ],
+   "text": "ויעל משה מערבת מואב אל הר נבו ראש הפסגה אשר על פני ירחו ויראהו יהוה את כל הארץ את הגלעד עד דן ואת כל נפתלי ואת ארץ אפרים ומנשה ואת כל ארץ יהודה עד הים האחרון ואת הנגב ואת הככר בקעת ירחו עיר התמרים עד צער",
+   "label": "דברים לד:א-ג"
+  },
+  {
+   "ref": "Genesis 15:18-19",
+   "anchors": [
+    "Bava Batra 56a:9"
+   ],
+   "text": "ביום ההוא כרת יהוה את אברם ברית לאמר לזרעך נתתי את הארץ הזאת מנהר מצרים עד הנהר הגדל נהר פרת את הקיני ואת הקנזי ואת הקדמני",
+   "label": "בראשית טו:יח-יט"
+  },
+  {
+   "ref": "Genesis 15:19",
+   "anchors": [
+    "Bava Batra 56a:9"
+   ],
+   "text": "את הקיני ואת הקנזי ואת הקדמני",
+   "label": "בראשית טו:יט"
+  },
+  {
+   "ref": "Deuteronomy 19:19",
+   "anchors": [
+    "Bava Batra 56a:10"
+   ],
+   "text": "ועשיתם לו כאשר זמם לעשות לאחיו ובערת הרע מקרבך",
+   "label": "דברים יט:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 5,
+   "items": [
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

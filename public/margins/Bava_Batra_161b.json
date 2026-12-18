@@ -1,0 +1,121 @@
+{
+ "ref": "Bava Batra 161b",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 27.2,
+   "end": 83.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.1,
+      49.6,
+      56.7,
+      63.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 511.0,
+   "end": 566.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.4,
+      36.2,
+      50.0,
+      56.8,
+      63.7,
+      70.5,
+      77.5,
+      84.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:8",
+   "anchors": [
+    "Bava Batra 161b:5"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Bava Batra 161b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 44",
+   "anchors": [
+    "Bava Batra 161b:5"
+   ],
+   "label": "טור, חושן משפט מד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 44:5",
+   "anchors": [
+    "Bava Batra 161b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט מד:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 27:3",
+   "anchors": [
+    "Bava Batra 161b:5"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כז:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 44:1",
+   "anchors": [
+    "Bava Batra 161b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט מד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 36a:9",
+   "anchors": [
+    "Bava Batra 161b:3"
+   ],
+   "label": "גיטין לו."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

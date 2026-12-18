@@ -1,0 +1,120 @@
+{
+ "ref": "Chullin 65b",
+ "scan": {
+  "width": 622.6,
+  "height": 853.9,
+  "left": {
+   "x": 42.1,
+   "end": 98.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.9,
+      61.3,
+      68.6,
+      76.0,
+      83.4,
+      90.8,
+      98.2,
+      105.5,
+      112.9,
+      120.3,
+      127.7,
+      135.1,
+      142.4,
+      149.8,
+      157.2,
+      164.6,
+      172.0,
+      179.3,
+      209.4,
+      219.3,
+      226.9,
+      234.4,
+      242.0,
+      249.5,
+      257.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.2,
+   "end": 580.5,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sifra, Shemini, Chapter 5 8",
+   "anchors": [
+    "Chullin 65b:5"
+   ],
+   "label": "ספרא, שמיני, פרק ה ח"
+  },
+  {
+   "ref": "Chullin 59a:7",
+   "anchors": [
+    "Chullin 65b:5"
+   ],
+   "label": "חולין נט."
+  },
+  {
+   "ref": "Tosefta Chullin 3:9",
+   "anchors": [
+    "Chullin 65b:5"
+   ],
+   "label": "תוספתא חולין ג:ט"
+  },
+  {
+   "ref": "Mishnah Chullin 3:7",
+   "anchors": [
+    "Chullin 65b:5"
+   ],
+   "label": "משנה חולין ג:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:22",
+   "anchors": [
+    "Chullin 65b:2"
+   ],
+   "text": "את אלה מהם תאכלו את הארבה למינו ואת הסלעם למינהו ואת החרגל למינהו ואת החגב למינהו",
+   "label": "ויקרא יא:כב"
+  },
+  {
+   "ref": "Joel 1:4",
+   "anchors": [
+    "Chullin 65b:6"
+   ],
+   "text": "יתר הגזם אכל הארבה ויתר הארבה אכל הילק ויתר הילק אכל החסיל",
+   "label": "יואל א:ד"
+  },
+  {
+   "ref": "Deuteronomy 28:42",
+   "anchors": [
+    "Chullin 65b:6"
+   ],
+   "text": "כל עצך ופרי אדמתך יירש הצלצל",
+   "label": "דברים כח:מב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "ref": "Meilah 5a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": {
+   "x": 38.9,
+   "end": 84.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      123.1,
+      130.3,
+      144.8,
+      152.0,
+      217.0,
+      231.4,
+      238.6,
+      253.2,
+      282.0,
+      289.3,
+      296.5,
+      325.4,
+      332.6,
+      347.0,
+      368.7,
+      383.1,
+      397.6,
+      448.2,
+      455.4,
+      469.8,
+      484.3,
+      491.5,
+      505.9,
+      542.0,
+      549.3,
+      563.7,
+      570.9,
+      578.1,
+      599.8,
+      607.0,
+      628.8,
+      636.0,
+      643.2,
+      672.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 538.3,
+   "end": 578.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      57.6,
+      64.9,
+      72.1,
+      79.3,
+      86.5,
+      93.7,
+      108.2,
+      122.6,
+      137.1,
+      158.7,
+      180.5,
+      296.0,
+      303.2,
+      383.2,
+      397.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Zevachim 92a:7",
+   "anchors": [
+    "Meilah 5a:6"
+   ],
+   "label": "זבחים צב."
+  },
+  {
+   "ref": "Mishnah Zevachim 11:2",
+   "anchors": [
+    "Meilah 5a:6"
+   ],
+   "label": "משנה זבחים יא:ב"
+  },
+  {
+   "ref": "Sifra, Tzav, Chapter 6 1",
+   "anchors": [
+    "Meilah 5a:10-11"
+   ],
+   "label": "ספרא א"
+  },
+  {
+   "ref": "Sifra, Tzav, Chapter 7 4",
+   "anchors": [
+    "Meilah 5a:10-11"
+   ],
+   "label": "ספרא ד"
+  },
+  {
+   "ref": "Zevachim 93a:12",
+   "anchors": [
+    "Meilah 5a:10-11"
+   ],
+   "label": "זבחים צג."
+  },
+  {
+   "ref": "Menachot 101b:11",
+   "anchors": [
+    "Meilah 5a:10-11"
+   ],
+   "label": "מנחות קא:"
+  },
+  {
+   "ref": "Sifra, Shemini, Section 10 3",
+   "anchors": [
+    "Meilah 5a:10-12"
+   ],
+   "label": "ספרא, שמיני, פרשה י ג"
+  },
+  {
+   "ref": "Tosefta Zevachim 10:5",
+   "anchors": [
+    "Meilah 5a:10-11"
+   ],
+   "label": "תוספתא זבחים י:ה"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Trespass 3:1",
+   "anchors": [
+    "Meilah 5a:1"
+   ],
+   "label": "משנה תורה, הלכות מעילה ג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 8:3",
+   "anchors": [
+    "Meilah 5a:11"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 8:7",
+   "anchors": [
+    "Meilah 5a:15"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ח:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 6:20",
+   "anchors": [
+    "Meilah 5a:15",
+    "Meilah 5a:11"
+   ],
+   "text": "כל אשר יגע בבשרה יקדש ואשר יזה מדמה על הבגד אשר יזה עליה תכבס במקום קדש",
+   "label": "ויקרא ו:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 15,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "ref": "Ketubot 45a",
+ "scan": {
+  "width": 623.0,
+  "height": 846.0,
+  "left": {
+   "x": 47.2,
+   "end": 103.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      20.9,
+      31.7,
+      44.1,
+      51.3,
+      58.5,
+      65.7,
+      72.9,
+      80.1,
+      87.3,
+      95.4,
+      102.6,
+      109.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.0,
+   "end": 588.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      28.6,
+      44.9,
+      52.1,
+      59.3,
+      66.5,
+      73.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 3:7",
+   "anchors": [
+    "Ketubot 45a:2",
+    "Ketubot 45a:3"
+   ],
+   "label": "משנה תורה, הלכות נערה בתולה ג:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 55",
+   "anchors": [
+    "Ketubot 45a:2",
+    "Ketubot 45a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין נה"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 3:10",
+   "anchors": [
+    "Ketubot 45a:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ג:י"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 3:8",
+   "anchors": [
+    "Ketubot 45a:4"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ג:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 15:10",
+   "anchors": [
+    "Ketubot 45a:6"
+   ],
+   "label": "משנה תורה, הלכות שגגות טו:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Ketubot 1:8",
+   "anchors": [
+    "Ketubot 45a:2"
+   ],
+   "label": "תוספתא כתובות א:ח"
+  },
+  {
+   "ref": "Mishnah Horayot 3:3",
+   "anchors": [
+    "Ketubot 45a:6-7"
+   ],
+   "label": "משנה הוריות ג:ג"
+  },
+  {
+   "ref": "Horayot 10a:5",
+   "anchors": [
+    "Ketubot 45a:6-7"
+   ],
+   "label": "הוריות י."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 22:19",
+   "anchors": [
+    "Ketubot 45a:2"
+   ],
+   "text": "וענשו אתו מאה כסף ונתנו לאבי הנערה כי הוציא שם רע על בתולת ישראל ולו תהיה לאשה לא יוכל לשלחה כל ימיו",
+   "label": "דברים כב:יט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "ref": "Gittin 67a",
+ "scan": {
+  "width": 630.6,
+  "height": 851.8,
+  "left": {
+   "x": 51.9,
+   "end": 108.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.8,
+      46.5,
+      60.2,
+      67.8,
+      75.3,
+      82.9,
+      90.4,
+      97.9,
+      105.8,
+      113.4,
+      120.9,
+      128.5,
+      155.9,
+      166.0,
+      173.4,
+      181.1,
+      188.1,
+      195.4,
+      202.8,
+      210.2,
+      217.5,
+      224.9,
+      232.2,
+      240.0,
+      247.0,
+      254.3,
+      261.7,
+      269.1,
+      276.4,
+      283.8,
+      291.1,
+      298.5,
+      305.9,
+      313.2,
+      320.6,
+      327.9,
+      335.3,
+      342.7,
+      350.0,
+      361.7,
+      369.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.9,
+   "end": 590.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.7,
+      60.1,
+      67.6,
+      75.1,
+      82.7,
+      90.2,
+      97.8,
+      105.3,
+      112.8,
+      120.4,
+      127.9,
+      135.5,
+      143.0,
+      150.6,
+      158.1,
+      165.6,
+      173.2,
+      180.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 2:6",
+   "anchors": [
+    "Gittin 67a:5",
+    "Gittin 67a:10",
+    "Gittin 67a:13"
+   ],
+   "label": "משנה תורה, הלכות גירושין ב:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 67a:5",
+    "Gittin 67a:10",
+    "Gittin 67a:13"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 120",
+   "anchors": [
+    "Gittin 67a:5",
+    "Gittin 67a:10",
+    "Gittin 67a:13"
+   ],
+   "label": "טור, אבן העזר קכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 120:4",
+   "anchors": [
+    "Gittin 67a:5",
+    "Gittin 67a:10",
+    "Gittin 67a:13"
+   ],
+   "label": "שולחן ערוך, אבן העזר קכ:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chullin 18b:2",
+   "anchors": [
+    "Gittin 67a:5"
+   ],
+   "label": "חולין יח:"
+  },
+  {
+   "ref": "Yevamot 25b:12",
+   "anchors": [
+    "Gittin 67a:12"
+   ],
+   "label": "יבמות כה:"
+  },
+  {
+   "ref": "Tosefta Yevamot 4:6",
+   "anchors": [
+    "Gittin 67a:12"
+   ],
+   "label": "תוספתא יבמות ד:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

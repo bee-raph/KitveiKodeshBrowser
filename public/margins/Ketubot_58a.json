@@ -1,0 +1,170 @@
+{
+ "ref": "Ketubot 58a",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 56.2,
+   "end": 112.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.6,
+      37.4,
+      50.0,
+      57.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 540.5,
+   "end": 596.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.1,
+      50.2,
+      57.4,
+      64.6,
+      71.8,
+      79.0,
+      86.2,
+      93.4,
+      101.5,
+      108.8,
+      116.0,
+      123.4,
+      130.6,
+      137.8,
+      145.0,
+      152.2,
+      159.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      186.2,
+      196.3,
+      203.7,
+      211.1,
+      218.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 12:13",
+   "anchors": [
+    "Ketubot 58a:5"
+   ],
+   "label": "משנה תורה, הלכות אישות יב:יג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Eruvin 65a:9",
+   "anchors": [
+    "Ketubot 58a:2"
+   ],
+   "label": "עירובין סה."
+  },
+  {
+   "ref": "Pesachim 23b:7",
+   "anchors": [
+    "Ketubot 58a:2"
+   ],
+   "label": "פסחים כג:"
+  },
+  {
+   "ref": "Mishnah Ketubot 5:2",
+   "anchors": [
+    "Ketubot 58a:5"
+   ],
+   "label": "משנה כתובות ה:ב"
+  },
+  {
+   "ref": "Tosefta Ketubot 5:1",
+   "anchors": [
+    "Ketubot 58a:5"
+   ],
+   "label": "תוספתא כתובות ה:א"
+  },
+  {
+   "ref": "Horayot 13b:11",
+   "anchors": [
+    "Ketubot 58a:6"
+   ],
+   "label": "הוריות יג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 22:11",
+   "anchors": [
+    "Ketubot 58a:8"
+   ],
+   "text": "וכהן כי יקנה נפש קנין כספו הוא יאכל בו ויליד ביתו הם יאכלו בלחמו",
+   "label": "ויקרא כב:יא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "ref": "Sotah 2b",
+ "scan": {
+  "width": 626.2,
+  "height": 852.3,
+  "left": {
+   "x": 49.9,
+   "end": 106.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.2,
+      56.3,
+      63.8,
+      72.1,
+      79.7,
+      87.2,
+      94.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      121.5,
+      131.9,
+      139.3,
+      146.6,
+      154.0,
+      161.4,
+      169.3,
+      176.7,
+      184.1,
+      191.5,
+      198.8,
+      206.2,
+      213.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.2,
+   "end": 589.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      40.7,
+      56.3,
+      64.4,
+      71.9,
+      79.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Tur, Even HaEzer 178",
+   "anchors": [
+    "Sotah 2b:27"
+   ],
+   "label": "טור, אבן העזר קעח"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 178:7",
+   "anchors": [
+    "Sotah 2b:27"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעח:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 93b:14",
+   "anchors": [
+    "Sotah 2b:1"
+   ],
+   "label": "מנחות צג:"
+  },
+  {
+   "ref": "Sanhedrin 30a:27-29",
+   "anchors": [
+    "Sotah 2b:1-2"
+   ],
+   "label": "סנהדרין ל."
+  },
+  {
+   "ref": "Sifrei Bamidbar 160:11",
+   "anchors": [
+    "Sotah 2b:1"
+   ],
+   "label": "ספרי במדבר קס:יא"
+  },
+  {
+   "ref": "Sotah 3b:20-21",
+   "anchors": [
+    "Sotah 2b:10-12"
+   ],
+   "label": "סוטה ג:"
+  },
+  {
+   "ref": "Yoma 39a:11",
+   "anchors": [
+    "Sotah 2b:18"
+   ],
+   "label": "יומא לט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 19:15",
+   "anchors": [
+    "Sotah 2b:1",
+    "Sotah 2b:3",
+    "Sotah 2b:6"
+   ],
+   "text": "לא יקום עד אחד באיש לכל עון ולכל חטאת בכל חטא אשר יחטא על פי שני עדים או על פי שלשה עדים יקום דבר",
+   "label": "דברים יט:טו"
+  },
+  {
+   "ref": "Numbers 5:13",
+   "anchors": [
+    "Sotah 2b:2",
+    "Sotah 2b:10",
+    "Sotah 2b:12",
+    "Sotah 2b:21",
+    "Sotah 2b:8"
+   ],
+   "text": "ושכב איש אתה שכבת זרע ונעלם מעיני אישה ונסתרה והיא נטמאה ועד אין בה והוא לא נתפשה",
+   "label": "במדבר ה:יג"
+  },
+  {
+   "ref": "Deuteronomy 24:1",
+   "anchors": [
+    "Sotah 2b:6"
+   ],
+   "text": "כי יקח איש אשה ובעלה והיה אם לא תמצא חן בעיניו כי מצא בה ערות דבר וכתב לה ספר כריתת ונתן בידה ושלחה מביתו",
+   "label": "דברים כד:א"
+  },
+  {
+   "ref": "Numbers 5:14",
+   "anchors": [
+    "Sotah 2b:13",
+    "Sotah 2b:20"
+   ],
+   "text": "ועבר עליו רוח קנאה וקנא את אשתו והוא נטמאה או עבר עליו רוח קנאה וקנא את אשתו והיא לא נטמאה",
+   "label": "במדבר ה:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 27,
+   "word": 4,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 2,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 8,
+   "word": 9,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 12,
+   "word": 8,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "6",
+   "segment": 13,
+   "word": 5,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "7",
+   "segment": 20,
+   "word": 8,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "8",
+   "segment": 21,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

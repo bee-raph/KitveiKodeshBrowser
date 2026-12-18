@@ -1,0 +1,222 @@
+{
+ "ref": "Sanhedrin 75a",
+ "scan": {
+  "width": 624.2,
+  "height": 852.8,
+  "left": {
+   "x": 55.6,
+   "end": 111.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      44.1,
+      54.8,
+      68.3,
+      75.4,
+      83.6,
+      91.1,
+      100.0,
+      103.6,
+      111.0,
+      118.4,
+      125.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.8,
+   "end": 595.7,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      146.2,
+      154.9,
+      162.3,
+      169.5,
+      176.9,
+      184.1,
+      191.3,
+      198.5,
+      205.7,
+      213.6,
+      220.7,
+      228.0,
+      235.2,
+      242.4,
+      425.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Foundations of the Torah 5:9",
+   "anchors": [
+    "Sanhedrin 75a:2",
+    "Sanhedrin 75a:3",
+    "Sanhedrin 75a:4"
+   ],
+   "label": "משנה תורה, הלכות יסודי התורה ה:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 1:5",
+   "anchors": [
+    "Sanhedrin 75a:7"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה א:ה"
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 15:11",
+   "anchors": [
+    "Sanhedrin 75a:7"
+   ],
+   "label": "משנה תורה, הלכות סנהדרין והעונשין המסורין להם טו:יא"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 112",
+   "anchors": [
+    "Sanhedrin 75a:7"
+   ],
+   "label": "ספר מצוות גדול, עשין קיב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sifra, Kedoshim, Chapter 10 13-14",
+   "anchors": [
+    "Sanhedrin 75a:15-17"
+   ],
+   "label": "ספרא יג-יד"
+  },
+  {
+   "ref": "Yevamot 2a:2",
+   "anchors": [
+    "Sanhedrin 75a:16"
+   ],
+   "label": "יבמות ב."
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeChovah, Section 1 9",
+   "anchors": [
+    "Sanhedrin 75a:16"
+   ],
+   "label": "ספרא, ויקרא דבורא דחובה, פרשה א ט"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Proverbs 9:17",
+   "anchors": [
+    "Sanhedrin 75a:5"
+   ],
+   "text": "מים גנובים ימתקו ולחם סתרים ינעם",
+   "label": "משלי ט:יז"
+  },
+  {
+   "ref": "Leviticus 20:14",
+   "anchors": [
+    "Sanhedrin 75a:15",
+    "Sanhedrin 75a:16"
+   ],
+   "text": "ואיש אשר יקח את אשה ואת אמה זמה הוא באש ישרפו אתו ואתהן ולא תהיה זמה בתוככם",
+   "label": "ויקרא כ:יד"
+  },
+  {
+   "ref": "Leviticus 18:17",
+   "anchors": [
+    "Sanhedrin 75a:16"
+   ],
+   "text": "ערות אשה ובתה לא תגלה את בת בנה ואת בת בתה לא תקח לגלות ערותה שארה הנה זמה הוא",
+   "label": "ויקרא יח:יז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 24,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 21,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 15,
+   "word": 4,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

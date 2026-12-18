@@ -1,0 +1,243 @@
+{
+ "ref": "Chullin 114b",
+ "scan": {
+  "width": 623.0,
+  "height": 849.1,
+  "left": {
+   "x": 40.9,
+   "end": 100.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.9,
+      56.5,
+      63.9,
+      71.3,
+      78.6,
+      86.4,
+      94.1,
+      101.5,
+      108.9,
+      116.3,
+      123.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      153.1,
+      163.4,
+      171.2,
+      178.7,
+      186.1,
+      193.5,
+      200.9,
+      208.2,
+      215.6,
+      222.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 583.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.6,
+      44.6,
+      56.3,
+      63.7,
+      71.1,
+      78.5,
+      85.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Avodah Zarah 66a:10",
+   "anchors": [
+    "Chullin 114b:9"
+   ],
+   "label": "עבודה זרה סו."
+  },
+  {
+   "ref": "Bava Kamma 41a:20-22",
+   "anchors": [
+    "Chullin 114b:10"
+   ],
+   "label": "בבא קמא מא."
+  },
+  {
+   "ref": "Pesachim 21b:6",
+   "anchors": [
+    "Chullin 114b:10"
+   ],
+   "label": "פסחים כא:"
+  },
+  {
+   "ref": "Avodah Zarah 20a:5",
+   "anchors": [
+    "Chullin 114b:11"
+   ],
+   "label": "עבודה זרה כ."
+  },
+  {
+   "ref": "Otzar Midrashim, Midrash Shnei Ketuvim 1:6",
+   "anchors": [
+    "Chullin 114b:13"
+   ],
+   "label": "אוצר מדרשים, מדרש שני כתובים א:ו"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 8:15",
+   "anchors": [
+    "Chullin 114b:10"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ח:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 139",
+   "anchors": [
+    "Chullin 114b:10"
+   ],
+   "label": "ספר מצוות גדול, לאוין קלט"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 10:4",
+   "anchors": [
+    "Chullin 114b:12"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים י:ד"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 19:19",
+   "anchors": [
+    "Chullin 114b:7"
+   ],
+   "text": "את חקתי תשמרו בהמתך לא תרביע כלאים שדך לא תזרע כלאים ובגד כלאים שעטנז לא יעלה עליך",
+   "label": "ויקרא יט:יט"
+  },
+  {
+   "ref": "Deuteronomy 14:3",
+   "anchors": [
+    "Chullin 114b:9"
+   ],
+   "text": "לא תאכל כל תועבה",
+   "label": "דברים יד:ג"
+  },
+  {
+   "ref": "Deuteronomy 14:21",
+   "anchors": [
+    "Chullin 114b:11",
+    "Chullin 114b:10"
+   ],
+   "text": "לא תאכלו כל נבלה לגר אשר בשעריך תתננה ואכלה או מכר לנכרי כי עם קדוש אתה ליהוה אלהיך לא תבשל גדי בחלב אמו",
+   "label": "דברים יד:כא"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 24,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 9,
+   "word": 9,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 19,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 1,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

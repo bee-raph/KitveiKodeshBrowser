@@ -1,0 +1,228 @@
+{
+ "ref": "Ketubot 93b",
+ "scan": {
+  "width": 626.0,
+  "height": 851.4,
+  "left": {
+   "x": 36.9,
+   "end": 93.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.6,
+      50.5,
+      57.9,
+      65.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.9,
+   "end": 576.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.0,
+      50.0,
+      57.2,
+      64.4,
+      72.5,
+      79.7,
+      86.9,
+      94.1,
+      101.7,
+      108.9,
+      116.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Agents and Partners 4:3",
+   "anchors": [
+    "Ketubot 93b:1",
+    "Ketubot 93b:2",
+    "Ketubot 93b:9"
+   ],
+   "label": "משנה תורה, הלכות שלוחין ושותפין ד:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Ketubot 93b:1",
+    "Ketubot 93b:2",
+    "Ketubot 93b:9"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 176",
+   "anchors": [
+    "Ketubot 93b:1",
+    "Ketubot 93b:2",
+    "Ketubot 93b:9"
+   ],
+   "label": "טור, חושן משפט קעו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 176:5",
+   "anchors": [
+    "Ketubot 93b:1",
+    "Ketubot 93b:2",
+    "Ketubot 93b:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט קעו:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 17:1",
+   "anchors": [
+    "Ketubot 93b:10"
+   ],
+   "label": "משנה תורה, הלכות אישות יז:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 93b:10"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 96",
+   "anchors": [
+    "Ketubot 93b:10",
+    "Ketubot 93b:11"
+   ],
+   "label": "טור, אבן העזר צו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 96:16",
+   "anchors": [
+    "Ketubot 93b:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר צו:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 17:3",
+   "anchors": [
+    "Ketubot 93b:11"
+   ],
+   "label": "משנה תורה, הלכות אישות יז:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 96:7",
+   "anchors": [
+    "Ketubot 93b:11"
+   ],
+   "label": "שולחן ערוך, אבן העזר צו:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Ketubot 10:5",
+   "anchors": [
+    "Ketubot 93b:4"
+   ],
+   "label": "תוספתא כתובות י:ה"
+  },
+  {
+   "ref": "Mishnah Ketubot 10:4",
+   "anchors": [
+    "Ketubot 93b:7"
+   ],
+   "label": "משנה כתובות י:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 24,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    6,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

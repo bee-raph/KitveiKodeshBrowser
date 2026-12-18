@@ -1,0 +1,141 @@
+{
+ "ref": "Niddah 30a",
+ "scan": {
+  "width": 588.8,
+  "height": 850.7,
+  "left": {
+   "x": 56.9,
+   "end": 119.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.1,
+      44.8,
+      54.4,
+      61.6,
+      68.7,
+      76.1,
+      90.8,
+      180.5,
+      239.8,
+      478.2,
+      600.1,
+      609.8,
+      653.5,
+      664.7,
+      674.5,
+      684.5,
+      694.2,
+      715.5,
+      734.7,
+      742.8,
+      749.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 522.9,
+   "end": 581.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.4,
+      119.3,
+      129.3,
+      138.7,
+      160.0,
+      169.5,
+      180.6,
+      191.1,
+      200.4,
+      222.2,
+      231.5,
+      252.7,
+      262.0,
+      272.5,
+      283.2,
+      292.5,
+      339.8,
+      411.1,
+      432.9,
+      439.5,
+      481.6,
+      535.7,
+      542.4,
+      549.9,
+      556.9,
+      564.1,
+      571.1,
+      578.3,
+      585.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 10:2",
+   "anchors": [
+    "Niddah 30a:18"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה י:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 111",
+   "anchors": [
+    "Niddah 30a:18"
+   ],
+   "label": "ספר מצוות גדול, לאוין קיא"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 194",
+   "anchors": [
+    "Niddah 30a:18"
+   ],
+   "label": "טור, יורה דעה קצד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 194:2",
+   "anchors": [
+    "Niddah 30a:18"
+   ],
+   "label": "שולחן ערוך, יורה דעה קצד:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 10:1",
+   "anchors": [
+    "Niddah 30a:19"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה י:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

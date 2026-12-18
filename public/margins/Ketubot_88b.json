@@ -1,0 +1,250 @@
+{
+ "ref": "Ketubot 88b",
+ "scan": {
+  "width": 626.6,
+  "height": 850.7,
+  "left": {
+   "x": 40.1,
+   "end": 102.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.8,
+      51.2,
+      58.4,
+      65.6,
+      72.8,
+      80.0,
+      87.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 590.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      38.6,
+      51.3,
+      58.5,
+      65.7,
+      73.7,
+      80.9,
+      88.1,
+      95.3,
+      102.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Inheritances 11:5",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "משנה תורה, הלכות נחלות יא:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 290",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "טור, חושן משפט רצ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 290:16",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט רצ:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:28",
+   "anchors": [
+    "Ketubot 88b:12"
+   ],
+   "label": "משנה תורה, הלכות אישות טז:כח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Ketubot 88b:12"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 100",
+   "anchors": [
+    "Ketubot 88b:12"
+   ],
+   "label": "טור, אבן העזר ק"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:12",
+   "anchors": [
+    "Ketubot 88b:12"
+   ],
+   "label": "שולחן ערוך, אבן העזר ק:יב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Ketubot 13:1",
+   "anchors": [
+    "Ketubot 88b:1-2"
+   ],
+   "label": "משנה כתובות יג:א"
+  },
+  {
+   "ref": "Ketubot 107a:6",
+   "anchors": [
+    "Ketubot 88b:1-2"
+   ],
+   "label": "כתובות קז."
+  },
+  {
+   "ref": "Ketubot 104b:19-105a:1",
+   "anchors": [
+    "Ketubot 88b:1-2"
+   ],
+   "label": "כתובות קד:"
+  },
+  {
+   "ref": "Ketubot 86b:14-16",
+   "anchors": [
+    "Ketubot 88b:4"
+   ],
+   "label": "כתובות פו:"
+  },
+  {
+   "ref": "Mishnah Ketubot 9:6",
+   "anchors": [
+    "Ketubot 88b:4"
+   ],
+   "label": "משנה כתובות ט:ו"
+  },
+  {
+   "ref": "Gittin 52b:9",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "גיטין נב:"
+  },
+  {
+   "ref": "Mishnah Gittin 5:4",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "משנה גיטין ה:ד"
+  },
+  {
+   "ref": "Gittin 52a:2",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "גיטין נב."
+  },
+  {
+   "ref": "Tosefta Bava Batra 8:3",
+   "anchors": [
+    "Ketubot 88b:5"
+   ],
+   "label": "תוספתא בבא בתרא ח:ג"
+  },
+  {
+   "ref": "Ketubot 86b:12",
+   "anchors": [
+    "Ketubot 88b:8"
+   ],
+   "label": "כתובות פו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

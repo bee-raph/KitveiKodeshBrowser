@@ -1,0 +1,246 @@
+{
+ "ref": "Zevachim 5b",
+ "scan": {
+  "width": 630.9,
+  "height": 852.2,
+  "left": {
+   "x": 45.6,
+   "end": 114.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      54.1,
+      60.7,
+      67.4,
+      74.0,
+      80.6,
+      87.3
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      111.7,
+      122.3,
+      129.1,
+      135.9,
+      142.8,
+      149.8,
+      156.6,
+      163.4,
+      170.2,
+      177.1,
+      183.9,
+      190.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 516.7,
+   "end": 584.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.4,
+      39.7,
+      54.1,
+      60.9,
+      67.5,
+      74.5,
+      81.2,
+      87.8,
+      94.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:15",
+   "anchors": [
+    "Zevachim 5b:13"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:3",
+   "anchors": [
+    "Zevachim 5b:18"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 14:2",
+   "anchors": [
+    "Zevachim 5b:18"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יד:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 1:5",
+   "anchors": [
+    "Zevachim 5b:19"
+   ],
+   "label": "משנה תורה, הלכות תמורה א:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 4a:17",
+   "anchors": [
+    "Zevachim 5b:11-12"
+   ],
+   "label": "מנחות ד."
+  },
+  {
+   "ref": "Zevachim 12b:11-12",
+   "anchors": [
+    "Zevachim 5b:11-12"
+   ],
+   "label": "זבחים יב:"
+  },
+  {
+   "ref": "Zevachim 10b:4",
+   "anchors": [
+    "Zevachim 5b:12"
+   ],
+   "label": "זבחים י:"
+  },
+  {
+   "ref": "Zevachim 7b:24",
+   "anchors": [
+    "Zevachim 5b:12"
+   ],
+   "label": "זבחים ז:"
+  },
+  {
+   "ref": "Temurah 18a:5-6",
+   "anchors": [
+    "Zevachim 5b:13-14"
+   ],
+   "label": "תמורה יח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 7:37",
+   "anchors": [
+    "Zevachim 5b:4"
+   ],
+   "text": "זאת התורה לעלה למנחה ולחטאת ולאשם ולמלואים ולזבח השלמים",
+   "label": "ויקרא ז:לז"
+  },
+  {
+   "ref": "Leviticus 4:33",
+   "anchors": [
+    "Zevachim 5b:6"
+   ],
+   "text": "וסמך את ידו על ראש החטאת ושחט אתה לחטאת במקום אשר ישחט את העלה",
+   "label": "ויקרא ד:לג"
+  },
+  {
+   "ref": "Leviticus 4:24",
+   "anchors": [
+    "Zevachim 5b:10"
+   ],
+   "text": "וסמך ידו על ראש השעיר ושחט אתו במקום אשר ישחט את העלה לפני יהוה חטאת הוא",
+   "label": "ויקרא ד:כד"
+  },
+  {
+   "ref": "Leviticus 7:5",
+   "anchors": [
+    "Zevachim 5b:11"
+   ],
+   "text": "והקטיר אתם הכהן המזבחה אשה ליהוה אשם הוא",
+   "label": "ויקרא ז:ה"
+  },
+  {
+   "ref": "Leviticus 2:1",
+   "anchors": [
+    "Zevachim 5b:18"
+   ],
+   "text": "ונפש כי תקריב קרבן מנחה ליהוה סלת יהיה קרבנו ויצק עליה שמן ונתן עליה לבנה",
+   "label": "ויקרא ב:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

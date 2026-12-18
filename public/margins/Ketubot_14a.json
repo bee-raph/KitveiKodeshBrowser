@@ -1,0 +1,250 @@
+{
+ "ref": "Ketubot 14a",
+ "scan": {
+  "width": 632.0,
+  "height": 851.1,
+  "left": {
+   "x": 48.5,
+   "end": 105.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      33.1,
+      43.7,
+      56.0,
+      63.2,
+      70.4,
+      77.5,
+      84.7,
+      91.9,
+      99.1,
+      107.2,
+      114.3,
+      121.5,
+      128.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.8,
+   "end": 587.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.6,
+      56.0,
+      63.2,
+      70.4,
+      77.5,
+      84.7,
+      91.9,
+      99.1,
+      106.3,
+      113.4,
+      120.6,
+      127.8,
+      135.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 15:11",
+   "anchors": [
+    "Ketubot 14a:2",
+    "Ketubot 14a:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה טו:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 18:13",
+   "anchors": [
+    "Ketubot 14a:2",
+    "Ketubot 14a:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יח:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 18:14",
+   "anchors": [
+    "Ketubot 14a:2",
+    "Ketubot 14a:3"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יח:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 121",
+   "anchors": [
+    "Ketubot 14a:2",
+    "Ketubot 14a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קכא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 6",
+   "anchors": [
+    "Ketubot 14a:2",
+    "Ketubot 14a:3",
+    "Ketubot 14a:4",
+    "Ketubot 14a:6",
+    "Ketubot 14a:10"
+   ],
+   "label": "טור, אבן העזר ו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 6:17",
+   "anchors": [
+    "Ketubot 14a:2",
+    "Ketubot 14a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר ו:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 19:9",
+   "anchors": [
+    "Ketubot 14a:4",
+    "Ketubot 14a:6",
+    "Ketubot 14a:10"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה יט:ט"
+  },
+  {
+   "ref": "Tur, Even HaEzer 2",
+   "anchors": [
+    "Ketubot 14a:4",
+    "Ketubot 14a:6",
+    "Ketubot 14a:10"
+   ],
+   "label": "טור, אבן העזר ב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 2:5",
+   "anchors": [
+    "Ketubot 14a:4",
+    "Ketubot 14a:6",
+    "Ketubot 14a:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר ב:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Eduyot 8:3-4",
+   "anchors": [
+    "Ketubot 14a:6-7"
+   ],
+   "label": "משנה עדיות ח:ג-ד"
+  },
+  {
+   "ref": "Bava Batra 137a:3-4",
+   "anchors": [
+    "Ketubot 14a:6"
+   ],
+   "label": "בבא בתרא קלז."
+  },
+  {
+   "ref": "Tosefta Kiddushin 5:3",
+   "anchors": [
+    "Ketubot 14a:10-14b:2"
+   ],
+   "label": "תוספתא קידושין ה:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 18,
+   "items": [
+    4,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    4,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

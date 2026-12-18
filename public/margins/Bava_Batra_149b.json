@@ -1,0 +1,220 @@
+{
+ "ref": "Bava Batra 149b",
+ "scan": {
+  "width": 627.3,
+  "height": 851.0,
+  "left": {
+   "x": 36.4,
+   "end": 95.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.0,
+      54.8,
+      61.6,
+      68.4,
+      75.3,
+      82.1,
+      89.0,
+      95.8,
+      102.6,
+      109.5,
+      116.3,
+      123.2,
+      130.0,
+      136.8,
+      143.7,
+      150.5,
+      157.4,
+      164.2,
+      171.0,
+      177.9,
+      184.7,
+      191.6,
+      198.4,
+      205.2,
+      212.1,
+      218.9,
+      225.8,
+      232.6,
+      239.4,
+      246.5,
+      253.3,
+      260.1,
+      267.0,
+      273.8,
+      280.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.2,
+   "end": 578.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      41.1,
+      54.8,
+      61.6,
+      68.4,
+      75.6,
+      82.5,
+      89.3,
+      96.2,
+      103.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 8:15",
+   "anchors": [
+    "Bava Batra 149b:2",
+    "Bava Batra 149b:3"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ח:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 149b:2",
+    "Bava Batra 149b:3"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 250",
+   "anchors": [
+    "Bava Batra 149b:2",
+    "Bava Batra 149b:3"
+   ],
+   "label": "טור, חושן משפט רנ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 250:4",
+   "anchors": [
+    "Bava Batra 149b:2",
+    "Bava Batra 149b:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רנ:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 7:1",
+   "anchors": [
+    "Bava Batra 149b:4"
+   ],
+   "label": "משנה תורה, הלכות עבדים ז:א"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 87",
+   "anchors": [
+    "Bava Batra 149b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין פז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 267",
+   "anchors": [
+    "Bava Batra 149b:4"
+   ],
+   "label": "טור, יורה דעה רסז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:57",
+   "anchors": [
+    "Bava Batra 149b:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רסז:נז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 8b:11-9a:2",
+   "anchors": [
+    "Bava Batra 149b:4-150a:1"
+   ],
+   "label": "גיטין ח:"
+  },
+  {
+   "ref": "Tosefta Peah 1:16",
+   "anchors": [
+    "Bava Batra 149b:4"
+   ],
+   "label": "תוספתא פאה א:טז"
+  },
+  {
+   "ref": "Mishnah Peah 3:8",
+   "anchors": [
+    "Bava Batra 149b:4"
+   ],
+   "label": "משנה פאה ג:ח"
+  },
+  {
+   "ref": "Gittin 42a:14",
+   "anchors": [
+    "Bava Batra 149b:4"
+   ],
+   "label": "גיטין מב."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 14,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 11,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

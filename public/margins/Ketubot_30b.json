@@ -1,0 +1,211 @@
+{
+ "ref": "Ketubot 30b",
+ "scan": {
+  "width": 629.6,
+  "height": 850.9,
+  "left": {
+   "x": 46.6,
+   "end": 102.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.2,
+      52.3,
+      59.5,
+      66.7,
+      73.9,
+      81.1,
+      88.3,
+      95.5,
+      102.7,
+      109.9,
+      117.1,
+      124.3,
+      131.5,
+      138.7,
+      145.9,
+      153.1,
+      160.3,
+      167.5,
+      174.7,
+      181.9,
+      189.1,
+      196.3,
+      203.5,
+      210.7,
+      217.9,
+      225.1,
+      232.3,
+      239.5,
+      246.7,
+      253.9,
+      261.1,
+      268.3,
+      275.5,
+      282.7,
+      289.9,
+      297.1,
+      304.3,
+      311.5,
+      318.7,
+      325.9,
+      333.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      363.9,
+      374.3,
+      381.5,
+      388.7,
+      395.9,
+      403.1,
+      410.3,
+      417.5,
+      424.7,
+      431.9,
+      439.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.1,
+   "end": 585.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.2,
+      52.1,
+      59.5,
+      66.9,
+      74.2,
+      81.6,
+      89.0,
+      96.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 6:6",
+   "anchors": [
+    "Ketubot 30b:3"
+   ],
+   "label": "משנה תורה, הלכות תרומות ו:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 226",
+   "anchors": [
+    "Ketubot 30b:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רכו"
+  },
+  {
+   "ref": "Mishneh Torah, Theft 2:4",
+   "anchors": [
+    "Ketubot 30b:4"
+   ],
+   "label": "משנה תורה, הלכות גניבה ב:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 71",
+   "anchors": [
+    "Ketubot 30b:4"
+   ],
+   "label": "ספר מצוות גדול, עשין עא"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 350",
+   "anchors": [
+    "Ketubot 30b:4"
+   ],
+   "label": "טור, חושן משפט שנ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 350:1",
+   "anchors": [
+    "Ketubot 30b:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט שנ:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 20:4",
+   "anchors": [
+    "Ketubot 30b:2"
+   ],
+   "text": "ואם העלם יעלימו עם הארץ את עיניהם מן האיש ההוא בתתו מזרעו למלך לבלתי המית אתו",
+   "label": "ויקרא כ:ד"
+  },
+  {
+   "ref": "Leviticus 20:5",
+   "anchors": [
+    "Ketubot 30b:2"
+   ],
+   "text": "ושמתי אני את פני באיש ההוא ובמשפחתו והכרתי אתו ואת כל הזנים אחריו לזנות אחרי המלך מקרב עמם",
+   "label": "ויקרא כ:ה"
+  },
+  {
+   "ref": "Leviticus 22:9",
+   "anchors": [
+    "Ketubot 30b:3"
+   ],
+   "text": "ושמרו את משמרתי ולא ישאו עליו חטא ומתו בו כי יחללהו אני יהוה מקדשם",
+   "label": "ויקרא כב:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 11,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 2,
+   "word": 21,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "ref": "Nedarim 91a",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 47.3,
+   "end": 115.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.5,
+      41.6,
+      55.1,
+      62.4,
+      69.8,
+      77.2,
+      84.6,
+      92.9,
+      100.2,
+      107.6,
+      115.0,
+      122.4,
+      129.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.2,
+   "end": 586.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.9,
+      55.1,
+      62.6,
+      70.2,
+      77.7,
+      85.3,
+      92.9,
+      100.6,
+      108.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 24:18",
+   "anchors": [
+    "Nedarim 91a:2"
+   ],
+   "label": "משנה תורה, הלכות אישות כד:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 24:22",
+   "anchors": [
+    "Nedarim 91a:2"
+   ],
+   "label": "משנה תורה, הלכות אישות כד:כב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Nedarim 91a:2",
+    "Nedarim 91a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 115",
+   "anchors": [
+    "Nedarim 91a:2"
+   ],
+   "label": "טור, אבן העזר קטו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 115:6",
+   "anchors": [
+    "Nedarim 91a:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קטו:ו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 175",
+   "anchors": [
+    "Nedarim 91a:2"
+   ],
+   "label": "טור, אבן העזר קעה"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 175:9",
+   "anchors": [
+    "Nedarim 91a:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעה:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 12:4",
+   "anchors": [
+    "Nedarim 91a:3"
+   ],
+   "label": "משנה תורה, הלכות גירושין יב:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 4:13",
+   "anchors": [
+    "Nedarim 91a:3"
+   ],
+   "label": "משנה תורה, הלכות אישות ד:יג"
+  },
+  {
+   "ref": "Tur, Even HaEzer 17",
+   "anchors": [
+    "Nedarim 91a:3"
+   ],
+   "label": "טור, אבן העזר יז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 17:2",
+   "anchors": [
+    "Nedarim 91a:3"
+   ],
+   "label": "שולחן ערוך, אבן העזר יז:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

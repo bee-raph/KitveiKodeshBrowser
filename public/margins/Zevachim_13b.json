@@ -1,0 +1,210 @@
+{
+ "ref": "Zevachim 13b",
+ "scan": {
+  "width": 624.8,
+  "height": 852.3,
+  "left": {
+   "x": 42.3,
+   "end": 105.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.0,
+      52.6,
+      59.8,
+      66.6,
+      73.5,
+      80.3,
+      87.2,
+      94.0,
+      100.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.3,
+   "end": 582.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.3,
+      38.3,
+      52.6,
+      59.4,
+      66.3,
+      73.1,
+      79.9
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      104.2,
+      114.5,
+      121.2,
+      127.8,
+      134.5,
+      141.2,
+      148.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 13:2",
+   "anchors": [
+    "Zevachim 13b:4"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יג:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 17:6",
+   "anchors": [
+    "Zevachim 13b:4"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יז:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 13:7",
+   "anchors": [
+    "Zevachim 13b:4"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יג:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 17:3",
+   "anchors": [
+    "Zevachim 13b:5"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יז:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 13:6",
+   "anchors": [
+    "Zevachim 13b:15"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יג:ו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Menachot 14a:11",
+   "anchors": [
+    "Zevachim 13b:1-2"
+   ],
+   "label": "מנחות יד."
+  },
+  {
+   "ref": "Zevachim 10a:9-10",
+   "anchors": [
+    "Zevachim 13b:12"
+   ],
+   "label": "זבחים י."
+  },
+  {
+   "ref": "Menachot 13b:9-12",
+   "anchors": [
+    "Zevachim 13b:15-18"
+   ],
+   "label": "מנחות יג:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 7:18",
+   "anchors": [
+    "Zevachim 13b:3",
+    "Zevachim 13b:6"
+   ],
+   "text": "ואם האכל יאכל מבשר זבח שלמיו ביום השלישי לא ירצה המקריב אתו לא יחשב לו פגול יהיה והנפש האכלת ממנו עונה תשא",
+   "label": "ויקרא ז:יח"
+  },
+  {
+   "ref": "Leviticus 4:6",
+   "anchors": [
+    "Zevachim 13b:5"
+   ],
+   "text": "וטבל הכהן את אצבעו בדם והזה מן הדם שבע פעמים לפני יהוה את פני פרכת הקדש",
+   "label": "ויקרא ד:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

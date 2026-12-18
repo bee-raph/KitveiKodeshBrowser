@@ -1,0 +1,196 @@
+{
+ "ref": "Bava Batra 46a",
+ "scan": {
+  "width": 626.4,
+  "height": 852.5,
+  "left": {
+   "x": 44.6,
+   "end": 107.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.7,
+      37.3,
+      50.9,
+      57.7,
+      64.5,
+      71.7,
+      78.6,
+      85.4,
+      92.3,
+      99.1,
+      105.9,
+      112.8,
+      119.6,
+      126.5,
+      133.3,
+      140.1,
+      147.0,
+      153.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.1,
+   "end": 584.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.4,
+      50.7,
+      57.5,
+      64.4,
+      71.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 9:2",
+   "anchors": [
+    "Bava Batra 46a:2"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ט:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Batra 46a:2",
+    "Bava Batra 46a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 89",
+   "anchors": [
+    "Bava Batra 46a:2"
+   ],
+   "label": "טור, חושן משפט פט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 89:4",
+   "anchors": [
+    "Bava Batra 46a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט פט:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 6:6",
+   "anchors": [
+    "Bava Batra 46a:5",
+    "Bava Batra 46a:7"
+   ],
+   "label": "משנה תורה, הלכות גזילה ואבידה ו:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 73",
+   "anchors": [
+    "Bava Batra 46a:5"
+   ],
+   "label": "ספר מצוות גדול, עשין עג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 136",
+   "anchors": [
+    "Bava Batra 46a:5",
+    "Bava Batra 46a:7"
+   ],
+   "label": "טור, חושן משפט קלו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 136:1",
+   "anchors": [
+    "Bava Batra 46a:5",
+    "Bava Batra 46a:7"
+   ],
+   "label": "שולחן ערוך, חושן משפט קלו:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 136:2",
+   "anchors": [
+    "Bava Batra 46a:5"
+   ],
+   "label": "שולחן ערוך, חושן משפט קלו:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 9:1",
+   "anchors": [
+    "Bava Batra 46a:9"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ט:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 134",
+   "anchors": [
+    "Bava Batra 46a:9"
+   ],
+   "label": "טור, חושן משפט קלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 134:2",
+   "anchors": [
+    "Bava Batra 46a:9"
+   ],
+   "label": "שולחן ערוך, חושן משפט קלד:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    4,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  }
+ ]
+}

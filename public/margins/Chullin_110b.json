@@ -1,0 +1,201 @@
+{
+ "ref": "Chullin 110b",
+ "scan": {
+  "width": 627.5,
+  "height": 852.3,
+  "left": {
+   "x": 40.1,
+   "end": 98.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.4,
+      55.2,
+      62.6,
+      69.9,
+      77.3,
+      84.7,
+      92.1,
+      99.5,
+      106.8,
+      114.2,
+      121.6,
+      129.0,
+      136.4,
+      143.7,
+      151.1,
+      181.5,
+      192.2,
+      199.7,
+      207.3,
+      214.8,
+      222.4,
+      230.0,
+      237.5,
+      245.1,
+      252.6,
+      260.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.6,
+   "end": 581.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.1,
+      43.1,
+      55.0,
+      62.4,
+      69.8,
+      77.1,
+      85.1,
+      92.4,
+      99.8,
+      107.2,
+      115.1,
+      122.5,
+      129.9,
+      137.3,
+      144.6,
+      152.0,
+      159.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Fringes 3:4",
+   "anchors": [
+    "Chullin 110b:1"
+   ],
+   "label": "משנה תורה, הלכות ציצית ג:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 86",
+   "anchors": [
+    "Chullin 110b:1"
+   ],
+   "label": "ספר מצוות גדול, עשין פו"
+  },
+  {
+   "ref": "Tur, Orach Chayim 14",
+   "anchors": [
+    "Chullin 110b:1"
+   ],
+   "label": "טור, אורח חיים יד"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 14:3",
+   "anchors": [
+    "Chullin 110b:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים יד:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Rebels 5:15",
+   "anchors": [
+    "Chullin 110b:2"
+   ],
+   "label": "משנה תורה, הלכות ממרים ה:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 6:7",
+   "anchors": [
+    "Chullin 110b:6"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ו:ז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 137",
+   "anchors": [
+    "Chullin 110b:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין קלז"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 73",
+   "anchors": [
+    "Chullin 110b:6"
+   ],
+   "label": "טור, יורה דעה עג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 73:1",
+   "anchors": [
+    "Chullin 110b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה עג:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 27:16",
+   "anchors": [
+    "Chullin 110b"
+   ],
+   "text": "ארור מקלה אביו ואמו ואמר כל העם אמן",
+   "label": "דברים כז:טז"
+  },
+  {
+   "ref": "Deuteronomy 5:16",
+   "anchors": [
+    "Chullin 110b:3"
+   ],
+   "text": "כבד את אביך ואת אמך כאשר צוך יהוה אלהיך למען יאריכן ימיך ולמען ייטב לך על האדמה אשר יהוה אלהיך נתן לך",
+   "label": "דברים ה:טז"
+  },
+  {
+   "ref": "Exodus 20:12",
+   "anchors": [
+    "Chullin 110b:3"
+   ],
+   "text": "כבד את אביך ואת אמך למען יארכון ימיך על האדמה אשר יהוה אלהיך נתן לך",
+   "label": "שמות כ:יב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  }
+ ]
+}

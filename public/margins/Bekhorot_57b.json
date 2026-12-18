@@ -1,0 +1,179 @@
+{
+ "ref": "Bekhorot 57b",
+ "scan": {
+  "width": 626.6,
+  "height": 850.7,
+  "left": {
+   "x": 31.9,
+   "end": 94.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.8,
+      59.8,
+      66.5,
+      73.1,
+      79.8,
+      86.5,
+      93.1,
+      99.8,
+      106.4,
+      113.1,
+      119.8,
+      126.4,
+      133.0,
+      139.7,
+      146.4,
+      153.1,
+      159.7,
+      166.4,
+      173.0,
+      179.7,
+      186.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.7,
+   "end": 578.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      35.7,
+      45.8,
+      59.5,
+      66.3,
+      73.1,
+      80.0,
+      86.8,
+      93.7,
+      100.7,
+      107.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      132.2,
+      141.4,
+      148.2,
+      155.0
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Shekalim 3:1",
+   "anchors": [
+    "Bekhorot 57b:6-7"
+   ],
+   "label": "משנה שקלים ג:א"
+  },
+  {
+   "ref": "Mishnah Rosh Hashanah 1:1",
+   "anchors": [
+    "Bekhorot 57b:6-9"
+   ],
+   "label": "משנה ראש השנה א:א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Firstlings 7:8",
+   "anchors": [
+    "Bekhorot 57b:6"
+   ],
+   "label": "משנה תורה, הלכות בכורות ז:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 212",
+   "anchors": [
+    "Bekhorot 57b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין ריב"
+  },
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 4:26",
+   "anchors": [
+    "Bekhorot 57b:7"
+   ],
+   "label": "משנה תורה, הלכות שביתת יום טוב ד:כו"
+  },
+  {
+   "ref": "Mishneh Torah, Firstlings 7:6",
+   "anchors": [
+    "Bekhorot 57b:9"
+   ],
+   "label": "משנה תורה, הלכות בכורות ז:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Job 39:13",
+   "anchors": [
+    "Bekhorot 57b:5"
+   ],
+   "text": "כנף רננים נעלסה אם אברה חסידה ונצה",
+   "label": "איוב לט:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 18,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

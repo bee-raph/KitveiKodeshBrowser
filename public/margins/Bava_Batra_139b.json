@@ -1,0 +1,212 @@
+{
+ "ref": "Bava Batra 139b",
+ "scan": {
+  "width": 617.0,
+  "height": 848.0,
+  "left": {
+   "x": 31.9,
+   "end": 89.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      53.4,
+      60.3,
+      67.1,
+      74.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.2,
+   "end": 572.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.4,
+      40.0,
+      53.8,
+      60.6,
+      67.5,
+      74.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Marriage 19:17",
+   "anchors": [
+    "Bava Batra 139b:7",
+    "Bava Batra 139b:8"
+   ],
+   "label": "משנה תורה, הלכות אישות יט:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 48",
+   "anchors": [
+    "Bava Batra 139b:7",
+    "Bava Batra 139b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין מח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 96",
+   "anchors": [
+    "Bava Batra 139b:7",
+    "Bava Batra 139b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין צו"
+  },
+  {
+   "ref": "Tur, Even HaEzer 112",
+   "anchors": [
+    "Bava Batra 139b:7",
+    "Bava Batra 139b:8"
+   ],
+   "label": "טור, אבן העזר קיב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 112:11",
+   "anchors": [
+    "Bava Batra 139b:7",
+    "Bava Batra 139b:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר קיב:יא"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 78b:8",
+   "anchors": [
+    "Bava Batra 139b:2"
+   ],
+   "label": "כתובות עח:"
+  },
+  {
+   "ref": "Bava Metzia 35a:15",
+   "anchors": [
+    "Bava Batra 139b:2"
+   ],
+   "label": "בבא מציעא לה."
+  },
+  {
+   "ref": "Bava Metzia 96b:9",
+   "anchors": [
+    "Bava Batra 139b:2"
+   ],
+   "label": "בבא מציעא צו:"
+  },
+  {
+   "ref": "Bava Kamma 88b:1",
+   "anchors": [
+    "Bava Batra 139b:2"
+   ],
+   "label": "בבא קמא פח:"
+  },
+  {
+   "ref": "Bava Batra 50a:4",
+   "anchors": [
+    "Bava Batra 139b:2"
+   ],
+   "label": "בבא בתרא נ."
+  },
+  {
+   "ref": "Ketubot 50a:11",
+   "anchors": [
+    "Bava Batra 139b:2"
+   ],
+   "label": "כתובות נ."
+  },
+  {
+   "ref": "Mishnah Ketubot 13:3",
+   "anchors": [
+    "Bava Batra 139b:7"
+   ],
+   "label": "משנה כתובות יג:ג"
+  },
+  {
+   "ref": "Tanna DeBei Eliyahu Rabbah 23:1",
+   "anchors": [
+    "Bava Batra 139b:7"
+   ],
+   "label": "תנא דבי אליהו רבה כג:א"
+  },
+  {
+   "ref": "Tosefta Ketubot 6:1",
+   "anchors": [
+    "Bava Batra 139b:7"
+   ],
+   "label": "תוספתא כתובות ו:א"
+  },
+  {
+   "ref": "Ketubot 108b:2",
+   "anchors": [
+    "Bava Batra 139b:7"
+   ],
+   "label": "כתובות קח:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 5,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 30,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 7,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

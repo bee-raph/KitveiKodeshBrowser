@@ -1,0 +1,112 @@
+{
+ "ref": "Nedarim 5a",
+ "scan": {
+  "width": 631.5,
+  "height": 850.5,
+  "left": {
+   "x": 45.8,
+   "end": 110.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.2,
+      39.1,
+      52.9,
+      60.4,
+      68.0,
+      75.5,
+      103.2,
+      113.2,
+      120.6,
+      127.9,
+      135.3,
+      142.7,
+      150.0,
+      157.4,
+      164.7,
+      172.1,
+      179.5,
+      186.8,
+      194.2,
+      201.6,
+      208.9,
+      216.3,
+      223.6,
+      231.0,
+      238.4,
+      245.7,
+      253.1,
+      260.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 525.2,
+   "end": 584.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.2,
+      52.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:23",
+   "anchors": [
+    "Nedarim 5a:9"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:כג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 5a:9"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 206",
+   "anchors": [
+    "Nedarim 5a:9"
+   ],
+   "label": "טור, יורה דעה רו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 206:1",
+   "anchors": [
+    "Nedarim 5a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה רו:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 206:2",
+   "anchors": [
+    "Nedarim 5a:9"
+   ],
+   "label": "שולחן ערוך, יורה דעה רו:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

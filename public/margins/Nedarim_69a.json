@@ -1,0 +1,215 @@
+{
+ "ref": "Nedarim 69a",
+ "scan": {
+  "width": 630.2,
+  "height": 853.2,
+  "left": {
+   "x": 48.8,
+   "end": 111.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.4,
+      38.4,
+      50.7,
+      58.3,
+      65.9,
+      73.6,
+      81.2,
+      88.7,
+      96.3,
+      103.8,
+      111.4,
+      119.0,
+      146.6,
+      157.1,
+      164.5,
+      171.9,
+      179.3,
+      187.0,
+      194.0,
+      201.4,
+      208.8,
+      216.2,
+      223.5,
+      230.9,
+      238.3,
+      245.7,
+      253.1,
+      260.4,
+      267.8,
+      275.2,
+      282.6,
+      290.0,
+      297.3,
+      304.7,
+      312.1,
+      322.2,
+      329.7,
+      337.3,
+      344.9,
+      352.4,
+      360.0,
+      367.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.9,
+   "end": 588.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.0,
+      50.6,
+      58.1,
+      65.7,
+      73.2,
+      80.8,
+      88.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 11:19",
+   "anchors": [
+    "Nedarim 69a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים יא:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 69a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 234",
+   "anchors": [
+    "Nedarim 69a:1",
+    "Nedarim 69a:2",
+    "Nedarim 69a:4",
+    "Nedarim 69a:6"
+   ],
+   "label": "טור, יורה דעה רלד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:16",
+   "anchors": [
+    "Nedarim 69a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:טז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:5",
+   "anchors": [
+    "Nedarim 69a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:ה"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 13:20",
+   "anchors": [
+    "Nedarim 69a:4"
+   ],
+   "label": "משנה תורה, הלכות נדרים יג:כ"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:49",
+   "anchors": [
+    "Nedarim 69a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:מט"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 13:22",
+   "anchors": [
+    "Nedarim 69a:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים יג:כב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:50",
+   "anchors": [
+    "Nedarim 69a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלד:נ"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 60b:1",
+   "anchors": [
+    "Nedarim 69a:1"
+   ],
+   "label": "כתובות ס:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

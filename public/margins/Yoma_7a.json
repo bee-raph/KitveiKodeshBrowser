@@ -1,0 +1,253 @@
+{
+ "ref": "Yoma 7a",
+ "scan": {
+  "width": 625.5,
+  "height": 850.0,
+  "left": {
+   "x": 44.6,
+   "end": 111.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.1,
+      54.0,
+      61.6,
+      69.1,
+      76.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.9,
+   "end": 586.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.8,
+      61.2,
+      68.6,
+      76.0,
+      83.4,
+      90.7,
+      98.1,
+      105.5,
+      112.9,
+      120.3,
+      127.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      157.0,
+      167.1,
+      174.4,
+      181.8,
+      189.2,
+      196.6,
+      204.0,
+      211.3,
+      220.2,
+      227.5,
+      234.9,
+      242.8,
+      250.2,
+      257.6,
+      265.0,
+      272.4,
+      279.7,
+      287.1
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 1:34",
+   "anchors": [
+    "Yoma 7a:8"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין א:לד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Menachot 3:9",
+   "anchors": [
+    "Yoma 7a:2"
+   ],
+   "label": "תוספתא מנחות ג:ט"
+  },
+  {
+   "ref": "Tosefta Menachot 3:8",
+   "anchors": [
+    "Yoma 7a:2"
+   ],
+   "label": "תוספתא מנחות ג:ח"
+  },
+  {
+   "ref": "Menachot 26a:1",
+   "anchors": [
+    "Yoma 7a:7"
+   ],
+   "label": "מנחות כו."
+  },
+  {
+   "ref": "Yevamot 90a:8",
+   "anchors": [
+    "Yoma 7a:8"
+   ],
+   "label": "יבמות צ."
+  },
+  {
+   "ref": "Tosefta Nazir 4:4",
+   "anchors": [
+    "Yoma 7a:8"
+   ],
+   "label": "תוספתא נזיר ד:ד"
+  },
+  {
+   "ref": "Pesachim 80b:7",
+   "anchors": [
+    "Yoma 7a:8"
+   ],
+   "label": "פסחים פ:"
+  },
+  {
+   "ref": "Menachot 25b:2",
+   "anchors": [
+    "Yoma 7a:8"
+   ],
+   "label": "מנחות כה:"
+  },
+  {
+   "ref": "Pesachim 16b:5",
+   "anchors": [
+    "Yoma 7a:8"
+   ],
+   "label": "פסחים טז:"
+  },
+  {
+   "ref": "Sifra, Vayikra Dibbura DeNedavah, Chapter 4 9",
+   "anchors": [
+    "Yoma 7a:10"
+   ],
+   "label": "ספרא, ויקרא דבורא דנדבה, פרק ד ט"
+  },
+  {
+   "ref": "Zevachim 23a:11-23b:2",
+   "anchors": [
+    "Yoma 7a:10-7b:1"
+   ],
+   "label": "זבחים כג."
+  },
+  {
+   "ref": "Menachot 25a:2-3",
+   "anchors": [
+    "Yoma 7a:10-7b:1"
+   ],
+   "label": "מנחות כה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 28:38",
+   "anchors": [
+    "Yoma 7a:10"
+   ],
+   "text": "והיה על מצח אהרן ונשא אהרן את עון הקדשים אשר יקדישו בני ישראל לכל מתנת קדשיהם והיה על מצחו תמיד לרצון להם לפני יהוה",
+   "label": "שמות כח:לח"
+  },
+  {
+   "ref": "Leviticus 19:7",
+   "anchors": [
+    "Yoma 7a:10"
+   ],
+   "text": "ואם האכל יאכל ביום השלישי פגול הוא לא ירצה",
+   "label": "ויקרא יט:ז"
+  },
+  {
+   "ref": "Leviticus 7:18",
+   "anchors": [
+    "Yoma 7a:10"
+   ],
+   "text": "ואם האכל יאכל מבשר זבח שלמיו ביום השלישי לא ירצה המקריב אתו לא יחשב לו פגול יהיה והנפש האכלת ממנו עונה תשא",
+   "label": "ויקרא ז:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 10,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

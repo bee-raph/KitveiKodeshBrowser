@@ -1,0 +1,162 @@
+{
+ "ref": "Bava Batra 57a",
+ "scan": {
+  "width": 626.0,
+  "height": 852.1,
+  "left": {
+   "x": 60.8,
+   "end": 117.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.7,
+      41.3,
+      53.8,
+      60.4,
+      67.1,
+      74.1,
+      80.8,
+      87.4,
+      94.1,
+      100.7,
+      107.4,
+      114.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 544.3,
+   "end": 601.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.2,
+      60.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Testimony 7:4",
+   "anchors": [
+    "Bava Batra 57a:3"
+   ],
+   "label": "משנה תורה, הלכות עדות ז:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 117",
+   "anchors": [
+    "Bava Batra 57a:3"
+   ],
+   "label": "ספר מצוות גדול, עשין קיז"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 46",
+   "anchors": [
+    "Bava Batra 57a:3"
+   ],
+   "label": "טור, חושן משפט מו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 46:12",
+   "anchors": [
+    "Bava Batra 57a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט מו:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 12:14",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען יב:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 5:5",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "משנה תורה, הלכות שכנים ה:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 140",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "טור, חושן משפט קמ"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 140:15",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט קמ:טו"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 161",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "טור, חושן משפט קסא"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 161:5",
+   "anchors": [
+    "Bava Batra 57a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט קסא:ה"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 4,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "method": "segment"
+  }
+ ]
+}

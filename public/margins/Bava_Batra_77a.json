@@ -1,0 +1,135 @@
+{
+ "ref": "Bava Batra 77a",
+ "scan": {
+  "width": 617.0,
+  "height": 850.0,
+  "left": {
+   "x": 48.6,
+   "end": 104.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.0,
+      38.8,
+      51.1,
+      57.9,
+      65.1,
+      72.0,
+      78.8,
+      85.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.5,
+   "end": 588.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.0,
+      50.9,
+      57.6,
+      64.2,
+      70.9,
+      77.6,
+      84.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 6:14",
+   "anchors": [
+    "Bava Batra 77a:2"
+   ],
+   "label": "משנה תורה, הלכות מכירה ו:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 82",
+   "anchors": [
+    "Bava Batra 77a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין פב"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 243",
+   "anchors": [
+    "Bava Batra 77a:2",
+    "Bava Batra 77a:3"
+   ],
+   "label": "טור, חושן משפט רמג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 243:6",
+   "anchors": [
+    "Bava Batra 77a:2"
+   ],
+   "label": "שולחן ערוך, חושן משפט רמג:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sales 6:15",
+   "anchors": [
+    "Bava Batra 77a:3"
+   ],
+   "label": "משנה תורה, הלכות מכירה ו:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 243:7",
+   "anchors": [
+    "Bava Batra 77a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רמג:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 27a:2-3",
+   "anchors": [
+    "Bava Batra 77a:2-77b:1"
+   ],
+   "label": "קידושין כז."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

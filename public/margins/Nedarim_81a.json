@@ -1,0 +1,177 @@
+{
+ "ref": "Nedarim 81a",
+ "scan": {
+  "width": 623.0,
+  "height": 848.0,
+  "left": {
+   "x": 48.8,
+   "end": 115.3,
+   "regions": []
+  },
+  "right": {
+   "x": 527.9,
+   "end": 589.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.8,
+      58.1,
+      65.6,
+      73.2,
+      80.7,
+      88.3,
+      95.9,
+      103.4,
+      111.0,
+      118.5,
+      126.1,
+      133.7,
+      141.2,
+      148.8,
+      156.3,
+      163.9,
+      171.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      199.3,
+      209.1,
+      216.6,
+      224.2,
+      231.8,
+      239.3,
+      246.9,
+      254.4,
+      262.0,
+      269.6,
+      276.9,
+      284.3,
+      291.7,
+      299.1,
+      306.5,
+      314.4,
+      322.1,
+      329.7,
+      337.2,
+      344.8
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Metzia 85b:1",
+   "anchors": [
+    "Nedarim 81a:4-5"
+   ],
+   "label": "בבא מציעא פה:"
+  },
+  {
+   "ref": "Tanna DeBei Eliyahu Zuta, Seder Eliyahu Zuta 1:1",
+   "anchors": [
+    "Nedarim 81a:5"
+   ],
+   "label": "תנא דבי אליהו זוטא א:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 24:7",
+   "anchors": [
+    "Nedarim 81a:2"
+   ],
+   "text": "יזל מים מדליו וזרעו במים רבים וירם מאגג מלכו ותנשא מלכתו",
+   "label": "במדבר כד:ז"
+  },
+  {
+   "ref": "Jeremiah 9:11",
+   "anchors": [
+    "Nedarim 81a:4"
+   ],
+   "text": "מי האיש החכם ויבן את זאת ואשר דבר פי יהוה אליו ויגדה על מה אבדה הארץ נצתה כמדבר מבלי עבר",
+   "label": "ירמיהו ט:יא"
+  },
+  {
+   "ref": "Jeremiah 9:12",
+   "anchors": [
+    "Nedarim 81a:5"
+   ],
+   "text": "ויאמר יהוה על עזבם את תורתי אשר נתתי לפניהם ולא שמעו בקולי ולא הלכו בה",
+   "label": "ירמיהו ט:יב"
+  },
+  {
+   "ref": "Numbers 35:3",
+   "anchors": [
+    "Nedarim 81a:7"
+   ],
+   "text": "והיו הערים להם לשבת ומגרשיהם יהיו לבהמתם ולרכשם ולכל חיתם",
+   "label": "במדבר לה:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 4,
+   "word": 13,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 5,
+   "word": 9,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 7,
+   "word": 3,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  }
+ ]
+}

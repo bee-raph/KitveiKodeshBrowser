@@ -1,0 +1,203 @@
+{
+ "ref": "Nedarim 2a",
+ "scan": {
+  "width": 634.0,
+  "height": 854.3,
+  "left": {
+   "x": 45.2,
+   "end": 104.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.5,
+      41.5,
+      55.2,
+      62.8,
+      70.3,
+      77.9,
+      85.6,
+      93.1,
+      100.7,
+      108.2,
+      115.9,
+      123.5,
+      131.0,
+      138.5,
+      146.1,
+      153.6,
+      161.2,
+      168.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.5,
+   "end": 584.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.8,
+      55.2,
+      62.8,
+      70.3,
+      77.9,
+      85.4,
+      92.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 1:16",
+   "anchors": [
+    "Nedarim 2a:1",
+    "Nedarim 2a:2"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:טז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 2a:1",
+    "Nedarim 2a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 207",
+   "anchors": [
+    "Nedarim 2a:1"
+   ],
+   "label": "טור, יורה דעה רז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 207:1",
+   "anchors": [
+    "Nedarim 2a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רז:א"
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 2:5",
+   "anchors": [
+    "Nedarim 2a:2"
+   ],
+   "label": "משנה תורה, הלכות שבועות ב:ה"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 238",
+   "anchors": [
+    "Nedarim 2a:2"
+   ],
+   "label": "ספר מצוות גדול, לאוין רלח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 237",
+   "anchors": [
+    "Nedarim 2a:2"
+   ],
+   "label": "טור, יורה דעה רלז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 237:10",
+   "anchors": [
+    "Nedarim 2a:2"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:8",
+   "anchors": [
+    "Nedarim 2a:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:ח"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 127",
+   "anchors": [
+    "Nedarim 2a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין קכז"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 1:23",
+   "anchors": [
+    "Nedarim 2a:3"
+   ],
+   "label": "משנה תורה, הלכות נדרים א:כג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 206",
+   "anchors": [
+    "Nedarim 2a:3"
+   ],
+   "label": "טור, יורה דעה רו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 206:1",
+   "anchors": [
+    "Nedarim 2a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה רו:א"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:28",
+   "anchors": [
+    "Nedarim 2a:2"
+   ],
+   "text": "אך כל חרם אשר יחרם איש ליהוה מכל אשר לו מאדם ובהמה ומשדה אחזתו לא ימכר ולא יגאל כל חרם קדש קדשים הוא ליהוה",
+   "label": "ויקרא כז:כח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  }
+ ]
+}

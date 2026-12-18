@@ -1,0 +1,290 @@
+{
+ "ref": "Chullin 64a",
+ "scan": {
+  "width": 619.7,
+  "height": 850.0,
+  "left": {
+   "x": 46.4,
+   "end": 104.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.3,
+      39.5,
+      52.2,
+      59.7,
+      67.3,
+      74.8,
+      82.4,
+      90.1,
+      97.7,
+      105.3,
+      112.8,
+      120.4,
+      127.9,
+      135.5,
+      143.1,
+      150.6
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      178.4,
+      188.4,
+      195.8,
+      203.2,
+      230.6,
+      241.0,
+      248.4,
+      255.9,
+      263.3,
+      271.2,
+      278.6,
+      286.0,
+      293.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.9,
+   "end": 586.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.6,
+      52.3,
+      59.7,
+      67.1,
+      74.5,
+      81.9,
+      89.2,
+      96.6,
+      104.0,
+      111.4,
+      120.2,
+      127.8,
+      135.3,
+      142.9,
+      150.4,
+      158.0,
+      165.6
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Chullin 3:8",
+   "anchors": [
+    "Chullin 64a:4"
+   ],
+   "label": "תוספתא חולין ג:ח"
+  },
+  {
+   "ref": "Beitzah 6b:7",
+   "anchors": [
+    "Chullin 64a:9-64b:1"
+   ],
+   "label": "ביצה ו:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 3:20",
+   "anchors": [
+    "Chullin 64a:1"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ג:כ"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 132",
+   "anchors": [
+    "Chullin 64a:1",
+    "Chullin 64a:6"
+   ],
+   "label": "ספר מצוות גדול, לאוין קלב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 83",
+   "anchors": [
+    "Chullin 64a:1"
+   ],
+   "label": "טור, יורה דעה פג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 83:8",
+   "anchors": [
+    "Chullin 64a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה פג:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 3:19",
+   "anchors": [
+    "Chullin 64a:4"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ג:יט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 86",
+   "anchors": [
+    "Chullin 64a:4",
+    "Chullin 64a:6",
+    "Chullin 64a:8"
+   ],
+   "label": "טור, יורה דעה פו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 86:10",
+   "anchors": [
+    "Chullin 64a:4"
+   ],
+   "label": "שולחן ערוך, יורה דעה פו:י"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 3:18",
+   "anchors": [
+    "Chullin 64a:6"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ג:יח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 86:1",
+   "anchors": [
+    "Chullin 64a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה פו:א"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 3:8",
+   "anchors": [
+    "Chullin 64a:8"
+   ],
+   "label": "משנה תורה, הלכות מאכלות אסורות ג:ח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 86:8",
+   "anchors": [
+    "Chullin 64a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה פו:ח"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 11:41",
+   "anchors": [
+    "Chullin 64a:9",
+    "Chullin 64a:8"
+   ],
+   "text": "וכל השרץ השרץ על הארץ שקץ הוא לא יאכל",
+   "label": "ויקרא יא:מא"
+  },
+  {
+   "ref": "Leviticus 11:42",
+   "anchors": [
+    "Chullin 64a:8"
+   ],
+   "text": "כל הולך על גחון וכל הולך על ארבע עד כל מרבה רגלים לכל השרץ השרץ על הארץ לא תאכלום כי שקץ הם",
+   "label": "ויקרא יא:מב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 18,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    5,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 16,
+   "items": [
+    0,
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 9,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

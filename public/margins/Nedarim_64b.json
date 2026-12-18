@@ -1,0 +1,197 @@
+{
+ "ref": "Nedarim 64b",
+ "scan": {
+  "width": 629.5,
+  "height": 849.6,
+  "left": {
+   "x": 45.4,
+   "end": 110.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.5,
+      53.3,
+      60.9,
+      68.4,
+      76.0
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      103.6,
+      114.3,
+      121.9,
+      129.5,
+      137.0,
+      144.4,
+      151.8,
+      159.2,
+      166.5,
+      173.9,
+      181.3,
+      189.0,
+      196.4,
+      203.8,
+      211.2,
+      219.3,
+      226.8,
+      234.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 520.4,
+   "end": 584.5,
+   "regions": []
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Avodah Zarah 5a:17-18",
+   "anchors": [
+    "Nedarim 64b:6"
+   ],
+   "label": "עבודה זרה ה."
+  },
+  {
+   "ref": "Bereshit Rabbah 71:6",
+   "anchors": [
+    "Nedarim 64b:6"
+   ],
+   "label": "בראשית רבה עא:ו"
+  },
+  {
+   "ref": "Otzar Midrashim, Chuppah of Eliyahu, Chuppat Eliyahu Rabbah 140",
+   "anchors": [
+    "Nedarim 64b:6"
+   ],
+   "label": "אוצר מדרשים, חופת אליהו, חופת אליהו רבה קמ"
+  },
+  {
+   "ref": "Eikhah Rabbah 3:2",
+   "anchors": [
+    "Nedarim 64b:6"
+   ],
+   "label": "איכה רבה ג:ב"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 4:19",
+   "anchors": [
+    "Nedarim 64b:4",
+    "Nedarim 64b:6"
+   ],
+   "text": "ויאמר יהוה אל משה במדין לך שב מצרים כי מתו כל האנשים המבקשים את נפשך",
+   "label": "שמות ד:יט"
+  },
+  {
+   "ref": "Exodus 5:20",
+   "anchors": [
+    "Nedarim 64b:5"
+   ],
+   "text": "ויפגעו את משה ואת אהרן נצבים לקראתם בצאתם מאת פרעה",
+   "label": "שמות ה:כ"
+  },
+  {
+   "ref": "Exodus 2:13",
+   "anchors": [
+    "Nedarim 64b:5"
+   ],
+   "text": "ויצא ביום השני והנה שני אנשים עברים נצים ויאמר לרשע למה תכה רעך",
+   "label": "שמות ב:יג"
+  },
+  {
+   "ref": "Genesis 30:1",
+   "anchors": [
+    "Nedarim 64b:6"
+   ],
+   "text": "ותרא רחל כי לא ילדה ליעקב ותקנא רחל באחתה ותאמר אל יעקב הבה לי בנים ואם אין מתה אנכי",
+   "label": "בראשית ל:א"
+  },
+  {
+   "ref": "Numbers 12:12",
+   "anchors": [
+    "Nedarim 64b:6"
+   ],
+   "text": "אל נא תהי כמת אשר בצאתו מרחם אמו ויאכל חצי בשרו",
+   "label": "במדבר יב:יב"
+  },
+  {
+   "ref": "Lamentations 3:6",
+   "anchors": [
+    "Nedarim 64b:6"
+   ],
+   "text": "במחשכים הושיבני כמתי עולם",
+   "label": "איכה ג:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 16,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 13,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 6,
+   "word": 33,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 6,
+   "word": 39,
+   "items": [
+    4
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 6,
+   "word": 45,
+   "items": [
+    5
+   ],
+   "method": "quotation"
+  }
+ ]
+}

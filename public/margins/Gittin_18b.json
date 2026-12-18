@@ -1,0 +1,203 @@
+{
+ "ref": "Gittin 18b",
+ "scan": {
+  "width": 638.7,
+  "height": 855.9,
+  "left": {
+   "x": 47.2,
+   "end": 105.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.9,
+      54.1,
+      62.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.7,
+   "end": 586.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.4,
+      40.4,
+      53.7,
+      61.3,
+      68.8,
+      76.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 9:27",
+   "anchors": [
+    "Gittin 18b:2",
+    "Gittin 18b:4",
+    "Gittin 18b:5",
+    "Gittin 18b:6"
+   ],
+   "label": "משנה תורה, הלכות גירושין ט:כז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 18b:2",
+    "Gittin 18b:4",
+    "Gittin 18b:5",
+    "Gittin 18b:6"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 120",
+   "anchors": [
+    "Gittin 18b:2",
+    "Gittin 18b:4",
+    "Gittin 18b:5",
+    "Gittin 18b:6"
+   ],
+   "label": "טור, אבן העזר קכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 120:9",
+   "anchors": [
+    "Gittin 18b:2",
+    "Gittin 18b:4",
+    "Gittin 18b:5",
+    "Gittin 18b:6"
+   ],
+   "label": "שולחן ערוך, אבן העזר קכ:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Gittin 6:7",
+   "anchors": [
+    "Gittin 18b:3"
+   ],
+   "label": "משנה גיטין ו:ז"
+  },
+  {
+   "ref": "Gittin 66b:3-4",
+   "anchors": [
+    "Gittin 18b:3"
+   ],
+   "label": "גיטין סו:"
+  },
+  {
+   "ref": "Kohelet Rabbah 5:10:1",
+   "anchors": [
+    "Gittin 18b:6"
+   ],
+   "label": "קוהלת רבה ה:י:א"
+  },
+  {
+   "ref": "Gittin 67b:1-2",
+   "anchors": [
+    "Gittin 18b:7"
+   ],
+   "label": "גיטין סז:"
+  },
+  {
+   "ref": "Berakhot 9a:4",
+   "anchors": [
+    "Gittin 18b:7-19a:1"
+   ],
+   "label": "ברכות ט."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

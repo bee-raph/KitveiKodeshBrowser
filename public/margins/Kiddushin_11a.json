@@ -1,0 +1,277 @@
+{
+ "ref": "Kiddushin 11a",
+ "scan": {
+  "width": 630.0,
+  "height": 851.4,
+  "left": {
+   "x": 52.2,
+   "end": 108.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.4,
+      36.1,
+      50.2,
+      57.7,
+      65.3,
+      72.8,
+      80.3,
+      87.9,
+      95.4,
+      103.0,
+      110.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.6,
+   "end": 590.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.5,
+      49.3,
+      56.6,
+      64.0,
+      71.4,
+      78.7,
+      86.1,
+      93.5,
+      100.8,
+      108.2,
+      115.5,
+      122.9,
+      130.3,
+      137.6,
+      145.0,
+      152.3,
+      159.7,
+      167.1,
+      174.4,
+      181.8,
+      189.2,
+      196.5,
+      203.9,
+      211.2,
+      218.6,
+      226.0,
+      233.3,
+      240.7,
+      248.0,
+      255.4,
+      262.8,
+      270.1,
+      277.5,
+      284.9,
+      292.2,
+      324.5,
+      334.4,
+      342.0,
+      349.5,
+      357.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sales 15:12",
+   "anchors": [
+    "Kiddushin 11a:2",
+    "Kiddushin 11a:3"
+   ],
+   "label": "משנה תורה, הלכות מכירה טו:יב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 170",
+   "anchors": [
+    "Kiddushin 11a:2",
+    "Kiddushin 11a:3"
+   ],
+   "label": "ספר מצוות גדול, לאוין קע"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 232",
+   "anchors": [
+    "Kiddushin 11a:2",
+    "Kiddushin 11a:3"
+   ],
+   "label": "טור, חושן משפט רלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 232:10",
+   "anchors": [
+    "Kiddushin 11a:2",
+    "Kiddushin 11a:3"
+   ],
+   "label": "שולחן ערוך, חושן משפט רלב:י"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 3:1",
+   "anchors": [
+    "Kiddushin 11a:9"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 3:2",
+   "anchors": [
+    "Kiddushin 11a:9"
+   ],
+   "label": "משנה תורה, הלכות טוען ונטען ג:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 95",
+   "anchors": [
+    "Kiddushin 11a:9"
+   ],
+   "label": "ספר מצוות גדול, עשין צה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 57b:16-58a:2",
+   "anchors": [
+    "Kiddushin 11a:2-5"
+   ],
+   "label": "כתובות נז:"
+  },
+  {
+   "ref": "Bava Batra 92b:10",
+   "anchors": [
+    "Kiddushin 11a:3"
+   ],
+   "label": "בבא בתרא צב:"
+  },
+  {
+   "ref": "Tosefta Bava Batra 4:4",
+   "anchors": [
+    "Kiddushin 11a:3"
+   ],
+   "label": "תוספתא בבא בתרא ד:ד"
+  },
+  {
+   "ref": "Pesachim 23b:7",
+   "anchors": [
+    "Kiddushin 11a:4-5"
+   ],
+   "label": "פסחים כג:"
+  },
+  {
+   "ref": "Eruvin 65a:9",
+   "anchors": [
+    "Kiddushin 11a:4-5"
+   ],
+   "label": "עירובין סה."
+  },
+  {
+   "ref": "Bava Kamma 36b:15",
+   "anchors": [
+    "Kiddushin 11a:9"
+   ],
+   "label": "בבא קמא לו:"
+  },
+  {
+   "ref": "Bekhorot 50b:8",
+   "anchors": [
+    "Kiddushin 11a:9"
+   ],
+   "label": "בכורות נ:"
+  },
+  {
+   "ref": "Bekhorot 50b:1",
+   "anchors": [
+    "Kiddushin 11a:9"
+   ],
+   "label": "בכורות נ:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  }
+ ]
+}

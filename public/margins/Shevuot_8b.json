@@ -1,0 +1,237 @@
+{
+ "ref": "Shevuot 8b",
+ "scan": {
+  "width": 625.0,
+  "height": 852.5,
+  "left": {
+   "x": 33.1,
+   "end": 91.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.2,
+      59.7,
+      66.9,
+      74.1,
+      81.3,
+      88.5,
+      95.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 516.8,
+   "end": 572.4,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      45.4,
+      60.6,
+      67.8,
+      75.0,
+      82.2,
+      89.4,
+      96.6,
+      104.5,
+      111.7,
+      118.9,
+      126.1,
+      133.3,
+      140.5,
+      147.7
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      174.8,
+      185.2,
+      192.4,
+      199.6,
+      206.8,
+      214.0,
+      221.2,
+      228.4,
+      235.6,
+      242.8,
+      250.0,
+      257.2,
+      264.4,
+      271.6,
+      278.8,
+      286.0,
+      293.2,
+      300.4
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Shevuot 8b:1",
+   "text": "ושנינן סבר לה כר' שמעון דאמר ממקומו הוא מוכרע. ודייק האי תנא מדלא כתיב על חטאתם אלא לכל חטאתם להנך דאתו לכלל חטאת. ומאן נינהו מי שיש בו ידיעה בתחלת ואין בו ידיעה בסוף עדיין דלכי מיתידע ליה בעי לאיתויי קרבן.",
+   "anchors": []
+  },
+  {
+   "ref": "Rabbeinu Chananel on Shevuot 8b:2",
+   "text": "ומאחר שאינו מכפר למה תולה. אמר רבא להגן עליו מן היסורים. אבל אם מת מיתה ממרקת עונו:",
+   "anchors": [
+    "Shevuot 8b:7"
+   ],
+   "inferred": true
+  },
+  {
+   "ref": "Rabbeinu Chananel on Shevuot 8b:3",
+   "text": "מתני' אין בה ידיעה בתחלת אבל יש בה ידיעה בסוף כו':",
+   "anchors": []
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Shevuot 1:1",
+   "anchors": [
+    "Shevuot 8b:2"
+   ],
+   "label": "תוספתא שבועות א:א"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 5 2",
+   "anchors": [
+    "Shevuot 8b:3"
+   ],
+   "label": "ספרא, אחרי מות, פרק ה ב"
+  },
+  {
+   "ref": "Shevuot 2a:7",
+   "anchors": [
+    "Shevuot 8b:3"
+   ],
+   "label": "שבועות ב."
+  },
+  {
+   "ref": "Keritot 25b:10",
+   "anchors": [
+    "Shevuot 8b:3"
+   ],
+   "label": "כריתות כה:"
+  },
+  {
+   "ref": "Sifra, Acharei Mot, Chapter 5 1",
+   "anchors": [
+    "Shevuot 8b:4"
+   ],
+   "label": "ספרא, אחרי מות, פרק ה א"
+  },
+  {
+   "ref": "Keritot 26b:5",
+   "anchors": [
+    "Shevuot 8b:7"
+   ],
+   "label": "כריתות כו:"
+  },
+  {
+   "ref": "Horayot 9a:5",
+   "anchors": [
+    "Shevuot 8b:9"
+   ],
+   "label": "הוריות ט."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 16:16",
+   "anchors": [
+    "Shevuot 8b:5"
+   ],
+   "text": "וכפר על הקדש מטמאת בני ישראל ומפשעיהם לכל חטאתם וכן יעשה לאהל מועד השכן אתם בתוך טמאתם",
+   "label": "ויקרא טז:טז"
+  },
+  {
+   "ref": "Exodus 30:10",
+   "anchors": [
+    "Shevuot 8b:9",
+    "Shevuot 8b:10"
+   ],
+   "text": "וכפר אהרן על קרנתיו אחת בשנה מדם חטאת הכפרים אחת בשנה יכפר עליו לדרתיכם קדש קדשים הוא ליהוה",
+   "label": "שמות ל:י"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 5,
+   "word": 7,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 10,
+   "word": 15,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "ref": "Yevamot 91a",
+ "scan": {
+  "width": 643.6,
+  "height": 992.6,
+  "left": null,
+  "right": {
+   "x": 563.5,
+   "end": 607.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      43.5,
+      51.3,
+      59.0,
+      66.8,
+      74.5,
+      82.2,
+      120.8,
+      136.3,
+      159.4,
+      221.8,
+      275.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Tithes 1:2",
+   "anchors": [
+    "Yevamot 91a:2"
+   ],
+   "label": "משנה תורה, הלכות מעשרות א:ב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 138",
+   "anchors": [
+    "Yevamot 91a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין קלח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 331",
+   "anchors": [
+    "Yevamot 91a:2"
+   ],
+   "label": "טור, יורה דעה שלא"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 10:9",
+   "anchors": [
+    "Yevamot 91a:16"
+   ],
+   "label": "משנה תורה, הלכות גירושין י:ט"
+  },
+  {
+   "ref": "Tur, Even HaEzer 15",
+   "anchors": [
+    "Yevamot 91a:16"
+   ],
+   "label": "טור, אבן העזר טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 15:27",
+   "anchors": [
+    "Yevamot 91a:16"
+   ],
+   "label": "שולחן ערוך, אבן העזר טו:כז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bekhorot 47a:20",
+   "anchors": [
+    "Yevamot 91a:2"
+   ],
+   "label": "בכורות מז."
+  },
+  {
+   "ref": "Ketubot 53a:9-10",
+   "anchors": [
+    "Yevamot 91a:4"
+   ],
+   "label": "כתובות נג."
+  },
+  {
+   "ref": "Ketubot 19a:5",
+   "anchors": [
+    "Yevamot 91a:13"
+   ],
+   "label": "כתובות יט."
+  },
+  {
+   "ref": "Yevamot 52b:9",
+   "anchors": [
+    "Yevamot 91a:16"
+   ],
+   "label": "יבמות נב:"
+  },
+  {
+   "ref": "Yevamot 94b:5",
+   "anchors": [
+    "Yevamot 91a:16"
+   ],
+   "label": "יבמות צד:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 21:7",
+   "anchors": [
+    "Yevamot 91a:1"
+   ],
+   "text": "אשה זנה וחללה לא יקחו ואשה גרושה מאישה לא יקחו כי קדש הוא לאלהיו",
+   "label": "ויקרא כא:ז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

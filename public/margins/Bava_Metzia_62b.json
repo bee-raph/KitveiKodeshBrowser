@@ -1,0 +1,185 @@
+{
+ "ref": "Bava Metzia 62b",
+ "scan": {
+  "width": 625.1,
+  "height": 858.8,
+  "left": {
+   "x": 39.6,
+   "end": 95.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.6,
+      56.6,
+      63.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.1,
+   "end": 578.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.6,
+      42.4,
+      56.3,
+      63.6,
+      71.0,
+      78.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 5:15",
+   "anchors": [
+    "Bava Metzia 62b:9",
+    "Bava Metzia 62b:10"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה ה:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 196",
+   "anchors": [
+    "Bava Metzia 62b:9",
+    "Bava Metzia 62b:10"
+   ],
+   "label": "ספר מצוות גדול, לאוין קצו"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 163",
+   "anchors": [
+    "Bava Metzia 62b:9",
+    "Bava Metzia 62b:10"
+   ],
+   "label": "טור, יורה דעה קסג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 163:3",
+   "anchors": [
+    "Bava Metzia 62b:9",
+    "Bava Metzia 62b:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה קסג:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Metzia 72b:6",
+   "anchors": [
+    "Bava Metzia 62b:5"
+   ],
+   "label": "בבא מציעא עב:"
+  },
+  {
+   "ref": "Mishnah Bava Metzia 5:7",
+   "anchors": [
+    "Bava Metzia 62b:5"
+   ],
+   "label": "משנה בבא מציעא ה:ז"
+  },
+  {
+   "ref": "Otzar Midrashim, Hashkem, Midrash Hashkem ('Arise Early') 28",
+   "anchors": [
+    "Bava Metzia 62b:11-12"
+   ],
+   "label": "אוצר מדרשים, השכם, מדרש השכם כח"
+  },
+  {
+   "ref": "Mishnah Bava Metzia 5:1",
+   "anchors": [
+    "Bava Metzia 62b:11-12"
+   ],
+   "label": "משנה בבא מציעא ה:א"
+  },
+  {
+   "ref": "Sifra, Behar, Section 5 2",
+   "anchors": [
+    "Bava Metzia 62b:11-12"
+   ],
+   "label": "ספרא ב"
+  },
+  {
+   "ref": "Bava Metzia 60b:11",
+   "anchors": [
+    "Bava Metzia 62b:11-12"
+   ],
+   "label": "בבא מציעא ס:"
+  },
+  {
+   "ref": "Bava Kamma 111b:8",
+   "anchors": [
+    "Bava Metzia 62b:12-63a:2"
+   ],
+   "label": "בבא קמא קיא:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 9,
+   "word": 16,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

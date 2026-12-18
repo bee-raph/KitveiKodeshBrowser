@@ -1,0 +1,222 @@
+{
+ "ref": "Keritot 24a",
+ "scan": {
+  "width": 618.7,
+  "height": 852.3,
+  "left": {
+   "x": 66.2,
+   "end": 127.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      36.2,
+      45.2,
+      57.8,
+      63.9,
+      70.0,
+      76.2,
+      82.3,
+      88.4,
+      94.7,
+      100.8,
+      106.9,
+      113.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 508.7,
+   "end": 567.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.3,
+      57.6,
+      63.7,
+      69.9,
+      76.0,
+      82.1,
+      88.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Keritot 6:2",
+   "anchors": [
+    "Keritot 24a:5"
+   ],
+   "label": "משנה כריתות ו:ב"
+  },
+  {
+   "ref": "Gittin 32a:11",
+   "anchors": [
+    "Keritot 24a:16"
+   ],
+   "label": "גיטין לב."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:21",
+   "anchors": [
+    "Keritot 24a:1"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Woman Suspected of Infidelity 4:15",
+   "anchors": [
+    "Keritot 24a:9"
+   ],
+   "label": "משנה תורה, הלכות סוטה ד:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 11:13",
+   "anchors": [
+    "Keritot 24a:11"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון יא:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 4:8",
+   "anchors": [
+    "Keritot 24a:13"
+   ],
+   "label": "משנה תורה, הלכות עבודה זרה וחוקות הגויים ד:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 4:1",
+   "anchors": [
+    "Keritot 24a:15",
+    "Keritot 24a:16"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ד:א"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 245",
+   "anchors": [
+    "Keritot 24a:15",
+    "Keritot 24a:16"
+   ],
+   "label": "טור, חושן משפט רמה"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 245:10",
+   "anchors": [
+    "Keritot 24a:15",
+    "Keritot 24a:16"
+   ],
+   "label": "שולחן ערוך, חושן משפט רמה:י"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 5:25-26",
+   "anchors": [
+    "Keritot 24a:9"
+   ],
+   "text": "ולקח הכהן מיד האשה את מנחת הקנאת והניף את המנחה לפני יהוה והקריב אתה אל המזבח וקמץ הכהן מן המנחה את אזכרתה והקטיר המזבחה ואחר ישקה את האשה את המים",
+   "label": "במדבר ה:כה-כו"
+  },
+  {
+   "ref": "Numbers 5:15",
+   "anchors": [
+    "Keritot 24a:9"
+   ],
+   "text": "והביא האיש את אשתו אל הכהן והביא את קרבנה עליה עשירת האיפה קמח שערים לא יצק עליו שמן ולא יתן עליו לבנה כי מנחת קנאת הוא מנחת זכרון מזכרת עון",
+   "label": "במדבר ה:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 9,
+   "word": 13,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 11,
+   "word": 6,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "ref": "Chullin 55a",
+ "scan": {
+  "width": 618.7,
+  "height": 851.0,
+  "left": {
+   "x": 39.4,
+   "end": 95.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.9,
+      43.3,
+      56.6,
+      64.1,
+      71.7,
+      79.3,
+      107.0,
+      116.9,
+      124.3,
+      131.6,
+      139.0,
+      146.4,
+      153.8,
+      161.2,
+      168.5,
+      175.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.3,
+   "end": 580.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.2,
+      56.8,
+      65.2,
+      73.9,
+      81.2,
+      88.6,
+      96.0,
+      103.4,
+      110.8,
+      118.1,
+      125.5,
+      132.9,
+      140.3,
+      147.7,
+      155.0,
+      162.4,
+      169.8,
+      177.2,
+      184.6,
+      191.9,
+      199.3,
+      207.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Mishnah Niddah 8:3",
+   "anchors": [
+    "Chullin 55a:5"
+   ],
+   "label": "משנה נדה ח:ג"
+  },
+  {
+   "ref": "Chullin 42b:7",
+   "anchors": [
+    "Chullin 55a:7"
+   ],
+   "label": "חולין מב:"
+  },
+  {
+   "ref": "Chullin 68a:2",
+   "anchors": [
+    "Chullin 55a:8"
+   ],
+   "label": "חולין סח."
+  },
+  {
+   "ref": "Mishnah Chullin 4:1",
+   "anchors": [
+    "Chullin 55a:8"
+   ],
+   "label": "משנה חולין ד:א"
+  },
+  {
+   "ref": "Chullin 69a:23",
+   "anchors": [
+    "Chullin 55a:8"
+   ],
+   "label": "חולין סט."
+  },
+  {
+   "ref": "Chullin 73a:9",
+   "anchors": [
+    "Chullin 55a:8"
+   ],
+   "label": "חולין עג."
+  },
+  {
+   "ref": "Rashi on Deuteronomy 14:6:4",
+   "anchors": [
+    "Chullin 55a:8"
+   ],
+   "label": "רש\"י על דברים יד:ו:ד"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 8:26",
+   "anchors": [
+    "Chullin 55a:10"
+   ],
+   "label": "משנה תורה, הלכות שחיטה ח:כו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+   "anchors": [
+    "Chullin 55a:10"
+   ],
+   "label": "ספר מצוות גדול, עשין סג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 44",
+   "anchors": [
+    "Chullin 55a:10"
+   ],
+   "label": "טור, יורה דעה מד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 44:2",
+   "anchors": [
+    "Chullin 55a:10"
+   ],
+   "label": "שולחן ערוך, יורה דעה מד:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 10,
+   "word": 8,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

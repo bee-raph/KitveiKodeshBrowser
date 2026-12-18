@@ -1,0 +1,233 @@
+{
+ "ref": "Nedarim 53a",
+ "scan": {
+  "width": 626.8,
+  "height": 850.9,
+  "left": {
+   "x": 48.1,
+   "end": 109.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.9,
+      39.9,
+      52.0,
+      59.6,
+      67.1,
+      74.7,
+      82.2,
+      89.8,
+      97.4,
+      105.3,
+      112.8,
+      120.4,
+      128.0,
+      135.5,
+      143.1,
+      150.6,
+      158.2,
+      165.8,
+      201.7,
+      211.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.5,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.1,
+      51.8,
+      59.2,
+      66.6,
+      74.0,
+      81.3,
+      88.7,
+      96.1,
+      103.5,
+      110.9,
+      118.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 9:14",
+   "anchors": [
+    "Nedarim 53a:1",
+    "Nedarim 53a:3",
+    "Nedarim 53a:5",
+    "Nedarim 53a:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 53a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 217",
+   "anchors": [
+    "Nedarim 53a:1",
+    "Nedarim 53a:3",
+    "Nedarim 53a:5",
+    "Nedarim 53a:6",
+    "Nedarim 53a:7",
+    "Nedarim 53a:8"
+   ],
+   "label": "טור, יורה דעה ריז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:13",
+   "anchors": [
+    "Nedarim 53a:1",
+    "Nedarim 53a:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:יג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:15",
+   "anchors": [
+    "Nedarim 53a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:טו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:17",
+   "anchors": [
+    "Nedarim 53a:5",
+    "Nedarim 53a:7",
+    "Nedarim 53a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:יז"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:14",
+   "anchors": [
+    "Nedarim 53a:5"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:יד"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 217:10",
+   "anchors": [
+    "Nedarim 53a:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 9:5",
+   "anchors": [
+    "Nedarim 53a:7",
+    "Nedarim 53a:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים ט:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nedarim 3:3",
+   "anchors": [
+    "Nedarim 53a:3-4"
+   ],
+   "label": "תוספתא נדרים ג:ג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    2,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    5,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

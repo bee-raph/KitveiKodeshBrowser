@@ -1,0 +1,214 @@
+{
+ "ref": "Menachot 49b",
+ "scan": {
+  "width": 627.1,
+  "height": 854.1,
+  "left": {
+   "x": 46.4,
+   "end": 106.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      33.9,
+      51.1,
+      58.1,
+      65.1,
+      72.1,
+      79.1,
+      86.2,
+      93.2,
+      100.2,
+      107.2,
+      114.2,
+      121.3,
+      128.3,
+      135.3,
+      142.3,
+      149.3,
+      156.4,
+      163.4,
+      170.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      195.1,
+      206.3,
+      213.3,
+      220.3,
+      227.4,
+      234.4,
+      241.4,
+      248.4,
+      255.4,
+      262.5,
+      269.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.8,
+   "end": 584.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      25.9,
+      36.4,
+      50.9,
+      57.7,
+      64.6,
+      71.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 8:20",
+   "anchors": [
+    "Menachot 49b:2"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ח:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 1:9",
+   "anchors": [
+    "Menachot 49b:4"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין א:ט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Arakhin 13a:9",
+   "anchors": [
+    "Menachot 49b:4"
+   ],
+   "label": "ערכין יג."
+  },
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 12:6",
+   "anchors": [
+    "Menachot 49b:4"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי יב:ו"
+  },
+  {
+   "ref": "Mishnah Arakhin 2:5",
+   "anchors": [
+    "Menachot 49b:4"
+   ],
+   "label": "משנה ערכין ב:ה"
+  },
+  {
+   "ref": "Sifrei Bamidbar 142:2",
+   "anchors": [
+    "Menachot 49b:8"
+   ],
+   "label": "ספרי במדבר קמב:ב"
+  },
+  {
+   "ref": "Pesachim 96a:9",
+   "anchors": [
+    "Menachot 49b:8-9"
+   ],
+   "label": "פסחים צו."
+  },
+  {
+   "ref": "Megillat Ta'anit, Nisan 3",
+   "anchors": [
+    "Menachot 49b:8-9"
+   ],
+   "label": "מגילת תענית ג"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 28:2",
+   "anchors": [
+    "Menachot 49b:8"
+   ],
+   "text": "צו את בני ישראל ואמרת אלהם את קרבני לחמי לאשי ריח ניחחי תשמרו להקריב לי במועדו",
+   "label": "במדבר כח:ב"
+  },
+  {
+   "ref": "Exodus 12:6",
+   "anchors": [
+    "Menachot 49b:8"
+   ],
+   "text": "והיה לכם למשמרת עד ארבעה עשר יום לחדש הזה ושחטו אתו כל קהל עדת ישראל בין הערבים",
+   "label": "שמות יב:ו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 8,
+   "word": 15,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 8,
+   "word": 22,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  }
+ ]
+}

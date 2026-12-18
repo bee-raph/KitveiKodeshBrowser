@@ -1,0 +1,296 @@
+{
+ "ref": "Ketubot 6a",
+ "scan": {
+  "width": 634.2,
+  "height": 852.5,
+  "left": {
+   "x": 49.9,
+   "end": 107.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.7,
+      40.5,
+      52.6,
+      59.8,
+      66.9,
+      74.1,
+      81.3,
+      88.5,
+      95.7,
+      102.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 533.3,
+   "end": 590.6,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.4,
+      52.8,
+      59.9,
+      67.1,
+      74.3,
+      81.5,
+      88.7,
+      95.9,
+      103.0,
+      110.2,
+      117.4,
+      124.6,
+      131.8,
+      138.9,
+      146.1
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Sukkah 33b:11",
+   "anchors": [
+    "Ketubot 6a"
+   ],
+   "label": "סוכה לג:"
+  },
+  {
+   "ref": "Bekhorot 25a:2-5",
+   "anchors": [
+    "Ketubot 6a:3-6"
+   ],
+   "label": "בכורות כה."
+  },
+  {
+   "ref": "Shabbat 111a:9-111b:2",
+   "anchors": [
+    "Ketubot 6a:3-5"
+   ],
+   "label": "שבת קיא."
+  },
+  {
+   "ref": "Shabbat 143a:10",
+   "anchors": [
+    "Ketubot 6a:4"
+   ],
+   "label": "שבת קמג."
+  },
+  {
+   "ref": "Shabbat 120b:5",
+   "anchors": [
+    "Ketubot 6a:4"
+   ],
+   "label": "שבת קכ:"
+  },
+  {
+   "ref": "Bekhorot 34a:8",
+   "anchors": [
+    "Ketubot 6a:5"
+   ],
+   "label": "בכורות לד."
+  },
+  {
+   "ref": "Niddah 64b:5-7",
+   "anchors": [
+    "Ketubot 6a:7-8"
+   ],
+   "label": "נדה סד:"
+  },
+  {
+   "ref": "Niddah 5a:9",
+   "anchors": [
+    "Ketubot 6a:7"
+   ],
+   "label": "נדה ה."
+  },
+  {
+   "ref": "Mishnah Niddah 10:1",
+   "anchors": [
+    "Ketubot 6a:7-8"
+   ],
+   "label": "משנה נדה י:א"
+  },
+  {
+   "ref": "Tosefta Niddah 9:6",
+   "anchors": [
+    "Ketubot 6a:7"
+   ],
+   "label": "תוספתא נדה ט:ו"
+  },
+  {
+   "ref": "Niddah 11b:4",
+   "anchors": [
+    "Ketubot 6a:7"
+   ],
+   "label": "נדה יא:"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Tur, Orach Chayim 320",
+   "anchors": [
+    "Ketubot 6a:3"
+   ],
+   "label": "טור, אורח חיים שכ"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 320:18",
+   "anchors": [
+    "Ketubot 6a:3"
+   ],
+   "label": "שולחן ערוך, אורח חיים שכ:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 5:18",
+   "anchors": [
+    "Ketubot 6a:7",
+    "Ketubot 6a:8"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ה:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 5:19",
+   "anchors": [
+    "Ketubot 6a:7",
+    "Ketubot 6a:8"
+   ],
+   "label": "משנה תורה, הלכות איסורי ביאה ה:יט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 111",
+   "anchors": [
+    "Ketubot 6a:7",
+    "Ketubot 6a:8"
+   ],
+   "label": "ספר מצוות גדול, לאוין קיא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 62",
+   "anchors": [
+    "Ketubot 6a:7",
+    "Ketubot 6a:8"
+   ],
+   "label": "טור, אבן העזר סב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 62:1",
+   "anchors": [
+    "Ketubot 6a:7",
+    "Ketubot 6a:8"
+   ],
+   "label": "שולחן ערוך, אבן העזר סב:א"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 193",
+   "anchors": [
+    "Ketubot 6a:7",
+    "Ketubot 6a:8"
+   ],
+   "label": "טור, יורה דעה קצג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 193:1",
+   "anchors": [
+    "Ketubot 6a:7",
+    "Ketubot 6a:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה קצג:א"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 19,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

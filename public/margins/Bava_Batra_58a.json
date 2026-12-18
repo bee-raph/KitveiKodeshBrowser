@@ -1,0 +1,93 @@
+{
+ "ref": "Bava Batra 58a",
+ "scan": {
+  "width": 623.0,
+  "height": 851.9,
+  "left": {
+   "x": 57.4,
+   "end": 115.9,
+   "regions": []
+  },
+  "right": {
+   "x": 540.9,
+   "end": 599.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      39.3,
+      54.8,
+      61.7,
+      68.5,
+      75.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Otzar Midrashim, Maaseh Beraishit & Maaseh Merkavah, Introduction 7",
+   "anchors": [
+    "Bava Batra 58a:6"
+   ],
+   "label": "אוצר מדרשים, מעשה בראשית ומעשה מרכבה, הקדמה ז"
+  },
+  {
+   "ref": "Bava Metzia 84a:8",
+   "anchors": [
+    "Bava Batra 58a:7"
+   ],
+   "label": "בבא מציעא פד."
+  },
+  {
+   "ref": "Berakhot 58a:13",
+   "anchors": [
+    "Bava Batra 58a:11"
+   ],
+   "label": "ברכות נח."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 1:27",
+   "anchors": [
+    "Bava Batra 58a:5"
+   ],
+   "text": "ויברא אלהים את האדם בצלמו בצלם אלהים ברא אתו זכר ונקבה ברא אתם",
+   "label": "בראשית א:כז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

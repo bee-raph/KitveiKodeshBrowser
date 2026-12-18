@@ -1,0 +1,242 @@
+{
+ "ref": "Yevamot 27a",
+ "scan": {
+  "width": 624.8,
+  "height": 851.2,
+  "left": {
+   "x": 45.0,
+   "end": 104.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.6,
+      40.8,
+      52.7,
+      60.3,
+      67.8,
+      75.4,
+      83.3,
+      90.9,
+      98.4,
+      106.0,
+      113.6,
+      121.1,
+      128.7,
+      136.2,
+      143.8,
+      151.4,
+      158.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.4,
+   "end": 585.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      36.8,
+      52.2,
+      59.7,
+      67.3,
+      74.9,
+      82.4,
+      90.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 7:9",
+   "anchors": [
+    "Yevamot 27a:1"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ז:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 51",
+   "anchors": [
+    "Yevamot 27a:1",
+    "Yevamot 27a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין נא"
+  },
+  {
+   "ref": "Tur, Even HaEzer 170",
+   "anchors": [
+    "Yevamot 27a:1",
+    "Yevamot 27a:2",
+    "Yevamot 27a:11"
+   ],
+   "label": "טור, אבן העזר קע"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 170:17",
+   "anchors": [
+    "Yevamot 27a:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר קע:יז"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 170:18",
+   "anchors": [
+    "Yevamot 27a:1",
+    "Yevamot 27a:11"
+   ],
+   "label": "שולחן ערוך, אבן העזר קע:יח"
+  },
+  {
+   "ref": "Tur, Even HaEzer 174",
+   "anchors": [
+    "Yevamot 27a:1"
+   ],
+   "label": "טור, אבן העזר קעד"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 174:1",
+   "anchors": [
+    "Yevamot 27a:1"
+   ],
+   "label": "שולחן ערוך, אבן העזר קעד:א"
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 5:12",
+   "anchors": [
+    "Yevamot 27a:2",
+    "Yevamot 27a:11"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ה:יב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 170:19",
+   "anchors": [
+    "Yevamot 27a:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קע:יט"
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 5:15",
+   "anchors": [
+    "Yevamot 27a:10"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ה:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 6:20",
+   "anchors": [
+    "Yevamot 27a:10"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה ו:כ"
+  },
+  {
+   "ref": "Tur, Even HaEzer 162",
+   "anchors": [
+    "Yevamot 27a:10"
+   ],
+   "label": "טור, אבן העזר קסב"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 162:5",
+   "anchors": [
+    "Yevamot 27a:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר קסב:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Yevamot 13b:14",
+   "anchors": [
+    "Yevamot 27a:14"
+   ],
+   "label": "יבמות יג:"
+  },
+  {
+   "ref": "Yevamot 14b:16-15a:1",
+   "anchors": [
+    "Yevamot 27a:14"
+   ],
+   "label": "יבמות יד:"
+  },
+  {
+   "ref": "Tosefta Yevamot 1:2",
+   "anchors": [
+    "Yevamot 27a:14"
+   ],
+   "label": "תוספתא יבמות א:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    2,
+    4,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

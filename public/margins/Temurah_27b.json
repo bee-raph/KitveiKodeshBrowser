@@ -1,0 +1,276 @@
+{
+ "ref": "Temurah 27b",
+ "scan": {
+  "width": 619.0,
+  "height": 854.5,
+  "left": {
+   "x": 36.5,
+   "end": 104.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      49.0,
+      65.7,
+      72.4,
+      79.1,
+      85.7,
+      92.4,
+      99.0,
+      105.7,
+      112.4,
+      119.0,
+      125.7,
+      132.3,
+      139.0,
+      145.7,
+      152.3,
+      159.0,
+      165.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 509.6,
+   "end": 577.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      42.1,
+      52.2,
+      66.1,
+      72.9,
+      79.8,
+      86.6,
+      93.5,
+      100.3,
+      107.1,
+      114.0,
+      120.8,
+      127.7,
+      134.5,
+      141.3,
+      148.2,
+      155.0,
+      161.9,
+      168.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Metzia 57a:9-57b:1",
+   "anchors": [
+    "Temurah 27b:9"
+   ],
+   "label": "בבא מציעא נז."
+  },
+  {
+   "ref": "Tosefta Temurah 2:1",
+   "anchors": [
+    "Temurah 27b:15"
+   ],
+   "label": "תוספתא תמורה ב:א"
+  },
+  {
+   "ref": "Bereshit Rabbah 60:3",
+   "anchors": [
+    "Temurah 27b:15"
+   ],
+   "label": "בראשית רבה ס:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:8",
+   "anchors": [
+    "Temurah 27b:6",
+    "Temurah 27b:7"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ח"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:10",
+   "anchors": [
+    "Temurah 27b:9",
+    "Temurah 27b:10"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:י"
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 18:3",
+   "anchors": [
+    "Temurah 27b:11"
+   ],
+   "label": "משנה תורה, הלכות עדות יח:ג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 38",
+   "anchors": [
+    "Temurah 27b:11"
+   ],
+   "label": "טור, חושן משפט לח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 38:1",
+   "anchors": [
+    "Temurah 27b:11"
+   ],
+   "label": "שולחן ערוך, חושן משפט לח:א"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 22:14",
+   "anchors": [
+    "Temurah 27b:11"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כב:יד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 103",
+   "anchors": [
+    "Temurah 27b:11"
+   ],
+   "label": "טור, חושן משפט קג"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 103:2",
+   "anchors": [
+    "Temurah 27b:11"
+   ],
+   "label": "שולחן ערוך, חושן משפט קג:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 2:1",
+   "anchors": [
+    "Temurah 27b:14"
+   ],
+   "label": "משנה תורה, הלכות תמורה ב:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 15:6",
+   "anchors": [
+    "Temurah 27b:15"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טו:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:16",
+   "anchors": [
+    "Temurah 27b:17"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 6,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 14,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 9,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 11,
+   "word": 10,
+   "items": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ז",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ח",
+   "segment": 17,
+   "word": 0,
+   "items": [
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  }
+ ]
+}

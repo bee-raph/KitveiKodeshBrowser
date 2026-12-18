@@ -1,0 +1,268 @@
+{
+ "ref": "Keritot 24b",
+ "scan": {
+  "width": 618.7,
+  "height": 852.3,
+  "left": {
+   "x": 58.1,
+   "end": 122.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      41.3,
+      56.6,
+      62.7,
+      68.8,
+      74.9,
+      81.1,
+      87.2,
+      93.3,
+      99.4,
+      105.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 494.3,
+   "end": 559.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.8,
+      43.8,
+      56.6,
+      62.7,
+      69.0,
+      75.1,
+      81.2,
+      87.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      108.4,
+      118.0,
+      124.1,
+      130.2,
+      136.3,
+      142.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Bava Batra 49a:7",
+   "anchors": [
+    "Keritot 24b:2"
+   ],
+   "label": "בבא בתרא מט."
+  },
+  {
+   "ref": "Gittin 77a:17",
+   "anchors": [
+    "Keritot 24b:2"
+   ],
+   "label": "גיטין עז."
+  },
+  {
+   "ref": "Ketubot 95a:4",
+   "anchors": [
+    "Keritot 24b:2"
+   ],
+   "label": "כתובות צה."
+  },
+  {
+   "ref": "Bava Batra 43a:2",
+   "anchors": [
+    "Keritot 24b:2"
+   ],
+   "label": "בבא בתרא מג."
+  },
+  {
+   "ref": "Ketubot 83a:5",
+   "anchors": [
+    "Keritot 24b:2"
+   ],
+   "label": "כתובות פג."
+  },
+  {
+   "ref": "Bava Batra 138a:3",
+   "anchors": [
+    "Keritot 24b:4"
+   ],
+   "label": "בבא בתרא קלח."
+  },
+  {
+   "ref": "Tosefta Bava Batra 8:1",
+   "anchors": [
+    "Keritot 24b:4"
+   ],
+   "label": "תוספתא בבא בתרא ח:א"
+  },
+  {
+   "ref": "Chullin 39b:12",
+   "anchors": [
+    "Keritot 24b:4"
+   ],
+   "label": "חולין לט:"
+  },
+  {
+   "ref": "Keritot 18a:14-15",
+   "anchors": [
+    "Keritot 24b:7-8"
+   ],
+   "label": "כריתות יח."
+  },
+  {
+   "ref": "Mishnah Keritot 6:2",
+   "anchors": [
+    "Keritot 24b:10"
+   ],
+   "label": "משנה כריתות ו:ב"
+  },
+  {
+   "ref": "Kiddushin 57a:7",
+   "anchors": [
+    "Keritot 24b:18-25a:1"
+   ],
+   "label": "קידושין נז."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 9:6",
+   "anchors": [
+    "Keritot 24b:4"
+   ],
+   "label": "משנה תורה, הלכות תרומות ט:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 8:13",
+   "anchors": [
+    "Keritot 24b:6"
+   ],
+   "label": "משנה תורה, הלכות עבדים ח:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 3:21",
+   "anchors": [
+    "Keritot 24b:16"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ג:כא"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 5:18",
+   "anchors": [
+    "Keritot 24b:14"
+   ],
+   "text": "והביא איל תמים מן הצאן בערכך לאשם אל הכהן וכפר עליו הכהן על שגגתו אשר שגג והוא לא ידע ונסלח לו",
+   "label": "ויקרא ה:יח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 16,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    5,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    9
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 14,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

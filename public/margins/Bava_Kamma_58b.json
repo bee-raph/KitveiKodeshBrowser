@@ -1,0 +1,182 @@
+{
+ "ref": "Bava Kamma 58b",
+ "scan": {
+  "width": 630.9,
+  "height": 851.1,
+  "left": {
+   "x": 44.3,
+   "end": 100.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.8,
+      55.3,
+      62.7,
+      70.0,
+      77.4,
+      84.8,
+      92.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      120.2,
+      130.9,
+      138.4,
+      145.9,
+      153.5,
+      161.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.0,
+   "end": 582.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.2,
+      41.2,
+      55.1,
+      62.7,
+      70.2,
+      77.8,
+      104.9,
+      115.6,
+      123.2,
+      130.7,
+      138.3,
+      145.8,
+      153.3,
+      160.9,
+      168.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Damages to Property 4:13",
+   "anchors": [
+    "Bava Kamma 58b:8"
+   ],
+   "label": "משנה תורה, הלכות נזקי ממון ד:יג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 67",
+   "anchors": [
+    "Bava Kamma 58b:8"
+   ],
+   "label": "ספר מצוות גדול, עשין סז"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 394",
+   "anchors": [
+    "Bava Kamma 58b:8"
+   ],
+   "label": "טור, חושן משפט שצד"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 394:4",
+   "anchors": [
+    "Bava Kamma 58b:8"
+   ],
+   "label": "שולחן ערוך, חושן משפט שצד:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mekhilta DeRabbi Shimon Ben Yochai 22:4",
+   "anchors": [
+    "Bava Kamma 58b:11"
+   ],
+   "label": "מכילתא דרבי שמעון בן יוחאי כב:ד"
+  },
+  {
+   "ref": "Tosefta Bava Kamma 6:10",
+   "anchors": [
+    "Bava Kamma 58b:11"
+   ],
+   "label": "תוספתא בבא קמא ו:י"
+  },
+  {
+   "ref": "Ketubot 105a:4",
+   "anchors": [
+    "Bava Kamma 58b:18"
+   ],
+   "label": "כתובות קה."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 22:4",
+   "anchors": [
+    "Bava Kamma 58b:3",
+    "Bava Kamma 58b:7"
+   ],
+   "text": "כי יבער איש שדה או כרם ושלח את בעירה [בעירו] ובער בשדה אחר מיטב שדהו ומיטב כרמו ישלם",
+   "label": "שמות כב:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 7,
+   "word": 6,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

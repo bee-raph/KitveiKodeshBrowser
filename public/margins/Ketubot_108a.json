@@ -1,0 +1,189 @@
+{
+ "ref": "Ketubot 108a",
+ "scan": {
+  "width": 625.5,
+  "height": 851.8,
+  "left": {
+   "x": 52.6,
+   "end": 109.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.5,
+      39.4,
+      51.6,
+      58.8,
+      66.0,
+      73.2,
+      80.4,
+      87.6,
+      94.8,
+      102.0,
+      109.2,
+      116.4,
+      124.9,
+      132.1,
+      139.3,
+      146.5,
+      153.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.8,
+   "end": 592.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.7,
+      51.4,
+      58.8,
+      66.2,
+      73.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 6:4",
+   "anchors": [
+    "Ketubot 108a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ו:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 43",
+   "anchors": [
+    "Ketubot 108a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין מג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 221",
+   "anchors": [
+    "Ketubot 108a:1"
+   ],
+   "label": "טור, יורה דעה רכא"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 221:2",
+   "anchors": [
+    "Ketubot 108a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכא:ב"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:1",
+   "anchors": [
+    "Ketubot 108a:1"
+   ],
+   "label": "משנה תורה, הלכות נדרים ז:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 221:3",
+   "anchors": [
+    "Ketubot 108a:1"
+   ],
+   "label": "שולחן ערוך, יורה דעה רכא:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Sheqel Dues 3:9",
+   "anchors": [
+    "Ketubot 108a:2"
+   ],
+   "label": "משנה תורה, הלכות שקלים ג:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 26:6",
+   "anchors": [
+    "Ketubot 108a:4"
+   ],
+   "label": "משנה תורה, הלכות מלווה ולווה כו:ו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+   "anchors": [
+    "Ketubot 108a:4"
+   ],
+   "label": "ספר מצוות גדול, עשין צד"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 128",
+   "anchors": [
+    "Ketubot 108a:4"
+   ],
+   "label": "טור, חושן משפט קכח"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 128:1",
+   "anchors": [
+    "Ketubot 108a:4"
+   ],
+   "label": "שולחן ערוך, חושן משפט קכח:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 34b:8",
+   "anchors": [
+    "Ketubot 108a:6"
+   ],
+   "label": "כתובות לד:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}

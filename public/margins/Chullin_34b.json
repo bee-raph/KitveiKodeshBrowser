@@ -1,0 +1,248 @@
+{
+ "ref": "Chullin 34b",
+ "scan": {
+  "width": 619.0,
+  "height": 851.4,
+  "left": {
+   "x": 41.2,
+   "end": 97.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.5,
+      54.9,
+      62.4,
+      70.0,
+      77.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 579.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.2,
+      41.2,
+      54.9,
+      62.2,
+      69.6,
+      77.0,
+      84.4,
+      91.8,
+      99.1,
+      107.4,
+      114.8,
+      122.2,
+      150.4,
+      160.2,
+      167.5,
+      174.9,
+      182.3,
+      189.7,
+      197.1,
+      204.4,
+      211.8,
+      219.2,
+      226.6,
+      234.0,
+      241.3,
+      248.7,
+      256.1,
+      263.5,
+      270.9,
+      278.2,
+      285.6,
+      293.0,
+      300.4,
+      307.8,
+      315.1,
+      322.5,
+      329.9,
+      337.3,
+      344.7,
+      352.0,
+      359.4,
+      366.8,
+      374.2,
+      381.6,
+      388.9,
+      396.3,
+      403.7,
+      411.1,
+      418.5,
+      425.8,
+      433.2,
+      440.6,
+      448.0,
+      455.4,
+      462.7,
+      470.1,
+      477.5,
+      484.9,
+      492.3,
+      499.6,
+      507.0,
+      514.4,
+      521.8,
+      529.2,
+      536.5,
+      543.9,
+      551.3,
+      558.7,
+      566.1,
+      573.4,
+      580.8,
+      588.2,
+      595.6,
+      603.0,
+      627.6,
+      635.2,
+      642.7,
+      650.3
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Niddah 7a:8",
+   "anchors": [
+    "Chullin 34b:3"
+   ],
+   "label": "נדה ז."
+  },
+  {
+   "ref": "Mishnah Tahorot 2:2",
+   "anchors": [
+    "Chullin 34b:3"
+   ],
+   "label": "משנה טהרות ב:ב"
+  },
+  {
+   "ref": "Sotah 30a:6-7",
+   "anchors": [
+    "Chullin 34b:3"
+   ],
+   "label": "סוטה ל."
+  },
+  {
+   "ref": "Niddah 6b:12",
+   "anchors": [
+    "Chullin 34b:3"
+   ],
+   "label": "נדה ו:"
+  },
+  {
+   "ref": "Shabbat 14a:1",
+   "anchors": [
+    "Chullin 34b:3"
+   ],
+   "label": "שבת יד."
+  },
+  {
+   "ref": "Mishnah Tahorot 2:3",
+   "anchors": [
+    "Chullin 34b:9"
+   ],
+   "label": "משנה טהרות ב:ג"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:12",
+   "anchors": [
+    "Chullin 34b:3"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:11",
+   "anchors": [
+    "Chullin 34b:6",
+    "Chullin 34b:9",
+    "Chullin 34b:10"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 11:2",
+   "anchors": [
+    "Chullin 34b:9"
+   ],
+   "label": "משנה תורה, הלכות שאר אבות הטומאות יא:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 4,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  }
+ ]
+}

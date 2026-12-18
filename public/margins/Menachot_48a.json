@@ -1,0 +1,282 @@
+{
+ "ref": "Menachot 48a",
+ "scan": {
+  "width": 625.7,
+  "height": 853.9,
+  "left": {
+   "x": 42.8,
+   "end": 110.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      28.1,
+      38.2,
+      52.4,
+      59.2,
+      66.4,
+      73.3,
+      80.3,
+      87.1,
+      94.0,
+      100.8,
+      124.6,
+      135.6,
+      141.9,
+      148.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.2,
+   "end": 583.8,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.9,
+      52.2,
+      59.1,
+      65.9,
+      72.7,
+      79.6,
+      86.4,
+      93.3,
+      100.1,
+      106.9,
+      113.8,
+      120.6,
+      127.5,
+      134.3,
+      141.1,
+      148.0,
+      154.8,
+      161.7,
+      168.5,
+      175.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 12:15",
+   "anchors": [
+    "Menachot 48a:7",
+    "Menachot 48a:8"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין יב:טו"
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 8:13",
+   "anchors": [
+    "Menachot 48a:9"
+   ],
+   "label": "משנה תורה, הלכות תמידים ומוספין ח:יג"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 6:20",
+   "anchors": [
+    "Menachot 48a:12"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ו:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 15:19",
+   "anchors": [
+    "Menachot 48a:15"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין טו:יט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Eruvin 50a:13",
+   "anchors": [
+    "Menachot 48a:7"
+   ],
+   "label": "עירובין נ."
+  },
+  {
+   "ref": "Kiddushin 51a:5-6",
+   "anchors": [
+    "Menachot 48a:7-8"
+   ],
+   "label": "קידושין נא."
+  },
+  {
+   "ref": "Menachot 78b:15-16",
+   "anchors": [
+    "Menachot 48a:7-8"
+   ],
+   "label": "מנחות עח:"
+  },
+  {
+   "ref": "Tosefta Zevachim 8:5",
+   "anchors": [
+    "Menachot 48a:12"
+   ],
+   "label": "תוספתא זבחים ח:ה"
+  },
+  {
+   "ref": "Zevachim 77a:7",
+   "anchors": [
+    "Menachot 48a:12"
+   ],
+   "label": "זבחים עז."
+  },
+  {
+   "ref": "Mishnah Zevachim 8:4",
+   "anchors": [
+    "Menachot 48a:12"
+   ],
+   "label": "משנה זבחים ח:ד"
+  },
+  {
+   "ref": "Nazir 28b:2-3",
+   "anchors": [
+    "Menachot 48a:15-16"
+   ],
+   "label": "נזיר כח:"
+  },
+  {
+   "ref": "Mishnah Terumot 8:9",
+   "anchors": [
+    "Menachot 48a:19-48b:1"
+   ],
+   "label": "משנה תרומות ח:ט"
+  },
+  {
+   "ref": "Pesachim 20b:12-16",
+   "anchors": [
+    "Menachot 48a:19-48b:2"
+   ],
+   "label": "פסחים כ:"
+  },
+  {
+   "ref": "Mishnah Terumot 8:10",
+   "anchors": [
+    "Menachot 48a:19-48b:1"
+   ],
+   "label": "משנה תרומות ח:י"
+  },
+  {
+   "ref": "Pesachim 15a:6-7",
+   "anchors": [
+    "Menachot 48a:19-48b:1"
+   ],
+   "label": "פסחים טו."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 23:20",
+   "anchors": [
+    "Menachot 48a:3"
+   ],
+   "text": "והניף הכהן אתם על לחם הבכורים תנופה לפני יהוה על שני כבשים קדש יהיו ליהוה לכהן",
+   "label": "ויקרא כג:כ"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 28,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 8,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 15,
+   "word": 6,
+   "items": [
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "method": "segment"
+  }
+ ]
+}

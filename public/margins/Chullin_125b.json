@@ -1,0 +1,243 @@
+{
+ "ref": "Chullin 125b",
+ "scan": {
+  "width": 628.9,
+  "height": 849.2,
+  "left": {
+   "x": 45.0,
+   "end": 101.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.3,
+      54.1,
+      61.5,
+      68.9,
+      76.3,
+      83.6,
+      91.0,
+      98.4,
+      105.8,
+      113.2,
+      120.5,
+      149.9,
+      160.5,
+      168.1,
+      175.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.0,
+   "end": 584.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.7,
+      41.7,
+      53.8,
+      61.3,
+      68.9,
+      76.4,
+      105.6,
+      115.9,
+      123.5,
+      131.0,
+      138.6,
+      146.1,
+      153.7,
+      161.3,
+      168.8,
+      176.4,
+      183.9,
+      191.5,
+      199.1,
+      206.6,
+      214.2
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Tosefta Oholot 9:5",
+   "anchors": [
+    "Chullin 125b:9"
+   ],
+   "label": "תוספתא אהלות ט:ה"
+  },
+  {
+   "ref": "Tosefta Oholot 10:4",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "תוספתא אהלות י:ד"
+  },
+  {
+   "ref": "Mishnah Oholot 3:7",
+   "anchors": [
+    "Chullin 125b:14"
+   ],
+   "label": "משנה אהלות ג:ז"
+  },
+  {
+   "ref": "Tosefta Oholot 10:2",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "תוספתא אהלות י:ב"
+  },
+  {
+   "ref": "Mishnah Oholot 4:1",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "משנה אהלות ד:א"
+  },
+  {
+   "ref": "Mishnah Oholot 9:9",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "משנה אהלות ט:ט"
+  },
+  {
+   "ref": "Tosefta Oholot 10:5",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "תוספתא אהלות י:ה"
+  },
+  {
+   "ref": "Mishnah Oholot 4:3",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "משנה אהלות ד:ג"
+  },
+  {
+   "ref": "Mishnah Oholot 9:10",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "משנה אהלות ט:י"
+  },
+  {
+   "ref": "Tosefta Oholot 5:2",
+   "anchors": [
+    "Chullin 125b:14"
+   ],
+   "label": "תוספתא אהלות ה:ב"
+  },
+  {
+   "ref": "Tosefta Oholot 7:11",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "תוספתא אהלות ז:יא"
+  },
+  {
+   "ref": "Tosefta Oholot 10:3",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "תוספתא אהלות י:ג"
+  },
+  {
+   "ref": "Tosefta Oholot 5:5",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "תוספתא אהלות ה:ה"
+  },
+  {
+   "ref": "Tosefta Oholot 5:3",
+   "anchors": [
+    "Chullin 125b:14-15"
+   ],
+   "label": "תוספתא אהלות ה:ג"
+  },
+  {
+   "ref": "Mishnah Oholot 4:2",
+   "anchors": [
+    "Chullin 125b:14-16"
+   ],
+   "label": "משנה אהלות ד:ב"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 2:11",
+   "anchors": [
+    "Chullin 125b:4"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ב:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 18:4",
+   "anchors": [
+    "Chullin 125b:14"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת יח:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 12,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 14,
+   "word": 3,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "method": "segment"
+  }
+ ]
+}

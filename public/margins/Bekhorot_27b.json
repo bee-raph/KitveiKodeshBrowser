@@ -1,0 +1,258 @@
+{
+ "ref": "Bekhorot 27b",
+ "scan": {
+  "width": 624.2,
+  "height": 850.0,
+  "left": {
+   "x": 33.1,
+   "end": 89.5,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.7,
+      62.5,
+      69.2,
+      75.9,
+      82.5,
+      89.2,
+      95.8,
+      102.5,
+      109.2,
+      115.8,
+      122.5,
+      129.1,
+      135.8,
+      142.5,
+      149.1,
+      155.8
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      181.5,
+      192.0,
+      198.8,
+      205.6,
+      212.5,
+      219.5,
+      226.3,
+      233.2,
+      240.0,
+      246.9,
+      253.7,
+      260.5,
+      267.4,
+      274.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 516.4,
+   "end": 572.1,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.5,
+      48.6,
+      62.4,
+      69.2,
+      76.0,
+      82.9,
+      89.7
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Temurah 21b:12-13",
+   "anchors": [
+    "Bekhorot 27b:5-6"
+   ],
+   "label": "תמורה כא:"
+  },
+  {
+   "ref": "Niddah 47b:22-23",
+   "anchors": [
+    "Bekhorot 27b:6-7"
+   ],
+   "label": "נדה מז:"
+  },
+  {
+   "ref": "Arakhin 18b:8-9",
+   "anchors": [
+    "Bekhorot 27b:6-7"
+   ],
+   "label": "ערכין יח:"
+  },
+  {
+   "ref": "Sifrei Bamidbar 118:1",
+   "anchors": [
+    "Bekhorot 27b:7"
+   ],
+   "label": "ספרי במדבר קיח:א"
+  },
+  {
+   "ref": "Zevachim 57a:5",
+   "anchors": [
+    "Bekhorot 27b:7"
+   ],
+   "label": "זבחים נז."
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Firstlings 1:8",
+   "anchors": [
+    "Bekhorot 27b:3"
+   ],
+   "label": "משנה תורה, הלכות בכורות א:ח"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 306",
+   "anchors": [
+    "Bekhorot 27b:3"
+   ],
+   "label": "טור, יורה דעה שו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 306:7",
+   "anchors": [
+    "Bekhorot 27b:3"
+   ],
+   "label": "שולחן ערוך, יורה דעה שו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 10:6",
+   "anchors": [
+    "Bekhorot 27b:5"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות י:ו"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 15:20",
+   "anchors": [
+    "Bekhorot 27b:4"
+   ],
+   "text": "לפני יהוה אלהיך תאכלנו שנה בשנה במקום אשר יבחר יהוה אתה וביתך",
+   "label": "דברים טו:כ"
+  },
+  {
+   "ref": "Leviticus 12:6",
+   "anchors": [
+    "Bekhorot 27b:6"
+   ],
+   "text": "ובמלאת ימי טהרה לבן או לבת תביא כבש בן שנתו לעלה ובן יונה או תר לחטאת אל פתח אהל מועד אל הכהן",
+   "label": "ויקרא יב:ו"
+  },
+  {
+   "ref": "Numbers 18:18",
+   "anchors": [
+    "Bekhorot 27b:7"
+   ],
+   "text": "ובשרם יהיה לך כחזה התנופה וכשוק הימין לך יהיה",
+   "label": "במדבר יח:יח"
+  },
+  {
+   "ref": "Leviticus 7:16",
+   "anchors": [
+    "Bekhorot 27b:7"
+   ],
+   "text": "ואם נדר או נדבה זבח קרבנו ביום הקריבו את זבחו יאכל וממחרת והנותר ממנו יאכל",
+   "label": "ויקרא ז:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 12,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 4,
+   "word": 9,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 6,
+   "word": 16,
+   "items": [
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 7,
+   "word": 11,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

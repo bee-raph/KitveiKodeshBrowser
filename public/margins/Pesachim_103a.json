@@ -1,0 +1,245 @@
+{
+ "ref": "Pesachim 103a",
+ "scan": {
+  "width": 625.9,
+  "height": 848.2,
+  "left": {
+   "x": 39.8,
+   "end": 95.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      24.6,
+      35.0,
+      50.5,
+      58.1,
+      65.7,
+      73.2,
+      80.8,
+      88.3,
+      95.9,
+      103.5,
+      111.0
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      138.7,
+      148.6,
+      156.0,
+      163.4,
+      170.8,
+      178.2,
+      185.5,
+      192.9,
+      200.3,
+      207.7,
+      215.1,
+      222.4,
+      229.8,
+      237.2,
+      244.6,
+      252.0,
+      259.3,
+      266.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 523.6,
+   "end": 581.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      32.5,
+      50.5,
+      57.9,
+      65.3,
+      72.7,
+      80.1,
+      87.4,
+      94.8,
+      102.2,
+      109.6
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Pesachim 103a:1",
+   "text": "אמר יהודה לא נחלקו ב\"ש וב\"ה על המזון שהוא בתחלה ועל הבדלה שהיא בסוף לא נחלקו אלא על המאור ועל הבשמים שב\"ש אומרים מאור ואחר כך בשמים וב\"ה אומרים בשמים ואחר כך מאור. אמר ר' יוחנן נהגו העם כב\"ה אליבא דר' יהודה דבשמים ואח\"כ מאור:",
+   "anchors": []
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbath 29:22",
+   "anchors": [
+    "Pesachim 103a:4"
+   ],
+   "label": "משנה תורה, הלכות שבת כט:כב"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 29",
+   "anchors": [
+    "Pesachim 103a:4",
+    "Pesachim 103a:8"
+   ],
+   "label": "ספר מצוות גדול, עשין כט"
+  },
+  {
+   "ref": "Tur, Orach Chayim 473",
+   "anchors": [
+    "Pesachim 103a:4"
+   ],
+   "label": "טור, אורח חיים תעג"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 473:1",
+   "anchors": [
+    "Pesachim 103a:4"
+   ],
+   "label": "שולחן ערוך, אורח חיים תעג:א"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 29:12",
+   "anchors": [
+    "Pesachim 103a:8"
+   ],
+   "label": "משנה תורה, הלכות שבת כט:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 29:24",
+   "anchors": [
+    "Pesachim 103a:8"
+   ],
+   "label": "משנה תורה, הלכות שבת כט:כד"
+  },
+  {
+   "ref": "Tur, Orach Chayim 296",
+   "anchors": [
+    "Pesachim 103a:8"
+   ],
+   "label": "טור, אורח חיים רצו"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 296:1",
+   "anchors": [
+    "Pesachim 103a:8"
+   ],
+   "label": "שולחן ערוך, אורח חיים רצו:א"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 296:3",
+   "anchors": [
+    "Pesachim 103a:8"
+   ],
+   "label": "שולחן ערוך, אורח חיים רצו:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Mishnah Berakhot 8:5",
+   "anchors": [
+    "Pesachim 103a:6"
+   ],
+   "label": "משנה ברכות ח:ה"
+  },
+  {
+   "ref": "Berakhot 51b:14-15",
+   "anchors": [
+    "Pesachim 103a:6"
+   ],
+   "label": "ברכות נא:"
+  },
+  {
+   "ref": "Berakhot 52b:24-26",
+   "anchors": [
+    "Pesachim 103a:6-8"
+   ],
+   "label": "ברכות נב:"
+  },
+  {
+   "ref": "Tosefta Berakhot 5:31",
+   "anchors": [
+    "Pesachim 103a:7-8"
+   ],
+   "label": "תוספתא ברכות ה:לא"
+  },
+  {
+   "ref": "Chullin 86b:13",
+   "anchors": [
+    "Pesachim 103a:10-103b:1"
+   ],
+   "label": "חולין פו:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 9,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 8,
+   "word": 24,
+   "items": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

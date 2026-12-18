@@ -1,0 +1,905 @@
+{
+  "ref": "Kiddushin 26a",
+  "prev": "Kiddushin 25b",
+  "next": "Kiddushin 26b",
+  "he": [
+    "אִי נָמֵי: בַּחֲבִילֵי זְמוֹרוֹת.",
+    "<big><strong>מַתְנִי׳</strong></big> נְכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת – נִקְנִין בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה. שֶׁאֵין לָהֶם אַחְרָיוּת – אֵין נִקְנִין אֶלָּא בִּמְשִׁיכָה. נְכָסִים שֶׁאֵין לָהֶם אַחְרָיוּת נִקְנִין עִם נְכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה,",
+    "וְזוֹקְקִין אֶת הַנְּכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת לִישָּׁבַע עֲלֵיהֶן.",
+    "<big><strong>גְּמָ׳</strong></big> בְּכֶסֶף מְנָלַן? אָמַר חִזְקִיָּה: אָמַר קְרָא: ״שָׂדוֹת בַּכֶּסֶף יִקְנוּ״. וְאֵימָא עַד דְּאִיכָּא שְׁטָר, דִּכְתִיב: ״וְכָתוֹב בַּסֵּפֶר וְחָתוֹם״! אִי כְּתִיב ״יִקְנוּ״ לְבַסּוֹף – כִּדְקָאָמְרַתְּ, הַשְׁתָּא דִּכְתִיב ״יִקְנוּ״ מֵעִיקָּרָא, כֶּסֶף – קָנֵי, שְׁטָר – רְאָיָה בְּעָלְמָא הוּא.",
+    "אָמַר רַב: לֹא שָׁנוּ אֶלָּא בִּמְקוֹם שֶׁאֵין כּוֹתְבִין אֶת הַשְּׁטָר, אֲבָל בִּמְקוֹם שֶׁכּוֹתְבִין אֶת הַשְּׁטָר – לֹא קָנָה. וְאִי פָּרֵישׁ – פָּרֵישׁ.",
+    "כִּי הָא דְּרַב אִידִי בַּר אָבִין כִּי זָבֵין אַרְעָא, אָמַר: אִי בָּעֵינָא בְּכַסְפָּא – אִיקְנֵי, אִי בָּעֵינָא בִּשְׁטָרָא – אִיקְנֵי. אִי בָּעֵינָא בְּכַסְפָּא – אִיקְנֵי, דְּאִי בָּעֵיתוּ לְמִיהְדַּר, לָא מָצִיתוּ הָדְרִיתוּ. וְאִי בָּעֵינָא בִּשְׁטָרָא – אִיקְנֵי, דְּאִי בָּעֵינָא לְמִיהְדַּר, הָדַרְנָא בִּי.",
+    "וּבִשְׁטָר. מְנָלַן? אִילֵּימָא מִשּׁוּם דִּכְתִיב: ״וְכָתוֹב בַּסֵּפֶר וְחָתוֹם וְהָעֵד עֵדִים״, וְהָאָמְרַתְּ שְׁטָר רְאָיָה בְּעָלְמָא הוּא! אֶלָּא מֵהָכָא, ״וָאֶקַּח אֶת סֵפֶר הַמִּקְנָה״. אָמַר שְׁמוּאֵל: לֹא שָׁנוּ אֶלָּא בִּשְׁטַר מַתָּנָה, אֲבָל בְּמֶכֶר לֹא קָנָה עַד שֶׁיִּתֵּן לוֹ דָּמִים.",
+    "מֵתִיב רַב הַמְנוּנָא: בִּשְׁטָר כֵּיצַד? כָּתַב לוֹ עַל הַנְּיָיר אוֹ עַל הַחֶרֶס, אַף עַל פִּי שֶׁאֵין בָּהֶם שָׁוֶה פְּרוּטָה, ״שָׂדִי מְכוּרָה לָךְ״, ״שָׂדִי נְתוּנָה לְךָ״ – הֲרֵי זוֹ מְכוּרָה וּנְתוּנָה. הוּא מוֹתֵיב לַהּ וְהוּא מְפָרֵק לַהּ: בְּמוֹכֵר שָׂדֵהוּ מִפְּנֵי רָעָתָהּ.",
+    "רַב אָשֵׁי אָמַר: בְּמַתָּנָה בִּיקֵּשׁ לִיתְּנָהּ לוֹ, וְלָמָּה כָּתַב לוֹ לְשׁוֹן מֶכֶר – כְּדֵי לְיַפּוֹת אֶת כּוֹחוֹ.",
+    "וּבַחֲזָקָה. מְנָלַן? אָמַר חִזְקִיָּה: אָמַר קְרָא: ״וּשְׁבוּ בְּעָרֵיכֶם אֲשֶׁר תְּפַשְׂתֶּם״, בַּמֶּה תְּפַשְׂתֶּם – בִּישִׁיבָה. דְּבֵי רַבִּי יִשְׁמָעֵאל תָּנָא: ״וִירִשְׁתֶּם אֹתָהּ וִישַׁבְתֶּם בָּהּ״, בַּמֶּה יְרַשְׁתֶּם – בִּישִׁיבָה.",
+    "וְשֶׁאֵין לָהֶם אַחְרָיוּת אֵין נִקְנִין אֶלָּא בִּמְשִׁיכָה. מְנָלַן? דִּכְתִיב: ״וְכִי תִמְכְּרוּ מִמְכָּר לַעֲמִיתֶךָ אוֹ קָנֹה מִיַּד עֲמִיתֶךָ״ – דָּבָר הַנִּקְנֶה מִיָּד לְיָד.",
+    "וּלְרַבִּי יוֹחָנָן דְּאָמַר: דְּבַר תּוֹרָה מָעוֹת קוֹנוֹת, מַאי אִיכָּא לְמֵימַר? תַּנָּא תַּקַּנְתָּא דְרַבָּנַן קָתָנֵי.",
+    "נְכָסִים שֶׁאֵין לָהֶם אַחְרָיוּת. מְנָהָנֵי מִילֵּי? אָמַר חִזְקִיָּה: דְּאָמַר קְרָא: ״וַיִּתֵּן לָהֶם אֲבִיהֶם מַתָּנוֹת וְגוֹ׳ עִם עָרֵי מְצֻרוֹת בִּיהוּדָה״.",
+    "אִיבַּעְיָא לְהוּ: בָּעֵינַן צְבוּרִים, אוֹ לָא? אָמַר רַב יוֹסֵף: תָּא שְׁמַע: רַבִּי עֲקִיבָא אוֹמֵר: קַרְקַע כׇּל שֶׁהוּא חַיֶּיבֶת בַּפֵּאָה, וּבַבִּכּוּרִים,"
+  ],
+  "commentary": [
+    {
+      "ref": "Rashi on Kiddushin 26a:1:1",
+      "he": "אי נמי - משכחת לה הגבהה אצל פיל:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:1:2",
+      "he": "בחבילי זמורות - הגבוהים מן הארץ שלשה טפחים ומוליכין עליהם דהגבהת שלשה טפחים הגבהה היא דנפקא ליה מתורת לבוד:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:2:1",
+      "he": "מתני' שיש להם אחריות - היינו קרקעות שאחריות כל אדם הלוה והנושה בחבירו עליהן לפי שקיימין ועומדין לפיכך נסמכין עליהן:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:2:2",
+      "he": "בחזקה - רפק ביה פורתא או דיש אמצרי או נעל או פרץ כל שהוא:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:2:3",
+      "he": "נקנין עם נכסים כו' - אם מכר מטלטלין עם קרקע כיון שקנה לוקח את הקרקע באחד משלשה קנינים נקנים מטלטלין עמה:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:3:1",
+      "he": "וזוקקים - נכסים הללו שאין להם אחריות דקמיירי בהו תנא את הנכסים שיש להן כו'. אע\"ג דאין נשבעין על הקרקעות לבדן כדנפקא לן בשבועות (דף מב:) היכא דטענו כלים וקרקעות ונתחייב לישבע על המטלטלין זוקקין המטלטלין את הקרקעות לישבע עליהן האי זוקקין אנכסים קאי שאין להם אחריות ולאו אבית דין:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:4:1",
+      "he": "גמ' ואימא עד דאיכא שטר - בהדי כסף דכתיב קרא (ירמיהו ל״ב:מ״ד) וכתוב בספר וחתום:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:5:1",
+      "he": "לא שנו - דקני בכספא לחודיה אלא במקום שאין רגילין לכתוב שטר מכירה:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:5:2",
+      "he": "לא קנה - דכיון דרגילין בהכי לא סמכא דעתיה דלוקח עד דנקיט שטרא ועיקר דעתו לקנות על השטר הוא:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:5:3",
+      "he": "ואם פריש - אם רצוני יקנה לי כספי או יקנה שטרי:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:6:1",
+      "he": "אי בעינא כו' - להכי אמר תרוייהו שיהא הוא יכול לחזור בו אבל המוכר לא יחזור כדמפרש ואזיל שאם בא המוכר לחזור יאמר לו אני רוצה שיקנה לי כספי ואם הוא בא לחזור יאמר לו איני רוצה שיהא כספי קונה עד שיבא השטר וכל זמן שלא קבלתי השטר אחזור בי:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:7:1",
+      "he": "את ספר המקנה - אלמא יש קנין אף בספר לבדו:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:7:2",
+      "he": "עד שיתן דמים - דלא גמר מוכר ומקנה עד דקביל דמים ואע\"ג דקביל דמים בעי שטרא אלא היכא דפריש וכדאמרינן לעיל:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:8:1",
+      "he": "הרי זו מכורה ונתונה - קא סלקא דעתך או או קתני:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:8:2",
+      "he": "מפני רעתה - דניחא ליה דלקנייה ליה שטרא ללוקח כי היכי דלא מצי למיהדר ביה:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:9:1",
+      "he": "רב אשי אמר - הך מתני' בנותן מתנה מיירי וכולה חדא היא ולאו או או קתני אלא כך וכך כתב לו שדי מכורה ונתונה לך לייפות את כחו שאם יגבנה בעל חוב של נותן ממנו ישוב עליו לתבוע ממנו דמים המפורשים:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:10:1",
+      "he": "ושבו בעריכם - גדליה בן אחיקם קאמר ליה:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:10:2",
+      "he": "בישיבה - דתפשתם אשבו קאי:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:11:1",
+      "he": "מיד ליד - דהיינו משיכה:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:12:1",
+      "he": "ולר' יוחנן דאמר - בפרק הזהב:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:12:2",
+      "he": "דבר תורה מעות קונות - כדאשכחן גבי הקדש ונתן הכסף וקם לו:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:12:3",
+      "he": "אמר לך - מתני' לא תקשי לי דתקנתא דרבנן קתני תנא דמתני' שעקרו חכמים קנין המעות ואמרו לא תקנה אלא משיכה גזירה שמא יאמר לו נשרפו חיטיך בעלייה:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:13:1",
+      "he": "ויתן להם אביהם - בבני יהושפט כתיב וסיפיה דקרא עם ערי מצורות ביהודה:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:14:1",
+      "he": "צבורין בו - שיהו אותן מטלטלין מונחין באותו קרקע:"
+    },
+    {
+      "ref": "Rashi on Kiddushin 26a:14:2",
+      "he": "ובוידוי - ל\"ג דאף מי שאין לו קרקע מתוודה על המעשרות ויכול לומר וברך את עמך את ישראל ואת האדמה אשר נתתה לנו ולא דמי לבכורים דבעי למימר אשר נתת לי:"
+    },
+    {
+      "ref": "Tosafot on Kiddushin 26a:1:1",
+      "he": "אי נמי בחבילי זמורות - פי' בקונטרס משכחת לה להגבהת פיל בחבילי זמורות הגבוהים מן הארץ שלשה ומעלהו עליהן דהגבהת ג' הגבהה היא דנפיק לה מתורת לבוד ולפירושו בכלים לא מצי למימר דליקני מדין הגבהה שיניח כלים תחת רגליו דסתמייהו אין בעוביין שלשה טפחים ולפי' ר\"ת דמפרש דהגבהה בטפח קני. צ\"ל סתם כלים אין בעוביין טפח וקשה אמאי נקט חבילי זמורות לנקוט אבנים או עצים ומפרש הרב משולם דלהכי נקט חבילי זמורות לפי שהן מאכל פיל כדאמרינן פרק מפנין (שבת דף קכח.) מטלטלין חבילי זמורות בשבת מפני שהן מאכל לפילין ומגביהין לפיל חבילי זמורות למעלה והוא קופץ ומגביה את עצמו מן הארץ ואוכלן ואין לתמוה אי חשיבא הגבהה בהכי דכה\"ג אשכחן בפרק שילוח הקן (חולין דף קמב.) כי היכי דליגבינהו ולקנינהו:"
+    },
+    {
+      "ref": "Tosafot on Kiddushin 26a:4:1",
+      "he": "אמר קרא שדות בכסף יקנו - הא דלא אייתי מקרא דכתיב גבי עפרון (בראשית כג) משום דדילמא ה\"מ מנכרי שכל קנינו בכסף:"
+    },
+    {
+      "ref": "Tosafot on Kiddushin 26a:8:1",
+      "he": "על הנייר או על החרס - פי' לעיל (קידושין דף ט:):"
+    },
+    {
+      "ref": "Tosafot on Kiddushin 26a:9:1",
+      "he": "ולמה כתב בלשון מכר כדי לייפות כחו - וא\"ת ולמה כתב לו בלשון מתנה בשלמא מכר משום אחריות אלא מה יפוי כח יש במתנה אי משום דבמתנה לית ביה משום דינא דבר מצרא הא אמר בפרק המקבל (ב\"מ דף קח:) דמתנה דאית בה אחריות אית בה משום דינא דבר מצרא וי\"ל דשני שטרות כותב לו אם צריך לאחריות מראה של מכר ואם צריך לדינא דבר מצרא מראה של מתנה ומצניע של מכר [ועוד נראה דמיירי שפיר בשטר אחד והא דכתב ליה בלשון מתנה לפי שהאמת הוא כך וכו'] ובירושלמי בפירקין מפרש דיפוי כח של מתנה היינו לגבי בור ודות דמוכר שדה בסתם לא מכר בור ודות אבל מתנה בעין יפה נותן הכל:"
+    },
+    {
+      "ref": "Tosafot on Kiddushin 26a:14:1",
+      "he": "קרקע כל שהוא חייבת בפאה - בירושלמי דמסכת פאה פריך על הך משנה עד שלא קצרה אינה חייבת בפאה ומשקצרה אין כאן שיור ומשני תפתר שהיה שם קנה א' ובו חמשה שיבולות מדדחיק לומר כן משמע דבכל שהוא חייבת בפיאה וכן משמע בסמוך דדחיק לאוקמא במחט ותלה בה מרגליות ובפרק לא יחפור (ב\"ב דף כז:) מוקי לה בחטה דאי באילן לא מיחייב בבכורים אא\"כ היה לו י\"ו אמה לכל רוח כשיעור יניקה ותימה דהא חטה נמי יונקת שלשה טפחים כדמוכח בשמעתא דערוגה בפרק ר' עקיבא (שבת דף פה.) וי\"ל אע\"ג דיניקה עד שלשה טפחים מ\"מ אין עיקר יניקתה אלא כנגדו וכה\"ג אשכחן גבי אילן גופיה אע\"ג שהשרשים מתפשטים חוץ לי\"ו אמה כדמוכח בלא יחפור (ב\"ב שם) אפ\"ה לא בעי אלא י\"ו אמה דכך הוא עיקר יניקתו:"
+    },
+    {
+      "ref": "Tosafot on Kiddushin 26a:14:2",
+      "he": "ובוידוי. פי' בקונטרס דל\"ג בוידוי דאף מי שאין לו קרקע מתודה על המעשר ויכול לומר וברך את עמך את ישראל ואת האדמה אשר נתת לנו ולא דמי לבכורים דבעי למימר אשר נתת לי וכן פר\"י דל\"ג ובוידוי ולא מטעם דרש\"י אלא משום דבירושלמי (דפאה פ\"ג) פריך אהא מילתא גופא אמאי לא תני ובוידוי אלמא משמע דלא גרסינן ליה וגם משמע מי שאין לו קרקע מתודה כגון פירות לקוחין:"
+    }
+  ],
+  "links": [
+    {
+      "refs": [
+        "Kiddushin 26a:1",
+        "Rashi on Kiddushin 26a:1:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:1",
+        "Rashi on Kiddushin 26a:1:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Kiddushin 26a:2:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Kiddushin 26a:2:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Kiddushin 26a:2:3"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:3",
+        "Rashi on Kiddushin 26a:3:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:4",
+        "Rashi on Kiddushin 26a:4:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:5",
+        "Rashi on Kiddushin 26a:5:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:5",
+        "Rashi on Kiddushin 26a:5:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:5",
+        "Rashi on Kiddushin 26a:5:3"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:6",
+        "Rashi on Kiddushin 26a:6:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:7",
+        "Rashi on Kiddushin 26a:7:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:7",
+        "Rashi on Kiddushin 26a:7:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Rashi on Kiddushin 26a:8:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Rashi on Kiddushin 26a:8:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:9",
+        "Rashi on Kiddushin 26a:9:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:10",
+        "Rashi on Kiddushin 26a:10:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:10",
+        "Rashi on Kiddushin 26a:10:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:11",
+        "Rashi on Kiddushin 26a:11:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:12",
+        "Rashi on Kiddushin 26a:12:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:12",
+        "Rashi on Kiddushin 26a:12:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:12",
+        "Rashi on Kiddushin 26a:12:3"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:13",
+        "Rashi on Kiddushin 26a:13:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:14",
+        "Rashi on Kiddushin 26a:14:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:14",
+        "Rashi on Kiddushin 26a:14:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:1",
+        "Tosafot on Kiddushin 26a:1:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:4",
+        "Tosafot on Kiddushin 26a:4:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Tosafot on Kiddushin 26a:8:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:9",
+        "Tosafot on Kiddushin 26a:9:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:14",
+        "Tosafot on Kiddushin 26a:14:1"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:14",
+        "Tosafot on Kiddushin 26a:14:2"
+      ],
+      "type": "commentary"
+    },
+    {
+      "refs": [
+        "Bava Batra 156a:10",
+        "Kiddushin 26a:2"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Metzia 47b:8",
+        "Kiddushin 26a:11"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Kiddushin 9a:6"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Batra 86a:5",
+        "Kiddushin 26a:2"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Gittin 22a:3-4",
+        "Kiddushin 26a:2-3"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Yevamot 52a:11"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Gittin 14b:17",
+        "Kiddushin 26a:2"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 20a:17",
+        "Kiddushin 26a:11"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Batra 150a:2",
+        "Kiddushin 26a:14-26b:1"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Kiddushin 7a:7"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Batra 27a:7-27b:1",
+        "Kiddushin 26a:14-26b:1"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Kamma 12a:10",
+        "Kiddushin 26a:2"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Batra 51a:7-9",
+        "Kiddushin 26a:7-9"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Arakhin 30b:4",
+        "Kiddushin 26a:11"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Bava Batra 150b:10-11",
+        "Kiddushin 26a:2"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Chullin 142a:10",
+        "Tosafot on Kiddushin 26a:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Shabbat 128a:5",
+        "Tosafot on Kiddushin 26a:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:7",
+        "Tosafot on Kiddushin 9a:10:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Metzia 108b:2",
+        "Tosafot on Kiddushin 26a:9:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Tosafot on Kiddushin 9a:6:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Tosafot on Kiddushin 9a:6:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Metzia 11b:4:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 27b:10",
+        "Tosafot on Kiddushin 26a:14:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:3",
+        "Tosafot on Bava Kamma 62b:15:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Metzia 46a:2:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Kamma 79b:1:1"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Kamma 79b:1:2"
+      ],
+      "type": "mesorat hashas"
+    },
+    {
+      "refs": [
+        "Rashi on Kiddushin 26a:1:2",
+        "Shabbat 97a:17"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 54b:3",
+        "Rashi on Kiddushin 26a:2:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 42a:9",
+        "Rashi on Kiddushin 26a:2:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Kamma 9a:3",
+        "Rashi on Kiddushin 26a:2:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 28b:5",
+        "Rashi on Kiddushin 26a:12:3"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:14",
+        "Rashi on Bava Kamma 12b:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Kamma 14b:10:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Kamma 104b:3:5"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Rashi on Kiddushin 26a:3:1",
+        "Shevuot 42b"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Shabbat 85a:3",
+        "Tosafot on Kiddushin 26a:14:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 17a",
+        "Tosafot on Kiddushin 26a:14:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:3",
+        "Rashi on Bava Metzia 4b:14:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Metzia 99b:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:3",
+        "Rashi on Bava Metzia 100b:4:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Rashi on Gittin 20b:17:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Tosafot on Gittin 22b:5:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bava Batra 27b:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:14",
+        "Tosafot on Bava Batra 27b:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Tosafot on Bava Batra 76a:7:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:14",
+        "Tosafot on Bava Batra 150a:3:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashbam on Bava Batra 52b:10:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:5",
+        "Rashbam on Bava Batra 53a:1:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:10",
+        "Rashbam on Bava Batra 67a:7:3"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:5",
+        "Rashbam on Bava Batra 67a:7:4"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:13",
+        "Rashbam on Bava Batra 77b:1:4"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:13",
+        "Rashbam on Bava Batra 149a:5:3"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:8",
+        "Tosafot on Yevamot 52a:11:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:6",
+        "Tosafot on Yevamot 93a:7:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Arakhin 29b:12:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bekhorot 13a:17:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2",
+        "Rashi on Bekhorot 13a:16:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Gittin 22a:3",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Metzia 4b:14",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Metzia 47a:12",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Metzia 100b:4",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 51a:6",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 77b:1",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 150b:10",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 151a:1",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Kamma 14b:10",
+        "Kiddushin 26a"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a",
+        "Shevuot 40b:4"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a",
+        "Shevuot 40b:10"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:2-3",
+        "Tosafot on Bava Kamma 9a:1:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:13",
+        "Rashi on Bava Kamma 12a:9:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Metzia 47b:6",
+        "Rashi on Kiddushin 26a:12:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Bava Batra 27a:7",
+        "Tosafot on Kiddushin 26a:14:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:13",
+        "Rashi on Bava Metzia 11b:4:2"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:10",
+        "Rashbam on Bava Batra 53b:8:3"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:9",
+        "Rashbam on Bava Batra 51a:9:1"
+      ],
+      "type": ""
+    },
+    {
+      "refs": [
+        "Kiddushin 26a:13",
+        "Rashbam on Bava Batra 150a:2:4"
+      ],
+      "type": ""
+    }
+  ]
+}

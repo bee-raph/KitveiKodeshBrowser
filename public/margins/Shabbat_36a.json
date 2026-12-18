@@ -1,0 +1,199 @@
+{
+ "ref": "Shabbat 36a",
+ "scan": {
+  "width": 625.9,
+  "height": 852.1,
+  "left": {
+   "x": 45.0,
+   "end": 100.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      32.3,
+      42.7,
+      56.8,
+      63.8,
+      70.8,
+      77.8,
+      102.1,
+      112.9,
+      119.9,
+      127.0,
+      134.0,
+      141.0,
+      148.0,
+      173.6,
+      184.0,
+      191.0,
+      198.1,
+      205.1,
+      212.1,
+      219.1,
+      244.9,
+      255.1,
+      262.0,
+      268.8,
+      275.6,
+      282.5,
+      289.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 529.2,
+   "end": 587.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      40.0,
+      56.6,
+      63.6,
+      70.6,
+      77.6,
+      84.7,
+      91.7,
+      98.7,
+      105.7,
+      112.7
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      447.9,
+      458.9,
+      465.9,
+      472.9,
+      479.9,
+      487.0,
+      494.2,
+      501.2
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Shabbat 36a:1",
+   "text": "והטמין המטמין והדליק המדליק ושוהה כדי לצלות דג קטן או כדי להדביק פת בתנור ותוקע ומריע ותוקע ושובת וכו' ואסיק' מקום צנוע יש בראש גגו ששם מניח את השופר שאין מטלטלין לא את השופר ולא את חצוצרות ותניא מטלטלין שופר וחצוצרות ותניא מטלטלין שופר ולא חצוצרות ואוקימנא להו הא ר' יהודה הא ר' שמעון והא ר' נחמיה:",
+   "anchors": []
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbath 25:3",
+   "anchors": [
+    "Shabbat 36a:1"
+   ],
+   "label": "משנה תורה, הלכות שבת כה:ג"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 65",
+   "anchors": [
+    "Shabbat 36a:1"
+   ],
+   "label": "ספר מצוות גדול, לאוין סה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 308",
+   "anchors": [
+    "Shabbat 36a:1"
+   ],
+   "label": "טור, אורח חיים שח"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 308:3",
+   "anchors": [
+    "Shabbat 36a:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים שח:ג"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 308:4",
+   "anchors": [
+    "Shabbat 36a:1"
+   ],
+   "label": "שולחן ערוך, אורח חיים שח:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Sukkah 34a:9",
+   "anchors": [
+    "Shabbat 36a:2"
+   ],
+   "label": "סוכה לד."
+  },
+  {
+   "ref": "Tosefta Chullin 3:4",
+   "anchors": [
+    "Shabbat 36a:5"
+   ],
+   "label": "תוספתא חולין ג:ד"
+  },
+  {
+   "ref": "Ketubot 76b:5",
+   "anchors": [
+    "Shabbat 36a:5"
+   ],
+   "label": "כתובות עו:"
+  },
+  {
+   "ref": "Chullin 48b:13-49a:1",
+   "anchors": [
+    "Shabbat 36a:5"
+   ],
+   "label": "חולין מח:"
+  },
+  {
+   "ref": "Chullin 50b:11",
+   "anchors": [
+    "Shabbat 36a:5"
+   ],
+   "label": "חולין נ:"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

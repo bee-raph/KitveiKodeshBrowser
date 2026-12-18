@@ -1,0 +1,262 @@
+{
+ "ref": "Yevamot 3a",
+ "scan": {
+  "width": 628.1,
+  "height": 848.0,
+  "left": {
+   "x": 47.4,
+   "end": 107.9,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.7,
+      38.6,
+      50.7,
+      58.3
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.3,
+   "end": 590.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.0,
+      50.5,
+      58.1,
+      65.6,
+      73.2,
+      80.7,
+      88.3,
+      95.8,
+      103.3,
+      110.9,
+      118.4,
+      126.0,
+      133.5,
+      141.0,
+      148.6,
+      157.2
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      184.1,
+      194.2,
+      201.7,
+      209.3,
+      216.8,
+      224.4,
+      231.9,
+      239.4,
+      247.0,
+      254.5,
+      262.1,
+      269.6,
+      277.1,
+      284.7,
+      292.2,
+      320.5,
+      329.6,
+      337.1,
+      344.7,
+      352.2,
+      359.7,
+      367.3,
+      374.8,
+      404.2,
+      414.2,
+      421.7,
+      428.3,
+      435.9,
+      443.4,
+      450.9,
+      458.5,
+      466.0,
+      473.6,
+      481.1,
+      488.7,
+      496.2,
+      503.7,
+      511.3,
+      518.8,
+      526.4,
+      533.9,
+      541.4,
+      549.0,
+      556.5,
+      564.1,
+      571.6,
+      579.1,
+      586.7,
+      594.2,
+      601.8,
+      609.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 1:19",
+   "anchors": [
+    "Yevamot 3a:11"
+   ],
+   "label": "משנה תורה, הלכות יבום וחליצה א:יט"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Chagigah 11b:2-3",
+   "anchors": [
+    "Yevamot 3a:2-3"
+   ],
+   "label": "חגיגה יא:"
+  },
+  {
+   "ref": "Sanhedrin 75b:2",
+   "anchors": [
+    "Yevamot 3a:2-3"
+   ],
+   "label": "סנהדרין עה:"
+  },
+  {
+   "ref": "Keritot 5a:15-16",
+   "anchors": [
+    "Yevamot 3a:2-3"
+   ],
+   "label": "כריתות ה."
+  },
+  {
+   "ref": "Sanhedrin 76a:16",
+   "anchors": [
+    "Yevamot 3a:2-3"
+   ],
+   "label": "סנהדרין עו."
+  },
+  {
+   "ref": "Sanhedrin 87b:2-3",
+   "anchors": [
+    "Yevamot 3a:2-3"
+   ],
+   "label": "סנהדרין פז:"
+  },
+  {
+   "ref": "Sanhedrin 51a:11-12",
+   "anchors": [
+    "Yevamot 3a:2-3"
+   ],
+   "label": "סנהדרין נא."
+  },
+  {
+   "ref": "Yevamot 22a:4",
+   "anchors": [
+    "Yevamot 3a:6"
+   ],
+   "label": "יבמות כב."
+  },
+  {
+   "ref": "Yevamot 44a:8",
+   "anchors": [
+    "Yevamot 3a:11"
+   ],
+   "label": "יבמות מד."
+  },
+  {
+   "ref": "Yevamot 20a:19",
+   "anchors": [
+    "Yevamot 3a:11"
+   ],
+   "label": "יבמות כ."
+  },
+  {
+   "ref": "Yevamot 35b:24-36a:1",
+   "anchors": [
+    "Yevamot 3a:11"
+   ],
+   "label": "יבמות לה:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 18:10",
+   "anchors": [
+    "Yevamot 3a:2"
+   ],
+   "text": "ערות בת בנך או בת בתך לא תגלה ערותן כי ערותך הנה",
+   "label": "ויקרא יח:י"
+  },
+  {
+   "ref": "Leviticus 18:17",
+   "anchors": [
+    "Yevamot 3a:2",
+    "Yevamot 3a:3"
+   ],
+   "text": "ערות אשה ובתה לא תגלה את בת בנה ואת בת בתה לא תקח לגלות ערותה שארה הנה זמה הוא",
+   "label": "ויקרא יח:יז"
+  },
+  {
+   "ref": "Leviticus 20:14",
+   "anchors": [
+    "Yevamot 3a:3"
+   ],
+   "text": "ואיש אשר יקח את אשה ואת אמה זמה הוא באש ישרפו אתו ואתהן ולא תהיה זמה בתוככם",
+   "label": "ויקרא כ:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    7,
+    8,
+    9
+   ],
+   "method": "segment"
+  }
+ ]
+}

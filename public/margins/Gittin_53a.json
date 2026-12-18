@@ -1,0 +1,218 @@
+{
+ "ref": "Gittin 53a",
+ "scan": {
+  "width": 639.9,
+  "height": 860.8,
+  "left": {
+   "x": 59.1,
+   "end": 117.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      37.9,
+      49.2,
+      62.8,
+      70.4,
+      77.9,
+      85.6,
+      93.2,
+      100.7,
+      108.2,
+      115.8,
+      123.3,
+      130.9,
+      138.4,
+      145.9,
+      153.5,
+      161.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 542.4,
+   "end": 599.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.1,
+      61.9,
+      70.7,
+      78.3,
+      85.8,
+      93.3,
+      100.9,
+      108.4,
+      116.0,
+      123.5,
+      131.0,
+      138.6,
+      146.1,
+      153.7,
+      161.2,
+      168.2
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 16:9",
+   "anchors": [
+    "Gittin 53a:4"
+   ],
+   "label": "משנה תורה, הלכות טומאת אוכלים טז:ט"
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 385:1",
+   "anchors": [
+    "Gittin 53a:15"
+   ],
+   "label": "שולחן ערוך, חושן משפט שפה:א"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:1",
+   "anchors": [
+    "Gittin 53a:15"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ז:א"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:3",
+   "anchors": [
+    "Gittin 53a:15"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ז:ג"
+  },
+  {
+   "ref": "Tur, Choshen Mishpat 385",
+   "anchors": [
+    "Gittin 53a:15"
+   ],
+   "label": "טור, חושן משפט שפה"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:4",
+   "anchors": [
+    "Gittin 53a:18"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ז:ד"
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:5",
+   "anchors": [
+    "Gittin 53a:20"
+   ],
+   "label": "משנה תורה, הלכות חובל ומזיק ז:ה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 60a:10",
+   "anchors": [
+    "Gittin 53a:11"
+   ],
+   "label": "בבא קמא ס."
+  },
+  {
+   "ref": "Bava Kamma 5a:8",
+   "anchors": [
+    "Gittin 53a:15"
+   ],
+   "label": "בבא קמא ה."
+  },
+  {
+   "ref": "Bava Kamma 98a:9",
+   "anchors": [
+    "Gittin 53a:19"
+   ],
+   "label": "בבא קמא צח."
+  },
+  {
+   "ref": "Bava Kamma 56a:7",
+   "anchors": [
+    "Gittin 53a:19"
+   ],
+   "label": "בבא קמא נו."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 15,
+   "word": 3,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 20,
+   "word": 0,
+   "items": [
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 19,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "ref": "Kiddushin 4b",
+ "scan": {
+  "width": 633.8,
+  "height": 856.3,
+  "left": {
+   "x": 54.4,
+   "end": 110.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      31.0,
+      47.2,
+      54.5,
+      61.9,
+      69.2,
+      76.6,
+      84.0,
+      91.3,
+      98.7,
+      106.1,
+      113.4,
+      120.8,
+      128.1,
+      135.5,
+      142.9,
+      150.2,
+      157.6,
+      164.9,
+      172.3,
+      179.7,
+      187.0,
+      194.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.7,
+   "end": 590.2,
+   "regions": [
+    {
+     "kind": "verses",
+     "rows": [
+      30.6,
+      46.5,
+      54.1,
+      61.6,
+      69.1,
+      76.7,
+      84.2,
+      91.8,
+      99.3,
+      106.9,
+      114.2,
+      121.6,
+      128.9,
+      136.3,
+      143.7,
+      151.0,
+      158.4
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Menachot 6a:5",
+   "anchors": [
+    "Kiddushin 4b:6-7"
+   ],
+   "label": "מנחות ו."
+  },
+  {
+   "ref": "Chullin 114a:10-11",
+   "anchors": [
+    "Kiddushin 4b:6-7"
+   ],
+   "label": "חולין קיד."
+  },
+  {
+   "ref": "Moed Katan 8a:2-3",
+   "anchors": [
+    "Kiddushin 4b:8-9"
+   ],
+   "label": "מועד קטן ח."
+  },
+  {
+   "ref": "Kiddushin 9b:15-16",
+   "anchors": [
+    "Kiddushin 4b:10-11"
+   ],
+   "label": "קידושין ט:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Exodus 21:11",
+   "anchors": [
+    "Kiddushin 4b:1"
+   ],
+   "text": "ואם שלש אלה לא יעשה לה ויצאה חנם אין כסף",
+   "label": "שמות כא:יא"
+  },
+  {
+   "ref": "Deuteronomy 24:1",
+   "anchors": [
+    "Kiddushin 4b:3",
+    "Kiddushin 4b:10"
+   ],
+   "text": "כי יקח איש אשה ובעלה והיה אם לא תמצא חן בעיניו כי מצא בה ערות דבר וכתב לה ספר כריתת ונתן בידה ושלחה מביתו",
+   "label": "דברים כד:א"
+  },
+  {
+   "ref": "Genesis 23:13",
+   "anchors": [
+    "Kiddushin 4b:3"
+   ],
+   "text": "וידבר אל עפרון באזני עם הארץ לאמר אך אם אתה לו שמעני נתתי כסף השדה קח ממני ואקברה את מתי שמה",
+   "label": "בראשית כג:יג"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 3,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 3,
+   "word": 5,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 3,
+   "word": 27,
+   "items": [
+    2
+   ],
+   "method": "scan"
+  }
+ ]
+}

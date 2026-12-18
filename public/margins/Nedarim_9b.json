@@ -1,0 +1,193 @@
+{
+ "ref": "Nedarim 9b",
+ "scan": {
+  "width": 630.9,
+  "height": 850.2,
+  "left": {
+   "x": 45.2,
+   "end": 101.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.4,
+      53.3,
+      60.6,
+      68.0,
+      75.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.7,
+   "end": 583.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.5,
+      39.9,
+      53.1,
+      60.5,
+      67.8,
+      75.2,
+      82.5
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      111.2,
+      120.8,
+      128.1,
+      135.5,
+      142.9,
+      150.9
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 13:23",
+   "anchors": [
+    "Nedarim 9b:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים יג:כג"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 10:14",
+   "anchors": [
+    "Nedarim 9b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות י:יד"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 203",
+   "anchors": [
+    "Nedarim 9b:7"
+   ],
+   "label": "טור, יורה דעה רג"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 203:7",
+   "anchors": [
+    "Nedarim 9b:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה רג:ז"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Bava Kamma 115b:16-17",
+   "anchors": [
+    "Nedarim 9b:2"
+   ],
+   "label": "בבא קמא קטו:"
+  },
+  {
+   "ref": "Pesachim 20b:21",
+   "anchors": [
+    "Nedarim 9b:2"
+   ],
+   "label": "פסחים כ:"
+  },
+  {
+   "ref": "Tosefta Nazir 4:6",
+   "anchors": [
+    "Nedarim 9b:5"
+   ],
+   "label": "תוספתא נזיר ד:ו"
+  },
+  {
+   "ref": "Nazir 4b:14-16",
+   "anchors": [
+    "Nedarim 9b:5-7"
+   ],
+   "label": "נזיר ד:"
+  },
+  {
+   "ref": "Bamidbar Rabbah 10:7",
+   "anchors": [
+    "Nedarim 9b:5-6"
+   ],
+   "label": "במדבר רבה י:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 1:4",
+   "anchors": [
+    "Nedarim 9b:3"
+   ],
+   "text": "וסמך ידו על ראש העלה ונרצה לו לכפר עליו",
+   "label": "ויקרא א:ד"
+  },
+  {
+   "ref": "Numbers 6:12",
+   "anchors": [
+    "Nedarim 9b:5"
+   ],
+   "text": "והזיר ליהוה את ימי נזרו והביא כבש בן שנתו לאשם והימים הראשנים יפלו כי טמא נזרו",
+   "label": "במדבר ו:יב"
+  },
+  {
+   "ref": "Numbers 6:2",
+   "anchors": [
+    "Nedarim 9b:7"
+   ],
+   "text": "דבר אל בני ישראל ואמרת אלהם איש או אשה כי יפלא לנדר נדר נזיר להזיר ליהוה",
+   "label": "במדבר ו:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 7,
+   "word": 17,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  }
+ ]
+}

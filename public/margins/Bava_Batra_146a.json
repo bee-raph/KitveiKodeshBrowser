@@ -1,0 +1,203 @@
+{
+ "ref": "Bava Batra 146a",
+ "scan": {
+  "width": 623.0,
+  "height": 851.0,
+  "left": {
+   "x": 50.6,
+   "end": 107.8,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.9,
+      42.5,
+      56.6,
+      63.6,
+      70.4,
+      77.3,
+      84.1,
+      90.9
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.1,
+   "end": 590.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.5,
+      55.7,
+      62.3,
+      69.0,
+      75.6,
+      82.3,
+      89.0,
+      95.6,
+      102.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Human Dispositions 4:21",
+   "anchors": [
+    "Bava Batra 146a:1"
+   ],
+   "label": "משנה תורה, הלכות דעות ד:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 6:21",
+   "anchors": [
+    "Bava Batra 146a:3",
+    "Bava Batra 146a:10"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ו:כא"
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 6:22",
+   "anchors": [
+    "Bava Batra 146a:3",
+    "Bava Batra 146a:10"
+   ],
+   "label": "משנה תורה, הלכות זכייה ומתנה ו:כב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 50",
+   "anchors": [
+    "Bava Batra 146a:3",
+    "Bava Batra 146a:10"
+   ],
+   "label": "טור, אבן העזר נ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 50:3",
+   "anchors": [
+    "Bava Batra 146a:3",
+    "Bava Batra 146a:10"
+   ],
+   "label": "שולחן ערוך, אבן העזר נ:ג"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Ketubot 110b:5",
+   "anchors": [
+    "Bava Batra 146a:1"
+   ],
+   "label": "כתובות קי:"
+  },
+  {
+   "ref": "Sanhedrin 100b:11",
+   "anchors": [
+    "Bava Batra 146a:2"
+   ],
+   "label": "סנהדרין ק:"
+  },
+  {
+   "ref": "Avodah Zarah 74b:2",
+   "anchors": [
+    "Bava Batra 146a:4"
+   ],
+   "label": "עבודה זרה עד:"
+  },
+  {
+   "ref": "Shabbat 153a:13",
+   "anchors": [
+    "Bava Batra 146a:4"
+   ],
+   "label": "שבת קנג."
+  },
+  {
+   "ref": "Ketubot 22a:10",
+   "anchors": [
+    "Bava Batra 146a:10"
+   ],
+   "label": "כתובות כב."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 3,
+   "word": 25,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 10,
+   "word": 38,
+   "items": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

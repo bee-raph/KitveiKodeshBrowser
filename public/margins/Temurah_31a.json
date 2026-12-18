@@ -1,0 +1,314 @@
+{
+ "ref": "Temurah 31a",
+ "scan": {
+  "width": 617.0,
+  "height": 851.0,
+  "left": {
+   "x": 47.5,
+   "end": 110.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      38.3,
+      48.3,
+      61.6,
+      68.4,
+      75.1,
+      81.8,
+      88.4,
+      95.1,
+      102.5,
+      109.1,
+      115.8,
+      122.4,
+      129.1,
+      135.8,
+      142.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      167.5,
+      177.7,
+      184.5,
+      191.4,
+      198.2,
+      205.1,
+      211.9,
+      218.7,
+      225.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 524.3,
+   "end": 589.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      45.1,
+      61.1,
+      68.3,
+      75.1,
+      81.9,
+      88.8,
+      95.6,
+      102.5,
+      109.3,
+      116.1,
+      123.0,
+      129.8,
+      136.7,
+      143.5,
+      150.3,
+      157.2,
+      164.0,
+      170.9,
+      177.7,
+      184.5,
+      191.4,
+      198.2,
+      205.1,
+      211.9,
+      218.7,
+      225.6,
+      232.4,
+      239.3,
+      246.1,
+      252.9,
+      259.8,
+      266.6,
+      273.5,
+      280.3,
+      287.1,
+      294.0,
+      301.5
+     ]
+    }
+   ]
+  }
+ },
+ "masoret": [
+  {
+   "ref": "Yevamot 78a:16",
+   "anchors": [
+    "Temurah 31a:3"
+   ],
+   "label": "יבמות עח."
+  },
+  {
+   "ref": "Temurah 11a:14",
+   "anchors": [
+    "Temurah 31a:3"
+   ],
+   "label": "תמורה יא."
+  },
+  {
+   "ref": "Mishnah Oholot 2:2",
+   "anchors": [
+    "Temurah 31a:5"
+   ],
+   "label": "משנה אהלות ב:ב"
+  },
+  {
+   "ref": "Bekhorot 15a:20-15b:1",
+   "anchors": [
+    "Temurah 31a:10-11"
+   ],
+   "label": "בכורות טו."
+  },
+  {
+   "ref": "Tosefta Temurah 4:4",
+   "anchors": [
+    "Temurah 31a:13"
+   ],
+   "label": "תוספתא תמורה ד:ד"
+  },
+  {
+   "ref": "Sifra, Emor, Section 4 1",
+   "anchors": [
+    "Temurah 31a:14"
+   ],
+   "label": "ספרא א"
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Defilement by a Corpse 3:10",
+   "anchors": [
+    "Temurah 31a:5"
+   ],
+   "label": "משנה תורה, הלכות טומאת מת ג:י"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:13",
+   "anchors": [
+    "Temurah 31a:7"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:יג"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 86",
+   "anchors": [
+    "Temurah 31a:7"
+   ],
+   "label": "טור, יורה דעה פו"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 86:7",
+   "anchors": [
+    "Temurah 31a:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה פו:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 3:14",
+   "anchors": [
+    "Temurah 31a:8"
+   ],
+   "label": "משנה תורה, הלכות איסורי המזבח ג:יד"
+  },
+  {
+   "ref": "Mishneh Torah, Substitution 1:12",
+   "anchors": [
+    "Temurah 31a:13"
+   ],
+   "label": "משנה תורה, הלכות תמורה א:יב"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 7:7",
+   "anchors": [
+    "Temurah 31a:13"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ז:ז"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Job 25:6",
+   "anchors": [
+    "Temurah 31a:6"
+   ],
+   "text": "אף כי אנוש רמה ובן אדם תולעה",
+   "label": "איוב כה:ו"
+  },
+  {
+   "ref": "Deuteronomy 12:15",
+   "anchors": [
+    "Temurah 31a:10"
+   ],
+   "text": "רק בכל אות נפשך תזבח ואכלת בשר כברכת יהוה אלהיך אשר נתן לך בכל שעריך הטמא והטהור יאכלנו כצבי וכאיל",
+   "label": "דברים יב:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 17,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 6,
+   "word": 22,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

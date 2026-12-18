@@ -1,0 +1,282 @@
+{
+ "ref": "Menachot 81b",
+ "scan": {
+  "width": 626.6,
+  "height": 851.8,
+  "left": {
+   "x": 50.8,
+   "end": 108.0,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.4,
+      54.3,
+      61.1,
+      68.0,
+      74.8,
+      81.7,
+      88.5,
+      95.3,
+      102.2,
+      109.0,
+      115.9,
+      122.7,
+      129.5,
+      136.4,
+      143.2,
+      150.1,
+      156.9,
+      163.7,
+      170.6,
+      177.4,
+      184.3,
+      191.1,
+      197.9,
+      204.8,
+      211.6,
+      218.5,
+      225.3,
+      232.1
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      259.2,
+      270.3,
+      277.1,
+      283.9,
+      290.8,
+      297.6,
+      304.5
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 528.3,
+   "end": 585.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      29.1,
+      39.8,
+      54.1,
+      61.1,
+      68.0,
+      74.8,
+      81.7,
+      88.7,
+      95.5,
+      102.4
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 16:16",
+   "anchors": [
+    "Menachot 81b:1"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טז:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 16:17",
+   "anchors": [
+    "Menachot 81b:1"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות טז:יז"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:11",
+   "anchors": [
+    "Menachot 81b:2"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:10",
+   "anchors": [
+    "Menachot 81b:7"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:י"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 17:10",
+   "anchors": [
+    "Menachot 81b:11"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יז:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Menachot 8:14",
+   "anchors": [
+    "Menachot 81b:1"
+   ],
+   "label": "תוספתא מנחות ח:יד"
+  },
+  {
+   "ref": "Tosefta Menachot 12:2",
+   "anchors": [
+    "Menachot 81b:7"
+   ],
+   "label": "תוספתא מנחות יב:ב"
+  },
+  {
+   "ref": "Menachot 103a:5-8",
+   "anchors": [
+    "Menachot 81b:9-12"
+   ],
+   "label": "מנחות קג."
+  },
+  {
+   "ref": "Nazir 9a:1",
+   "anchors": [
+    "Menachot 81b:11"
+   ],
+   "label": "נזיר ט."
+  },
+  {
+   "ref": "Mishnah Nazir 2:1",
+   "anchors": [
+    "Menachot 81b:11"
+   ],
+   "label": "משנה נזיר ב:א"
+  },
+  {
+   "ref": "Nedarim 27a:1",
+   "anchors": [
+    "Menachot 81b:12"
+   ],
+   "label": "נדרים כז."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Deuteronomy 12:28",
+   "anchors": [
+    "Menachot 81b:13"
+   ],
+   "text": "שמר ושמעת את כל הדברים האלה אשר אנכי מצוך למען ייטב לך ולבניך אחריך עד עולם כי תעשה הטוב והישר בעיני יהוה אלהיך",
+   "label": "דברים יב:כח"
+  },
+  {
+   "ref": "Leviticus 7:15",
+   "anchors": [
+    "Menachot 81b:18"
+   ],
+   "text": "ובשר זבח תודת שלמיו ביום קרבנו יאכל לא יניח ממנו עד בקר",
+   "label": "ויקרא ז:טו"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0,
+    1
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ה",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 13,
+   "word": 30,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

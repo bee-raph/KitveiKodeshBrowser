@@ -1,0 +1,178 @@
+{
+ "ref": "Bava Batra 72a",
+ "scan": {
+  "width": 617.0,
+  "height": 849.1,
+  "left": {
+   "x": 51.3,
+   "end": 108.5,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      34.3,
+      44.9,
+      57.7,
+      64.6,
+      71.4,
+      78.2,
+      85.1
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 534.1,
+   "end": 591.1,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      42.2,
+      57.7,
+      64.6,
+      71.4,
+      78.2,
+      85.1,
+      91.9,
+      98.8,
+      105.6,
+      112.4,
+      119.3
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 4:17",
+   "anchors": [
+    "Bava Batra 72a:1",
+    "Bava Batra 72a:2"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ד:יז"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 131",
+   "anchors": [
+    "Bava Batra 72a:1",
+    "Bava Batra 72a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין קלא"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 4:18",
+   "anchors": [
+    "Bava Batra 72a:2"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ד:יח"
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 4:15",
+   "anchors": [
+    "Bava Batra 72a:3"
+   ],
+   "label": "משנה תורה, הלכות ערכים וחרמין ד:טו"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Bava Batra 4:8",
+   "anchors": [
+    "Bava Batra 72a:1-2"
+   ],
+   "label": "תוספתא בבא בתרא ד:ח"
+  },
+  {
+   "ref": "Bava Batra 83a:8",
+   "anchors": [
+    "Bava Batra 72a:2"
+   ],
+   "label": "בבא בתרא פג."
+  },
+  {
+   "ref": "Arakhin 14a:7",
+   "anchors": [
+    "Bava Batra 72a:2"
+   ],
+   "label": "ערכין יד."
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 27:16",
+   "anchors": [
+    "Bava Batra 72a:1"
+   ],
+   "text": "ואם משדה אחזתו יקדיש איש ליהוה והיה ערכך לפי זרעו זרע חמר שערים בחמשים שקל כסף",
+   "label": "ויקרא כז:טז"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 1,
+   "word": 29,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  }
+ ]
+}

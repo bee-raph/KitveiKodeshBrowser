@@ -1,0 +1,254 @@
+{
+ "ref": "Gittin 63a",
+ "scan": {
+  "width": 632.0,
+  "height": 851.8,
+  "left": {
+   "x": 47.8,
+   "end": 104.0,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.6,
+      37.6,
+      51.1,
+      58.7,
+      66.6,
+      74.1,
+      81.7,
+      89.2,
+      96.8,
+      104.3,
+      111.8,
+      119.4
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 531.3,
+   "end": 587.2,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.5,
+      51.1,
+      58.7,
+      66.2,
+      73.8,
+      81.3,
+      89.0
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Divorce 6:12",
+   "anchors": [
+    "Gittin 63a:1",
+    "Gittin 63a:2",
+    "Gittin 63a:5"
+   ],
+   "label": "משנה תורה, הלכות גירושין ו:יב"
+  },
+  {
+   "ref": "Tur, Even HaEzer 140",
+   "anchors": [
+    "Gittin 63a:1",
+    "Gittin 63a:2",
+    "Gittin 63a:5",
+    "Gittin 63a:8",
+    "Gittin 63a:12",
+    "Gittin 63a:13"
+   ],
+   "label": "טור, אבן העזר קמ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 140:9",
+   "anchors": [
+    "Gittin 63a:1",
+    "Gittin 63a:2"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמ:ט"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 50",
+   "anchors": [
+    "Gittin 63a:2",
+    "Gittin 63a:1"
+   ],
+   "label": "ספר מצוות גדול, עשין נ"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 140:6",
+   "anchors": [
+    "Gittin 63a:5",
+    "Gittin 63a:8",
+    "Gittin 63a:12"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמ:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 6:11",
+   "anchors": [
+    "Gittin 63a:8",
+    "Gittin 63a:12"
+   ],
+   "label": "משנה תורה, הלכות גירושין ו:יא"
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 6:10",
+   "anchors": [
+    "Gittin 63a:13"
+   ],
+   "label": "משנה תורה, הלכות גירושין ו:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 140:8",
+   "anchors": [
+    "Gittin 63a:13"
+   ],
+   "label": "שולחן ערוך, אבן העזר קמ:ח"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Kiddushin 44b:4",
+   "anchors": [
+    "Gittin 63a:6"
+   ],
+   "label": "קידושין מד:"
+  },
+  {
+   "ref": "Gittin 65a:9",
+   "anchors": [
+    "Gittin 63a:6"
+   ],
+   "label": "גיטין סה."
+  },
+  {
+   "ref": "Mishnah Gittin 6:3",
+   "anchors": [
+    "Gittin 63a:6"
+   ],
+   "label": "משנה גיטין ו:ג"
+  },
+  {
+   "ref": "Tosefta Gittin 4:1",
+   "anchors": [
+    "Gittin 63a:8"
+   ],
+   "label": "תוספתא גיטין ד:א"
+  },
+  {
+   "ref": "Tosefta Gittin 4:2",
+   "anchors": [
+    "Gittin 63a:8"
+   ],
+   "label": "תוספתא גיטין ד:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ה",
+   "segment": 12,
+   "word": 9,
+   "items": [
+    1,
+    4,
+    5
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ו",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    6,
+    7
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 4,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "ref": "Nedarim 63b",
+ "scan": {
+  "width": 628.0,
+  "height": 851.8,
+  "left": {
+   "x": 43.9,
+   "end": 100.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.9,
+      54.9,
+      62.3,
+      69.6,
+      77.0,
+      84.4,
+      91.8,
+      99.2
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 527.6,
+   "end": 583.4,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      31.4,
+      42.3,
+      54.5,
+      62.1,
+      69.6,
+      77.2,
+      84.8,
+      92.3,
+      99.9,
+      107.4,
+      115.0,
+      122.6
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Vows 8:14",
+   "anchors": [
+    "Nedarim 63b:5",
+    "Nedarim 63b:6"
+   ],
+   "label": "משנה תורה, הלכות נדרים ח:יד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 242",
+   "anchors": [
+    "Nedarim 63b:5",
+    "Nedarim 63b:6",
+    "Nedarim 63b:7"
+   ],
+   "label": "ספר מצוות גדול, לאוין רמב"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 232",
+   "anchors": [
+    "Nedarim 63b:5",
+    "Nedarim 63b:6"
+   ],
+   "label": "טור, יורה דעה רלב"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:20",
+   "anchors": [
+    "Nedarim 63b:5",
+    "Nedarim 63b:6"
+   ],
+   "label": "שולחן ערוך, יורה דעה רלב:כ"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 8:9",
+   "anchors": [
+    "Nedarim 63b:7"
+   ],
+   "label": "משנה תורה, הלכות נדרים ח:ט"
+  },
+  {
+   "ref": "Tur, Yoreh De'ah 218",
+   "anchors": [
+    "Nedarim 63b:7",
+    "Nedarim 63b:8"
+   ],
+   "label": "טור, יורה דעה ריח"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 218:3",
+   "anchors": [
+    "Nedarim 63b:7"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריח:ג"
+  },
+  {
+   "ref": "Mishneh Torah, Vows 8:10",
+   "anchors": [
+    "Nedarim 63b:8"
+   ],
+   "label": "משנה תורה, הלכות נדרים ח:י"
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 218:4",
+   "anchors": [
+    "Nedarim 63b:8"
+   ],
+   "label": "שולחן ערוך, יורה דעה ריח:ד"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Gittin 74b:10",
+   "anchors": [
+    "Nedarim 63b:5"
+   ],
+   "label": "גיטין עד:"
+  },
+  {
+   "ref": "Nedarim 23b:5-24a:1",
+   "anchors": [
+    "Nedarim 63b:5"
+   ],
+   "label": "נדרים כג:"
+  },
+  {
+   "ref": "Tosefta Nedarim 4:7",
+   "anchors": [
+    "Nedarim 63b:5"
+   ],
+   "label": "תוספתא נדרים ד:ז"
+  },
+  {
+   "ref": "Nedarim 21a:5",
+   "anchors": [
+    "Nedarim 63b:8"
+   ],
+   "label": "נדרים כא."
+  },
+  {
+   "ref": "Tosefta Nedarim 4:8",
+   "anchors": [
+    "Nedarim 63b:8"
+   ],
+   "label": "תוספתא נדרים ד:ח"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    5,
+    7,
+    8
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 5,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  }
+ ]
+}

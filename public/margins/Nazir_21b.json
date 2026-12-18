@@ -1,0 +1,229 @@
+{
+ "ref": "Nazir 21b",
+ "scan": {
+  "width": 632.0,
+  "height": 850.9,
+  "left": {
+   "x": 53.9,
+   "end": 121.3,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      38.8,
+      56.8,
+      64.1,
+      71.5,
+      78.8,
+      86.9,
+      94.5,
+      102.0,
+      109.4,
+      116.9,
+      145.1,
+      154.8,
+      162.3,
+      169.9,
+      177.4,
+      185.0,
+      192.5,
+      200.0,
+      207.6,
+      215.1,
+      222.7,
+      230.2,
+      237.7,
+      245.3,
+      252.8
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 536.5,
+   "end": 595.3,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.7,
+      40.9,
+      56.6,
+      64.3,
+      71.8,
+      79.4,
+      86.9,
+      94.5
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:16",
+   "anchors": [
+    "Nazir 21b:1"
+   ],
+   "label": "משנה תורה, הלכות נזירות א:טז"
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 2:4",
+   "anchors": [
+    "Nazir 21b:2"
+   ],
+   "label": "משנה תורה, הלכות נזירות ב:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:1",
+   "anchors": [
+    "Nazir 21b:9"
+   ],
+   "label": "משנה תורה, הלכות פסולי המוקדשין ד:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Nazir 3:5",
+   "anchors": [
+    "Nazir 21b:4"
+   ],
+   "label": "תוספתא נזיר ג:ה"
+  },
+  {
+   "ref": "Nedarim 83a:5",
+   "anchors": [
+    "Nazir 21b:7"
+   ],
+   "label": "נדרים פג."
+  },
+  {
+   "ref": "Mishnah Nazir 4:4",
+   "anchors": [
+    "Nazir 21b:7"
+   ],
+   "label": "משנה נזיר ד:ד"
+  },
+  {
+   "ref": "Nedarim 82b:4-83a:1",
+   "anchors": [
+    "Nazir 21b:10"
+   ],
+   "label": "נדרים פב:"
+  },
+  {
+   "ref": "Mishnah Nazir 4:3",
+   "anchors": [
+    "Nazir 21b:10"
+   ],
+   "label": "משנה נזיר ד:ג"
+  },
+  {
+   "ref": "Tosefta Nazir 3:6",
+   "anchors": [
+    "Nazir 21b:12"
+   ],
+   "label": "תוספתא נזיר ג:ו"
+  },
+  {
+   "ref": "Kiddushin 81b:5",
+   "anchors": [
+    "Nazir 21b:12"
+   ],
+   "label": "קידושין פא:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Numbers 6:13-14",
+   "anchors": [
+    "Nazir 21b:7"
+   ],
+   "text": "וזאת תורת הנזיר ביום מלאת ימי נזרו יביא אתו אל פתח אהל מועד והקריב את קרבנו ליהוה כבש בן שנתו תמים אחד לעלה וכבשה אחת בת שנתה תמימה לחטאת ואיל אחד תמים לשלמים",
+   "label": "במדבר ו:יג-יד"
+  },
+  {
+   "ref": "Numbers 6:14",
+   "anchors": [
+    "Nazir 21b:7"
+   ],
+   "text": "והקריב את קרבנו ליהוה כבש בן שנתו תמים אחד לעלה וכבשה אחת בת שנתה תמימה לחטאת ואיל אחד תמים לשלמים",
+   "label": "במדבר ו:יד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 1,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 9,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ג",
+   "segment": 10,
+   "word": 0,
+   "items": [
+    3,
+    4
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ד",
+   "segment": 12,
+   "word": 0,
+   "items": [
+    5,
+    6
+   ],
+   "method": "segment"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "shass-browser",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/export.mjs",
+    "start": "http-server public -a 127.0.0.1 -p 8790 -c-1",
+    "texts": "node scripts/sefaria.mjs --extract",
+    "check:reader": "node scripts/check-reader.mjs",
+    "test": "node --test test/*.test.mjs",
+    "package:mac": "bash scripts/package-mac.sh",
+    "benchmark:mac": "node comparison/run.mjs",
+    "audit:mac": "node comparison/audit.mjs",
+    "notes": "esbuild scripts/notes.js --bundle --platform=browser --outfile=public/notes.js --legal-comments=eof",
+    "margins": "bash scripts/margin-data.sh",
+    "package:mac:universal": "bash scripts/package-mac.sh universal",
+    "package:windows": "node scripts/package-windows.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@tiptap/core": "^3.35.2",
+    "@tiptap/markdown": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "blakejs": "1.2.1",
+    "esbuild": "0.25.12",
+    "http-server": "14.1.1"
+  }
+}

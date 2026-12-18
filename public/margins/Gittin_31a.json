@@ -1,0 +1,124 @@
+{
+ "ref": "Gittin 31a",
+ "scan": {
+  "width": 629.3,
+  "height": 848.9,
+  "left": {
+   "x": 49.0,
+   "end": 105.2,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      26.7,
+      37.7,
+      51.2,
+      58.6,
+      66.0,
+      73.3,
+      80.7,
+      88.9,
+      96.3,
+      103.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 532.2,
+   "end": 589.7,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      34.8,
+      50.9,
+      58.4,
+      66.0,
+      73.5,
+      81.0,
+      88.6,
+      96.1,
+      103.7,
+      111.2,
+      118.7,
+      126.3,
+      133.8,
+      141.4,
+      148.9,
+      156.5,
+      164.0,
+      171.5,
+      179.1,
+      186.8
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 3:4",
+   "anchors": [
+    "Gittin 31a:1"
+   ],
+   "label": "משנה תורה, הלכות תרומות ג:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 7:4",
+   "anchors": [
+    "Gittin 31a:2"
+   ],
+   "label": "משנה תורה, הלכות מעשרות ז:ד"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Positive Commandments 135",
+   "anchors": [
+    "Gittin 31a:2"
+   ],
+   "label": "ספר מצוות גדול, עשין קלה"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Gittin 3:4",
+   "anchors": [
+    "Gittin 31a:2"
+   ],
+   "label": "תוספתא גיטין ג:ד"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 1,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 2,
+   "word": 1,
+   "items": [
+    1,
+    2
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 2,
+   "word": 28,
+   "items": [
+    0
+   ],
+   "method": "scan"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "ref": "Yevamot 56a",
+ "scan": {
+  "width": 627.3,
+  "height": 853.2,
+  "left": {
+   "x": 46.6,
+   "end": 106.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      30.3,
+      41.2,
+      54.5,
+      61.9,
+      69.3,
+      76.7
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 530.5,
+   "end": 589.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      37.8,
+      54.5,
+      61.9,
+      69.3,
+      76.7,
+      84.0,
+      91.4,
+      99.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Heave Offerings 8:6",
+   "anchors": [
+    "Yevamot 56a:3",
+    "Yevamot 56a:11"
+   ],
+   "label": "משנה תורה, הלכות תרומות ח:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 8:9",
+   "anchors": [
+    "Yevamot 56a:13"
+   ],
+   "label": "משנה תורה, הלכות תרומות ח:ט"
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 8:10",
+   "anchors": [
+    "Yevamot 56a:13",
+    "Yevamot 56a:14"
+   ],
+   "label": "משנה תורה, הלכות תרומות ח:י"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Tosefta Yevamot 10:1",
+   "anchors": [
+    "Yevamot 56a:6"
+   ],
+   "label": "תוספתא יבמות י:א"
+  },
+  {
+   "ref": "Yevamot 35a:9",
+   "anchors": [
+    "Yevamot 56a:18-56b:1"
+   ],
+   "label": "יבמות לה."
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 11,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 13,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ד",
+   "segment": 14,
+   "word": 0,
+   "items": [
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 6,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "ב",
+   "segment": 18,
+   "word": 0,
+   "items": [
+    1
+   ],
+   "method": "segment"
+  }
+ ]
+}

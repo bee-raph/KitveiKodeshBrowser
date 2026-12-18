@@ -1,0 +1,232 @@
+{
+ "ref": "Zevachim 52a",
+ "scan": {
+  "width": 620.6,
+  "height": 853.6,
+  "left": {
+   "x": 48.2,
+   "end": 114.7,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      27.9,
+      38.0,
+      52.2,
+      59.1,
+      65.9,
+      72.8,
+      79.6,
+      86.4
+     ]
+    },
+    {
+     "kind": "verses",
+     "rows": [
+      110.3,
+      120.6,
+      127.5,
+      134.3,
+      141.2,
+      148.0,
+      154.8,
+      162.0,
+      168.9,
+      175.7,
+      182.6,
+      189.2,
+      195.9,
+      202.5,
+      209.6
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 515.5,
+   "end": 587.4,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      35.5,
+      52.1,
+      58.9,
+      65.7,
+      72.6,
+      85.7
+     ]
+    }
+   ]
+  }
+ },
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 5:6",
+   "anchors": [
+    "Zevachim 52a:3"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ה:ו"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 19:4",
+   "anchors": [
+    "Zevachim 52a:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות יט:ד"
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 7:7",
+   "anchors": [
+    "Zevachim 52a:7"
+   ],
+   "label": "משנה תורה, הלכות מעשה הקרבנות ז:ז"
+  },
+  {
+   "ref": "Mishneh Torah, Service on the Day of Atonement 4:2",
+   "anchors": [
+    "Zevachim 52a:8"
+   ],
+   "label": "משנה תורה, הלכות עבודת יום הכפורים ד:ב"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Meilah 8b:8-9",
+   "anchors": [
+    "Zevachim 52a:15"
+   ],
+   "label": "מעילה ח:"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Leviticus 4:25",
+   "anchors": [
+    "Zevachim 52a:2",
+    "Zevachim 52a:12",
+    "Zevachim 52a:5"
+   ],
+   "text": "ולקח הכהן מדם החטאת באצבעו ונתן על קרנת מזבח העלה ואת דמו ישפך אל יסוד מזבח העלה",
+   "label": "ויקרא ד:כה"
+  },
+  {
+   "ref": "Leviticus 4:7",
+   "anchors": [
+    "Zevachim 52a:8",
+    "Zevachim 52a:13"
+   ],
+   "text": "ונתן הכהן מן הדם על קרנות מזבח קטרת הסמים לפני יהוה אשר באהל מועד ואת כל דם הפר ישפך אל יסוד מזבח העלה אשר פתח אהל מועד",
+   "label": "ויקרא ד:ז"
+  },
+  {
+   "ref": "Leviticus 16:20",
+   "anchors": [
+    "Zevachim 52a:11"
+   ],
+   "text": "וכלה מכפר את הקדש ואת אהל מועד ואת המזבח והקריב את השעיר החי",
+   "label": "ויקרא טז:כ"
+  },
+  {
+   "ref": "Leviticus 5:9",
+   "anchors": [
+    "Zevachim 52a:15"
+   ],
+   "text": "והזה מדם החטאת על קיר המזבח והנשאר בדם ימצה אל יסוד המזבח חטאת הוא",
+   "label": "ויקרא ה:ט"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 3,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 7,
+   "word": 0,
+   "items": [
+    1,
+    2
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "ein",
+   "sign": "ג",
+   "segment": 8,
+   "word": 0,
+   "items": [
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 15,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "verses",
+   "sign": "1",
+   "segment": 2,
+   "word": 13,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "2",
+   "segment": 5,
+   "word": 29,
+   "items": [
+    0
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "3",
+   "segment": 11,
+   "word": 4,
+   "items": [
+    2
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "4",
+   "segment": 13,
+   "word": 7,
+   "items": [
+    1
+   ],
+   "method": "quotation"
+  },
+  {
+   "kind": "verses",
+   "sign": "5",
+   "segment": 15,
+   "word": 11,
+   "items": [
+    3
+   ],
+   "method": "quotation"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "ref": "Avodah Zarah 21b",
+ "scan": {
+  "width": 625.3,
+  "height": 852.7,
+  "left": {
+   "x": 35.1,
+   "end": 90.9,
+   "regions": [
+    {
+     "kind": "masoret",
+     "rows": [
+      47.2,
+      63.0,
+      70.2,
+      77.4,
+      84.6,
+      91.8,
+      99.0
+     ]
+    }
+   ]
+  },
+  "right": {
+   "x": 519.1,
+   "end": 574.6,
+   "regions": [
+    {
+     "kind": "ein",
+     "rows": [
+      39.1,
+      49.9,
+      62.7,
+      69.9,
+      77.1,
+      84.3,
+      91.5,
+      98.7
+     ]
+    },
+    {
+     "kind": "chananel",
+     "rows": [
+      126.2,
+      135.7,
+      142.9,
+      150.1,
+      157.3,
+      164.5,
+      171.7,
+      178.9,
+      186.1,
+      193.3,
+      200.5,
+      207.7,
+      214.9,
+      222.1,
+      229.3,
+      236.5,
+      243.7,
+      250.9,
+      258.1,
+      265.3,
+      272.5,
+      279.7,
+      286.9,
+      294.1,
+      301.3
+     ]
+    }
+   ]
+  }
+ },
+ "chananel": [
+  {
+   "ref": "Rabbeinu Chananel on Avodah Zarah 21b:1",
+   "text": "וסתמא כר' מאיר דאי ר' יוסי האמר אף בא\"י עצמה משכירין להן בתים:",
+   "anchors": [
+    "Avodah Zarah 21b:1"
+   ]
+  },
+  {
+   "ref": "Rabbeinu Chananel on Avodah Zarah 21b:2",
+   "text": "בכ\"מ לא ישכיר (עצמו) [לו] לא מרחץ מפני שנקראת על שמו ועובד כוכבים עושה בה מלאכה בשבתות וימים טובים ושדהו לעובד כוכבים אמאי שרי דאמרי אינהו דחזו ליה דעביד מלאכה בשדה של ישראל אימר אריסותא קעביד ופורני וריחיים נמי אמרי אריסותא קא עביד. נימא במרחץ נמי הכי אמרי מרחץ לאריסותא לא עבדי:",
+   "anchors": [
+    "Avodah Zarah 21b:2-5"
+   ]
+  }
+ ],
+ "ein": [
+  {
+   "ref": "Mishneh Torah, Sabbath 6:15",
+   "anchors": [
+    "Avodah Zarah 21b:2",
+    "Avodah Zarah 21b:4"
+   ],
+   "label": "משנה תורה, הלכות שבת ו:טו"
+  },
+  {
+   "ref": "Sefer Mitzvot Gadol, Negative Commandments 65",
+   "anchors": [
+    "Avodah Zarah 21b:2",
+    "Avodah Zarah 21b:4"
+   ],
+   "label": "ספר מצוות גדול, לאוין סה"
+  },
+  {
+   "ref": "Tur, Orach Chayim 243",
+   "anchors": [
+    "Avodah Zarah 21b:2",
+    "Avodah Zarah 21b:4"
+   ],
+   "label": "טור, אורח חיים רמג"
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 243:1",
+   "anchors": [
+    "Avodah Zarah 21b:2",
+    "Avodah Zarah 21b:4"
+   ],
+   "label": "שולחן ערוך, אורח חיים רמג:א"
+  }
+ ],
+ "masoret": [
+  {
+   "ref": "Jerusalem Talmud Avodah Zarah 1:10:2",
+   "anchors": [
+    "Avodah Zarah 21b:4"
+   ],
+   "label": "תלמוד ירושלמי עבודה זרה א:י:ב"
+  }
+ ],
+ "signs": [
+  {
+   "kind": "ein",
+   "sign": "א",
+   "segment": 2,
+   "word": 6,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "scan"
+  },
+  {
+   "kind": "ein",
+   "sign": "ב",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "method": "segment"
+  },
+  {
+   "kind": "masoret",
+   "sign": "א",
+   "segment": 4,
+   "word": 0,
+   "items": [
+    0
+   ],
+   "method": "segment"
+  }
+ ]
+}
