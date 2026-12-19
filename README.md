@@ -2,7 +2,7 @@
 
 [English](#english) · [עברית](#hebrew)
 
-[![Download macOS · Intel + Apple Silicon](docs/download-mac.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/mac-v0.1.0/ShassBrowser-0.1.0-universal.zip) [![Download Windows · 64-bit · Portable ZIP](docs/download-windows.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/windows-v0.1.0/ShassBrowser-0.1.0-win32-x64.zip)
+[![Download macOS · Intel + Apple Silicon](docs/download-mac.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/mac-v0.2.0/ShassBrowser-0.2.0-universal.zip) [![Download Windows · 64-bit · Portable ZIP](docs/download-windows.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/windows-v0.2.0/ShassBrowser-0.2.0-win32-x64.zip)
 
 <a name="english"></a>
 
