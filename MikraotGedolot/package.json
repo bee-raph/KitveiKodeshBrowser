@@ -1,0 +1,21 @@
+{
+  "name": "mikraot-gedolot",
+  "private": true,
+  "version": "0.3.0",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node import.mjs && node import-translations.mjs",
+    "test": "node --test test.mjs",
+    "package:mac": "node package.mjs darwin-universal",
+    "package:windows": "node package.mjs win32-x64",
+    "test:browser": "node smoke.mjs && node copy-test.mjs && node turn-test.mjs && node reading-test.mjs && node translation-test.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "bson": "^7.4.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  },
+  "type": "module"
+}

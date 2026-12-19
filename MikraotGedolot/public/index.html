@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>מקראות גדולות</title
+  ><link rel="stylesheet" href="reader.css" />
+  <header>
+    <nav>
+      <button id="settings">☰ הגדרות</button><button id="print">PDF</button>
+    </nav>
+    <nav>
+      <button id="prev" title="כפולה קודמת">→</button
+      ><select id="book" aria-label="ספר"></select
+      ><select id="chapter" aria-label="פרק"></select
+      ><select id="verse" aria-label="פסוק"></select
+      ><button id="next" title="כפולה הבאה">←</button>
+    </nav>
+    <nav id="weekly" aria-label="קריאות השבוע">
+      <select id="parasha" aria-label="פרשה"></select>
+      <select id="haftara" aria-label="הפטרה"></select>
+      <select id="custom" aria-label="מנהג ההפטרה" title="מנהג ההפטרה">
+        <option value="ashkenaz">אשכנז</option>
+        <option value="sepharad">עדות המזרח</option>
+        <option value="chabad">חב״ד</option>
+        <option value="yemen">תימן</option>
+        <option value="italy">איטליה</option>
+        <option value="iraq">בבל</option>
+        <option value="tunis">תוניס</option>
+        <option value="romaniote">רומניא</option>
+      </select>
+    </nav>
+    <nav>
+      <button id="smaller" title="הקטנה">−</button
+      ><button id="fit" title="גודל מקורי">100%</button
+      ><button id="larger" title="הגדלה">+</button>
+    </nav>
+    <strong
+      ><svg
+        width="34"
+        height="31"
+        viewBox="0 0 36 32"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M18 9Q12 3 3 4V24Q12 23 18 29Q24 23 33 24V4Q24 3 18 9V29M7 10L14 12M7 15L14 17M29 10L22 12M29 15L22 17"
+        /></svg
+      >מקראות גדולות</strong
+    >
+  </header>
+  <div id="reading" hidden>
+    <b id="readingName"></b>
+    <div id="parts"></div>
+    <button id="counterpart"></button>
+    <button id="leave" title="חזרה לניווט רגיל" aria-label="חזרה לניווט רגיל">
+      ×
+    </button>
+  </div>
+  <div id="readingNotice" role="status" hidden></div>
+  <div id="viewport">
+    <main>
+      <article id="right">
+        <div class="running">
+          <span id="division"></span><b class="range"></b
+          ><button id="clear">ניקוי סימון</button>
+        </div>
+        <div class="page" id="scripture"></div>
+      </article>
+      <article id="left">
+        <div class="running">
+          <span>מפרשים</span><b class="range"></b
+          ><select id="jump" aria-label="מעבר למפרש"></select>
+        </div>
+        <div id="authors" role="group" aria-label="מפרשים בכפולה"></div>
+        <div class="page" id="comments"></div>
+      </article>
+    </main>
+  </div>
+  <details id="notes">
+    <summary>הערות</summary>
+    <div id="grip"></div>
+    <div class="tools"></div>
+    <div class="editor"></div>
+    <output></output>
+  </details>
+  <dialog id="chooseReading" aria-labelledby="occasion">
+    <b id="occasion"></b>
+    <select id="variants" aria-label="בחירת קריאה"></select>
+    <button id="cancelReading">ביטול</button>
+  </dialog>
+  <dialog id="panel">
+    <form method="dialog"><button>סגירה ×</button></form>
+    <h2>אפשרויות לימוד</h2>
+    <label
+      >מראה הדף<select id="paper">
+        <option>מקורי</option>
+        <option>ספיה</option>
+        <option>ספר ישן</option>
+        <option>נייר עיתון</option>
+        <option>שחור לבן</option>
+      </select></label
+    >
+    <div id="options"></div>
+    <h3>גופנים וצבעי סימון</h3>
+    <div id="fonts"></div>
+    <div id="sample" aria-label="דוגמת גופן המקרא"></div>
+    <details>
+      <summary>פרשות והפטרות</summary>
+      <p>
+        בתפריטי פרשה והפטרה בוחרים ידנית שבת מיוחדת, חג או פרשה לפי המנהג.
+        הקריאה אינה מתחלפת אוטומטית לפי התאריך. עדות המזרח מציין את המנהג הספרדי
+        במאגר Hebcal. מקורות נוספים הם מקרא על פי המסורה (תימן ואיטליה), עלוני
+        קהל יוסף בלוס אנג׳לס (בבל), לוח קהילת תוניס לשנת תשפ״ה (CFJT) וטבלת
+        ההפטרות ההיסטורית למנהג רומניא. ייתכנו הבדלים בין קהילות. כשידועה רק
+        הפתיחה, הקריאה ממשיכה ברצף המקרא ללא סימון סוף ההפטרה. קריאות ללא מקור
+        מופיעות באפור.
+      </p>
+    </details>
+    <h3>מפרשים ותרגומים <span id="workCount" role="status"></span></h3>
+    <p id="workLimit"></p>
+    <div id="works"></div>
+    <h3>תרגומי המקרא · ספריא</h3>
+    <p class="editionHint">
+      התרגום לספרדית ↗ מאת הרב יהודה ריבקו נטען מספריא דרך האינטרנט לפי הפרק
+      הנוכחי (CC BY-NC-ND). שאר התרגומים זמינים גם ללא חיבור.
+    </p>
+    <div id="editions"></div>
+    <details>
+      <summary>מקורות ומהדורות · Sefaria</summary>
+      <p>הטקסטים מובאים ממאגר ספריא. סימני עיצוב הותאמו לתצוגה.</p>
+      <div id="sources"></div>
+    </details>
+    <p>
+      חיצים למעבר בין פסוקים · לחיצה כפולה להגדלה · לחיצה ימנית להעתקה ולמקור ·
+      Esc לחזרה
+    </p>
+  </dialog>
+  <div id="menu" hidden>
+    <button id="copy">העתקה</button
+    ><a id="source" target="_blank" rel="noopener">פתיחה בספריא ↗</a>
+  </div>
+  <script src="notes.js"></script>
+  <script type="module" src="reader.js"></script>
+</html>

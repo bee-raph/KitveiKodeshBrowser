@@ -2,7 +2,7 @@
 
 [English](#english) · [עברית](#hebrew)
 
-[![Download macOS · Intel + Apple Silicon](docs/download-mac.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/mac-v0.2.0/ShassBrowser-0.2.0-universal.zip) [![Download Windows · 64-bit · Portable ZIP](docs/download-windows.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/windows-v0.2.0/ShassBrowser-0.2.0-win32-x64.zip)
+[![Download macOS · Intel + Apple Silicon](docs/download-mac.svg)](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/ShassBrowser-macOS-universal.zip) [![Download Windows · 64-bit · Portable ZIP](docs/download-windows.svg)](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/ShassBrowser-Windows-x64.zip)
 
 [Opening the app on macOS](#mac-first-launch) · [פתיחה ראשונה ב־Mac](#mac-first-launch-he)
 
@@ -10,7 +10,7 @@
 
 ## English
 
-[Installation and signing details](DESKTOP.md#build-and-test) · [All releases](https://github.com/bee-raph/ShassBrowser/releases) · [עברית](#hebrew)
+[Installation and signing details](DESKTOP.md#build-and-test) · [All releases](https://github.com/bee-raph/KitveiKodeshBrowser/releases) · [עברית](#hebrew)
 
 **ShassBrowser is a complete offline app for learning the Babylonian Talmud.** The macOS and Windows apps include all 5,350 amudim, Hebrew texts, commentaries, source links, fonts and Vilna page layouts. Everything is available from the first launch, even in airplane mode. No account, server or additional download is required.
 
@@ -24,7 +24,7 @@ Use ShassBrowser as a daily limud companion. Follow a sugya from the Gemara to R
 
 ### Opening ShassBrowser on macOS for the first time
 
-ShassBrowser 0.2.0 has not been notarized by Apple. If macOS says it cannot verify the developer or check the app for malicious software, follow these steps only if you trust the copy you downloaded from [our GitHub releases](https://github.com/bee-raph/ShassBrowser/releases).
+ShassBrowser has not been notarized by Apple. If macOS says it cannot verify the developer or check the app for malicious software, follow these steps only if you trust the copy you downloaded from [our GitHub releases](https://github.com/bee-raph/KitveiKodeshBrowser/releases).
 
 1. Extract the ZIP, move `ShassBrowser.app` to **Applications** and double-click it.
 2. If macOS blocks the launch, dismiss the alert and open **System Settings → Privacy & Security**.
@@ -54,11 +54,11 @@ See [desktop setup and packaging](DESKTOP.md) for prerequisites, signing details
 
 ### Publish a release
 
-The [desktop workflow](.github/workflows/desktop.yml) runs tests on pull requests to `main` and pushes to `main`. Publishing is manual. See [release instructions and access settings](DESKTOP.md#publish-on-github).
+The [desktop workflow](../.github/workflows/desktop.yml) runs tests on pull requests to `main` and pushes to `main`. Publishing is manual. See [release instructions and access settings](DESKTOP.md#publish-on-github).
 
 ## Run locally
 
-From the repository root, use Node.js 22.13 or newer to start a static preview.
+From the `ShassBrowser/` directory, use Node.js 22.13 or newer to start a static preview.
 
 ```sh
 npm ci
@@ -165,7 +165,7 @@ Run `npm test` to check all 5,350 layouts and exercise the matcher offline. Set 
 Only rebuild the static assets when the layout measurements, fonts or exporter change. The Node.js exporter reads the source measurements locally. With Git LFS installed, run the following from the repository root.
 
 ```sh
-git lfs pull --include="layouts/vilna.sqlite3"
+git lfs pull --include="ShassBrowser/layouts/vilna.sqlite3"
 npm ci
 npm run build
 npm test
@@ -181,7 +181,7 @@ Set `SHASS_DB` to use a different measurements file. Commit regenerated assets w
 
 ## עברית
 
-[התקנה וחתימה דיגיטלית](DESKTOP.md#build-and-test) · [כל הגרסאות להורדה](https://github.com/bee-raph/ShassBrowser/releases) · [English](#english)
+[התקנה וחתימה דיגיטלית](DESKTOP.md#build-and-test) · [כל הגרסאות להורדה](https://github.com/bee-raph/KitveiKodeshBrowser/releases) · [English](#english)
 
 **כל התלמוד הבבלי במחשב, גם בלי חיבור לאינטרנט.** גרסאות ShassBrowser למחשבי Mac ו־Windows כוללות את כל 5,350 עמודי הש״ס, עם הטקסטים בעברית ובארמית, המפרשים, הקישורים למקורות, הגופנים ושחזור צורת דף וילנא. הכול זמין כבר בהפעלה הראשונה, אפילו במצב טיסה. אין צורך בחשבון, בשרת או בהורדה נוספת.
 
@@ -195,7 +195,7 @@ Set `SHASS_DB` to use a different measurements file. Commit regenerated assets w
 
 ### פתיחה ראשונה של ShassBrowser ב־Mac
 
-גרסה 0.2.0 של ShassBrowser טרם עברה את תהליך האימות של Apple. אם מופיעה הודעה שלפיה אין אפשרות לאמת את זהות המפתח או לבדוק אם היישום מכיל תוכנה זדונית, בצעו את השלבים הבאים רק אם אתם סומכים על העותק שהורדתם מ[עמוד הגרסאות שלנו ב־GitHub](https://github.com/bee-raph/ShassBrowser/releases).
+גרסת ShassBrowser טרם עברה את תהליך האימות של Apple. אם מופיעה הודעה שלפיה אין אפשרות לאמת את זהות המפתח או לבדוק אם היישום מכיל תוכנה זדונית, בצעו את השלבים הבאים רק אם אתם סומכים על העותק שהורדתם מ[עמוד הגרסאות שלנו ב־GitHub](https://github.com/bee-raph/KitveiKodeshBrowser/releases).
 
 1. חלצו את קובץ ה־ZIP, העבירו את `ShassBrowser.app` לתיקייה **יישומים** ולחצו עליו פעמיים.
 2. אם המערכת חוסמת את הפתיחה, סגרו את ההתראה, פתחו את **הגדרות המערכת** ובחרו **פרטיות ואבטחה**.
@@ -225,13 +225,13 @@ Set `SHASS_DB` to use a different measurements file. Commit regenerated assets w
 
 ### פרסום גרסה
 
-[תהליך הבנייה ב־GitHub Actions](.github/workflows/desktop.yml) מריץ בדיקות בכל בקשת מיזוג לענף `main` ובכל דחיפה ישירה לענף זה. פרסום גרסה מופעל ידנית. ראו [הוראות פרסום והגדרת הרשאות](DESKTOP.md#publish-on-github).
+[תהליך הבנייה ב־GitHub Actions](../.github/workflows/desktop.yml) מריץ בדיקות בכל בקשת מיזוג לענף `main` ובכל דחיפה ישירה לענף זה. פרסום גרסה מופעל ידנית. ראו [הוראות פרסום והגדרת הרשאות](DESKTOP.md#publish-on-github).
 
 <a name="local-he"></a>
 
 ## הפעלה מקומית
 
-להפעלת תצוגה מקדימה מקומית של האתר הסטטי, השתמשו ב־Node.js בגרסה 22.13 ומעלה והריצו את הפקודות הבאות מתיקיית השורש של המאגר.
+להפעלת תצוגה מקדימה מקומית של האתר הסטטי, השתמשו ב־Node.js בגרסה 22.13 ומעלה והריצו את הפקודות הבאות מתיקיית `ShassBrowser/`.
 
 <div dir="ltr">
 
@@ -323,7 +323,7 @@ npm start
 
 ### יצירה מחדש של קובצי הטקסט
 
-להפעלה בדפדפן אין צורך ב־Docker או ב־MongoDB. אם ברצונכם לבנות מחדש את הקבצים, השתמשו ב־Docker עם מנוע מקומי, ב־Node.js ובמעטפת פקודות תואמת POSIX. הריצו את הפקודות מתיקיית השורש של המאגר.
+להפעלה בדפדפן אין צורך ב־Docker או ב־MongoDB. אם ברצונכם לבנות מחדש את הקבצים, השתמשו ב־Docker עם מנוע מקומי, ב־Node.js ובמעטפת פקודות תואמת POSIX. הריצו את הפקודות מתיקיית `ShassBrowser/`.
 
 <div dir="ltr">
 
@@ -343,12 +343,12 @@ npm run check:reader
 
 הריצו `npm test` כדי לבדוק את הפריסות של כל 5,350 העמודים ואת פעולת מנגנון ההתאמה ללא חיבור לרשת. כדי לדלג על הורדת מסד הנתונים האופציונלי של הפריסות, הגדירו `GIT_LFS_SKIP_SMUDGE=1` בעת שכפול המאגר.
 
-יש לבנות מחדש את הקבצים הסטטיים רק כשמשתנים מדידות הפריסה, הגופנים או כלי הייצוא. כלי הייצוא של Node.js קורא את מדידות המקור מהמחשב. לאחר התקנת Git LFS הריצו את הפקודות הבאות מתיקיית השורש של המאגר.
+יש לבנות מחדש את הקבצים הסטטיים רק כשמשתנים מדידות הפריסה, הגופנים או כלי הייצוא. כלי הייצוא של Node.js קורא את מדידות המקור מהמחשב. לאחר התקנת Git LFS הריצו את הפקודות הבאות מתיקיית `ShassBrowser/`.
 
 <div dir="ltr">
 
 ```sh
-git lfs pull --include="layouts/vilna.sqlite3"
+git lfs pull --include="ShassBrowser/layouts/vilna.sqlite3"
 npm ci
 npm run build
 npm test

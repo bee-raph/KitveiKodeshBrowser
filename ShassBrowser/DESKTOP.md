@@ -2,7 +2,7 @@
 
 ## Build and test
 
-Use Node.js 22.13 or newer. From the repository root run these commands once after checkout or when dependencies change.
+Use Node.js 22.13 or newer. From the `ShassBrowser/` directory run these commands once after checkout or when dependencies change.
 
 ```sh
 npm ci
@@ -25,21 +25,7 @@ The reader loads files as needed from a loopback server inside the app. Its rend
 
 ## Publish on GitHub
 
-Once the workflow is on `main`, sign in as `bee-raph` and open **Actions → Desktop CI and releases → Run workflow**. Select `main`, enter a version such as `1.2.3` without a leading v, and choose a target.
-
-| Target | Release tag | Download |
-| --- | --- | --- |
-| `windows` | `windows-v1.2.3` | `ShassBrowser-1.2.3-win32-x64.zip` |
-| `mac` | `mac-v1.2.3` | `ShassBrowser-1.2.3-universal.zip` |
-| `both` | Both tags | Two separate releases |
-
-Each platform runs its tests and builds the offline app from the selected commit. The workflow sets the packaged version for that run. All selected builds must succeed before publishing begins. Each release includes a SHA-256 checksum. If one release succeeds and the other fails, retry only the missing platform. Existing tags are rejected. The signing limitations described above still apply.
-
-The publish job checks the repository and owner IDs, branch, dispatching account and rerun account. The publish job and the README link update request write access. Both use GitHub’s automatic token and neither executes the packaged app. No personal token is required.
-
-**Repository access matters.** Keep `bee-raph` as the only user with write or admin access under **Settings → Collaborators**. Review installed apps, writable deploy keys, tokens and other workflows for write access. GitHub [allows collaborators with write access to manage releases directly](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository). Workflow checks apply only to this workflow. Accept outside contributions through fork pull requests.
-
-The download buttons track the most recently published stable ZIP for each platform independently. After publishing, the workflow refreshes only the download URLs on `main`. The same update runs for releases published, edited or removed manually by the owner.
+See the [unified release guide](../README.md#publishing-a-release). Both readers ship in a single GitHub release.
 
 ## Reading
 
