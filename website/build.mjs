@@ -19,6 +19,10 @@ function write(file,data){
 }
 const verify=process.env.GOOGLE_SITE_VERIFICATION
 if(verify) assert.match(verify,/^[a-zA-Z0-9_-]+$/)
+const favicon='<link rel="icon" type="image/svg+xml" href="'+root+'favicon.svg">'
+cpSync('website/favicon.svg',site+'/favicon.svg')
+cpSync('website/kitvei-kodesh.png',site+'/kitvei-kodesh.png')
+execFileSync('cwebp',['-quiet','-q','94','website/kitvei-kodesh.png','-o',site+'/kitvei-kodesh.webp'])
 const reader=['read/tanakh/','read/talmud/']
 const paths=[...reader]
 const examples=['#Genesis.1.1','?daf=Pesachim.2a','?daf=Berakhot.2a']
@@ -27,7 +31,7 @@ for(const [i,folder] of folders.entries()){
   const dir=reader[i]
   cpSync(folder+'/public',site+'/'+dir,{recursive:true})
   const html=read(folder+'/public/index.html')
-  write(dir+'index.html',html.replace('<title>',`<link rel="canonical" href="${base+dir}"><meta name="description" content="${languages.he.pages[i?'talmud':'tanakh'][2]}"><title>`))
+  write(dir+'index.html',html.replace('<title>',`${favicon}<link rel="canonical" href="${base+dir}"><meta name="description" content="${languages.he.pages[i?'talmud':'tanakh'][2]}"><title>`))
 }
 for(const [i,name] of shots.entries()){
   cpSync((i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png',site+'/'+name+'.png')
@@ -127,10 +131,11 @@ ${[...codes,'x-default'].map(c=>`<link rel="alternate" hreflang="${c}" href="${b
 <meta property="og:image:alt" content="${t.alt[shot]}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify((home||download?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
+${favicon}
 <link rel="stylesheet" href="${root}style.css">
 </head>
 <body><header><div class="bar">
-<a class="brand" href="${href('home')}">${t.brand}</a>
+<a class="brand" href="${href('home')}"><picture><source type="image/webp" srcset="${root}kitvei-kodesh.webp"><img alt="${t.brand}" src="${root}kitvei-kodesh.png" width="2172" height="724"></picture></a>
 <nav>${['tanakh','talmud','download'].map((p,i)=>nav(p,(i===2?icon:'')+t.nav[i])).join('')}</nav>
 <div class="languages" dir="ltr">${codes.map((c,i)=>`<a href="${root+path(c,page)}" lang="${c}" hreflang="${c}" ${c===lang?'aria-current="page"':''}>${labels[i]}</a>`).join('')}</div>
 </div></header>

@@ -1,3 +1,5 @@
+<p align="center"><a href="https://bee-raph.github.io/KitveiKodeshBrowser/"><img src="website/kitvei-kodesh.png" width="440" alt="Kitvei Kodesh · כתבי קודש"></a></p>
+
 # Kitvei Kodesh Browser — Tanakh & Talmud online and offline
 
 [English](https://bee-raph.github.io/KitveiKodeshBrowser/) · [עברית](https://bee-raph.github.io/KitveiKodeshBrowser/he/) · [Downloads](https://bee-raph.github.io/KitveiKodeshBrowser/download/)
