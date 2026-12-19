@@ -30,6 +30,7 @@ const [dest] = await packager({
   platform,
   appBundleId: "org.mikraotgedolot.reader",
   overwrite: true,
+  icon: platform === "darwin" ? "desktop/icon.icns" : "desktop/icon.ico",
   electronVersion: "45.8.2",
   asar: false,
   prune: false,

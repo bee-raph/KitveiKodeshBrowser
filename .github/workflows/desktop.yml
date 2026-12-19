@@ -54,7 +54,6 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - run: command -v rsvg-convert || brew install librsvg
       - name: Install locked dependencies and set both app versions
         run: |
           for app in MikraotGedolot ShassBrowser ShassBrowser/desktop/electron; do

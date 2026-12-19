@@ -16,7 +16,7 @@ const product='ShassBrowser'
 const [dest]=await packager({dir:'stage',out:'../../dist',name:product,arch,
   platform,appBundleId:'org.shassbrowser.electron',overwrite:true,
   electronVersion:devDependencies.electron,asar:false,prune:false,
-  icon:platform==='darwin'?'../../.desktop-cache/ShassBrowser.icns':undefined})
+  icon:platform==='darwin'?'../icon.icns':'../icon.ico'})
 if(platform==='win32'){
   cpSync('../../public',join(dest,'resources','public'),{recursive:true})
   console.log(dest)

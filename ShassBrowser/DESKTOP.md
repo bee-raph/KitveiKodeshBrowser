@@ -17,7 +17,7 @@ Each command runs the tests and packages the current reader and offline data in 
 | `npm run package:mac` | Apple Silicon | `ShassBrowser-Electron-arm64.zip` |
 | `npm run package:windows` | Windows x64 | `ShassBrowser-Electron-win32-x64.zip` |
 
-Build macOS packages on a Mac with Xcode command-line tools and `rsvg-convert` from librsvg. The universal build checks both architectures with `lipo`. Both Mac builds generate the icon, apply an ad-hoc signature and verify it. Extract the ZIP and open `ShassBrowser.app`. Distribution through the standard Gatekeeper flow requires Developer ID signing and notarization.
+Build macOS packages on a Mac with Xcode command-line tools. The universal build checks both architectures with `lipo`. Both Mac builds apply an ad-hoc signature and verify it. To refresh the native icons after editing the reader SVGs, run `bash scripts/refresh-icons.sh` from the repository root on a Mac with librsvg and ImageMagick. Extract the ZIP and open `ShassBrowser.app`. Distribution through the standard Gatekeeper flow requires Developer ID signing and notarization.
 
 Build the Windows ZIP on Windows with `tar.exe` or on macOS or Linux with `zip`. Extract the entire folder and launch `ShassBrowser-win32-x64/ShassBrowser.exe`. Keep the adjacent DLLs and resources in place. The portable app is unsigned and Windows may show a SmartScreen warning.
 

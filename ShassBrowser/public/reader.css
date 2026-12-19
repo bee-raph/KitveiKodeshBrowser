@@ -47,7 +47,7 @@ a{color:#296a5c}
 #message{margin:70px auto;text-align:center;line-height:2}
 #message button{font-size:14px;text-decoration:underline}
 @media(max-width:800px){
-header{height:58px;padding:0 8px}.brand{font-size:0;gap:0}.brand svg{width:25px}
+header{height:58px;padding:0 8px}.brand{font-size:0;gap:0}.brand img{width:30px;height:30px}
 main{height:calc(100dvh - 58px);grid-template-columns:100%;grid-template-rows:1fr auto}
 aside{max-height:32dvh;border-top:1px solid var(--line);padding:10px 16px}
 #viewport{padding:8px}h2{font-size:21px}.legend{margin:8px 0}

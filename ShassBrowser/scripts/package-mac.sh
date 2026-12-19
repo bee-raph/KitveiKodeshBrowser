@@ -7,7 +7,6 @@ case "$arch" in
   *) echo "Expected arm64 or universal" >&2; exit 2 ;;
 esac
 npm test
-bash scripts/icon-mac.sh
 if [[ ! -d desktop/electron/node_modules/@electron/packager ]]; then
   npm --prefix desktop/electron ci --ignore-scripts
 fi

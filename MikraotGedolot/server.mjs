@@ -6,6 +6,7 @@ const mime = {
   ".css": "text/css",
   ".js": "application/javascript",
   ".json": "application/json",
+  ".svg": "image/svg+xml",
   ".ttf": "font/ttf",
 };
 createServer(async (req, res) => {

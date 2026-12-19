@@ -31,7 +31,7 @@ for(const [i,folder] of folders.entries()){
   const dir=reader[i]
   cpSync(folder+'/public',site+'/'+dir,{recursive:true})
   const html=read(folder+'/public/index.html')
-  write(dir+'index.html',html.replace('<title>',`${favicon}<link rel="canonical" href="${base+dir}"><meta name="description" content="${languages.he.pages[i?'talmud':'tanakh'][2]}"><title>`))
+  write(dir+'index.html',html.replace('<title>',`<link rel="canonical" href="${base+dir}"><meta name="description" content="${languages.he.pages[i?'talmud':'tanakh'][2]}"><title>`))
 }
 for(const [i,name] of shots.entries()){
   cpSync((i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png',site+'/'+name+'.png')
@@ -131,7 +131,7 @@ ${[...codes,'x-default'].map(c=>`<link rel="alternate" hreflang="${c}" href="${b
 <meta property="og:image:alt" content="${t.alt[shot]}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify((home||download?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
-${favicon}
+${home||download?favicon:`<link rel="icon" type="image/svg+xml" href="${root+reader[app]}icon.svg">`}
 <link rel="stylesheet" href="${root}style.css">
 </head>
 <body><header><div class="bar">
