@@ -73,16 +73,3 @@ npm --prefix ShassBrowser test
 | Shass | `npm --prefix ShassBrowser start` | [Open Shass](http://127.0.0.1:8790/) |
 
 The app directories contain independent package manifests, tests, desktop launchers and documentation. See the individual guides for data sources, licensing, font notices and optional regeneration steps. The raw Sefaria database and source PDFs are excluded.
-
-## Publishing a release
-
-The [desktop workflow](.github/workflows/desktop.yml) tests both apps on pushes and pull requests to `main`. To publish, the repository owner runs **Actions → Desktop CI and releases → Run workflow** on `main` with a new version such as `0.4.0`. It builds and checks all four ZIPs before publishing one release. The download links above follow the latest release.
-
-To build locally on macOS, install Xcode command-line tools and librsvg, run the dependency commands above, then run the following from the repository root.
-
-```sh
-npm --prefix ShassBrowser/desktop/electron ci --ignore-scripts
-bash scripts/package-desktop.sh
-cd release
-shasum -a 256 -c SHA256SUMS.txt
-```
