@@ -123,13 +123,35 @@ async function alignPage(ref,reverse=false){
   const read=name=>JSON.parse(readFileSync('public/texts/'+name.replaceAll(' ','_')+'.json','utf8'))
   const tokenize=raw=>raw.replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').split(/\s+/)
     .filter(w=>/[א-ת]/.test(w.normalize('NFKD')))
-  const data=read(ref),page=readLayout(ref)
+  const data=await VilnaLayout.prepare(read(ref),read),page=readLayout(ref)
   if(reverse)for(const widths of Object.values(page.ink))widths.reverse()
   return VilnaLayout.align(page,VilnaLayout.sections(data,tokenize),async delta=>{
     const next=delta<0?data.prev:data.next
-    return next?VilnaLayout.sections(read(next),tokenize):[]
+    return next?VilnaLayout.sections(await VilnaLayout.prepare(read(next),read),tokenize):[]
   })
 }
+
+test('Berakhot 6a fills the upper-left Vilna lines with the entire Tosafot from 5b',async()=>{
+  const read=ref=>JSON.parse(readFileSync('public/texts/'+ref.replace(' ','_')+'.json','utf8'))
+  const data=await VilnaLayout.prepare(read('Berakhot 6a'),read)
+  assert.deepEqual(data.printedTosafot.map(c=>c.ref.split(' on ')[1]),[
+    'Berakhot 5b:25:1','Berakhot 6a:3:1','Berakhot 6a:14:1',
+    'Berakhot 6a:19:1','Berakhot 6a:20:1','Berakhot 6b:18:1'
+  ])
+  const printed=async ref=>(await alignPage(ref)).result.filter(r=>r[0]===2)
+  const rows=await printed('Berakhot 6a')
+  assert.deepEqual(rows.map(r=>[r[1],r[3]]),[[0,50],[1,17],[2,24],[3,76],[4,12],[5,94]])
+  // Page 26 of the corrected volume. The opening spans six baselines,
+  // sharing the last with כי כסלא לאוגיא.
+  const first=rows[0][5]
+  assert.deepEqual(first.map(c=>Math.round(c[1])),[63,73,83,93,103,112])
+  assert.ok(first[0][0]<120&&first[0][0]+first[0][2]>318)
+  assert.equal(first[0][4],0)
+  assert.equal(first.at(-1)[5],50)
+  assert.equal(first.at(-1)[1],rows[1][5][0][1])
+  assert.equal((await printed('Berakhot 5b')).length,7)
+  assert.equal((await printed('Berakhot 6b')).length,0)
+})
 
 test('long Gemara paths keep the correct endpoints across the column',async()=>{
   const {stats}=await alignPage('Ketubot 50a')
@@ -149,7 +171,11 @@ test('a partial Tosafot keeps contiguous word indices without fitting the full n
   const {result,stats}=await alignPage('Chullin 106a')
   const parts=result.filter(r=>r[0]===2)
   assert.ok(parts.some(r=>r[6]===0))
-  assert.equal(stats[2][3],360)
+  // The final ליחלק is a catchword. The next amud starts there.
+  assert.equal(stats[2][3],347)
+  const next=(await alignPage('Chullin 106b')).result.find(p=>p[0]===2)
+  assert.equal(parts.at(-1)[8],next[7])
+  assert.equal(next[6],-1)
   for(const [,,,length,,chunks,,from,to] of parts){
     if(from!==undefined)assert.equal(to-from,length)
     let pos=0
@@ -161,9 +187,18 @@ test('a partial Tosafot keeps contiguous word indices without fitting the full n
   }
 })
 
+test('Nedarim 27b and 28a each print their own Tosafot once',async()=>{
+  for(const [ref,count] of [['Nedarim 27b',315],['Nedarim 28a',291]]){
+    const parts=(await alignPage(ref)).result.filter(p=>p[0]===2)
+    assert.equal(parts.reduce((sum,p)=>sum+p[3],0),count,ref)
+    assert.ok(parts.every(p=>!p[6]),ref)
+    assert.equal(new Set(parts.map(p=>p[1]+','+p[2])).size,parts.length)
+  }
+})
+
 test('reversing the scanned word widths removes optical confirmation',async()=>{
-  const good=(await alignPage('Nedarim 28a')).stats[2]
-  const bad=(await alignPage('Nedarim 28a',true)).stats[2]
+  const good=(await alignPage('Nedarim 17a')).stats[2]
+  const bad=(await alignPage('Nedarim 17a',true)).stats[2]
   assert.ok(good[5]>=good[1]*.5&&good[2]<good[1]*.5)
   assert.equal(bad[5],bad[2])
 })
@@ -311,5 +346,176 @@ test('all 612 scan matches cover their full source word range',async()=>{
       assert.equal(rest[8],words,id)
       assert.equal(local[3]+rest[3],words,id)
     }
+  }
+})
+
+test('Berakhot split scan lines rejoin their actual Hebrew column',async()=>{
+  for(const [ref,k,top,bottom,left,right] of [
+    ['Berakhot 4a',0,330,365,120,408],
+    ['Berakhot 58b',1,59,92,97,507]
+  ]){
+    const {result}=await alignPage(ref)
+    const lines=new Map()
+    for(const [role,,,,,chunks] of result)for(const [x,y,width,,,,,line] of chunks){
+      if(y<top||y>bottom)continue
+      assert.notEqual(role,2,ref)
+      if(role!==k)continue
+      const extents=lines.get(line)||[Infinity,0]
+      lines.set(line,[Math.min(extents[0],x),Math.max(extents[1],x+width)])
+    }
+    assert.equal(lines.size,4,ref)
+    for(const [l,r] of lines.values())assert.ok(l<=left&&r>=right,ref)
+  }
+})
+
+test('restored Tosafot columns continue the preceding source without losing or repeating words',async()=>{
+  for(const [before,after] of [['Yoma 54a','Yoma 54b'],['Makkot 17b','Makkot 18a'],['Zevachim 74b','Zevachim 75a']]){
+    const prev=(await alignPage(before)).result.filter(p=>p[0]===2).at(-1)
+    const {result,stats}=await alignPage(after)
+    const first=result.find(p=>p[0]===2)
+    assert.equal(first[6],-1,after)
+    assert.deepEqual(first.slice(1,3),prev.slice(1,3),after)
+    assert.equal(first[7],prev[8],after)
+    assert.ok(stats.find(s=>s[0]===2)[1]>=60,after)
+  }
+})
+
+test('a column can consist entirely of a continuation even without a local commentary',async()=>{
+  const prev=(await alignPage('Yoma 82a')).result.filter(p=>p[0]===2).at(-1)
+  const {result,stats}=await alignPage('Yoma 82b')
+  const parts=result.filter(p=>p[0]===2)
+  assert.equal(parts.length,1)
+  assert.equal(parts[0][6],-1)
+  assert.deepEqual(parts[0].slice(1,3),prev.slice(1,3))
+  assert.equal(parts[0][7],prev[8])
+  assert.equal(parts[0][8],1369)
+  assert.equal(stats.find(s=>s[0]===2)[1],66)
+})
+
+test('Gittin 87b places a transferred Tosafot between local passages',async()=>{
+  const parts=(await alignPage('Gittin 87b')).result.filter(p=>p[0]===2)
+  assert.deepEqual(parts.map(p=>[p[6]||0,p[1]]),[[0,0],[0,1],[0,3],[-1,17],[0,8],[0,11],[0,12]])
+  assert.equal(parts[3][3],246)
+})
+
+test('Sanhedrin 73b finishes the first Tosafot indexed on 74a',async()=>{
+  const prev=(await alignPage('Sanhedrin 73b')).result.filter(p=>p[0]===2).at(-1)
+  assert.deepEqual(prev.slice(6),[1,0,220])
+  const first=(await alignPage('Sanhedrin 74a')).result.find(p=>p[0]===2)
+  assert.equal(first[1],7)
+})
+
+test('the interleaved Makkot comments appear once and keep their references',async()=>{
+  const printed=async ref=>(await alignPage(ref)).result.filter(p=>p[0]===2).map(p=>[p[6]||0,p[1]])
+  assert.deepEqual(await printed('Makkot 21a'),[[0,2],[0,13]])
+  assert.deepEqual(await printed('Makkot 21b'),[[0,2],[-1,3],[-1,5],[0,3]])
+})
+
+test('manuscript Rashi has separate placed lines and original Sefaria IDs',async()=>{
+  const pages=JSON.parse(readFileSync('scripts/manuscript-pages.json'))
+  const expected=new Map(),ranges=new Map()
+  for(const page of pages){
+    const data=JSON.parse(readFileSync('public/texts/'+page.replaceAll(' ','_')+'.json'))
+    for(const {ref,he} of data.commentary){
+      if(ref.startsWith('Ktav Yad Rashi on '))expected.set(ref,
+        he.replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').split(/\s+/).filter(w=>/[א-ת]/.test(w.normalize('NFKD'))).length)
+    }
+    const printed=(await alignPage(page)).result.filter(p=>p[0]===4)
+    assert.ok(printed.length,page)
+    for(const [,i,j,n,,,delta,lo=0] of printed){
+      const source=delta<0?data.prev:delta>0?data.next:page
+      const id='Ktav Yad Rashi on '+source+':'+(i+1)+':'+(j+1)
+      if(!ranges.has(id))ranges.set(id,[])
+      ranges.get(id).push([lo,lo+n])
+    }
+  }
+  assert.equal(ranges.size,expected.size)
+  for(const [id,n] of expected){
+    let end=0
+    for(const [a,b] of (ranges.get(id)||[]).sort((a,b)=>a[0]-b[0])){
+      assert.equal(a,end,id)
+      end=b
+    }
+    assert.equal(end,n,id)
+  }
+})
+
+test('Rabbeinu Gershom completes the inner commentary on Makkot 24a',async()=>{
+  const {result}=await alignPage('Makkot 24a')
+  const refs=result.filter(p=>p[0]===4).map(([,i,j,,,,delta])=>
+    'Rabbeinu Gershom on Makkot 24'+(delta?'b':'a')+':'+(i+1)+':'+(j+1))
+  assert.deepEqual(refs,['a','b'].flatMap(side=>
+    JSON.parse(readFileSync('public/texts/Makkot_24'+side+'.json')).commentary
+      .filter(c=>c.ref.startsWith('Rabbeinu Gershom on ')).map(c=>c.ref)))
+  assert.ok(!(await alignPage('Makkot 24b')).result.some(p=>p[0]===4))
+})
+
+test('Menachot 13a prints the Rashbam supplement between the two Rashi blocks',async()=>{
+  const {printedRashbam}=JSON.parse(readFileSync('public/texts/Menachot_13a.json'))
+  assert.equal(new Set(printedRashbam.map(c=>c.ref)).size,21)
+  assert.ok(printedRashbam.every(c=>/^Rashbam on Menachot 12[ab]:/.test(c.ref)))
+  const {result}=await alignPage('Menachot 13a')
+  const parts=result.filter(p=>p[0]===4)
+  assert.equal(parts.length,printedRashbam.length)
+  const rows=k=>result.filter(p=>p[0]===k).flatMap(p=>p[5].map(row=>row[1]))
+  assert.ok(Math.min(...rows(1))<Math.min(...rows(4)))
+  assert.ok(Math.max(...rows(1))>Math.max(...rows(4)))
+})
+
+test('Chullin 131b matches both transcribed Tosafot line by line',async()=>{
+  const {result}=await alignPage('Chullin 131b')
+  const printed=result.filter(p=>p[0]===2)
+  assert.deepEqual(printed.map(p=>p[1]),[7,11])
+  assert.deepEqual(printed.flatMap(p=>p[5].map(c=>c[5]-c[4])),
+    [12,9,10,11,6,6,5,5,3,6,5,6,6,8,6,6])
+  const data=JSON.parse(readFileSync('public/texts/Chullin_131b.json'))
+  assert.deepEqual(data.commentary.filter(c=>c.source==='Vilna scan'),
+    JSON.parse(readFileSync('scripts/vilna-transcriptions.json'))[data.ref])
+})
+
+test('Nazir 31a through 32b Tosafot appear exactly once across the Vilna leaves',async()=>{
+  const read=r=>JSON.parse(readFileSync('public/texts/'+r.replaceAll(' ','_')+'.json'))
+  const length=he=>he.replace(/<[^>]+>/g,'').split(/\s+/).filter(w=>/[א-ת]/.test(w)).length
+  const ranges=new Map()
+  for(const side of ['31a','31b','32a','32b','33a','33b','34a']){
+    const name='Nazir '+side
+    const d=await VilnaLayout.prepare(read(name),read)
+    for(const [k,i,j,n,,,delta,lo=0] of (await alignPage(name)).result){
+      if(k!==2)continue
+      const source=delta?read(delta<0?d.prev:d.next):d
+      const c=(source.printedTosafot||source.overflow)?.[i]||
+        source.commentary.find(c=>c.ref==='Tosafot on '+source.ref+':'+(i+1)+':'+(j+1))
+      const start=lo+(c.skip||0)
+      if(!ranges.has(c.ref))ranges.set(c.ref,[])
+      ranges.get(c.ref).push([start,start+n])
+    }
+  }
+  for(const side of ['31a','31b','32a','32b']){
+    for(const {he,ref} of read('Nazir '+side).commentary){
+      if(!ref.startsWith('Tosafot on '))continue
+      let end=0
+      for(const [a,b] of (ranges.get(ref)||[]).sort((a,b)=>a[0]-b[0])){
+        assert.equal(a,end,ref)
+        end=b
+      }
+      assert.equal(end,length(he),ref)
+    }
+  }
+})
+
+test('the left column on Yevamot 68a and Zevachim 94a continues the preceding Tosafot',async()=>{
+  for(const [prev,ref,cut,total] of [
+    ['Yevamot 67b','Yevamot 68a',105,419],
+    ['Zevachim 93b','Zevachim 94a',72,440]
+  ]){
+    const last=(await alignPage(prev)).result.filter(p=>p[0]===2).at(-1)
+    const {result}=await alignPage(ref)
+    const first=result.find(p=>p[0]===2)
+    assert.deepEqual(first.slice(1,4),[last[1],last[2],total-cut],ref)
+    assert.equal(last[8],cut,prev)
+    assert.equal(first[6],-1,ref)
+    assert.equal(first[7],cut,ref)
+    assert.ok(first[5].some(([x,y])=>x<200&&y>150),ref)
+    assert.ok(result.filter(p=>p[0]===1).every(p=>p[5].every(([x])=>x>300)),ref)
   }
 })

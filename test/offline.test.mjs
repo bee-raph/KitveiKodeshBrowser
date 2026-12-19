@@ -10,7 +10,7 @@ test('text files cover every layout and preserve segment and commentary referenc
   const files=readdirSync('public/texts')
   assert.deepEqual(files.sort(),readdirSync('public/geometry').filter(f=>f.endsWith('.json')).sort())
   const editions=JSON.parse(file('editions.json')).editions
-  let comments=0,segments=0
+  let comments=0,segments=0,manuscript=0
   for(const name of files){
     const data=JSON.parse(file('texts/'+name))
     assert.equal(data.ref.replaceAll(' ','_')+'.json',name)
@@ -21,11 +21,13 @@ test('text files cover every layout and preserve segment and commentary referenc
       assert.equal(base,data.ref)
       assert.ok(+i>0&&+i<=data.he.length)
       assert.ok(editions[author+' on '+base.replace(/ \d+[ab]$/,'')]?.license)
-      comments++
+      if(author==='Ktav Yad Rashi')manuscript++
+      else if(c.source!=='Vilna scan')comments++
     }
     assert.ok(data.links.every(l=>l.refs.length===2&&l.refs.some(ref=>ref.includes(data.ref))))
   }
-  assert.equal(comments,150293)
+  assert.equal(manuscript,1177)
+  assert.equal(comments,150303)
   assert.equal(segments,81793)
 })
 

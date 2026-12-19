@@ -150,6 +150,7 @@ writeFileSync('public/local-fonts.js',`if(location.protocol==='file:'){
   document.head.append(style)
 }\n`)
 mkdirSync('public/geometry',{recursive:true})
+const flow=JSON.parse(readFileSync('scripts/print-flow.json','utf8'))
 const recoveryLayouts=JSON.parse(readFileSync("scripts/scan-recovery.json","utf8"))
 const columns=JSON.parse(readFileSync("scripts/columns.json","utf8"))
 const recovery=new Set(JSON.parse(readFileSync("scripts/recovery-pages.json","utf8")))
@@ -171,6 +172,7 @@ for(const page of pages){
   if(repairs[page.ref])data.repairs=repairs[page.ref]
   if(ink[page.ref])data.ink=ink[page.ref]
   if(ocr[page.ref])data.ocr=ocr[page.ref]
+  if(flow[page.ref])data.flow=flow[page.ref]
   if(data.cue)cues++
   if(data.frame)frames++
   const json=JSON.stringify(data,null,2)+'\n'

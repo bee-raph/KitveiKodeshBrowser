@@ -1,0 +1,152 @@
+name: Desktop CI and releases
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: Publish separate desktop releases for
+        type: choice
+        options: [both, windows, mac]
+        required: true
+      version:
+        description: New version (for example 1.2.3)
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - run: npm test
+
+  authorize:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.targets.outputs.matrix }}
+    steps:
+      - name: Restrict dispatch and reruns to the repository owner on main
+        env:
+          OWNER_ID: ${{ github.repository_owner_id }}
+          REPO_ID: ${{ github.repository_id }}
+          REQUESTER_ID: ${{ github.actor_id }}
+          RERUN_BY: ${{ github.triggering_actor }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REPOSITORY" == bee-raph/ShassBrowser && "$REPO_ID" == 1501355022 ]] || exit 1
+          [[ "$GITHUB_REF" == refs/heads/main && "$OWNER_ID" == 1235735 ]] || exit 1
+          [[ "$GITHUB_ACTOR" == bee-raph && "$REQUESTER_ID" == 1235735 && "$RERUN_BY" == bee-raph ]] || exit 1
+      - id: targets
+        env:
+          PLATFORM: ${{ inputs.platform }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^(0|[1-9][0-9]{0,3})\.(0|[1-9][0-9]{0,3})\.(0|[1-9][0-9]{0,3})$ ]] || exit 1
+          [[ "$PLATFORM" == both || "$PLATFORM" == windows || "$PLATFORM" == mac ]] || exit 1
+          matrix=$(jq -c --arg p "$PLATFORM" '{include: map(select($p == "both" or .platform == $p))}' <<'JSON'
+          [
+            {"platform":"mac","runner":"macos-latest","script":"package:mac:universal","arch":"universal","title":"macOS Universal"},
+            {"platform":"windows","runner":"windows-latest","script":"package:windows","arch":"win32-x64","title":"Windows x64"}
+          ]
+          JSON
+          )
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: authorize
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.authorize.outputs.matrix) }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - if: matrix.platform == 'mac'
+        run: command -v rsvg-convert || brew install librsvg
+      - run: npm ci --ignore-scripts
+      - run: npm --prefix desktop/electron ci --ignore-scripts
+      - name: Set the packaged version
+        env:
+          VERSION: ${{ inputs.version }}
+        run: node -e "const fs=require('node:fs'),file='./desktop/electron/package.json';fs.writeFileSync(file,JSON.stringify({...require(file),version:process.env.VERSION}))"
+      - name: Test and package
+        run: npm run ${{ matrix.script }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: desktop-${{ matrix.platform }}
+          path: dist/ShassBrowser-Electron-${{ matrix.arch }}.zip
+          retention-days: 5
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+
+  publish:
+    needs: [authorize, build]
+    # Check again because a rerun may skip a previously successful job.
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.repository_id == '1501355022' && github.repository_owner_id == '1235735' &&
+      github.repository == 'bee-raph/ShassBrowser' && github.ref == 'refs/heads/main' &&
+      github.actor_id == '1235735' && github.actor == 'bee-raph' && github.triggering_actor == 'bee-raph'
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.authorize.outputs.matrix) }}
+    concurrency:
+      group: desktop-release-${{ matrix.platform }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: desktop-${{ matrix.platform }}
+      - name: Create a new platform release from the tested commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PLATFORM: ${{ matrix.platform }}
+          TITLE: ${{ matrix.title }}
+          ARCH: ${{ matrix.arch }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          tag="$PLATFORM-v$VERSION"
+          file="ShassBrowser-$VERSION-$ARCH.zip"
+          mv "ShassBrowser-Electron-$ARCH.zip" "$file"
+          unzip -tq "$file"
+          sha256sum "$file" > "$file.sha256"
+          refs=$(gh api "repos/$GH_REPO/git/matching-refs/tags/$tag")
+          if jq -e --arg ref "refs/tags/$tag" 'any(.[]; .ref == $ref)' <<<"$refs"; then
+            echo "::error::Tag $tag already exists. Choose a new version."
+            exit 1
+          fi
+          gh release create "$tag" "$file" "$file.sha256" --target "$GITHUB_SHA" \
+            --title "ShassBrowser $VERSION for $TITLE" \
+            --notes "Offline desktop app for $TITLE. Extract the entire ZIP before opening. See [installation and signing details](https://github.com/$GH_REPO/blob/$GITHUB_SHA/DESKTOP.md)."

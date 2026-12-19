@@ -106,7 +106,7 @@ sheet.addEventListener('contextmenu',event=>{
     closePassageMenu()
     copyText(selection||display(line.entry.text.join(' ')))
   }
-  const ref=line.entry.ref.replaceAll(' ','_').replace(/_(\d+[ab]):(\d+)$/,'.$1.$2')
+  const ref=(line.entry.transcribed?line.entry.anchor:line.entry.ref).replaceAll(' ','_').replace(/_(\d+[ab]):(\d+)$/,'.$1.$2')
   link.href='https://www.sefaria.org/'+ref+'?lang=he&with=Commentary'
   passageMenu.showPopover()
   const rect=line.getBoundingClientRect()
@@ -120,7 +120,7 @@ function closePassageMenu(){
 }
 view.addEventListener('scroll',closePassageMenu)
 window.addEventListener('resize',closePassageMenu)
-const authorLabels={Rashi:'רש״י',Rashbam:'רשב״ם',Mefaresh:'המפרש',Tosafot:'תוספות',Ran:'ר״ן'}
+const authorLabels={'Rabbeinu Gershom':'רבינו גרשום','Ktav Yad Rashi':'רש״י כת״י',Rashi:'רש״י',Rashbam:'רשב״ם',Mefaresh:'המפרש',Tosafot:'תוספות',Ran:'ר״ן'}
 let pageLinks=[]
 function appendReferences(item,family){
   const refs=new Set(family.map(r=>r.ref))
@@ -537,14 +537,15 @@ function render(d,coords,adjacent,margins){
   $('#approx').hidden=!coords.approximate&&!coords.uncertain
   $('#approx').textContent=coords.approximate?'עימוד משוער · אין עימוד וילנא זמין לעמוד זה':'חלק מחלוקת המילים לשורות משוער'
   $('#author').textContent=authorLabels[author]
-  $('#style-r').textContent=coords.some(row=>row[0]===4)?'רש״י ורשב״ם':$('#author').textContent
+  $('#style-r').textContent=coords.some(row=>row[0]===4)?(author==='Rashbam'||d.printedRashbam?'רש״י ורשב״ם':name==='Makkot 24a'?'רש״י ורבינו גרשום':'רש״י ורש״י כת״י'):$('#author').textContent
   $('#credit').textContent='גמרא מתוך מהדורת ויליאם דוידסון, תלמוד קורן נואֶה · ניקוד דיקטה · CC BY-NC · פירושי וילנא בסנהדרין CC BY-SA'
   $('h1').textContent=titles[name]
   entries=[]
   sheet.replaceChildren()
+  const transcribed=new Set(d.commentary.filter(c=>c.source==='Vilna scan').map(c=>c.ref))
   const map=new Map(coords.filter(a=>!a[6]).map(row=>[row.slice(0,3).join(),row]))
   function add(k,i,j,raw,ref,extra=null,indexedOnly=false){
-    const text=extra?words(raw).slice(extra[7],extra[8]):words(raw).slice(d.overflow?.[i]?.skip||0)
+    const text=extra?words(raw).slice(extra[7],extra[8]):words(raw).slice(d.overflow?.[i]?.skip||0,d.overflow?.[i]?.limit)
     if(!text.length)return
     const data=!indexedOnly&&(extra||map.get([k,i,j].join()))
     const type='grttrr'[k]
@@ -552,6 +553,10 @@ function render(d,coords,adjacent,margins){
     const r={k,i:extra?extra[6]*10000+i:i,j,text,ref,type,
       label:extra?label+(extra[6]<0?' · מהעמוד הקודם':' · מהעמוד הבא'):label,phrase:data?.[4]||[],elements:[]}
     r.anchor=k?(anchors.get(ref)||ref.split(' on ')[1].split(':').slice(0,2).join(':')):ref
+    if(transcribed.has(ref)){
+      r.transcribed=true
+      r.label+=' · תעתיק מדפוס וילנא'
+    }
     entries.push(r)
     if(!data)return
     const offset=data[6]===0?data[7]:0
@@ -566,11 +571,14 @@ function render(d,coords,adjacent,margins){
         for(let n=first;n<first+count;n++)emphasis.add(n)
       }
     }
+    const manuscript=ref.startsWith('Ktav Yad Rashi on ')
     for(const original of data[5]){
       const chunk=original.slice()
       for(const j of [4,5,6])chunk[j]+=offset
       const [,,,,start,end,bold]=chunk
       const el=fragment(r,chunk)
+      if(manuscript&&!chunk[7]&&!sheet.querySelector('.manuscript-heading'))
+        el.append(node('b','section-marker manuscript-heading','רש״י כת״י'))
       for(let n=start;n<end;n++){
         const word=node(chunk[8]||n<bold||emphasis.has(n)?'b':'span','',display(text[n]))
         word.dataset.n=n
@@ -582,13 +590,14 @@ function render(d,coords,adjacent,margins){
   d.he.forEach((raw,i)=>add(0,i,0,raw,name+':'+(i+1)))
   d.overflow?.forEach(({ref,he},i)=>add(2,i,0,he,ref))
   const seen=new Set()
+  d.printedRashbam?.forEach(({he,ref},i)=>add(4,i,0,he,ref))
   d.printedTosafot?.forEach(({he,ref,skip,limit},i)=>{
     add(2,i,0,words(he).slice(skip,limit).join(' '),ref)
     seen.add(ref)
   })
   for(const c of d.commentary){
     if(seen.has(c.ref)||typeof c.he!=='string')continue
-    const k=c.ref.startsWith(author+' on '+name+':')?1:c.ref.startsWith('Tosafot on '+name+':')?2:name.startsWith('Nedarim ')&&c.ref.startsWith('Ran on '+name+':')?3:author==='Rashbam'&&c.ref.startsWith('Rashi on '+name+':')?4:5
+    const k=c.ref.startsWith(author+' on '+name+':')?1:c.ref.startsWith('Tosafot on '+name+':')?2:name.startsWith('Nedarim ')&&c.ref.startsWith('Ran on '+name+':')?3:(author==='Rashbam'&&c.ref.startsWith('Rashi on '+name+':')||c.ref.startsWith('Rabbeinu Gershom on '+name+':')||c.ref.startsWith('Ktav Yad Rashi on '+name+':'))?4:5
     const suffix=c.ref.match(/:(\d+):(\d+)$/)
     if(!k||!suffix)continue
     seen.add(c.ref)
@@ -602,7 +611,10 @@ function render(d,coords,adjacent,margins){
       if(c)add(k,i,j,words(c.he).slice(c.skip,c.limit).join(' '),c.ref,extra)
       continue
     }
-    const ref=(k===1?VilnaLayout.innerAuthor(neighbor.ref):k===3?'Ran':k===4?'Rashi':'Tosafot')+' on '+neighbor.ref+':'+(i+1)+':'+(j+1)
+    const secondary=neighbor.ref.startsWith('Makkot ')?'Rabbeinu Gershom':
+      neighbor.commentary.some(c=>c.ref.startsWith('Ktav Yad Rashi on '))?'Ktav Yad Rashi':'Rashi'
+    const ref=[null,VilnaLayout.innerAuthor(neighbor.ref),'Tosafot','Ran',secondary][k]+
+      ' on '+neighbor.ref+':'+(i+1)+':'+(j+1)
     const c=neighbor.commentary.find(x=>x.ref===ref)
     if(c)add(k,i,j,c.he,ref,extra)
   }

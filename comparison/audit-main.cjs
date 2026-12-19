@@ -48,7 +48,7 @@ async function inspectPage(i){
 }
 async function audit(){
   const results=[]
-  let next=0,total
+  let next=0,total,order
   const workers=Array.from({length:4},async(_,id)=>{
     const win=new BrowserWindow({show:false,width:1230,height:820,
       webPreferences:{partition:"audit"+id,sandbox:true,contextIsolation:true,nodeIntegration:false,backgroundThrottling:false}})
@@ -100,10 +100,18 @@ async function audit(){
       console.log('Keyboard and page motion',check)
       if(check!=='ok')throw Error(check)
     }
+    // Run high-risk amudim first and keep the report in catalog order.
+    if(!order){
+      const priority=new Set((process.env.AUDIT_FIRST||'').split('|'))
+      const names=await run('allPages.slice()')
+      order=names.map((_,i)=>i).sort((a,b)=>Number(priority.has(names[b]))-Number(priority.has(names[a])))
+    }
     while(next<total){
-      const i=next++
+      const i=order[next++]
       const data=await run('inspectPage('+i+').catch(e=>({ref:allPages['+i+'],error:String(e)}))')
       results[i]=data
+      if(data.error||data.warning||data.continued||data.overlaps?.length||data.squeezed||data.missingWords)
+        console.log('Review',data.ref,data.error||'',data.weak,data.continued,data.overlaps?.length,data.squeezed,data.missingWords)
       if(i%500===0)console.log(i,data.ref)
       if([0,1,20,76,100].includes(i)||['Sanhedrin 113a','Niddah 44a','Pesachim 111b','Niddah 43a','Niddah 31a','Nazir 13a','Nedarim 13a','Pesachim 82b','Berakhot 6b','Chullin 106a'].includes(data.ref)){
         if(i===76||data.ref==='Nedarim 13a')await run('view.scrollTop=view.scrollHeight')

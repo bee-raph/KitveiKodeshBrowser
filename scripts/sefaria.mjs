@@ -19,9 +19,12 @@ async function* documents(collection,query,fields){
   if(code!==0)throw Error('Failed to export '+collection)
 }
 
+const transcriptions=JSON.parse(readFileSync('scripts/vilna-transcriptions.json','utf8'))
 const books=shassCatalog.map(([book])=>book)
 const titles=books.flatMap(book=>[book,'Rashi on '+book,'Tosafot on '+book])
-titles.push('Rashbam on Bava Batra','Ran on Nedarim','Mefaresh on Tamid','Rashbam on Pesachim')
+const manuscriptPages=new Set(JSON.parse(readFileSync('scripts/manuscript-pages.json','utf8')))
+titles.push('Ktav Yad Rashi on Menachot','Ktav Yad Rashi on Bekhorot','Rabbeinu Gershom on Makkot')
+titles.push('Rashbam on Menachot','Rashbam on Bava Batra','Ran on Nedarim','Mefaresh on Tamid','Rashbam on Pesachim')
 const query={language:'he',title:{$in:titles}}
 const fields='title,versionTitle,license,priority,versionTitleInHebrew,attribution,versionNotes,language'
 if(process.argv.includes('--versions')){
@@ -35,7 +38,7 @@ const titlePattern='^('+titles.join('|')+') [0-9]+[ab](?:$|:|-)'
 if(process.argv.includes('--extract')){
   mkdirSync(archive,{recursive:true})
   const exported=new Set()
-  const filter={...query,versionTitle:{$in:['William Davidson Edition - Vocalized Aramaic','Vilna Edition']}}
+  const filter={...query,versionTitle:{$in:['William Davidson Edition - Vocalized Aramaic','Vilna Edition','Wikisource Ktav Yad Rashi']}}
   for await(const doc of documents('texts',filter,fields+',chapter')){
     const name=archive+'/'+stem(doc.title)+'.json'
     if(!titles.includes(doc.title)||exported.has(doc.title))throw Error('Unexpected or duplicate edition '+doc.title)
@@ -102,6 +105,8 @@ function nazirOverflow(chapter){
       parts.push(part)
     }
   }
+  const ending=comments('Tosafot on Nazir',63,chapter).find(c=>c.ref.endsWith(':10:1'))
+  parts.push({...ending,limit:7})
   return parts
 }
 
@@ -114,12 +119,26 @@ for(const [book,,start,end] of shassCatalog){
     const title=author+' on '+book
     return [title,getEdition(title)]
   })
+  const supplement=book==='Makkot'?'Rabbeinu Gershom on Makkot':'Ktav Yad Rashi on '+book
+  const extra=titles.includes(supplement)?getEdition(supplement):null
   const name=i=>book+' '+label(i)
   for(let i=leaf(start);i<=leaf(end);i++){
     const ref=name(i),he=gemara[i]||[]
     const commentary=chapters.flatMap(([title,chapter])=>comments(title,i,chapter))
+    if(extra&&(book==='Makkot'||manuscriptPages.has(ref)))commentary.push(...comments(supplement,i,extra))
+    if(transcriptions[ref]){
+      if(commentary.some(c=>c.ref.startsWith('Tosafot on ')))
+        throw Error('Check the Vilna transcription against newly available Tosafot on '+ref)
+      commentary.push(...transcriptions[ref])
+    }
     const data={ref,prev:i>leaf(start)?name(i-1):null,next:i<leaf(end)?name(i+1):null,
       he,commentary,links:links.get(ref)||[]}
+    // The Vilna supplement on 13a prints the complete Rashbam edition,
+    // whose Sefaria anchors point to the two preceding amudim.
+    if(ref==='Menachot 13a'){
+      const title='Rashbam on Menachot',chapter=getEdition(title)
+      data.printedRashbam=['12a','12b'].flatMap(side=>comments(title,leaf(side),chapter))
+    }
     if(ref==='Nazir 33b')data.overflow=nazirOverflow(chapters[1][1])
     if(!he.some(Boolean)&&!data.overflow?.length)throw Error('Missing '+ref)
     if(!he.every(s=>typeof s==='string'))throw Error('Malformed '+ref)

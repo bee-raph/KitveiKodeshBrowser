@@ -5,11 +5,14 @@ import '../public/alignment.js'
 globalThis.Blake=createRequire(import.meta.url)('blakejs')
 const read=(dir,ref)=>JSON.parse(readFileSync('public/'+dir+'/'+ref.replaceAll(' ','_')+'.json','utf8'))
 const words=raw=>raw.replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').split(/\s+/).filter(w=>/[א-ת]/.test(w.normalize('NFKD')))
+const audit=process.argv.includes('--audit')
 const files=readdirSync('public/texts').filter(f=>f.endsWith('.json'))
 const refs=new Set(JSON.parse(readFileSync('scripts/recovery-pages.json')))
-for(const file of files){
+const shard=Number(process.env.AUDIT_SHARD||0),workers=Number(process.env.AUDIT_WORKERS||1)
+for(const [index,file] of files.entries()){
+  if(audit&&index%workers!==shard)continue
   const ref=file.slice(0,-5).replaceAll('_',' ')
-  if(!refs.has(ref)&&!process.argv.includes('--all')&&!process.argv.includes('--control'))continue
+  if(!audit&&!refs.has(ref)&&!process.argv.includes('--all')&&!process.argv.includes('--control'))continue
   try{
     const d=await VilnaLayout.prepare(read('texts',ref),r=>read('texts',r))
     const page=VilnaLayout.fromJSON(read('geometry',ref),ref)
@@ -24,6 +27,27 @@ for(const file of files){
       return nearby.get(delta)
     })
 
+    if(audit){
+      const groups=new Map(),ranges=[]
+      for(const [k,i,j,n,,chunks,delta=0,lo=0] of result){
+        const source=delta<0?d.prev:delta>0?d.next:ref
+        const part=(delta?nearby.get(delta):columns)[k].find(c=>c.i===i&&c.j===j)
+        ranges.push([source,k,i,j,lo,lo+n,part.words.length])
+        for(const [x,y,w,h,a,b,,t,frame] of chunks){
+          if(frame)continue
+          const key=k+','+t
+          if(!groups.has(key))groups.set(key,[k,x,y,x+w,h,0,0])
+          const row=groups.get(key)
+          row[1]=Math.min(row[1],x)
+          row[3]=Math.max(row[3],x+w)
+          row[5]+=b-a
+          for(const word of part.words.slice(lo+a,lo+b))row[6]+=word.length
+        }
+      }
+      const expected=columns.flatMap((c,k)=>c.map(p=>[k,p.i,p.j,p.words.length]))
+      console.log(JSON.stringify([ref,stats,[...groups.values()],ranges,expected]))
+      continue
+    }
     const groups={}
     for(const [k,,,,,chunks] of result)for(const [x,y,w,h,,,,t] of chunks){
       const id=k+','+t

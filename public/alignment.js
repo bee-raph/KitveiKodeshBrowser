@@ -15,7 +15,7 @@ globalThis.VilnaLayout=(()=>{
       return values
     }
     return {
-      ref,width,readingOrder:data.readingOrder,coverage:data.coverage,columns:data.columns,repairs:data.repairs,ink:data.ink,ocr:data.ocr,
+      ref,width,flow:data.flow,readingOrder:data.readingOrder,coverage:data.coverage,columns:data.columns,repairs:data.repairs,ink:data.ink,ocr:data.ocr,
       frame:frame&&numbers(frame.left,frame.top,frame.width,frame.height),
       cue:cue&&numbers(cue.left,cue.centerY,cue.width,cue.bottom),
       sideCues:sideCues?.map(c=>numbers(c.left,c.centerY,c.width,c.columnLeft,c.lineCenterY,role(c.role))),
@@ -79,6 +79,10 @@ globalThis.VilnaLayout=(()=>{
   // Indexed references follow the Gemara. These Tosafot actually print on
   // a different amud. Keep the original ID on the displayed passage.
   const printedOn={
+    // Vilna 6a starts with the final Tosafot indexed on 5b and ends
+    // with the only Tosafot indexed on 6b.
+    "Tosafot on Berakhot 5b:25:1": "Berakhot 6a",
+    "Tosafot on Berakhot 6b:18:1": "Berakhot 6a",
     "Tosafot on Bava Kamma 55b:5:1": "Bava Kamma 58b",
     "Tosafot on Yoma 70a:15:1": "Yoma 71a",
     "Tosafot on Yoma 70a:15:2": "Yoma 71a",
@@ -117,7 +121,7 @@ globalThis.VilnaLayout=(()=>{
   async function prepare(data,read){
     const target=data.ref
     const source=Object.keys(destinations).find(ref=>destinations[ref]===target)
-    if(!source&&!transfers.has(target)&&target!=='Nazir 33a')return data
+    if(!source&&!transfers.has(target)&&!['Nazir 33a','Sotah 25a','Sotah 25b','Sotah 24a'].includes(target))return data
     const parts=[]
     async function append(ref,select=()=>true,skip=0,limit){
       const d=ref===target?data:await read(ref)
@@ -136,6 +140,16 @@ globalThis.VilnaLayout=(()=>{
       await append(target,s=>!printedOn['Tosafot on '+target+':'+s])
       for(const {id,from} of incoming)if(pageNumber(from)>pageNumber(target))
         await append(from,s=>'Tosafot on '+from+':'+s===id)
+    }else if(target==='Sotah 24a'){
+      // The opening of בית שמאי אומרים is printed two amudim later.
+      await append(target,s=>!s.startsWith('4:'))
+    }else if(target==='Sotah 25a'){
+      await append(target)
+      await append('Sotah 24a',s=>s==='4:1',0,78)
+    }else if(target==='Sotah 25b'){
+      await append('Sotah 24a',s=>s==='4:1',78)
+      await append('Sotah 24a',s=>s==='4:2')
+      await append(target)
     }else if(target==='Nazir 33a'){
       await append('Nazir 32b',s=>s==='9:2',127)
       await append('Nazir 34a',s=>s==='4:1')
@@ -143,7 +157,7 @@ globalThis.VilnaLayout=(()=>{
       await append('Nazir 31b',s=>s==='2:1')
       await append('Nazir 31b',s=>s==='3:1',0,30)
     }else if(target==='Nazir 34a'){
-      await append('Nazir 32b',s=>s==='10:1',23)
+      await append('Nazir 32b',s=>s==='10:1',7)
       await append(source)
       await append(target,s=>s!=='4:1')
     }else{
@@ -156,12 +170,14 @@ globalThis.VilnaLayout=(()=>{
   function sections(data,words,normalize=clean){
     const name=data.ref
     const columns=[data.he.map((raw,i)=>({i,j:0,words:words(raw).map(normalize),bold:0}))]
-    if(data.overflow)return [[],[],data.overflow.map(({he,skip},i)=>({
-      i,j:0,words:words(he).slice(skip||0).map(normalize),bold:0
+    if(data.overflow)return [[],[],data.overflow.map(({he,skip,limit},i)=>({
+      i,j:0,words:words(he).slice(skip||0,limit).map(normalize),bold:0
     }))]
     const inner=innerAuthor(name)
     const authors=[inner,'Tosafot']
     if(name.startsWith('Nedarim '))authors.push('Ran')
+    if(data.commentary?.some(c=>c.ref.startsWith('Ktav Yad Rashi on ')))authors.push(null,'Ktav Yad Rashi')
+    if(name==='Makkot 24a'||name==='Makkot 24b')authors.push(null,'Rabbeinu Gershom')
     // Slot 3 is Ran. Slot 4 uses the inner commentary style for the
     // separate Rashi block above Rashbam in Arvei Pesachim.
     if(name==='Bava Batra 29a'||name.startsWith('Pesachim ')&&inner==='Rashbam')authors.push(null,'Rashi')
@@ -192,6 +208,13 @@ globalThis.VilnaLayout=(()=>{
       if(name==='Nedarim 12b'&&author==='Tosafot'&&parts.has('8:1')&&
           parts.get('2:1')?.words.map(clean).join(' ')===parts.get('8:1').words.map(clean).join(' '))parts.delete('2:1')
       columns.push([...parts.values()].sort((a,b)=>a.i-b.i||a.j-b.j))
+    }
+    if(data.printedRashbam){
+      columns[3]=[]
+      columns[4]=data.printedRashbam.map(({he},i)=>{
+        const split=he.search(/\s+-\s+/)
+        return {i,j:0,words:words(he).map(normalize),bold:split<0?1:words(he.slice(0,split)).length}
+      })
     }
     if(data.printedTosafot)columns[2]=data.printedTosafot.map(({he,skip,limit},i)=>({
       i,j:0,words:words(he).slice(skip,limit).map(normalize),bold:skip?0:1
@@ -392,10 +415,10 @@ globalThis.VilnaLayout=(()=>{
   // cumulative width, not the 48 cheapest prefixes: those can all run out of
   // room at the bottom of the page. An open interval is used only to locate
   // a commentary continuation within the adjacent amudim.
-  function breaks(rows,words,hash,window){
+  function breaks(rows,words,hash,window,weights,balance){
     const keys=words.map(hash),freq=counts(keys),adv=offsets(words)
     const n=keys.length,parents=[]
-    const ratio=window?1/(median(rows.map(r=>r.h))*.47):adv[n]/sum(rows.map(span))
+    const ratio=window?1/(median(rows.map(r=>r.h))*.47):adv[n]/sum(weights||rows.map(span))
     const widths=rows.some(r=>r.ink)?words.map(advance):null
     const rewards=keys.map(k=>5.5/freq.get(k)**.3)
     let prev=new Float64Array(n+1).fill(Infinity),next=prev.slice()
@@ -404,7 +427,7 @@ globalThis.VilnaLayout=(()=>{
     }else prev[0]=0
     let center=0,low=0,high=window?n-1:0
     for(const [i,row] of rows.entries()){
-      const remaining=rows.length-i-1,goal=ratio*span(row)
+      const remaining=rows.length-i-1,goal=ratio*(weights?.[i]??span(row))
       center+=goal
       const middle=lowerBound(adv,center)
       const from=window?i+1:Math.max(i+1,Math.min(n-remaining,middle-38))
@@ -422,7 +445,14 @@ globalThis.VilnaLayout=(()=>{
         for(let b=min;b<=max;b++){
           const diff=(adv[b]-adv[a]-goal)/Math.max(goal*.24,5)
           const excess=Math.max(0,diff-1.15)
-          const value=cost+Math.abs(diff)*.65+.18*diff*diff+excess*excess*2-endReward[b]-(row.ink?shape(row.ink,widths,a,b)*4:0)
+          // A run of short words can satisfy ambiguous OCR endpoints while
+          // leaving most of the printed line empty. Use the measured ink
+          // distribution for columns where the scan shows this mismatch.
+          let penalty=0
+          if(balance==='strict')penalty=diff*diff*6
+          else if(balance)penalty=Math.max(0,Math.abs(diff)-.52)**2*6
+          else if(weights)penalty=Math.max(0,-diff-1.12)**2*2.8+Math.max(0,diff-1.2)**2*.8
+          const value=cost+penalty+Math.abs(diff)*.65+.18*diff*diff+excess*excess*2-endReward[b]-(row.ink?shape(row.ink,widths,a,b)*4:0)
           if(value<next[b]){next[b]=value;back[b]=a}
         }
       }
@@ -625,6 +655,41 @@ globalThis.VilnaLayout=(()=>{
     return groups.map(group=>group.filter(row=>!duplicates.has(row)))
   }
 
+  // Limits are word offsets relative to the start of the prepared local
+  // column. A negative start or an end beyond its length crosses an amud.
+  // Keep original part IDs for links, highlighting and copy.
+  async function sharedRange(source,k,[start,end],neighbor){
+    const length=tokens(source).length,out=[]
+    if(!Number.isInteger(start)||!Number.isInteger(end)||end<=start)throw Error('Invalid printed range')
+    for(let delta=start<0?-1:0;delta<=(end>length?1:0);delta++){
+      const parts=delta?(await neighbor(delta))[k]||[]:source
+      let pos=delta<0?-tokens(parts).length:delta?length:0
+      for(const part of parts){
+        const n=part.words.length,lo=Math.max(0,start-pos),hi=Math.min(n,end-pos)
+        if(lo<hi)out.push(!delta&&!lo&&hi===n?part:{
+          ...part,words:part.words.slice(lo,hi),bold:Math.max(0,(part.bold||0)-lo),extra:[delta,lo,hi]
+        })
+        pos+=n
+      }
+    }
+    if(tokens(out).length!==end-start)throw Error('Printed range exceeds adjacent pages')
+    return out
+  }
+
+  // Transfer the edge evidence with each fragment. For a joined Hebrew
+  // line the rightmost fragment supplies the first word, the left the last.
+  function printedRows(groups,k,boxes,lines){
+    const all=groups.flat().concat(lines)
+    return boxes.map(([l,r,y,h,scanStart,scanEnd])=>{
+      if(![l,r,y,h].every(Number.isFinite)||l>=r||h<=0)throw Error('Invalid scan row')
+      const pieces=all.filter(p=>Math.abs(p.y-y)<.38*h&&Math.min(p.r,r)-Math.max(p.l,l)>1)
+        .sort((a,b)=>a.l-b.l)
+      const left=pieces[0],right=pieces.at(-1)
+      return {l,r,y,h,k,first:right?.first,last:left?.last,starts:scanStart?[...right?.starts||[],scanStart]:right?.starts,
+        ends:scanEnd?[...left?.ends||[],scanEnd]:left?.ends,keys:new Set()}
+    })
+  }
+
   async function align(page,columns,neighbor=async()=>[]){
     const cache=new Map()
     function hash(word){
@@ -671,7 +736,8 @@ globalThis.VilnaLayout=(()=>{
     for(const [k,source] of columns.entries()){
       // Scan order may differ from the order of the Gemara references.
       // Keep each original index and expose the complete indexed text.
-      const order=page.readingOrder?.[k]
+      const flow=page.flow?.[k]
+      const order=flow?.order??page.readingOrder?.[k]
       const adjacent=new Map()
       for(const record of order||[]){
         if(record.length===5&&!adjacent.has(record[0]))adjacent.set(record[0],await neighbor(record[0]))
@@ -687,17 +753,18 @@ globalThis.VilnaLayout=(()=>{
         if(!part)return []
         return lo===undefined?[part]:[{...part,words:part.words.slice(lo,hi),bold:Math.max(0,(part.bold||0)-lo),extra:[0,lo,hi]}]
       }):source
-      if(k===4&&!page.columns?.[4])continue
-      let rows=groups[k],column=original
+      if(k===4&&!page.columns?.[4]&&!flow?.rows)continue
+      let rows=flow?.rows?printedRows(groups,k,flow.rows,lines):groups[k],column=original
+      if(flow?.range)column=await sharedRange(source,k,flow.range,neighbor)
       // Both columns on this leaf carry Tosafot in RTL reading order.
-      if(page.ref==='Nazir 33b'){
+      if(page.ref==='Nazir 33b'&&!flow?.rows){
         if(k!==2)continue
         const halves=[true,false].map(right=>lines.filter(r=>(r.l>page.width/2)===right))
         rows=halves.flatMap(half=>slots(half.map(r=>({...r,k:2})),2))
       }
       if(!rows.length)continue
       const coverage=page.coverage?.[k]
-      if(k&&!coverage&&!page.columns?.[k]&&page.ref!=='Nazir 33b'){
+      if(k&&!flow?.range&&!flow?.order&&!coverage&&!page.columns?.[k]&&page.ref!=='Nazir 33b'){
         column=subset(rows,column,hash)
         const extra=await continuation(rows,column,k,neighbor,hash)
         if(extra.length)column=extra[0].extra[0]<0?extra.concat(column):column.concat(extra)
@@ -734,7 +801,7 @@ globalThis.VilnaLayout=(()=>{
         rows.unshift({l:x,r:x+w,y:y+h/2,h})
       }else cuts=breaks(rows,words,hash)
       let matched=hits(rows,words,cuts,hash)
-      if(k&&matched<rows.length&&rows.length>=8){
+      if(k&&!flow?.rows&&matched<rows.length&&rows.length>=8){
         // When the same commentary occupies both margins, read down the
         // right column before moving left. Compare both orders against ink.
         const right=rows.filter(r=>r.l>=page.width*.47)
@@ -748,7 +815,7 @@ globalThis.VilnaLayout=(()=>{
           }
         }
       }
-      if(k&&!order?.some(Array.isArray)&&matched<.95*rows.length&&page.ref!=='Nazir 33b'){
+      if(k&&!flow?.range&&!flow?.order&&!order?.some(Array.isArray)&&matched<.95*rows.length&&page.ref!=='Nazir 33b'){
         const found=await printedWindow(rows,k,original,neighbor,hash,evidence(rows,words,cuts,hash).confirmed,coverage)
         if(found){
           column=found.column
@@ -760,7 +827,7 @@ globalThis.VilnaLayout=(()=>{
       // An end-of-tractate colophon, notes or a second commentary can
       // share a label with the text. Keep all words and test an earlier
       // finish, accepting it only when more endpoints actually agree.
-      if(!frame&&matched<rows.length*.65&&rows.length>=6){
+      if(!flow?.range&&!flow?.order&&!frame&&matched<rows.length*.65&&rows.length>=6){
         const area=capacity(rows),length=offsets(words).at(-1)
         if(length/area<1.95){
           const expected=length/(k?2.25:2.1)
@@ -778,6 +845,15 @@ globalThis.VilnaLayout=(()=>{
           }
           rows=bestRows;matched=best
         }
+      }
+      if(flow?.weights){
+        const offset=frame?1:0
+        const weighted=rows.slice(offset)
+        if(weighted.length!==flow.weights.length||flow.weights.some(w=>!Number.isFinite(w)||w<=0))
+          throw Error('Invalid scan weights for '+page.ref+' column '+k)
+        const path=breaks(weighted,words.slice(offset),hash,null,flow.weights,flow.balance)
+        cuts=frame?[0,...path.map(n=>n+1)]:path
+        matched=hits(rows,words,cuts,hash)
       }
       const adv=offsets(words),size=rounded(median(rows.map(r=>r.h))*(k?1.15:1.12))
       const {confirmed,visual}=evidence(rows,words,cuts,hash)

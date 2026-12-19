@@ -27,6 +27,10 @@ The desktop and browser versions share the same JavaScript reader and reconstruc
 
 See [desktop setup and packaging](DESKTOP.md) for prerequisites, signing details and test results. Build archives are written to `dist/` and excluded from Git.
 
+### Publish a release
+
+The [desktop workflow](.github/workflows/desktop.yml) runs tests on pull requests to `main` and pushes to `main`. Publishing is manual. See [release instructions and access settings](DESKTOP.md#publish-on-github).
+
 ## Run locally
 
 From the repository root, use Node.js 22.13 or newer to start a static preview.
@@ -110,6 +114,8 @@ The reader loads the selected amud’s plain JSON layout from `public/geometry` 
 When needed, the reader also loads neighboring text to resolve continuations. Where the layout identifies a catchword, the reader previews the next amud’s opening word for that column. A Hebrew notice flags weak matches or approximate layouts. Some passages may appear only in the study panel.
 
 ## Offline texts and links
+
+Two missing Tosafot on Chullin 131b were transcribed from the printed Vilna page. The reader labels them separately and links to the corresponding Gemara on Sefaria. The offline export keeps the [transcription](scripts/vilna-transcriptions.json) with the page.
 
 Every amud includes the original segment order, commentary references and links. Cross-page links appear on both pages. Follow them through the study panel. Range links open at their starting location if it is available. The reader falls back to segment numbering for commentaries without an explicit link and includes Rashbam, Ran and Mefaresh where applicable. Sefaria indexes the Tosafot printed on Nazir 33b under earlier passages. The export preserves those references and estimates the continuation from measured line endpoints.
 

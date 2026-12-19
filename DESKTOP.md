@@ -23,6 +23,22 @@ Build the Windows ZIP on Windows with `tar.exe` or on macOS or Linux with `zip`.
 
 The reader loads files as needed from a loopback server inside the app. Its renderer is sandboxed, with context isolation enabled and Node integration disabled. A right-click on the selected passage offers an optional Sefaria link in the system browser.
 
+## Publish on GitHub
+
+Once the workflow is on `main`, sign in as `bee-raph` and open **Actions → Desktop CI and releases → Run workflow**. Select `main`, enter a version such as `1.2.3` without a leading v, and choose a target.
+
+| Target | Release tag | Download |
+| --- | --- | --- |
+| `windows` | `windows-v1.2.3` | `ShassBrowser-1.2.3-win32-x64.zip` |
+| `mac` | `mac-v1.2.3` | `ShassBrowser-1.2.3-universal.zip` |
+| `both` | Both tags | Two separate releases |
+
+Each platform runs its tests and builds the offline app from the selected commit. The workflow sets the packaged version for that run. All selected builds must succeed before publishing begins. Each release includes a SHA-256 checksum. If one release succeeds and the other fails, retry only the missing platform. Existing tags are rejected. The signing limitations described above still apply.
+
+The publish job checks the repository and owner IDs, branch, dispatching account and rerun account. Only this job requests write access. It uses GitHub’s automatic token and never executes the packaged app. No personal token is required.
+
+**Repository access matters.** Keep `bee-raph` as the only user with write or admin access under **Settings → Collaborators**. Review installed apps, writable deploy keys, tokens and other workflows for write access. GitHub [allows collaborators with write access to manage releases directly](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository). Workflow checks apply only to this workflow. Accept outside contributions through fork pull requests.
+
 ## Reading
 
 Keyboard navigation, page turns and sound start enabled.
