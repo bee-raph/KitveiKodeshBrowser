@@ -4,6 +4,8 @@
 
 [![Download macOS · Intel + Apple Silicon](docs/download-mac.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/mac-v0.2.0/ShassBrowser-0.2.0-universal.zip) [![Download Windows · 64-bit · Portable ZIP](docs/download-windows.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/windows-v0.2.0/ShassBrowser-0.2.0-win32-x64.zip)
 
+[Opening the app on macOS](#mac-first-launch) · [פתיחה ראשונה ב־Mac](#mac-first-launch-he)
+
 <a name="english"></a>
 
 ## English
@@ -17,6 +19,19 @@ Use ShassBrowser as a daily limud companion. Follow a sugya from the Gemara to R
 ![Pesachim 2a with the selected passage in yellow, Rashi in green and Tosafot in blue](docs/screenshots/pesachim-2a.png)
 
 *Pesachim 2a. Select a passage to see its Rashi and Tosafot in place on the daf.*
+
+<a name="mac-first-launch"></a>
+
+### Opening ShassBrowser on macOS for the first time
+
+ShassBrowser 0.2.0 has not been notarized by Apple. If macOS says it cannot verify the developer or check the app for malicious software, follow these steps only if you trust the copy you downloaded from [our GitHub releases](https://github.com/bee-raph/ShassBrowser/releases).
+
+1. Extract the ZIP, move `ShassBrowser.app` to **Applications** and double-click it.
+2. If macOS blocks the launch, dismiss the alert and open **System Settings → Privacy & Security**.
+3. Scroll down to **Security** and click **Open Anyway** next to ShassBrowser if the button appears.
+4. Confirm with **Open**. You can then launch this copy normally.
+
+If macOS says the app is damaged or will harm your Mac, stop and [check Apple’s guidance](https://support.apple.com/en-us/102445).
 
 ## Try a short seder
 
@@ -175,6 +190,19 @@ Set `SHASS_DB` to use a different measurements file. Commit regenerated assets w
 ![פסחים ב ע״א עם קטע נבחר בצהוב, רש״י בירוק ותוספות בכחול](docs/screenshots/pesachim-2a.png)
 
 *פסחים ב ע״א. בחירת קטע בגמרא מדגישה את רש״י ותוספות במקומם על הדף.*
+
+<a name="mac-first-launch-he"></a>
+
+### פתיחה ראשונה של ShassBrowser ב־Mac
+
+גרסה 0.2.0 של ShassBrowser טרם עברה את תהליך האימות של Apple. אם מופיעה הודעה שלפיה אין אפשרות לאמת את זהות המפתח או לבדוק אם היישום מכיל תוכנה זדונית, בצעו את השלבים הבאים רק אם אתם סומכים על העותק שהורדתם מ[עמוד הגרסאות שלנו ב־GitHub](https://github.com/bee-raph/ShassBrowser/releases).
+
+1. חלצו את קובץ ה־ZIP, העבירו את `ShassBrowser.app` לתיקייה **יישומים** ולחצו עליו פעמיים.
+2. אם המערכת חוסמת את הפתיחה, סגרו את ההתראה, פתחו את **הגדרות המערכת** ובחרו **פרטיות ואבטחה**.
+3. גללו מטה אל **אבטחה** ולחצו על **פתח בכל זאת** (Open Anyway) ליד ShassBrowser, אם הכפתור מופיע.
+4. לחצו על **פתח** לאישור. מעתה תוכלו לפתוח את העותק הזה כרגיל.
+
+אם המערכת מודיעה שהיישום פגום או עלול להזיק למחשב, עצרו ועיינו ב[הנחיות של Apple](https://support.apple.com/he-il/102445).
 
 ## סדר לימוד קצר לדוגמה
 
