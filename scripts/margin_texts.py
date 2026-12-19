@@ -54,6 +54,11 @@ def export():
                 if title not in bible:continue
                 chapters=bible[title]
                 first,last=int(a),int(c or a)
+                # The Megillah 30a link ends at II Kings 12:27, but this
+                # edition ends the chapter at verse 22. Cite what we print.
+                if e and 1<=last<=len(chapters) and int(e)>len(chapters[last-1]):
+                    e=str(len(chapters[last-1]))
+                    other=other.rsplit('-',1)[0]+'-'+(c+':' if c else '')+e
                 selected=[]
                 for chapter in range(first,last+1):
                     if not 1<=chapter<=len(chapters):break

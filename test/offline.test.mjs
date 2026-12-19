@@ -77,6 +77,10 @@ test('scan margins and Sefaria sources are addressable on every amud',()=>{
     }
   }
   assert.deepEqual(counts,{masoret:5106,ein:5021,verses:3792,chananel:1900})
+  const megillah=JSON.parse(file('margins/Megillah_30a.json'))
+  const kings=megillah.verses.find(v=>v.ref==='II Kings 12:1-22')
+  assert.equal(kings.label,'מלכים ב יב:א-כב')
+  assert.match(kings.text,/וימלך אמציה בנו תחתיו$/)
   const berakhot=JSON.parse(file('margins/Berakhot_2a.json'))
   assert.match(berakhot.verses.find(v=>v.ref==='Genesis 1:5').text,/ויקרא/)
   assert.ok(berakhot.ein.some(x=>x.label.includes('טור')))

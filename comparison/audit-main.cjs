@@ -4,6 +4,15 @@ async function inspectPage(i){
   await setPage(ref)
   await window.previewDone
   if(paper.hidden||currentPage()!==ref||!sheet.querySelector('.line'))return {ref,error:message.textContent}
+  const verses=$('#margin-verses')
+  if(verses.checked){
+    const expected=Number(verses.parentNode.querySelector('small').textContent)||0
+    const links=[...paper.querySelectorAll('.marginBlock.verses .source')]
+    if(new Set(links.map(el=>el.record.ref)).size!==expected||
+       links.some(el=>!el.textContent.includes(display(el.record.text)))||
+       (expected&&!paper.querySelector('.marginBlock.verses .railBody')?.clientHeight))
+      return {ref,error:'Incomplete inline verse text'}
+  }
   const page=sheet.getBoundingClientRect()
   const rects=[...sheet.querySelectorAll('.line,.catchword')].map(el=>{
     const b=el.getBoundingClientRect()

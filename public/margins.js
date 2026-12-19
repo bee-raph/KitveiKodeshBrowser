@@ -128,11 +128,22 @@ const Margins=(()=>{
   }
   function mark(anchor){
     if(!highlight.checked)anchor=null
+    let verse
     for(const el of paper.querySelectorAll('.rail .source')){
-      el.classList.toggle('linked',el.segment?anchor===data.ref+':'+el.segment:related(el.record,anchor))
+      const linked=el.segment?anchor===data.ref+':'+el.segment:related(el.record,anchor)
+      el.classList.toggle('linked',linked)
+      if(linked&&!verse&&el.classList.contains('verse'))verse=el
+    }
+    // Move only the margin. The Gemara must stay under the reader's eyes.
+    if(verse){
+      const body=verse.parentElement
+      const bounds=body.getBoundingClientRect(),line=verse.getBoundingClientRect()
+      if(line.top<bounds.top||line.bottom>bounds.bottom)body.scrollTop+=line.top-bounds.top
     }
   }
-  function caption(item){
+  function caption(item,kind){
+    if(kind==='verses')return display(item.text)
+
     return item.label?.replace('משנה תורה, הלכות ','רמב״ם ').replace('שולחן ערוך, ','שו״ע ')
       .replace('ספר מצוות גדול, ','סמ״ג ').replace('אורח חיים','או״ח').replace('יורה דעה','יו״ד')
       .replace('חושן משפט','חו״מ').replace('אבן העזר','אה״ע')||display(item.text)
@@ -147,7 +158,7 @@ const Margins=(()=>{
       // Reserve a minimum for each heading. If OCR missed a heading, allocate
       // the remaining strip in proportion to the printed rows and text length.
       const min=Math.min(40,height/(blocks.length*2))
-      const weights=blocks.map(b=>b.rows?.length||Math.min(55,4+data[b.kind].reduce((n,x)=>n+caption(x).length,0)/18))
+      const weights=blocks.map(b=>b.rows?.length||Math.min(55,4+data[b.kind].reduce((n,x)=>n+caption(x,b.kind).length,0)/18))
       const total=weights.reduce((a,b)=>a+b)
       let cursor=0
       for(const [i,{kind,rows}] of blocks.entries()){
@@ -170,7 +181,11 @@ const Margins=(()=>{
         const groups=(data.signs||[]).filter(g=>g.kind===kind)
         const listed=new Set()
         function append(item,group,first){
-          const link=node('span','source',caption(item))
+          const link=node('span','source',caption(item,kind))
+          if(kind==='verses'){
+            link.classList.add('verse')
+            link.append(' ',node('span','citation','('+item.label+')'))
+          }
           if(first&&group){
             const marker=node('b','marker',symbol(group)+' ')
             marker.title=explain(group)
@@ -190,8 +205,10 @@ const Margins=(()=>{
           listed.add(index)
           append(data[kind][index],group,i===0)
         })
+        if(kind==='verses'&&groups.length&&listed.size<data[kind].length)
+          body.append(node('strong','additionalVerses','פסוקים נוספים'))
         data[kind].forEach((item,index)=>{
-          if(!listed.has(index)&&(kind!=='verses'||!groups.length))append(item)
+          if(!listed.has(index))append(item)
         })
         box.append(body)
         rail.append(box)
@@ -199,7 +216,13 @@ const Margins=(()=>{
     }
     // Clamp at a whole baseline. A heading always opens every source even
     // when the original margin is too short for the Sefaria wording.
-    const bodies=[...paper.querySelectorAll('.railBody')]
+    const verses=paper.querySelector('.verses .railBody')
+    if(verses&&verses.scrollHeight>verses.clientHeight){
+      const title=verses.previousElementSibling
+      title.textContent+=' ↕'
+      title.title+=' · גלילה לקריאת המשך הפסוקים'
+    }
+    const bodies=[...paper.querySelectorAll('.marginBlock:not(.verses) .railBody')]
     const heights=bodies.map(body=>{
       if(body.scrollHeight<=body.clientHeight)return null
       return Math.floor(body.getBoundingClientRect().height/parseFloat(getComputedStyle(body).lineHeight))

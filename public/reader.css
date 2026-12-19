@@ -191,6 +191,11 @@ body{background:var(--desk)}
 #copied{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:9px 18px;background:var(--ink);color:white;border-radius:8px;z-index:30}
 .railBody:not([hidden]){display:-webkit-box;-webkit-box-orient:vertical}
 .railTitle{overflow-wrap:anywhere}
+.verses .railBody:not([hidden]){display:block;min-height:0;overflow-y:auto;scrollbar-width:thin;position:relative;line-height:1.2}
+.verses .source{display:block;margin-bottom:.5em}
+.verses .citation{font-size:.92em;font-weight:bold}
+.verses .additionalVerses{display:block;text-align:center;border-top:1px solid currentColor;padding:.25em 0}
+@media print{.verses .railBody:not([hidden]){overflow:hidden}}
 .marker{font-weight:700;white-space:nowrap}
 #reading #copied{position:fixed;bottom:30px}
 
