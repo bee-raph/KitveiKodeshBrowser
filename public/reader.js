@@ -666,6 +666,55 @@ function preference(field,value){
     else localStorage.setItem(key,value)
   }catch{}
 }
+function setupNotesResize(){
+  const panel=$('#notes'),handle=$('#notesResize'),editor=$('#noteEditor')
+  const area=panel.parentElement
+  let preferred=Number(preference(handle))||90,drag
+  function limits(){
+    // Account for a wrapped toolbar and keep part of the daf visible.
+    const chrome=panel.offsetHeight-editor.offsetHeight
+    const max=Math.max(48,area.clientHeight-chrome-96)
+    return {min:Math.min(80,max),max}
+  }
+  function resize(value){
+    if(!panel.open)return
+    const {min,max}=limits()
+    const height=Math.round(Math.max(min,Math.min(max,value??preferred)))
+    if(value!==undefined)preferred=height
+    panel.style.setProperty('--editor-height',height+'px')
+    handle.setAttribute('aria-valuemin',min)
+    handle.setAttribute('aria-valuemax',max)
+    handle.setAttribute('aria-valuenow',height)
+  }
+  handle.onpointerdown=e=>{
+    if(e.button!==0||!e.isPrimary||drag)return
+    e.preventDefault()
+    handle.setPointerCapture(e.pointerId)
+    drag={id:e.pointerId,y:e.clientY,height:editor.offsetHeight}
+    handle.classList.add('dragging')
+  }
+  handle.onpointermove=e=>{
+    if(drag?.id===e.pointerId)resize(drag.height+drag.y-e.clientY)
+  }
+  handle.onlostpointercapture=()=>{
+    drag=null
+    handle.classList.remove('dragging')
+    preference(handle,preferred)
+  }
+  handle.onkeydown=e=>{
+    const step=e.shiftKey?60:20
+    const target={ArrowUp:editor.offsetHeight+step,ArrowDown:editor.offsetHeight-step,Home:0,End:Infinity}[e.key]
+    if(typeof target!=='number')return
+    e.preventDefault()
+    resize(target)
+    preference(handle,preferred)
+  }
+  panel.addEventListener('toggle',()=>resize())
+  const observer=new ResizeObserver(()=>resize())
+  observer.observe(area)
+  observer.observe(panel.querySelector('.tools'))
+}
+setupNotesResize()
 const highlight=$('#highlight')
 highlight.checked=preference(highlight)!=='0'
 function paintMode(){

@@ -1,0 +1,59 @@
+name: Refresh desktop download buttons
+
+on:
+  workflow_call:
+  release:
+    types: [published, edited, deleted, unpublished]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desktop-download-buttons
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: >-
+      github.repository_id == '1501355022' && github.repository_owner_id == '1235735' &&
+      github.repository == 'bee-raph/ShassBrowser' &&
+      github.actor_id == '1235735' && github.actor == 'bee-raph' && github.triggering_actor == 'bee-raph' &&
+      (github.event_name == 'release' || github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Link each platform to its latest published ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node <<'JS'
+          const {execFileSync}=require('node:child_process')
+          const api=(path,args=[],input)=>JSON.parse(execFileSync('gh',
+            ['api','repos/bee-raph/ShassBrowser/'+path,...args],{input,encoding:'utf8',maxBuffer:32*1024*1024}))
+          const releases=api('releases?per_page=100',['--paginate','--slurp']).flat()
+            .filter(r=>r.published_at&&!r.draft&&!r.prerelease)
+            .sort((a,b)=>b.published_at.localeCompare(a.published_at)||b.id-a.id)
+          const {content,sha}=api('contents/README.md?ref=main')
+          const before=Buffer.from(content,'base64').toString()
+          let readme=before
+          for(const [platform,arch] of [['mac','universal'],['windows','win32-x64']]){
+            const base='https://github.com/bee-raph/ShassBrowser/releases'
+            let url=base
+            for(const r of releases){
+              const match=/^(mac|windows)-v(\d+\.\d+\.\d+)$/.exec(r.tag_name)
+              if(!match||match[1]!==platform)continue
+              const file='ShassBrowser-'+match[2]+'-'+arch+'.zip'
+              if(!r.assets.some(a=>a.name===file&&a.state==='uploaded'))continue
+              url=base+'/download/'+r.tag_name+'/'+file
+              break
+            }
+            const marker='](docs/download-'+platform+'.svg)]('
+            const at=readme.indexOf(marker)
+            const start=at+marker.length,end=readme.indexOf(')',start)
+            if(at<0||end<start||readme.slice(start,end).includes('\n'))throw Error('Missing button for '+platform)
+            readme=readme.slice(0,start)+url+readme.slice(end)
+          }
+          if(readme!==before)api('contents/README.md',['--method','PUT','--input','-'],JSON.stringify({
+            branch:'main',sha,message:'Refresh desktop download links',content:Buffer.from(readme).toString('base64')
+          }))
+          JS

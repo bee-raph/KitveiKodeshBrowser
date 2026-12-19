@@ -150,3 +150,13 @@ jobs:
           gh release create "$tag" "$file" "$file.sha256" --target "$GITHUB_SHA" \
             --title "ShassBrowser $VERSION for $TITLE" \
             --notes "Offline desktop app for $TITLE. Extract the entire ZIP before opening. See [installation and signing details](https://github.com/$GH_REPO/blob/$GITHUB_SHA/DESKTOP.md)."
+
+  downloads:
+    needs: [authorize, publish]
+    # Refresh both buttons even if only one of the two releases succeeded.
+    if: >-
+      always() && needs.authorize.result == 'success' &&
+      needs.publish.result != 'skipped' && github.triggering_actor == 'bee-raph'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/downloads.yml

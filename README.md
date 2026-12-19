@@ -1,5 +1,9 @@
 # ShassBrowser
 
+[![Download macOS · Intel + Apple Silicon](docs/download-mac.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/mac-v0.1.0/ShassBrowser-0.1.0-universal.zip) [![Download Windows · 64-bit · Portable ZIP](docs/download-windows.svg)](https://github.com/bee-raph/ShassBrowser/releases/download/windows-v0.1.0/ShassBrowser-0.1.0-win32-x64.zip)
+
+[Installation and signing details](DESKTOP.md#build-and-test) · [All releases](https://github.com/bee-raph/ShassBrowser/releases)
+
 **ShassBrowser is a complete offline app for learning the Babylonian Talmud.** The macOS and Windows apps include all 5,350 amudim, Hebrew texts, commentaries, source links, fonts and Vilna page layouts. Everything is available from the first launch, even in airplane mode. No account, server or additional download is required.
 
 Use ShassBrowser as a daily limud companion. Follow a sugya from the Gemara to Rashi and Tosafot, check references in the margins, and keep questions and chiddushim alongside each amud. Highlighting, copying, saving notes and exporting PDFs all work offline. Only opening an external page on [Sefaria](https://www.sefaria.org/) requires an internet connection.
