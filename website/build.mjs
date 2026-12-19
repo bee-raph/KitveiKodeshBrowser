@@ -1,0 +1,135 @@
+const {cpSync,readFileSync,writeFileSync,mkdirSync,existsSync,statSync,readdirSync}=await import('node:fs')
+const {dirname,join}=await import('node:path')
+const {default:assert}=await import('node:assert/strict')
+const {execFileSync}=await import('node:child_process')
+const languages=await import('./content.mjs')
+const repo='https://github.com/bee-raph/KitveiKodeshBrowser'
+const root='/KitveiKodeshBrowser/'
+const base='https://bee-raph.github.io'+root
+const site='_site'
+const codes=['en','he','fr'], labels=['English','עברית','Français']
+const folders=['MikraotGedolot','ShassBrowser']
+const shots=['genesis','pesachim-2a','berakhot-notes']
+const pages=Object.keys(languages.en.pages)
+const path=(lang,page)=>(lang==='en'?'':lang+'/')+(page==='home'?'':page+'/')
+const read=file=>readFileSync(file,'utf8')
+function write(file,data){
+  mkdirSync(dirname(join(site,file)),{recursive:true})
+  writeFileSync(join(site,file),data)
+}
+const verify=process.env.GOOGLE_SITE_VERIFICATION
+if(verify) assert.match(verify,/^[a-zA-Z0-9_-]+$/)
+const reader=['read/tanakh/','read/talmud/']
+const paths=[...reader]
+const examples=['#Genesis.1.1','?daf=Pesachim.2a','?daf=Berakhot.2a']
+const release=repo+'/releases/latest/download/'
+for(const [i,folder] of folders.entries()){
+  const dir=reader[i]
+  cpSync(folder+'/public',site+'/'+dir,{recursive:true})
+  const html=read(folder+'/public/index.html')
+  write(dir+'index.html',html.replace('<title>',`<link rel="canonical" href="${base+dir}"><meta name="description" content="${languages.he.pages[i?'talmud':'tanakh'][2]}"><title>`))
+}
+for(const [i,name] of shots.entries()){
+  cpSync((i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png',site+'/'+name+'.png')
+  execFileSync('cwebp',['-quiet','-lossless',site+'/'+name+'.png','-o',site+'/'+name+'.webp'])
+}
+cpSync('website/style.css',site+'/style.css')
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
+const arrow='<span aria-hidden="true">↗</span>'
+const icon='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>'
+const schema=(i,t,lang)=>({
+  '@context':'https://schema.org','@type':'SoftwareApplication',
+  name:folders[i],operatingSystem:'macOS, Windows',applicationCategory:'EducationalApplication',
+  url:base+path(lang,i?'talmud':'tanakh'), screenshot:base+shots[i]+'.png',
+  description:t.pages[i?'talmud':'tanakh'][2],inLanguage:'he',
+  downloadUrl:['macOS-universal','Windows-x64'].map(os=>release+folders[i]+'-'+os+'.zip'),
+  offers:{'@type':'Offer',price:0,priceCurrency:'USD'}
+})
+for(const lang of codes) for(const page of pages)render(lang,page)
+write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${paths.map(dir=>`  <url><loc>${base+dir}</loc></url>`).join('\n')}
+</urlset>`)
+write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
+for(const dir of paths){
+  const html=read(join(site,dir,'index.html'))
+  for(const [,link] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+    const u=new URL(link,base+dir)
+    if(u.host!=='bee-raph.github.io')continue
+    assert(u.pathname.startsWith(root),link)
+    assert(existsSync(join(site,u.pathname.slice(root.length),u.pathname.endsWith('/')?'index.html':'')),link)
+  }
+}
+let bytes=0
+for(const f of readdirSync(site,{recursive:true}))bytes+=statSync(join(site,f)).size
+assert(bytes<1e9,'GitHub Pages storage limit exceeded')
+console.log(paths.length,'pages,',bytes,'bytes')
+function render(lang,page){
+  const t=languages[lang], rtl=lang==='he'
+  const [title,heading,summary,...sections]=t.pages[page]
+  const dir=path(lang,page),url=base+dir
+  const home=page==='home', download=page==='download'
+  const shot=page==='daf-yomi'?2:page==='talmud'?1:0
+  const app=Number(shot>0)
+  const href=p=>root+path(lang,p)
+  const open=i=>root+reader[Number(i>0)]+examples[i]
+  const shotHtml=i=>`<figure>
+<a class="screen" href="${open(i)}"><picture><source type="image/webp" srcset="${root+shots[i]}.webp"><img src="${root+shots[i]}.png" alt="${t.alt[i]}" width="${[1440,1000,1400][i]}" height="${[890,641,897][i]}" ${i===shot?'fetchpriority="high"':'loading="lazy"'}></picture></a>
+<figcaption><bdi>${t.caption[i]}</bdi><a href="${open(i)}">${t.online} ${arrow}</a></figcaption></figure>`
+  const nav=(p,label)=>`<a href="${href(p)}" ${page===p?'aria-current="page"':''}>${label}</a>`
+  const actions=home?t.study.map((label,i)=>`<a class="button" href="${root+reader[i]}">${label} ${arrow}</a>`).join(''):
+    `<a class="button" href="${open(shot)}">${t.online} ${arrow}</a><a class="button" href="${href('download')}">${t.offline}</a>`
+  const hero=`<section class="hero">
+<div><div class="eyebrow">${home?(rtl?'Kitvei Kodesh Browser':'כתבי קודש'):folders[app]}</div>
+<h1>${esc(heading)}</h1><p>${summary}</p>
+<div class="actions">${actions}</div></div>
+${shotHtml(shot)}</section>`
+  const cards=folders.map((name,i)=>`<article>
+<h2>${t.pages[i?'talmud':'mikraot-gedolot'][1]}</h2>
+<p dir="ltr">${name}</p>
+${['macOS-universal','Windows-x64'].map((os,k)=>`<a class="file" href="${release+name}-${os}.zip" dir="ltr">${k?'Windows · x64':'macOS · Intel & Apple Silicon'} ${icon}</a>`).join('')}
+<a href="${root+reader[i]}">${t.online} ${arrow}</a></article>`).join('')
+  const downloads=`<section class="intro"><h1>${heading}</h1><p>${summary}</p></section>
+<div class="grid">${cards}</div><div class="grid instructions">${t.install.map((s,i)=>`<section><h2>${i?'Windows':'macOS'}</h2><p>${s}</p>${i?'':`<a href="${repo}/blob/main/ShassBrowser/README.md#mac-first-launch${rtl?'-he':''}">${t.help} ${arrow}</a>`}</section>`).join('')}</div>
+<p><a href="${release}SHA256SUMS.txt">${t.sums}</a> · <a href="${repo}/releases/latest">${t.releases}</a></p>`
+  const guides=pages.slice(1,-1).filter(p=>p!==page).map(p=>`<a class="guide" href="${href(p)}"><strong>${t.pages[p][1]}</strong>${arrow}</a>`).join('')
+  const faq=`<section class="faq"><h2>${t.questions}</h2>${t.faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>`
+  const meta=esc(title+' | Kitvei Kodesh Browser')
+  const locales={en:'en_US',he:'he_IL',fr:'fr_FR'}
+  write(dir+'index.html',`<!doctype html>
+<html lang="${lang}" dir="${rtl?'rtl':'ltr'}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${meta}</title>
+<meta name="description" content="${esc(summary)}">
+${!dir&&verify?`<meta name="google-site-verification" content="${verify}">`:''}
+<link rel="canonical" href="${url}">
+${[...codes,'x-default'].map(c=>`<link rel="alternate" hreflang="${c}" href="${base+path(c==='x-default'?'en':c,page)}">`).join('\n')}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitvei Kodesh Browser">
+<meta property="og:locale" content="${locales[lang]}">
+<meta property="og:url" content="${url}">
+<meta property="og:title" content="${meta}">
+<meta property="og:description" content="${esc(summary)}">
+<meta property="og:image" content="${base+shots[shot]}.png">
+<meta property="og:image:alt" content="${t.alt[shot]}">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">${JSON.stringify((home||download?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
+<link rel="stylesheet" href="${root}style.css">
+</head>
+<body><header><div class="bar">
+<a class="brand" href="${href('home')}">${t.brand}</a>
+<nav>${['tanakh','talmud','download'].map((p,i)=>nav(p,(i===2?icon:'')+t.nav[i])).join('')}</nav>
+<div class="languages" dir="ltr">${codes.map((c,i)=>`<a href="${root+path(c,page)}" lang="${c}" hreflang="${c}" ${c===lang?'aria-current="page"':''}>${labels[i]}</a>`).join('')}</div>
+</div></header>
+<main>${download?downloads:hero}
+${home?`<div class="feature">${shotHtml(1)}<section><div class="eyebrow">תלמוד בבלי</div><h2>${t.pages.talmud[1]}</h2><p>${t.pages.talmud[2]}</p><a href="${href('talmud')}">${t.study[1]} ${arrow}</a></section></div>`:''}
+${sections.length?`<div class="grid instructions">${sections.map(([h,p])=>`<section><h2>${h}</h2><p>${p}</p></section>`).join('')}</div><a href="${repo}/tree/main/${folders[app]}">${t.source} ${arrow}</a>`:''}
+<section class="guides"><h2>${t.guides}</h2>${guides}</section>
+${home||download?faq:''}
+<p class="note">${t.note}</p></main>
+<footer><div class="bar"><a href="${href('home')}">Kitvei Kodesh Browser</a><a href="${href('download')}">${t.offline}</a><a href="${repo}">GitHub ${arrow}</a></div></footer>
+</body></html>`)
+  paths.push(dir)
+}
