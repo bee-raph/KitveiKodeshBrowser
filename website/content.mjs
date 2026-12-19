@@ -13,7 +13,7 @@ export const en = {
   install:['Extract the ZIP and drag the app to Applications. The Mac apps are ad hoc signed and have not been notarized by Apple.','Extract the whole ZIP and open the EXE inside. Keep the files together. The portable Windows apps are unsigned.'],
   help:'First launch on Mac', source:'Sources and editions', sums:'SHA-256 checksums', releases:'Release notes',
   pages:{
-    home:['Tanakh & Talmud online and offline for Mac and Windows','Study Tanakh & Talmud','Read the Hebrew text alongside Rashi and other classical commentaries. Study free in your browser or download both readers for Mac and Windows.'],
+    home:['Tanakh & Talmud online and offline for Mac and Windows','Study Tanakh & Talmud','Read the Hebrew text alongside Rashi and other classical commentaries. Study free in your browser. For a complete offline study experience at home or in the Beit HaMidrash, download both readers for Mac and Windows.'],
     tanakh:['Read Tanakh online with Rashi and translations','Tanakh with Rashi','Explore all 24 books of Torah, Prophets and Writings. Follow the verses in Hebrew and compare translations on the same spread.',
       ['Find a reading','Choose a book, chapter and verse, or open פרשה for the weekly portion. Switch to הפטרה to see the prophetic reading. Select your custom and check the references, especially for festivals and special Shabbatot.'],
       ['Compare translations','In הגדרות, choose JPS 1917, the Bible du Rabbinat or Zunz alongside the Hebrew. Click a verse to follow it across the spread. Spanish loads from Sefaria on request.']],
@@ -44,7 +44,7 @@ export const he = {
   install:['חלצו את קובץ ה־ZIP וגררו את היישום לתיקיית היישומים. היישומים חתומים בחתימה מקומית בלבד ולא עברו אישור של Apple.','חלצו את כל קובץ ה־ZIP ופתחו את קובץ ה־EXE מתוך התיקייה. השאירו את כל הקבצים יחד. היישומים ניידים וללא חתימה דיגיטלית.'],
   help:'פתיחה ראשונה ב־Mac', source:'מקורות ומהדורות', sums:'ערכי SHA-256 לאימות הקבצים', releases:'פרטי הגרסה',
   pages:{
-    home:['תנ״ך ותלמוד בבלי עם מפרשים אונליין ולהורדה בחינם','לימוד תנ״ך וגמרא','למדו את המקרא ואת התלמוד הבבלי לצד רש״י ומפרשים נוספים. אפשר ללמוד בחינם בדפדפן או להוריד למחשב Mac או Windows וללמוד גם ללא אינטרנט.'],
+    home:['תנ״ך ותלמוד בבלי עם מפרשים אונליין ולהורדה בחינם','לימוד תנ״ך וגמרא','למדו את המקרא ואת התלמוד הבבלי לצד רש״י ומפרשים נוספים. אפשר ללמוד בחינם בדפדפן או להוריד את שני היישומים למחשב Mac או Windows וללמוד ללא חיבור לאינטרנט, בבית או בבית המדרש.'],
     tanakh:['תנ״ך עם רש״י ותרגומים לקריאה אונליין','תנ״ך עם רש״י','כל כ״ד ספרי התורה, הנביאים והכתובים. קראו את הפסוקים בעברית והשוו בין תרגומים באותה כפולה.',
       ['מהפרשה להפטרה','בחרו ספר, פרק ופסוק או פתחו את תפריט פרשה. עברו להפטרה ובחרו את המנהג שלכם. בשבתות מיוחדות ובמועדים כדאי לבדוק את מראי המקום לפי מנהג הקהילה.'],
       ['השוואת תרגומים','בהגדרות בחרו בתרגום לאנגלית, לצרפתית או לגרמנית לצד המקרא. לחצו על פסוק כדי לסמן את התרגומים המתאימים. התרגום לספרדית נטען מספריא לפי בחירה.']],
