@@ -89,7 +89,7 @@ function render(lang,page){
   const href=p=>root+path(lang,p)
   const open=i=>root+reader[Number(i>0)]+examples[i]
   const shotHtml=i=>`<figure>
-<a class="screen" href="${open(i)}"><picture><source type="image/webp" srcset="${root+shots[i]}.webp"><img src="${root+shots[i]}.png" alt="${t.alt[i]}" width="${[1440,1000,1400][i]}" height="${[890,641,897][i]}" ${i===shot?'fetchpriority="high"':'loading="lazy"'}></picture></a>
+<a class="screen" href="${open(i)}"><picture><source type="image/webp" srcset="${root+shots[i]}.webp"><img src="${root+shots[i]}.png" alt="${t.alt[i]}" width="${[1440,1400,1400][i]}" height="${[890,897,897][i]}" ${i===shot?'fetchpriority="high"':'loading="lazy"'}></picture></a>
 <figcaption><bdi>${t.caption[i]}</bdi><a href="${open(i)}">${t.online} ${arrow}</a></figcaption></figure>`
   const nav=(p,label)=>`<a href="${href(p)}" ${page===p?'aria-current="page"':''}>${label}</a>`
   const actions=home?t.study.map((label,i)=>`<a class="button" href="${root+reader[i]}">${label} ${arrow}</a>`).join(''):
