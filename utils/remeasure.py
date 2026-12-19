@@ -1,10 +1,8 @@
 """Rebuild narrow and wrapped columns from the word coordinates in the original PDFs."""
-import hashlib, json, re, sys, unicodedata
+import hashlib, json, re, unicodedata
 from pathlib import Path
 from statistics import median
 import pymupdf
-ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT))
 from vilna_pdf import locate, load_map, DEFAULT_ROOT, COLLECTION_MAP
 
 def clean(word):

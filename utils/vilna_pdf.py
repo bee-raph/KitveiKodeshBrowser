@@ -5,7 +5,7 @@ from pathlib import Path
 
 from scan_catalog import CATALOG, number, clean
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 DEFAULT_ROOT = HERE.parent / "גמרא 2"
 COLLECTION_MAP = HERE / "volumes.json"
 FIRST = {name: first for name, _, first, _ in CATALOG}

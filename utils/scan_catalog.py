@@ -11,7 +11,7 @@ def clean(text):
 
 
 # Use the same inclusive page bounds as the reader.
-_catalog = (Path(__file__).parent / "public/catalog.js").read_text(encoding="utf-8")
+_catalog = (Path(__file__).resolve().parents[1] / "public/catalog.js").read_text(encoding="utf-8")
 CATALOG = json.loads(_catalog.split("=", 1)[1].strip().rstrip(";"))
 
 def number(leaf):

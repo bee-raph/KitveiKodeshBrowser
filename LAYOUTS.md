@@ -10,22 +10,22 @@ Run these commands in a virtual environment from the ShassBrowser folder.
 
 ```sh
 python -m pip install -r requirements-layout.txt
-python vilna_pdf.py
-python scan_layout.py "Nedarim 2a"
-python scan_all.py --jobs 4
+python utils/vilna_pdf.py
+python utils/scan_layout.py "Nedarim 2a"
+python utils/scan_all.py --jobs 4
 ```
 
 The inventory command lists the volumes. Use Hebrew Tesseract for pages without usable embedded Hebrew text. On macOS install it with `brew install tesseract tesseract-lang` and verify that `tesseract --list-langs` includes `heb`. If you have a separate folder containing `heb.traineddata`, set `TESSDATA_PREFIX` to that folder. Both extraction commands accept `--ocr` to ignore the PDF text layer and `--db PATH` to select another database.
 
 The default folder is `../גמרא 2`. The supplied `volumes.json` maps 5,350 amudim in 20 volumes and uses the subfolder `corrected/` for Berakhot, Yevamot and Niddah. The corrected copies include Berakhot 8a, 8b, 24a, 24b and Niddah 49a. Yevamot 89b through 122b were replaced in place in the corrected copy, preserving the original physical numbering. Berakhot and Niddah have changed page numbers. To use another location, pass `--root "/path/to/folder" --map volumes.json`.
 
-For a single physical page, use `python scan_layout.py Nedarim.2a --pdf "/path/to/volume.pdf" --pdf-page 14`. Physical PDF page numbers start at 1. Each map entry gives a consecutive range of amudim and the physical page of the first amud.
+For a single physical page, use `python utils/scan_layout.py Nedarim.2a --pdf "/path/to/volume.pdf" --pdf-page 14`. Physical PDF page numbers start at 1. Each map entry gives a consecutive range of amudim and the physical page of the first amud.
 
 ## Resuming a build
 
 ```sh
-python scan_all.py --start Nedarim.2a --end Nedarim.91b --limit 10
-python scan_all.py --jobs 4
+python utils/scan_all.py --start Nedarim.2a --end Nedarim.91b --limit 10
+python utils/scan_all.py --jobs 4
 ```
 
 The range is inclusive in catalog order. The limit counts new attempts. Workers process PDFs independently and one process commits each amud in a transaction. Interrupting a run leaves completed pages usable. Repeat the command to resume. The batch skips unchanged pages when the source metadata, extraction version, OCR option and line count agree. Use `--force` to replace the selected pages. Failures go to stderr and produce a nonzero exit code. A failed replacement leaves the previous version intact.
@@ -66,34 +66,34 @@ The refinement preserves the original line sequence, font metadata and endpoint 
 To migrate a version 5 file, write a separate candidate. The migration resumes from completed batches in an existing candidate file. Use a new output path for a different source or a fresh run.
 
 ```sh
-python refine_layout.py --source layouts/vilna-before-ink.sqlite3 --out layouts/vilna-candidate.sqlite3 --jobs 6
+python utils/refine_layout.py --source layouts/vilna-before-ink.sqlite3 --out layouts/vilna-candidate.sqlite3 --jobs 6
 ```
 
 The audit requires Poppler's `pdftoppm`. It renders at 288 dpi and checks the same printed pages before and after the change. Set the same seed and count for both reports. Open the newer report's `index.html` to switch between old and new overlays, or inspect `comparison.csv`.
 
 ```sh
-python audit_layout.py --db layouts/vilna-before-ink.sqlite3 --out layouts/audit40
-python audit_layout.py --db layouts/vilna.sqlite3 --out layouts/audit40-refined --before layouts/audit40
+python utils/audit_layout.py --db layouts/vilna-before-ink.sqlite3 --out layouts/audit40
+python utils/audit_layout.py --db layouts/vilna.sqlite3 --out layouts/audit40-refined --before layouts/audit40
 ```
 
 Vertical alignment measures the proportion of observed ink bands in 24-point strips whose centers fall within two points of a stored rectangle center in the same strip. This includes marginal notes and headings. The median vertical error only includes pairs matched within four points. Ink coverage is the fraction of dark pixels inside the union of all rectangles. Neither measure establishes word recognition or commentary attribution.
 
 ## Reconstructing lines and columns
 
-`reconstruct.py` writes a **separate candidate** at `layouts/reconstruction/candidate.sqlite3`. It copies the reference database so that the measured fragments and endpoint keys remain available. The default processes 100 reproducibly sampled pages. Use the following commands for the 100-page sample, the additional 40 pages, and an interactive comparison for either set.
+`utils/reconstruct.py` writes a **separate candidate** at `layouts/reconstruction/candidate.sqlite3`. It copies the reference database so that the measured fragments and endpoint keys remain available. The default processes 100 reproducibly sampled pages. Use the following commands for the 100-page sample, the additional 40 pages, and an interactive comparison for either set.
 
 ```sh
 r=layouts/reconstruction
-python reconstruct.py --refs "$r/sample.json" "$r/validation.json"
+python utils/reconstruct.py --refs "$r/sample.json" "$r/validation.json"
 for s in sample validation; do
-  python audit_layout.py --refs "$r/$s.json" --out "$r/$s-before"
-  python audit_layout.py --db "$r/candidate.sqlite3" --printed --refs "$r/$s.json" --before "$r/$s-before" --out "$r/$s-after"
+  python utils/audit_layout.py --refs "$r/$s.json" --out "$r/$s-before"
+  python utils/audit_layout.py --db "$r/candidate.sqlite3" --printed --refs "$r/$s.json" --before "$r/$s-before" --out "$r/$s-after"
 done
 ```
 
 Open `index.html` in either output folder ending in `-after`. The גבולות טורים checkbox colors the column spans on the new view. Use the version selector to inspect the old rectangles. The table always shows the newer scores. The source sample uses Python random seed 61709 on references in sorted order. The validation draw uses seed 86013 after excluding that sample and the two earlier 40-page audits. Each JSON list contains page names only.
 
-To process the entire collection into a separate candidate, use `python reconstruct.py --all --jobs 4`. Select a fresh output file with `--out` after a reference database change. The active database and reader are unaffected.
+To process the entire collection into a separate candidate, use `python utils/reconstruct.py --all --jobs 4`. Select a fresh output file with `--out` after a reference database change. The active database and reader are unaffected.
 
 ### Candidate schema
 
@@ -101,7 +101,7 @@ To process the entire collection into a separate candidate, use `python reconstr
 * `fragment_links` associates reconstructed lines with the original `lines` through overlap. One line may have multiple fragments. A fragment may split across several lines. Links are geometric estimates. A newly detected row can have no corresponding fragment and therefore no known endpoint keys.
 * `read_page(ref, candidate_path, printed=True)` reads reconstructed rows and their source sequence numbers. The default returns original rows including keys. References without candidate rows raise a KeyError in printed mode. Text classification and Sefaria matching are separate from both tables.
 
-The algorithm traces bands of ink within changing vertical gutters, then uses the source measurements to recover short fragments and reject false word gaps. It uses no network requests. Test synthetic cases with `python -m unittest test_printed_lines`. The audit measures ink and vertical alignment. Real-page split and merge accuracy still requires labeled line boundaries.
+The algorithm traces bands of ink within changing vertical gutters, then uses the source measurements to recover short fragments and reject false word gaps. It uses no network requests. Test synthetic cases with `python -m unittest discover -s utils`. The audit measures ink and vertical alignment. Real-page split and merge accuracy still requires labeled line boundaries.
 
 ## Full collection
 
@@ -110,11 +110,11 @@ The full build adds `printed_lines` and `fragment_links` to the active `layouts/
 The pre-reconstruction backup is `layouts/vilna-before-reconstruction.sqlite3`. That backup predates the Yevamot correction. For a **separate** rebuild use the current measurements and a fresh output path.
 
 ```sh
-python reconstruct.py --all --jobs 6 --db layouts/vilna.sqlite3 --out layouts/reconstruction/rebuild.sqlite3
-python audit_collection.py --db layouts/reconstruction/rebuild.sqlite3 --out layouts/reconstruction/rebuild.csv
+python utils/reconstruct.py --all --jobs 6 --db layouts/vilna.sqlite3 --out layouts/reconstruction/rebuild.sqlite3
+python utils/audit_collection.py --db layouts/reconstruction/rebuild.sqlite3 --out layouts/reconstruction/rebuild.csv
 ```
 
-Replacing an individual page through `scan_layout.py` removes that page's old derived geometry through the foreign keys. Reconstruct it again before requesting its printed lines. Use a fresh output path for each different source revision.
+Replacing an individual page through `utils/scan_layout.py` removes that page's old derived geometry through the foreign keys. Reconstruct it again before requesting its printed lines. Use a fresh output path for each different source revision.
 
 The full audit renders the visible PDF crop at 144 dpi using PyMuPDF. It uses the same image for the before and after measurements. It reports ink coverage, double coverage and local vertical alignment, with percentages pooled by ink pixels or detected strip observations. The 288 dpi Poppler sample reports use a different renderer and resolution. Compare before and after values within the same audit. No audit infers the correct commentary, checks Hebrew recognition, or establishes the exact number of printed lines.
 
@@ -125,10 +125,10 @@ The corrected Yevamot volume preserves the physical page numbers for 89b through
 Run these commands in the layout environment on a fully reconstructed collection.
 
 ```sh
-python line_roles.py --check
-python line_roles.py
-python review_roles.py
-python review_roles.py --out layouts/check "Yevamot 121a" "Keritot 18b"
+python utils/line_roles.py --check
+python utils/line_roles.py
+python utils/review_roles.py
+python utils/review_roles.py --out layouts/check "Yevamot 121a" "Keritot 18b"
 ```
 
 The first command checks a geometry classifier against eight held-out page masks. These are manually marked rectangles on a 300 by 400 grid. Each line is scored by its center. Wide reference commentary spans of at least 125 grid units are excluded because the side is ambiguous. The second command retrains on the 25 example pages and writes all estimates to `line_roles` in one transaction. Replacing printed lines cascades to their role records. Rerun classification after reconstruction. Open `layouts/roles/index.html` locally to toggle the scan overlays.
@@ -138,6 +138,6 @@ The first command checks a geometry classifier against eight held-out page masks
 
 ## Live alignment
 
-Run `python raster_keys.py` after classification to refresh the additional endpoint fingerprints for raster-only pages. This uses local Hebrew OCR on individual reconstructed lines. It preserves the original fragments.
+Run `python utils/raster_keys.py` after classification to refresh the additional endpoint fingerprints for raster-only pages. This uses local Hebrew OCR on individual reconstructed lines. It preserves the original fragments.
 
-Run `python opening_frames.py` after rebuilding measurements to locate opening frames. Run `npm run build` to export the layouts and catchword slots. The reader resolves the next words from the neighboring amud at display time.
+Run `python utils/opening_frames.py` after rebuilding measurements to locate opening frames. Run `npm run build` to export the layouts and catchword slots. The reader resolves the next words from the neighboring amud at display time.

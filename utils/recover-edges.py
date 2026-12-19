@@ -1,5 +1,5 @@
 """Recover endpoint candidates where the embedded OCR split words into letters.
-Usage: python3 scripts/recover-edges.py < first-pass.jsonl (one [ref, stats] per page).
+Usage: python3 utils/recover-edges.py < first-pass.jsonl (one [ref, stats] per page).
 Outputs only hashed candidates, never the transcription.
 """
 import re, json, subprocess, sys, hashlib, sqlite3, unicodedata

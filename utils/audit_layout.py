@@ -143,7 +143,7 @@ def write_view(out, before=None):
                 writer.writerow([row['ref']]+[r[key] for key in keys for r in (prior,row)])
                 row['prior'] = prior
                 shutil.copyfile(before/f"{prior['i']}.png",out/f"old-{row['i']}.png")
-    template = Path(__file__).with_name('audit_view.html').read_text()
+    template = (Path(__file__).resolve().parents[1] / 'audit_view.html').read_text()
     (out/'index.html').write_text(template.replace('__AUDIT__', json.dumps(data)))
 
 

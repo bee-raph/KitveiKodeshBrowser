@@ -1,5 +1,5 @@
 """Measure the outer columns in PDF points. No scan text is exported."""
-import json, re, sys, unicodedata
+import json, re, unicodedata
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
@@ -8,7 +8,6 @@ from statistics import median
 import pymupdf
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
 from vilna_pdf import locate, load_map, DEFAULT_ROOT, COLLECTION_MAP
 
 @lru_cache(maxsize=2)

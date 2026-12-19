@@ -128,7 +128,7 @@ Highlighting is on by default. Uncheck **הדגשת קטעים ומקורות** 
 
 The [Pesachim 2a data](public/margins/Pesachim_2a.json) shows the scan measurements, links and source text. רבנו חננאל uses the Vilna Edition. The reader highlights directly linked segments and marks inferred matches from distinctive opening phrases. מסורת הש״ס and עין משפט נר מצוה use structured references. פסוקים מלאים displays Hebrew verses directly in the margin, with the reference after each passage. Numbered quotations come first. Scroll within the column for more verses or click the heading to read and copy them in a larger window. The margin references are reconstructed from Sefaria links and may differ from those in the Vilna edition.
 
-To regenerate the margin files, first import the Sefaria snapshot below. Use the original PDF collection configured in `vilna_pdf.py`, install `requirements-layout.txt` in your Python environment and run `npm run margins`. This build step caches Sefaria’s book index for Hebrew labels. The reader itself needs only the generated JSON and JavaScript.
+To regenerate the margin files, first import the Sefaria snapshot below. Use the original PDF collection configured in `utils/vilna_pdf.py`, install `requirements-layout.txt` in your Python environment and run `npm run margins`. This build step caches Sefaria’s book index for Hebrew labels. The reader itself needs only the generated JSON and JavaScript.
 
 ## How the browser builds a page
 
@@ -305,7 +305,7 @@ npm start
 
 ב[קובץ הנתונים של פסחים ב ע״א](public/margins/Pesachim_2a.json) אפשר לראות את מדידות הסריקה, הקישורים וטקסט המקורות. פירוש רבנו חננאל מובא לפי מהדורת וילנא. היישום מדגיש קטעים המקושרים ישירות ומציין התאמות משוערות שזוהו לפי לשון פתיחה ייחודית. מסורת הש״ס ועין משפט נר מצוה מבוססים על הפניות מובנות. במדור פסוקים מלאים מופיע נוסח הפסוק בשוליים ומראה המקום אחריו. הציטוטים הממוספרים מופיעים ראשונים. גללו בתוך הטור לקריאת פסוקים נוספים או לחצו על הכותרת כדי לקרוא ולהעתיק אותם בחלון גדול יותר. ההפניות בשוליים משוחזרות על סמך הקישורים בספריא ועשויות להיות שונות מאלה שבדפוס וילנא.
 
-כדי ליצור מחדש את קובצי השוליים, ייבאו תחילה את העותק של מאגר ספריא לפי ההוראות שלהלן. השתמשו באוסף קובצי ה־PDF המקורי המוגדר ב־`vilna_pdf.py`, התקינו בסביבת Python את התלויות המפורטות ב־`requirements-layout.txt` והריצו `npm run margins`. בשלב הבנייה נשמר עותק מקומי של מפתח הספרים של ספריא לצורך הצגת שמות בעברית. להפעלת היישום עצמו דרושים רק קובצי ה־JSON וה־JavaScript שנוצרו.
+כדי ליצור מחדש את קובצי השוליים, ייבאו תחילה את העותק של מאגר ספריא לפי ההוראות שלהלן. השתמשו באוסף קובצי ה־PDF המקורי המוגדר ב־`utils/vilna_pdf.py`, התקינו בסביבת Python את התלויות המפורטות ב־`requirements-layout.txt` והריצו `npm run margins`. בשלב הבנייה נשמר עותק מקומי של מפתח הספרים של ספריא לצורך הצגת שמות בעברית. להפעלת היישום עצמו דרושים רק קובצי ה־JSON וה־JavaScript שנוצרו.
 
 ## כיצד הדפדפן בונה עמוד
 

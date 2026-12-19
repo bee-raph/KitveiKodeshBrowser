@@ -13,6 +13,6 @@ for ((i=0; i<AUDIT_WORKERS; i++)); do
 done
 for pid in "${pids[@]}"; do wait "$pid"; done
 for ((i=0; i<AUDIT_WORKERS; i++)); do cat "$dir/rows-$i.jsonl"; done > "$dir/rows.jsonl"
-"${PYTHON:-python3}" comparison/scan-density.py < "$dir/rows.jsonl" > "$dir/ink.jsonl"
-"${PYTHON:-python3}" comparison/check-coverage.py
-"${PYTHON:-python3}" comparison/check-blocks.py
+"${PYTHON:-python3}" utils/scan-density.py < "$dir/rows.jsonl" > "$dir/ink.jsonl"
+"${PYTHON:-python3}" utils/check-coverage.py
+"${PYTHON:-python3}" utils/check-blocks.py

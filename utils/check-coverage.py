@@ -6,7 +6,7 @@ import csv
 import json
 import sys
 
-root = Path(__file__).parent / 'results/raw/coverage'
+root = Path(__file__).resolve().parents[1] / 'comparison/results/raw/coverage'
 names = ['Gemara', 'Rashi/inner', 'Tosafot', 'Ran', 'Rashi']
 flags = []
 expected = {}

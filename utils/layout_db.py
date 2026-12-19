@@ -4,7 +4,7 @@ from hashlib import blake2b
 from pathlib import Path
 import sqlite3
 
-DEFAULT_DB = Path(__file__).resolve().parent / "layouts" / "vilna.sqlite3"
+DEFAULT_DB = Path(__file__).resolve().parents[1] / "layouts" / "vilna.sqlite3"
 VERSION = 1
 
 

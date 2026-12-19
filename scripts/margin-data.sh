@@ -9,7 +9,7 @@ fi
 if [[ ! -s .desktop-cache/sefaria-index.json ]]; then
   curl -fsSL https://www.sefaria.org/api/index/ -o .desktop-cache/sefaria-index.json
 fi
-python3 scripts/margin_scans.py
-python3 scripts/scan_markers.py
-python3 scripts/margin_texts.py
-python3 scripts/margin_export.py
+python3 utils/margin_scans.py
+python3 utils/scan_markers.py
+python3 utils/margin_texts.py
+python3 utils/margin_export.py

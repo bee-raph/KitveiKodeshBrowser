@@ -5,7 +5,6 @@ from pathlib import Path
 import cv2
 import numpy as np
 import pymupdf
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from vilna_pdf import locate, load_map, DEFAULT_ROOT, COLLECTION_MAP
 from scan_catalog import clean
 

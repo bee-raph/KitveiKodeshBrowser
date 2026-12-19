@@ -79,16 +79,16 @@ npm run audit:mac
 node comparison/check-notes.mjs
 ```
 
-Use `python3 scripts/remeasure.py` to refresh `scripts/columns.json` from the source PDFs. Its regions follow the reading order, including narrow side columns and wide continuations. An empty list records that the relevant commentary is absent on the printed leaf. The reader keeps the indexed entry in the sidebar and links to its printed location when available.
+Use `python3 utils/remeasure.py` to refresh `scripts/columns.json` from the source PDFs. Its regions follow the reading order, including narrow side columns and wide continuations. An empty list records that the relevant commentary is absent on the printed leaf. The reader keeps the indexed entry in the sidebar and links to its printed location when available.
 
 The optional scan repair tools require the original local PDF collection, Python with the project dependencies, PyMuPDF, NumPy, OpenCV, Poppler and Tesseract with Hebrew data. Run from the project root. The measurements are incremental. Review changes in the three measurement JSON files before re-exporting.
 
 ```sh
 mkdir -p .desktop-cache
 node scripts/measure-columns.mjs --all > .desktop-cache/columns.jsonl
-python3 scripts/recover-edges.py < .desktop-cache/columns.jsonl
-python3 scripts/measure-words.py < .desktop-cache/columns.jsonl
-python3 scripts/ocr-edges.py < .desktop-cache/columns.jsonl
+python3 utils/recover-edges.py < .desktop-cache/columns.jsonl
+python3 utils/measure-words.py < .desktop-cache/columns.jsonl
+python3 utils/ocr-edges.py < .desktop-cache/columns.jsonl
 npm run build
 node scripts/measure-columns.mjs --control > .desktop-cache/reversed.jsonl
 ```

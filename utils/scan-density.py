@@ -4,14 +4,12 @@ Input and output are JSON Lines. No transcription or OCR required.
 """
 import json
 import sys
-from pathlib import Path
 from functools import lru_cache
 from multiprocessing import Pool
 
 import numpy as np
 import pymupdf
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from vilna_pdf import load_map, locate, DEFAULT_ROOT, COLLECTION_MAP
 
 mapping = load_map(DEFAULT_ROOT, COLLECTION_MAP)
