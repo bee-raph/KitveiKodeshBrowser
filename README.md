@@ -1,6 +1,6 @@
 # Kitvei Kodesh Browser — Tanakh & Talmud online and offline
 
-[English](https://bee-raph.github.io/KitveiKodeshBrowser/) · [עברית](https://bee-raph.github.io/KitveiKodeshBrowser/he/) · [Français](https://bee-raph.github.io/KitveiKodeshBrowser/fr/) · [Downloads](https://bee-raph.github.io/KitveiKodeshBrowser/download/)
+[English](https://bee-raph.github.io/KitveiKodeshBrowser/) · [עברית](https://bee-raph.github.io/KitveiKodeshBrowser/he/) · [Downloads](https://bee-raph.github.io/KitveiKodeshBrowser/download/)
 
 **[Read Tanakh online](https://bee-raph.github.io/KitveiKodeshBrowser/read/tanakh/) · [Read the Babylonian Talmud online](https://bee-raph.github.io/KitveiKodeshBrowser/read/talmud/)**
 
@@ -14,9 +14,7 @@ Study the Hebrew Bible in Mikraot Gedolot or the complete Babylonian Talmud in t
 
 </div>
 
-**En français** — Étudiez le [Tanakh avec la Bible du Rabbinat](https://bee-raph.github.io/KitveiKodeshBrowser/fr/tanakh/) ou le [Talmud de Babylone avec Rachi et Tossafot](https://bee-raph.github.io/KitveiKodeshBrowser/fr/talmud/). La lecture en ligne est gratuite et sans inscription. [Téléchargez les applications](https://bee-raph.github.io/KitveiKodeshBrowser/fr/download/) pour étudier hors ligne.
-
-## Downloads · הורדות · Téléchargements
+## Downloads · הורדות
 
 | Reader | macOS · Apple Silicon and Intel | Windows · x64 |
 | --- | --- | --- |
@@ -84,7 +82,7 @@ Study 5,350 amudim of the Babylonian Talmud in the Vilna layout. Select a passag
 
 ## Frequently asked questions
 
-**Which languages are available?** The website and guides are in English, Hebrew and French. Both readers have Hebrew controls. Tanakh translations are optional. In settings (הגדרות), look for תרגומי המקרא.
+**Which languages are available?** The website and guides are in English and Hebrew. Both readers have Hebrew controls. Tanakh translations are optional. In settings (הגדרות), look for תרגומי המקרא.
 
 **Do I need an internet connection?** The online readers load texts as you navigate. The desktop apps bundle the texts and layouts. The optional Spanish translation and external links need a connection.
 

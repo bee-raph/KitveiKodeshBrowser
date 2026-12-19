@@ -7,7 +7,7 @@ const repo='https://github.com/bee-raph/KitveiKodeshBrowser'
 const root='/KitveiKodeshBrowser/'
 const base='https://bee-raph.github.io'+root
 const site='_site'
-const codes=['en','he','fr'], labels=['English','עברית','Français']
+const codes=['en','he'], labels=['English','עברית']
 const folders=['MikraotGedolot','ShassBrowser']
 const shots=['genesis','pesachim-2a','berakhot-notes']
 const pages=Object.keys(languages.en.pages)
@@ -46,6 +46,17 @@ const schema=(i,t,lang)=>({
   offers:{'@type':'Offer',price:0,priceCurrency:'USD'}
 })
 for(const lang of codes) for(const page of pages)render(lang,page)
+// Keep previously shared French URLs working without listing them in search.
+for(const page of pages){
+  const target=base+path('en',page)
+  write(path('fr',page)+'index.html',`<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url=${target}">
+<link rel="canonical" href="${target}">
+<title>${esc(languages.en.pages[page][0])}</title>
+</head><body><a href="${target}">${esc(languages.en.pages[page][1])}</a></body></html>`)
+}
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${paths.map(dir=>`  <url><loc>${base+dir}</loc></url>`).join('\n')}
@@ -95,7 +106,7 @@ ${['macOS-universal','Windows-x64'].map((os,k)=>`<a class="file" href="${release
   const guides=pages.slice(1,-1).filter(p=>p!==page).map(p=>`<a class="guide" href="${href(p)}"><strong>${t.pages[p][1]}</strong>${arrow}</a>`).join('')
   const faq=`<section class="faq"><h2>${t.questions}</h2>${t.faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>`
   const meta=esc(title+' | Kitvei Kodesh Browser')
-  const locales={en:'en_US',he:'he_IL',fr:'fr_FR'}
+  const locales={en:'en_US',he:'he_IL'}
   write(dir+'index.html',`<!doctype html>
 <html lang="${lang}" dir="${rtl?'rtl':'ltr'}">
 <head>

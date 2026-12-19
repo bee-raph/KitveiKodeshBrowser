@@ -60,34 +60,3 @@ export const he = {
     download:['מקראות גדולות וש״ס להורדה חינם למחשב Mac ו־Windows','הורדה למחשב','הורידו יישום אחד או את שניהם בחינם. הטקסטים בעברית, הפירושים והגופנים כלולים בכל הורדה ללימוד ללא חיבור לאינטרנט.']
   }
 }
-
-export const fr = {
-  brand:'Kitvei Kodesh', nav:['Tanakh','Talmud','Télécharger'], study:['Lire le Tanakh','Lire le Talmud'],
-  online:'Lire en ligne', offline:'Télécharger les applications', guides:'Guides d’étude', questions:'Questions fréquentes',
-  caption:['Genèse 1 · Rachi et Onkelos','Pessa’him 2a · Rachi et Tossafot','Berakhot · Notes en marge du daf'],
-  alt:['Genèse dans Mikraot Guedolot avec Rachi sous les versets','Guemara, Rachi et Tossafot surlignés sur une page de Pessa’him de l’édition de Vilna','Page de Berakhot avec le carnet de notes ouvert'],
-  note:'Les commandes des deux applications sont en hébreu. Les notes en ligne restent dans ce navigateur. Exportez-les en Markdown avant d’effacer les données du site.',
-  faq:[
-    ['Faut-il créer un compte ?','La lecture est gratuite et sans inscription. Le navigateur charge les pages à la demande. Pour étudier sans connexion, téléchargez la version pour ordinateur.'],
-    ['Comment lire la Bible du Rabbinat ?','Dans les réglages (הגדרות), ouvrez תרגומי המקרא et cochez le français. Les traductions anglaise et allemande sont aussi incluses. L’espagnol et les liens vers Sefaria nécessitent Internet.'],
-    ['Les notes sont-elles synchronisées ?','Chaque profil de navigateur et chaque application de bureau conserve ses propres notes. La flèche de téléchargement du carnet permet d’en garder une copie.']
-  ],
-  install:['Décompressez le ZIP et glissez l’application dans Applications. Les versions Mac portent une signature ad hoc et ne sont pas notariées par Apple.','Extrayez tout le ZIP puis lancez le fichier EXE dans son dossier. Gardez les fichiers ensemble. Les applications Windows sont portables et non signées.'],
-  help:'Première ouverture sur Mac', source:'Sources et éditions', sums:'Empreintes SHA-256', releases:'Notes de version',
-  pages:{
-    home:['Tanakh et Talmud en ligne et hors ligne sur Mac et Windows','Tanakh et Talmud','Étudiez le texte hébreu avec Rachi et les grands commentateurs. Lisez gratuitement en ligne ou téléchargez les applications pour Mac et Windows.'],
-    tanakh:['Tanakh avec Rachi et traduction française en ligne','Le Tanakh avec Rachi','Parcourez les 24 livres de la Torah, des Prophètes et des Écrits. Comparez le texte hébreu à la traduction française de la Bible du Rabbinat.',
-      ['De la paracha à la haftara','Sélectionnez un livre, un chapitre et un verset ou ouvrez פרשה pour la paracha. Passez à הפטרה et choisissez votre rite. Vérifiez les références selon votre coutume, notamment pour les fêtes et les Chabbat particuliers.'],
-      ['Comparer les traductions','Ouvrez הגדרות et sélectionnez la Bible du Rabbinat de 1899. Cliquez sur un verset pour repérer sa traduction. L’anglais et l’allemand sont inclus. L’espagnol est chargé depuis Sefaria à la demande.']],
-    'mikraot-gedolot':['Mikraot Guedolot avec Onkelos, Rachi et Ramban','Mikraot Guedolot','Ouvrez le premier chapitre de la Genèse. Les versets figurent à droite, suivis de Rachi. La page de gauche réunit les commentaires sur ces mêmes versets.',
-      ['Composer sa page','Dans הגדרות, choisissez jusqu’à dix ouvrages, Rachi et traductions compris. Si les dix places sont prises, décochez un ouvrage pour ajouter le Kli Yakar. La disponibilité varie selon le livre et le verset.'],
-      ['Suivre un verset','Cliquez sur un verset pour surligner les commentaires associés. Double-cliquez sur un passage pour l’agrandir sans modifier la mise en page. Un second double-clic rétablit la vue initiale.']],
-    talmud:['Talmud de Babylone en ligne avec Rachi et Tossafot','Talmud de Babylone','Retrouvez les 5 350 pages du Talmud de Babylone dans la mise en page de Vilna. Passez de la Guemara à Rachi et aux Tossafot sur le même daf.',
-      ['Pessa’him 2a','Sélectionnez un passage de la discussion sur la recherche du ‘hamets au début du traité. Le texte et les commentaires correspondants apparaissent dans des couleurs différentes.'],
-      ['Vérifier une référence','Ouvrez un renvoi dans la marge pour lire le verset en entier. Enregistrez la page en PDF avec le surlignage, sans vos notes personnelles.']],
-    'daf-yomi':['Étudier le Daf Yomi sur ordinateur avec ShassBrowser','Le Daf Yomi','Repérez le daf du jour sur votre calendrier. Dans la barre en hébreu, choisissez le traité, le numéro du daf et la face à étudier.',
-      ['Étudier les deux faces','Ouvrez par exemple Berakhot 2a. Suivez une ligne avec Rachi puis passez à la face 2b avec le sélecteur d’amoud. Ajoutez la page à vos favoris pour la retrouver.'],
-      ['Garder une question pour la révision','Inscrivez votre question dans le carnet à côté du daf. Chaque face conserve ses propres notes. Téléchargez une copie au format Markdown pour vos révisions.']],
-    download:['Télécharger gratuitement le Tanakh et le Talmud pour Mac et Windows','Téléchargements','Installez une application ou les deux gratuitement. Chaque version contient les textes hébreux, les commentaires et les polices pour étudier hors ligne.']
-  }
-}
