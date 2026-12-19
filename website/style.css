@@ -38,7 +38,11 @@ figcaption bdi{color:#52645c}
 .instructions,.intro{padding-top:3rem}
 .intro{padding-bottom:1rem}
 article{background:#eef1e8;padding:clamp(1rem,3vw,3rem);border-radius:12px}
-article h2,.instructions h2{font-size:2.1rem}
+.app-title{display:flex;gap:1rem;align-items:center}
+.app-title img{flex:none;width:clamp(48px,12vw,64px);border-radius:22%;box-shadow:0 2px 5px #103f3520}
+.app-title h2,.app-title p{margin:0}
+.app-title h2{font-size:clamp(1.55rem,4vw,2rem)}
+.instructions h2{font-size:2.1rem}
 article p{text-align:match-parent;font-size:.94rem}
 .file{margin-block:1rem}
 .guides,.faq,.note{margin-top:4rem;border-top:1px solid var(--line);padding-top:2rem}

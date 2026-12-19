@@ -20,8 +20,8 @@ Study the Hebrew Bible in Mikraot Gedolot or the complete Babylonian Talmud in t
 
 | Reader | macOS · Apple Silicon and Intel | Windows · x64 |
 | --- | --- | --- |
-| **Tanakh · מקראות גדולות** | [Download Tanakh for Mac](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/MikraotGedolot-macOS-universal.zip) | [Download Tanakh for Windows](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/MikraotGedolot-Windows-x64.zip) |
-| **Shass · תלמוד בבלי** | [Download Shass for Mac](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/ShassBrowser-macOS-universal.zip) | [Download Shass for Windows](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/ShassBrowser-Windows-x64.zip) |
+| <img src="MikraotGedolot/public/icon.svg" width="36" height="36" align="absmiddle" alt=""> **Tanakh · מקראות גדולות** | [Download Tanakh for Mac](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/MikraotGedolot-macOS-universal.zip) | [Download Tanakh for Windows](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/MikraotGedolot-Windows-x64.zip) |
+| <img src="ShassBrowser/public/icon.svg" width="36" height="36" align="absmiddle" alt=""> **Shass · תלמוד בבלי** | [Download Shass for Mac](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/ShassBrowser-macOS-universal.zip) | [Download Shass for Windows](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/ShassBrowser-Windows-x64.zip) |
 
 [Release notes](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest) · [SHA-256 checksums](https://github.com/bee-raph/KitveiKodeshBrowser/releases/latest/download/SHA256SUMS.txt) · [Previous versions](https://github.com/bee-raph/KitveiKodeshBrowser/releases)
 
@@ -36,7 +36,7 @@ Each download contains a standalone app, its texts and fonts. Install either rea
 
 </div>
 
-## Tanakh · מקראות גדולות
+## <img src="MikraotGedolot/public/icon.svg" width="36" height="36" align="absmiddle" alt=""> Tanakh · מקראות גדולות
 
 [Open Genesis 1](https://bee-raph.github.io/KitveiKodeshBrowser/read/tanakh/#Genesis.1.1) · [Tanakh guide](https://bee-raph.github.io/KitveiKodeshBrowser/tanakh/) · [Choosing commentaries](https://bee-raph.github.io/KitveiKodeshBrowser/mikraot-gedolot/)
 
@@ -66,7 +66,7 @@ Availability varies by book and verse.
 
 *Genesis 1 in Mikraot Gedolot. The verses and Rashi appear on the right, with additional commentaries on the left.*
 
-## Shass · תלמוד בבלי
+## <img src="ShassBrowser/public/icon.svg" width="36" height="36" align="absmiddle" alt=""> Shass · תלמוד בבלי
 
 [Open Pesachim 2a](https://bee-raph.github.io/KitveiKodeshBrowser/read/talmud/?daf=Pesachim.2a) · [Vilna layout guide](https://bee-raph.github.io/KitveiKodeshBrowser/talmud/) · [Daf Yomi study guide](https://bee-raph.github.io/KitveiKodeshBrowser/daf-yomi/)
 

@@ -2,6 +2,7 @@ const {cpSync,readFileSync,writeFileSync,mkdirSync,existsSync,statSync,readdirSy
 const {dirname,join}=await import('node:path')
 const {default:assert}=await import('node:assert/strict')
 const {execFileSync}=await import('node:child_process')
+const {createHash}=await import('node:crypto')
 const languages=await import('./content.mjs')
 const repo='https://github.com/bee-raph/KitveiKodeshBrowser'
 const root='/KitveiKodeshBrowser/'
@@ -9,7 +10,17 @@ const base='https://bee-raph.github.io'+root
 const site='_site'
 const codes=['en','he'], labels=['English','עברית']
 const folders=['MikraotGedolot','ShassBrowser']
-const shots=['genesis','pesachim-2a','berakhot-notes']
+// Give each new capture its own URL, including the WebP used by modern browsers.
+const shots=['genesis','pesachim-2a','berakhot-notes'].map((name,i)=>{
+  const source=(i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png'
+  const png=readFileSync(source)
+  const key=name+'-'+createHash('sha256').update(png).digest('hex').slice(0,12)
+  write(key+'.png',png)
+  execFileSync('cwebp',['-quiet','-lossless',source,'-o',site+'/'+key+'.webp'])
+  // Keep direct links and cached copies of older HTML working.
+  for(const ext of ['.png','.webp'])cpSync(site+'/'+key+ext,site+'/'+name+ext)
+  return key
+})
 const pages=Object.keys(languages.en.pages)
 const path=(lang,page)=>(lang==='en'?'':lang+'/')+(page==='home'?'':page+'/')
 const read=file=>readFileSync(file,'utf8')
@@ -32,10 +43,6 @@ for(const [i,folder] of folders.entries()){
   cpSync(folder+'/public',site+'/'+dir,{recursive:true})
   const html=read(folder+'/public/index.html')
   write(dir+'index.html',html.replace('<title>',`<link rel="canonical" href="${base+dir}"><meta name="description" content="${languages.he.pages[i?'talmud':'tanakh'][2]}"><title>`))
-}
-for(const [i,name] of shots.entries()){
-  cpSync((i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png',site+'/'+name+'.png')
-  execFileSync('cwebp',['-quiet','-lossless',site+'/'+name+'.png','-o',site+'/'+name+'.webp'])
 }
 cpSync('website/style.css',site+'/style.css')
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
@@ -100,8 +107,10 @@ function render(lang,page){
 <div class="actions">${actions}</div></div>
 ${shotHtml(shot)}</section>`
   const cards=folders.map((name,i)=>`<article>
-<h2>${t.pages[i?'talmud':'mikraot-gedolot'][1]}</h2>
-<p dir="ltr">${name}</p>
+<div class="app-title">
+<img src="${root+reader[i]}icon.svg" width="64" height="64" alt="">
+<div><h2>${t.pages[i?'talmud':'mikraot-gedolot'][1]}</h2>
+<p dir="ltr">${name}</p></div></div>
 ${['macOS-universal','Windows-x64'].map((os,k)=>`<a class="file" href="${release+name}-${os}.zip" dir="ltr">${k?'Windows · x64':'macOS · Intel & Apple Silicon'} ${icon}</a>`).join('')}
 <a href="${root+reader[i]}">${t.online} ${arrow}</a></article>`).join('')
   const downloads=`<section class="intro"><h1>${heading}</h1><p>${summary}</p></section>
@@ -132,7 +141,7 @@ ${[...codes,'x-default'].map(c=>`<link rel="alternate" hreflang="${c}" href="${b
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify((home||download?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
 ${home||download?favicon:`<link rel="icon" type="image/svg+xml" href="${root+reader[app]}icon.svg">`}
-<link rel="stylesheet" href="${root}style.css">
+<link rel="stylesheet" href="${root}style.css?v=2">
 </head>
 <body><header><div class="bar">
 <a class="brand" href="${href('home')}"><picture><source type="image/webp" srcset="${root}kitvei-kodesh.webp"><img alt="${t.brand}" src="${root}kitvei-kodesh.png" width="2172" height="724"></picture></a>
