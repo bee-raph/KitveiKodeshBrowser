@@ -1,14 +1,22 @@
-# Kitvei Kodesh Browser · כתבי הקודש
+# Kitvei Kodesh Browser — Tanakh & Talmud online and offline
 
-Offline Tanakh and Babylonian Talmud readers for macOS and Windows, with Mikraot Gedolot, Vilna pages, linked commentaries and personal notes.
+[English](https://bee-raph.github.io/KitveiKodeshBrowser/) · [עברית](https://bee-raph.github.io/KitveiKodeshBrowser/he/) · [Français](https://bee-raph.github.io/KitveiKodeshBrowser/fr/) · [Downloads](https://bee-raph.github.io/KitveiKodeshBrowser/download/)
+
+**[Read Tanakh online](https://bee-raph.github.io/KitveiKodeshBrowser/read/tanakh/) · [Read the Babylonian Talmud online](https://bee-raph.github.io/KitveiKodeshBrowser/read/talmud/)**
+
+Study the Hebrew Bible in Mikraot Gedolot or the complete Babylonian Talmud in the Vilna layout. Both readers are free, with linked commentaries, personal notes and PDF export. Use them in a browser without an account or download the offline apps for macOS and Windows.
 
 <div dir="rtl">
 
-תנ״ך במקראות גדולות ותלמוד בבלי בדפוס וילנא, עם מפרשים מקושרים והערות אישיות, גם ללא חיבור לאינטרנט.
+[תנ״ך במקראות גדולות](https://bee-raph.github.io/KitveiKodeshBrowser/read/tanakh/) · [תלמוד בבלי בדפוס וילנא](https://bee-raph.github.io/KitveiKodeshBrowser/read/talmud/) · [הורדה למחשב](https://bee-raph.github.io/KitveiKodeshBrowser/he/download/)
+
+לימוד בחינם בדפדפן עם מפרשים מקושרים והערות אישיות. אפשר גם להוריד את היישומים למחשב וללמוד ללא חיבור לאינטרנט.
 
 </div>
 
-## Downloads · הורדות
+**En français** — Étudiez le [Tanakh avec la Bible du Rabbinat](https://bee-raph.github.io/KitveiKodeshBrowser/fr/tanakh/) ou le [Talmud de Babylone avec Rachi et Tossafot](https://bee-raph.github.io/KitveiKodeshBrowser/fr/talmud/). La lecture en ligne est gratuite et sans inscription. [Téléchargez les applications](https://bee-raph.github.io/KitveiKodeshBrowser/fr/download/) pour étudier hors ligne.
+
+## Downloads · הורדות · Téléchargements
 
 | Reader | macOS · Apple Silicon and Intel | Windows · x64 |
 | --- | --- | --- |
@@ -30,6 +38,8 @@ Each download contains a standalone app, its texts and fonts. Install either rea
 
 ## Tanakh · מקראות גדולות
 
+[Open Genesis 1](https://bee-raph.github.io/KitveiKodeshBrowser/read/tanakh/#Genesis.1.1) · [Tanakh guide](https://bee-raph.github.io/KitveiKodeshBrowser/tanakh/) · [Choosing commentaries](https://bee-raph.github.io/KitveiKodeshBrowser/mikraot-gedolot/)
+
 Read all 24 books on a double-page spread. The biblical text anchors the right page, with Rashi below. Select a verse to highlight its commentaries across both pages. Jump to a book, chapter, verse, parasha or haftarah, including special Shabbatot and festivals.
 
 Choose up to ten commentaries and translations, including Rashi. English, French and German are available offline. The optional Spanish translation and external Sefaria links require internet access. Haftarah coverage varies by custom. [Reading sources and coverage](MikraotGedolot/READINGS.md) · [Tanakh guide](MikraotGedolot/README.md)
@@ -40,9 +50,25 @@ Choose up to ten commentaries and translations, including Rashi. English, French
 
 </div>
 
+### Commentaries and Targumim
+
+Availability varies by book and verse.
+
+| English | עברית |
+| --- | --- |
+| Onkelos, Rashi, Siftei Chachamim, Rashbam | אונקלוס, רש״י, שפתי חכמים, רשב״ם |
+| Daat Zekenim, Ibn Ezra, Baal HaTurim, Sforno | דעת זקנים, אבן עזרא, בעל הטורים, ספורנו |
+| Or HaChaim, Ramban, Kli Yakar | אור החיים, רמב״ן, כלי יקר |
+| Targum Jonathan, Metzudat David, Metzudat Zion | תרגום יונתן, מצודת דוד, מצודת ציון |
+| Radak, Malbim | רד״ק, מלבי״ם |
+
 ![Genesis with Rashi, Onkelos and the classical commentaries](MikraotGedolot/docs/genesis.png)
 
+*Genesis 1 in Mikraot Gedolot. The verses and Rashi appear on the right, with additional commentaries on the left.*
+
 ## Shass · תלמוד בבלי
+
+[Open Pesachim 2a](https://bee-raph.github.io/KitveiKodeshBrowser/read/talmud/?daf=Pesachim.2a) · [Vilna layout guide](https://bee-raph.github.io/KitveiKodeshBrowser/talmud/) · [Daf Yomi study guide](https://bee-raph.github.io/KitveiKodeshBrowser/daf-yomi/)
 
 Study 5,350 amudim of the Babylonian Talmud in the Vilna layout. Select a passage in the Gemara to follow the linked Rashi and Tosafot. Open the marginal references, read cited verses in full and save notes for each amud. [Shass guide in English and Hebrew](ShassBrowser/README.md) · [Layout documentation](ShassBrowser/LAYOUTS.md)
 
@@ -53,6 +79,16 @@ Study 5,350 amudim of the Babylonian Talmud in the Vilna layout. Select a passag
 </div>
 
 ![Pesachim 2a with linked Gemara, Rashi and Tosafot](ShassBrowser/docs/screenshots/pesachim-2a.png)
+
+*Pesachim 2a. Select a passage to highlight the corresponding comments by Rashi and Tosafot.*
+
+## Frequently asked questions
+
+**Which languages are available?** The website and guides are in English, Hebrew and French. Both readers have Hebrew controls. Tanakh translations are optional. In settings (הגדרות), look for תרגומי המקרא.
+
+**Do I need an internet connection?** The online readers load texts as you navigate. The desktop apps bundle the texts and layouts. The optional Spanish translation and external links need a connection.
+
+**Where are my notes?** The online readers save notes in the current browser profile. They do not sync with desktop notes or other devices. Use the notebook’s download arrow to export Markdown before clearing site data.
 
 ## Running from source
 
