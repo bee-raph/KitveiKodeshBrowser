@@ -139,6 +139,16 @@ function measurePage({id,ref,width,height}){
       ...(keys.size?{extraKeys:[...keys]}:{})
     })
   }
+  if(ref==='Arakhin 33a'){
+    // The first line is all Rashi. Tosafot starts at אלא on the left
+    // and ends before the Gemara widens at ונביא מתנבא.
+    const top=lines.filter(r=>r.centerY<70).sort((a,b)=>a.left-b.left)
+    const right=top.at(-1)
+    Object.assign(right,{left:top[0].left,lastKey:top[0].lastKey,role:'rashi',
+      sources:top.flatMap(r=>r.sources)})
+    for(const part of top.slice(0,-1))lines.splice(lines.indexOf(part),1)
+    for(const line of lines)if(line.role==='tosafot'&&Math.abs(line.centerY-254)<3)line.role='gemara'
+  }
   if(ref==='Kiddushin 19a'){
     // Join the split Rashi ending so the indented וכי is recognized
     // as a catchword. The last Tosafot line spans the whole page.

@@ -587,7 +587,7 @@ test('scan corrections retain the boundaries of split commentaries',async()=>{
 })
 
 test('supplemental passages have a source and no competing placement on the sheet',async()=>{
-  for(const ref of ['Arakhin 13b','Gittin 67b','Nazir 15a','Nazir 23a','Nedarim 20a','Shabbat 140b']){
+  for(const ref of ['Arakhin 13b','Gittin 67b','Nazir 15a','Nazir 23a','Nedarim 20a','Shabbat 140b','Bava Metzia 85b','Yevamot 104b']){
     const {commentary}=JSON.parse(readFileSync('public/texts/'+ref.replaceAll(' ','_')+'.json'))
     const {result}=await alignPage(ref)
     const k=ref.startsWith('Nedarim')?3:2
@@ -596,5 +596,50 @@ test('supplemental passages have a source and no competing placement on the shee
       assert.ok(commentary.find(c=>c.ref===id)?.he,id)
       assert.ok(!result.some(p=>p[0]===k&&p[1]===i-1&&p[2]===j-1&&!p[6]),id)
     }
+  }
+})
+
+test('Arakhin 33a starts with four full-width Rashi lines above Tosafot',async()=>{
+  const {result}=await alignPage('Arakhin 33a')
+  const rows=k=>result.filter(p=>p[0]===k).flatMap(p=>p[5])
+  const rashi=rows(1).filter(c=>c[1]<100)
+  assert.equal(new Set(rashi.map(c=>c[1])).size,4)
+  for(const y of new Set(rashi.map(c=>c[1]))){
+    const line=rashi.filter(c=>c[1]===y)
+    assert.ok(Math.min(...line.map(c=>c[0]))<115)
+    assert.ok(Math.max(...line.map(c=>c[0]+c[2]))>520)
+  }
+  assert.ok(rows(2).every(([,y])=>y>105&&y<230))
+  assert.ok(rows(0).some(([x,y])=>x<115&&Math.abs(y-254)<3))
+  assert.deepEqual([0,1,2].map(k=>rows(k).reduce((n,c)=>n+c[5]-c[4],0)),[464,592,73])
+})
+
+test('scan-verified openings keep the correct commentary across the page',async()=>{
+  for(const [ref,k] of [['Arakhin 8b',1],['Bava Batra 11a',1],['Avodah Zarah 21b',2],
+    ['Nedarim 78b',3],['Pesachim 117a',4],['Shabbat 32a',1]]){
+    const {result}=await alignPage(ref)
+    const [through,...boxes]=readLayout(ref).flow[k].opening
+    assert.equal(boxes.length,4)
+    const lines=result.flatMap(p=>p[5].map(c=>[p[0],...c])).filter(c=>c[2]<=through)
+    assert.ok(lines.every(c=>c[0]===k),ref)
+    for(const [left,right,y] of boxes){
+      const row=lines.filter(c=>Math.abs(c[2]-y)<1)
+      assert.ok(Math.abs(Math.min(...row.map(c=>c[1]))-left)<.01,ref)
+      assert.ok(Math.abs(Math.max(...row.map(c=>c[1]+c[3]))-right)<.01,ref)
+    }
+  }
+})
+
+test('genuine two-column openings and Tosafot continuations stay distinct',async()=>{
+  for(const ref of ['Ketubot 20b','Yevamot 40a','Niddah 2b']){
+    const {result}=await alignPage(ref)
+    for(const k of [1,2]){
+      const top=result.filter(p=>p[0]===k).flatMap(p=>p[5]).filter(c=>c[1]<85)
+      assert.ok(top.length&&top.every(c=>c[2]<225),ref)
+    }
+  }
+  for(const [ref,count] of [['Bava Batra 78b',32],['Eruvin 87a',17],['Shabbat 133b',35]]){
+    const {result}=await alignPage(ref)
+    assert.equal(result.filter(p=>p[0]===2).reduce((sum,p)=>sum+p[3],0),count,ref)
   }
 })

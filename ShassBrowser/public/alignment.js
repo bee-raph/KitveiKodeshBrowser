@@ -887,12 +887,31 @@ globalThis.VilnaLayout=(()=>{
           rows=bestRows;matched=best
         }
       }
-      if(flow?.weights){
+      // A wide opening can be split between two commentaries by the scan.
+      // Keep the matched passage boundaries, then replace only the affected
+      // baselines and carry forward the measured weights for lower rows.
+      let weights=flow?.weights
+      if(flow?.opening){
+        const [through,...boxes]=flow.opening
+        const first=printedRows(groups,k,boxes,lines)
+        const below=rows.filter(row=>row.y>through)
+        if(weights){
+          const unit=sum(weights)/sum(rows.map(span))
+          weights=first.map(row=>span(row)*unit).concat(weights.filter((_,i)=>rows[i].y>through))
+        }
+        rows=first.concat(below)
+        if(!rows.length||rows.length>words.length)throw Error('Invalid opening for '+page.ref+' column '+k)
+        if(!weights){
+          cuts=breaks(rows,words,hash)
+          matched=hits(rows,words,cuts,hash)
+        }
+      }
+      if(weights){
         const offset=frame?1:0
         const weighted=rows.slice(offset)
-        if(weighted.length!==flow.weights.length||flow.weights.some(w=>!Number.isFinite(w)||w<=0))
+        if(weighted.length!==weights.length||weights.some(w=>!Number.isFinite(w)||w<=0))
           throw Error('Invalid scan weights for '+page.ref+' column '+k)
-        const path=breaks(weighted,words.slice(offset),hash,null,flow.weights,flow.balance)
+        const path=breaks(weighted,words.slice(offset),hash,null,weights,flow.balance)
         cuts=frame?[0,...path.map(n=>n+1)]:path
         matched=hits(rows,words,cuts,hash)
       }
