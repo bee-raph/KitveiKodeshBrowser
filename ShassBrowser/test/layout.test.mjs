@@ -332,7 +332,7 @@ test('all 612 scan matches cover their full source word range',async()=>{
       const [author,source]=id.split(' on ')
       const [ref,segment,comment]=source.split(':')
       const k=author==='Tosafot'?2:author==='Ran'?3:author===VilnaLayout.innerAuthor(page)?1:4
-      const shifted=k===2&&d.printedTosafot
+      const shifted=k===2?d.printedTosafot:k===3?d.printedRan:null
       const i=shifted?shifted.findIndex(c=>c.ref===id):Number(segment)-1
       const j=shifted?0:Number(comment)-1
       const local=result.find(p=>p[0]===k&&p[1]===i&&p[2]===j&&!p[6])
@@ -587,7 +587,7 @@ test('scan corrections retain the boundaries of split commentaries',async()=>{
 })
 
 test('supplemental passages have a source and no competing placement on the sheet',async()=>{
-  for(const ref of ['Arakhin 13b','Gittin 67b','Nazir 15a','Nazir 23a','Nedarim 20a','Shabbat 140b','Bava Metzia 85b','Yevamot 104b']){
+  for(const ref of ['Arakhin 13b','Gittin 67b','Bava Metzia 85b']){
     const {commentary}=JSON.parse(readFileSync('public/texts/'+ref.replaceAll(' ','_')+'.json'))
     const {result}=await alignPage(ref)
     const k=ref.startsWith('Nedarim')?3:2
@@ -687,5 +687,69 @@ test('Niddah Tosafot retain their source IDs at the scan location only',async()=
     assert.equal(after.printedTosafot.filter(c=>c.ref===ref).length,1)
     const parts=(await alignPage(to)).result.filter(p=>p[0]===2)
     assert.equal(parts.filter(p=>after.printedTosafot[p[1]].ref===ref).length,1)
+  }
+})
+
+test('Makkot 9b prints the missing Tosafot between the two indexed glosses',async()=>{
+  const d=JSON.parse(readFileSync('public/texts/Makkot_9b.json'))
+  const additions=JSON.parse(readFileSync('scripts/vilna-transcriptions.json'))[d.ref]
+  assert.deepEqual(d.commentary.filter(c=>c.source==='Vilna scan'),additions)
+  assert.match(additions[0].he,/נשמט אנשמט.*בסכנת מות:/)
+  const {result}=await alignPage(d.ref)
+  assert.deepEqual(result.filter(r=>r[0]===2).map(r=>[r[1]+1,r[3],r[6]||0]),
+    [[8,25,0],[12,65,0],[18,73,0],[19,22,0]])
+})
+
+test('Nazir and Nedarim restore the misplaced comments in print order',async()=>{
+  const read=ref=>JSON.parse(readFileSync('public/texts/'+ref.replaceAll(' ','_')+'.json'))
+  for(const [target,origin,k,expected] of [
+    ['Nazir 13b','Nazir 15a',2,[202,293]],
+    ['Nazir 20b','Nazir 23a',2,[38,70]],
+    ['Nedarim 18b','Nedarim 20a',3,[60,11,42,68,13,30,53]],
+    ['Shabbat 139b','Shabbat 140b',2,[103]]
+  ]){
+    const d=await VilnaLayout.prepare(read(target),read)
+    const parts=k===2?d.printedTosafot:d.printedRan
+    const {result}=await alignPage(target)
+    const matches=result.filter(r=>r[0]===k&&!r[6]&&parts[r[1]].ref.includes(' on '+origin+':'))
+    assert.deepEqual(matches.map(r=>r[3]),expected,target)
+    assert.ok(!readLayout(origin).flow?.[k]?.supplements)
+  }
+  const {result}=await alignPage('Nazir 13a')
+  assert.deepEqual(result.filter(r=>r[0]===2&&r[6]===1).map(r=>r[3]),[24,44,149])
+})
+
+test('corrected boundaries do not print the same source words twice',async()=>{
+  const read=ref=>JSON.parse(readFileSync('public/texts/'+ref.replaceAll(' ','_')+'.json'))
+  const spans=async(ref,k)=>{
+    const {result}=await alignPage(ref)
+    const page=read(ref),parts=[]
+    const sources=new Map()
+    for(const [column,i,j,n,,,delta,lo=0] of result){
+      if(column!==k)continue
+      const name=delta<0?page.prev:delta>0?page.next:ref
+      if(!sources.has(name))sources.set(name,await VilnaLayout.prepare(read(name),read))
+      const source=sources.get(name)
+      const printed=k===2?source.printedTosafot:k===3?source.printedRan:null
+      const id=printed?.[i]?.ref??[name,i,j].join(':')
+      const start=(printed?.[i]?.skip||0)+lo
+      parts.push({id,start,end:start+n})
+    }
+    assert.ok(parts.length,ref)
+    return parts
+  }
+  for(const [k,refs] of [
+    [1,['Arakhin 20a','Eruvin 57b','Kiddushin 67a','Nedarim 63a','Tamid 30b','Yevamot 100b']],
+    [2,['Bava Batra 34a','Beitzah 16a','Keritot 2a','Makkot 9a','Meilah 3a','Meilah 7b','Nazir 13a',
+      'Niddah 19a','Niddah 57b','Shabbat 154a','Yevamot 101a','Yevamot 117b','Yoma 11b',
+      ...'7a 7b 10b 11a 12a 34a 43b 47b 57b 59b 60a 63b 66a 68b 69a 83b 86b'.split(' ').map(s=>'Nedarim '+s)]],
+    [3,['Nedarim 18b']]
+  ]){
+    for(const ref of refs){
+      const left=await spans(ref,k),right=await spans(read(ref).next,k)
+      for(const a of left)for(const b of right){
+        if(a.id===b.id)assert.equal(a.end,b.start,ref+' '+a.id)
+      }
+    }
   }
 })

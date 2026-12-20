@@ -10,7 +10,7 @@ for(const file of readdirSync(dir)){
   if(!file.endsWith('.json'))continue
   const data=JSON.parse(readFileSync(dir+file))
   const d=await VilnaLayout.prepare(data,read)
-  for(const [k,parts] of [[2,d.printedTosafot||d.overflow],[4,d.printedRashbam]]){
+  for(const [k,parts] of [[2,d.printedTosafot||d.overflow],[3,d.printedRan],[4,d.printedRashbam]]){
     if(!parts)continue
     const parse=ref=>{
       const [page,i,j]=ref.split(' on ')[1].split(':')
@@ -20,8 +20,8 @@ for(const file of readdirSync(dir)){
       const size=words(he).length
       mapping.push([d.ref,k,i,0,...parse(ref),skip,Math.min(limit??size,size),size])
     }
-    if(k===2)for(const {ref,he} of d.commentary){
-      if(ref.startsWith('Tosafot on '))original.push([...parse(ref),words(he).length])
+    if(k===2||k===3)for(const {ref,he} of d.commentary){
+      if(ref.startsWith(k===2?'Tosafot on ':'Ran on '))original.push([...parse(ref),words(he).length])
     }
   }
 }

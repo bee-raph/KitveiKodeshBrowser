@@ -122,8 +122,18 @@ globalThis.VilnaLayout=(()=>{
   }
   async function prepare(data,read){
     const target=data.ref
+    if(target==='Nedarim 18b'){
+      // The Ran on the next mishnah is printed before the Gemara on 18b.
+      const later=await read('Nedarim 20a')
+      const printedRan=data.commentary.filter(c=>c.ref.startsWith('Ran on Nedarim 18b:'))
+      const insert=printedRan.findIndex(c=>c.ref.endsWith(':7:1'))
+      const borrowed=later.commentary.filter(c=>/^Ran on Nedarim 20a:[1-4]:/.test(c.ref))
+      if(insert<0||borrowed.length!==7)throw Error('Check Ran on Nedarim 18b')
+      printedRan.splice(insert,0,...borrowed)
+      return {...data,printedRan}
+    }
     const source=Object.keys(destinations).find(ref=>destinations[ref]===target)
-    if(!source&&!transfers.has(target)&&!['Nazir 33a','Sotah 25a','Sotah 25b','Sotah 24a'].includes(target))return data
+    if(!source&&!transfers.has(target)&&!['Shabbat 139b','Nazir 13b','Nazir 20b','Nazir 33a','Sotah 25a','Sotah 25b','Sotah 24a'].includes(target))return data
     const parts=[]
     async function append(ref,select=()=>true,skip=0,limit){
       const d=ref===target?data:await read(ref)
@@ -152,6 +162,21 @@ globalThis.VilnaLayout=(()=>{
       await append('Sotah 24a',s=>s==='4:1',78)
       await append('Sotah 24a',s=>s==='4:2')
       await append(target)
+    }else if(target==='Shabbat 139b'){
+      await append(target)
+      await append('Shabbat 140b',s=>s==='3:1')
+    }else if(target==='Nazir 13b'){
+      // The first three comments finish on 13a. The two comments on
+      // the birth after seventy days are indexed under the sugya on 15a.
+      await append(target,s=>s.startsWith('1:')||s.startsWith('2:'))
+      await append('Nazir 15a',s=>s==='2:1'||s==='2:4')
+      await append(target,s=>!s.startsWith('1:')&&!s.startsWith('2:'))
+    }else if(target==='Nazir 20b'){
+      // 23a:2:2 continues with the same 75 words as 20b:5:1.
+      await append(target,s=>!s.startsWith('5:')&&!s.startsWith('6:'))
+      await append('Nazir 23a',s=>s==='2:1')
+      await append('Nazir 23a',s=>s==='2:2',0,70)
+      await append(target,s=>s.startsWith('5:')||s.startsWith('6:'))
     }else if(target==='Nazir 33a'){
       await append('Nazir 32b',s=>s==='9:2',127)
       await append('Nazir 34a',s=>s==='4:1')
@@ -218,9 +243,12 @@ globalThis.VilnaLayout=(()=>{
         return {i,j:0,words:words(he).map(normalize),bold:split<0?1:words(he.slice(0,split)).length}
       })
     }
-    if(data.printedTosafot)columns[2]=data.printedTosafot.map(({he,skip,limit},i)=>({
-      i,j:0,words:words(he).slice(skip,limit).map(normalize),bold:skip?0:1
-    }))
+    for(const [k,parts] of [[2,data.printedTosafot],[3,data.printedRan]]){
+      if(!parts)continue
+      columns[k]=parts.map(({he,skip,limit},i)=>({
+        i,j:0,words:words(he).slice(skip,limit).map(normalize),bold:skip?0:1
+      }))
+    }
     return columns
   }
 

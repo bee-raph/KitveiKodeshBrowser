@@ -144,7 +144,7 @@ When needed, the reader also loads neighboring text to resolve continuations. Wh
 
 ## Offline texts and links
 
-Two missing Tosafot on Chullin 131b were transcribed from the printed Vilna page. The reader labels them separately and links to the corresponding Gemara on Sefaria. The offline export keeps the [transcription](scripts/vilna-transcriptions.json) with the page.
+Two missing Tosafot on Chullin 131b and one on Makkot 9b were transcribed from the printed Vilna page. The reader labels them separately and links to the corresponding Gemara on Sefaria. The offline export keeps the [transcription](scripts/vilna-transcriptions.json) with the page.
 
 Every amud includes the original segment order, commentary references and links. Cross-page links appear on both pages. Follow them through the study panel. Range links open at their starting location if it is available. The reader falls back to segment numbering for commentaries without an explicit link and includes Rashbam, Ran and Mefaresh where applicable. Sefaria indexes the Tosafot printed on Nazir 33b under earlier passages. The export preserves those references and estimates the continuation from measured line endpoints.
 
@@ -323,7 +323,7 @@ npm start
 
 ## טקסטים וקישורים לשימוש ללא חיבור לרשת
 
-שני דיבורים של תוספות בחולין קלא ע״ב שחסרו במאגר הועתקו מדף וילנא המודפס. היישום מסמן אותם בנפרד ומקשר לקטעי הגמרא המתאימים בספריא. בעת הייצוא לשימוש מקומי נשמר [התעתיק](scripts/vilna-transcriptions.json) עם נתוני העמוד.
+שני דיבורים של תוספות בחולין קלא ע״ב ודיבור אחד במכות ט ע״ב שחסרו במאגר הועתקו מדף וילנא המודפס. היישום מסמן אותם בנפרד ומקשר לקטעי הגמרא המתאימים בספריא. בעת הייצוא לשימוש מקומי נשמר [התעתיק](scripts/vilna-transcriptions.json) עם נתוני העמוד.
 
 בכל עמוד נשמרים סדר הקטעים המקורי, מראי המקומות של הפירושים והקישורים. קישורים בין עמודים מופיעים בשני העמודים ואפשר לעבור ביניהם דרך חלונית הלימוד. קישור לטווח נפתח בתחילת הטווח כשהיא זמינה. כאשר אין קישור מפורש לפירוש, היישום נעזר במספור הקטעים. במקומות המתאימים נכללים גם רשב״ם, ר״ן והמפרש. בספריא, התוספות הנדפסים בנזיר לג ע״ב משויכים לקטעים מוקדמים יותר. תהליך הייצוא שומר את ההפניות המקוריות ומעריך היכן נמשך הטקסט לפי קצות השורות שנמדדו.
 

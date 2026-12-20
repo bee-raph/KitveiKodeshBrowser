@@ -631,23 +631,26 @@ function render(d,coords,adjacent,margins,flow){
   d.overflow?.forEach(({ref,he},i)=>add(2,i,0,he,ref))
   const seen=new Set()
   d.printedRashbam?.forEach(({he,ref},i)=>add(4,i,0,he,ref))
-  d.printedTosafot?.forEach(({he,ref,skip,limit},i)=>{
-    add(2,i,0,words(he).slice(skip,limit).join(' '),ref)
-    seen.add(ref)
-  })
+  const printed=(page,k)=>k===2?page.printedTosafot:k===3?page.printedRan:null
+  for(const k of [2,3]){
+    printed(d,k)?.forEach(({he,ref,skip,limit},i)=>{
+      add(k,i,0,words(he).slice(skip,limit).join(' '),ref)
+      seen.add(ref)
+    })
+  }
   for(const c of d.commentary){
     if(seen.has(c.ref)||typeof c.he!=='string')continue
     const k=c.ref.startsWith(author+' on '+name+':')?1:c.ref.startsWith('Tosafot on '+name+':')?2:name.startsWith('Nedarim ')&&c.ref.startsWith('Ran on '+name+':')?3:(author==='Rashbam'&&c.ref.startsWith('Rashi on '+name+':')||c.ref.startsWith('Rabbeinu Gershom on '+name+':')||c.ref.startsWith('Ktav Yad Rashi on '+name+':'))?4:5
     const suffix=c.ref.match(/:(\d+):(\d+)$/)
     if(!k||!suffix)continue
     seen.add(c.ref)
-    add(k,+suffix[1]-1,+suffix[2]-1,c.he,c.ref,null,k===2&&!!d.printedTosafot)
+    add(k,+suffix[1]-1,+suffix[2]-1,c.he,c.ref,null,!!printed(d,k))
   }
   for(const extra of coords.filter(x=>x[6])){
     const [k,i,j]=extra, neighbor=adjacent[extra[6]]
     if(!neighbor)continue
-    if(k===2&&neighbor.printedTosafot){
-      const c=neighbor.printedTosafot[i]
+    if(printed(neighbor,k)){
+      const c=printed(neighbor,k)[i]
       if(c)add(k,i,j,words(c.he).slice(c.skip,c.limit).join(' '),c.ref,extra)
       continue
     }

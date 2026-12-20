@@ -127,7 +127,10 @@ for(const [book,,start,end] of shassCatalog){
     const commentary=chapters.flatMap(([title,chapter])=>comments(title,i,chapter))
     if(extra&&(book==='Makkot'||manuscriptPages.has(ref)))commentary.push(...comments(supplement,i,extra))
     if(transcriptions[ref]){
-      if(commentary.some(c=>c.ref.startsWith('Tosafot on ')))
+      // Makkot 9b has three indexed comments surrounding a gap in the print order.
+      const known=ref==='Makkot 9b'?['8:1','18:1','19:1']:[]
+      const indexed=commentary.filter(c=>c.ref.startsWith('Tosafot on '))
+      if(indexed.length!==known.length||indexed.some(c=>!known.includes(c.ref.split(':').slice(1).join(':'))))
         throw Error('Check the Vilna transcription against newly available Tosafot on '+ref)
       commentary.push(...transcriptions[ref])
     }
