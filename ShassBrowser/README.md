@@ -71,6 +71,10 @@ For direct use from disk, open `public/index.html` in a browser that supports fo
 
 ## Study a page
 
+Choose **דף יומי** to open today’s first side, or use the calendar icon to choose a date from September 11, 1923 onward. The calculation uses the local civil date and works offline. Shekalim, Kinnim and Middot are outside this edition. The calendar identifies those dates and offers the next available daf.
+
+![Daf Yomi date selector](docs/screenshots/daf-yomi.png)
+
 Select a tractate, daf and amud. Copy the page URL to share your place.
 
 | Action | Result |
@@ -247,6 +251,8 @@ npm start
 לפתיחה ישירות מהדיסק, פתחו את `public/index.html` בדפדפן התומך בבחירת תיקיות. כשתתבקשו לבחור תיקייה, בחרו את תיקיית `public` כולה. היישום יקרא ממנה את קובצי ה־JSON באופן מקומי. בגרסה המתארחת בשרת הקבצים נטענים אוטומטית.
 
 ## לימוד בעמוד
+
+לחצו על **דף יומי** כדי לפתוח את עמוד א׳ של היום או על סמל הלוח לבחירת תאריך אחר. החישוב מבוסס על התאריך המקומי ופועל גם ללא חיבור לרשת. במסכתות שקלים, קינים ומידות שאינן כלולות במהדורה זו, הלוח מציע את הדף הזמין הבא.
 
 בחרו מסכת, דף ועמוד. כדי לשתף את מקום הלימוד, העתיקו את כתובת העמוד מהדפדפן.
 

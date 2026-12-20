@@ -1,6 +1,12 @@
 {
   "ref": "Keritot 17a",
   "width": 620.280029296875,
+  "cue": {
+    "left": 151.66666666666666,
+    "centerY": 603.3333333333334,
+    "width": 8,
+    "bottom": 607.3333333333334
+  },
   "lines": [
     {
       "left": 205,
@@ -1682,15 +1688,22 @@
     },
     {
       "left": 139,
-      "right": 186.33333333333334,
-      "centerY": 594.8333333333334,
-      "height": 9,
-      "role": "tosafot",
-      "confidence": 0.4045634920634921,
-      "firstKey": null,
-      "lastKey": "a89356a5d302a984a6c30f4e",
+      "right": 399,
+      "centerY": 594.6666666666666,
+      "height": 10,
+      "role": "gemara",
+      "confidence": 0.4756696428571429,
+      "firstKey": "f60d3b711f9786af943c06de",
+      "lastKey": "c047889d9d7474a9fd3f1372",
       "sources": [
-        510
+        507,
+        508,
+        517
+      ],
+      "extraKeys": [
+        "a7a34d0b4f0de46751bdbbbf",
+        "89e29be04165171eb2c9371d",
+        "7765a6545ef5c1b213298ce5"
       ]
     },
     {
@@ -1703,19 +1716,6 @@
       "firstKey": null,
       "lastKey": null,
       "sources": []
-    },
-    {
-      "left": 151.66666666666666,
-      "right": 159.66666666666666,
-      "centerY": 603.3333333333334,
-      "height": 8,
-      "role": "tosafot",
-      "confidence": 0.581483134920635,
-      "firstKey": "783bd628c418459c3afbe084",
-      "lastKey": "783bd628c418459c3afbe084",
-      "sources": [
-        521
-      ]
     },
     {
       "left": 411.3333333333333,
@@ -1735,7 +1735,7 @@
       "right": 400.3333333333333,
       "centerY": 620.3333333333333,
       "height": 8.666666666666629,
-      "role": "gemara",
+      "role": "tosafot",
       "confidence": 0.5242212301587302,
       "firstKey": null,
       "lastKey": null,

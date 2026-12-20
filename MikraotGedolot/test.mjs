@@ -174,3 +174,32 @@ test("the four full editions align with all 929 chapters and leave page ranges u
   assert.match(json("texts/tr-5-20")[101][35], /Bécer/);
   assert.match(json("texts/tr-5-20")[101][36], /Kedémot/);
 });
+
+import { weekly } from "./public/weekly.js";
+test("weekly calendar includes Saturday and distinguishes regional readings", () => {
+  for (const [date, il, abroad] of [
+    ["2022-04-23", 28, 92],
+    ["2022-04-24", 29, 28],
+    ["2023-10-07", 87, 86],
+    ["2026-05-23", 34, 94],
+    ["2026-12-20", 11, 11],
+  ]) {
+    const result = weekly(Date.parse(date));
+    assert.equal(result.israel.index, il);
+    assert.equal(result.diaspora.index, abroad);
+    assert.equal(new Date(result.saturday).getUTCDay(), 6);
+  }
+});
+test("every weekly calendar link resolves to a Torah passage", async () => {
+  const { readingAt } = await import("./public/readings.js");
+  const data = json("readings");
+  const codes = new Set();
+  for (let d = Date.UTC(1900, 0, 1); d < Date.UTC(2201, 0, 1); d += 604800000) {
+    const { israel, diaspora } = weekly(d);
+    for (const { index, variant } of [israel, diaspora]) {
+      codes.add(index);
+      assert.ok(readingAt(data, "torah", index, 0, variant));
+    }
+  }
+  for (let i = 54; i <= 60; i++) assert.ok(codes.has(i));
+});

@@ -519,3 +519,82 @@ test('the left column on Yevamot 68a and Zevachim 94a continues the preceding To
     assert.ok(result.filter(p=>p[0]===1).every(p=>p[5].every(([x])=>x>300)),ref)
   }
 })
+
+test('Kiddushin 19b ends Rashi before Tosafot spans both margins',async()=>{
+  const ref='Kiddushin 19b'
+  const {result}=await alignPage(ref)
+  const cues=VilnaLayout.catchwords(readLayout(ref),result)
+  const parts=k=>result.filter(p=>p[0]===k)
+  const chunks=k=>parts(k).flatMap(p=>p[5])
+  assert.deepEqual([1,2].map(k=>parts(k).reduce((n,p)=>n+p[3],0)),[402,457])
+  assert.ok(chunks(1).every(c=>c[1]<cues[1][1]))
+  const footer=chunks(2).filter(c=>c[1]>cues[1][1]+5)
+  assert.deepEqual([...new Set(footer.map(c=>Math.round(c[1])))],[704,714])
+  assert.ok(footer.every(c=>c[1]<cues[2][1]))
+  assert.ok(footer.some(([x,,w])=>x<115&&x+w>500))
+  assert.equal(parts(2).at(-1)[5][0][4],0)
+  assert.equal(Math.round(parts(2).at(-1)[5][0][1]),714)
+})
+
+test('the next Mishnah starts below the Hadran across the catalog',async()=>{
+  let checked=0
+  for(const file of readdirSync('public/texts')){
+    const {ref,he}=JSON.parse(readFileSync('public/texts/'+file))
+    const headings=he.flatMap((s,i)=>i+1<he.length&&/^הדרן עלי?ך /.test(
+      s.replace(/<[^>]*>/g,'').replace(/[^א-ת ]/g,'').trim())?[i]:[])
+    if(!headings.length)continue
+    const main=(await alignPage(ref)).result.filter(p=>p[0]===0)
+    for(const i of headings){
+      const line=main.find(p=>p[1]===i)[5]
+      const next=main.find(p=>p[1]>i)
+      assert.equal(line.length,1,ref)
+      assert.ok(next[5][0][1]>line[0][1],ref)
+      assert.ok(main.every(p=>p[1]===i||p[5].every(c=>c[1]!==line[0][1])),ref)
+      checked++
+    }
+  }
+  assert.ok(checked>=215)
+})
+
+test('Kiddushin 19a restores the top left and keeps duplicate glosses off the page',async()=>{
+  const ref='Kiddushin 19a'
+  const {result}=await alignPage(ref)
+  const parts=k=>result.filter(p=>p[0]===k)
+  const tosafot=parts(2),rashi=parts(1)
+  assert.deepEqual(tosafot.map(p=>[p[1],p[2]]),[[1,0],[3,0],[5,0],[6,1],[12,0],[14,0]])
+  assert.equal(tosafot.reduce((n,p)=>n+p[3],0),692)
+  assert.deepEqual(tosafot[0][5].slice(0,4).map(c=>Math.round(c[1])),[52,62,73,83])
+  assert.equal(tosafot[0][5][0][5],10)
+  const prev=(await alignPage('Kiddushin 18b')).result.filter(p=>p[0]===1).at(-1)
+  assert.equal(prev[8],2)
+  assert.equal(rashi[0][7],prev[8])
+  const cues=VilnaLayout.catchwords(readLayout(ref),result)
+  for(const k of [0,1,2])assert.ok(parts(k).every(p=>p[5].every(c=>c[1]<cues[k][1])),ref)
+  assert.ok(tosafot.at(-1)[5].at(-1)[2]>400)
+})
+
+test('scan corrections retain the boundaries of split commentaries',async()=>{
+  for(const [ref,k,expected] of [
+    ['Berakhot 8b',2,[[29,0,51,-1,13,64]]],
+    ['Megillah 17a',2,[[8,0,4],[0,0,39,1,0,39]]],
+    ['Megillah 17b',2,[[3,0,54]]],
+    ['Nedarim 6a',2,[[3,1,34,-1,381,415],[4,0,15,-1,0,15],[7,0,102,-1,0,102]]],
+    ['Zevachim 41a',1,[[0,0,89],[10,1,21,-1,0,21]]],
+  ]){
+    const parts=(await alignPage(ref)).result.filter(p=>p[0]===k)
+    assert.deepEqual(parts.slice(0,expected.length).map(([,i,j,n,,, ...span])=>[i,j,n,...span]),expected,ref)
+  }
+})
+
+test('supplemental passages have a source and no competing placement on the sheet',async()=>{
+  for(const ref of ['Arakhin 13b','Gittin 67b','Nazir 15a','Nazir 23a','Nedarim 20a','Shabbat 140b']){
+    const {commentary}=JSON.parse(readFileSync('public/texts/'+ref.replaceAll(' ','_')+'.json'))
+    const {result}=await alignPage(ref)
+    const k=ref.startsWith('Nedarim')?3:2
+    for(const id of readLayout(ref).flow[k].supplements){
+      const [,i,j]=id.split(':')
+      assert.ok(commentary.find(c=>c.ref===id)?.he,id)
+      assert.ok(!result.some(p=>p[0]===k&&p[1]===i-1&&p[2]===j-1&&!p[6]),id)
+    }
+  }
+})

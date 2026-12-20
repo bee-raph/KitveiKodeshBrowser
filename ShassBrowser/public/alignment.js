@@ -690,6 +690,47 @@ globalThis.VilnaLayout=(()=>{
     })
   }
 
+  function isHadran(words){
+    return words.length>=2&&clean(words[0])==='הדרן'&&/^עלי?ך$/.test(clean(words[1]))
+  }
+
+  // A chapter ending occupies a line of its own even when the scan lacks
+  // an endpoint for מתני׳. Keep the other matched line breaks intact.
+  function separateChapters(column,rows,cuts){
+    let end=0
+    for(const part of column){
+      const start=end
+      end+=part.words.length
+      if(!isHadran(part.words)||end===cuts.at(-1))continue
+      const first=lowerBound(cuts,start+1)-1,last=lowerBound(cuts,end)-1
+      if(cuts[first]===start&&cuts[first+1]===end)continue
+      // Some scans omit the centered heading between two normal lines.
+      // Restore it in the blank space without taking a line from either side.
+      let inserted=false
+      for(let i=Math.max(1,first);i<=Math.min(last+1,rows.length-1);i++){
+        const a=rows[i-1],b=rows[i]
+        if(b.y-a.y<2.6*Math.max(a.h,b.h)||cuts[i-1]>=start||cuts[i+1]<=end)continue
+        const center=(b.l+b.r)/2
+        const half=Math.min(span(b)/2,part.words.join(' ').length*b.h*.28)
+        rows.splice(i,0,{l:center-half,r:center+half,y:(a.y+b.y)/2,h:b.h})
+        cuts.splice(i,1,start,end)
+        inserted=true
+        break
+      }
+      if(inserted)continue
+      // If the heading straddles two lines, prefer the one separated
+      // from the next chapter by the larger vertical gap.
+      let index=first
+      for(let i=first+1;i<=last&&i+1<rows.length;i++){
+        if(rows[i+1].y-rows[i].y>rows[index+1].y-rows[index].y)index=i
+      }
+      if(index>0&&cuts[index-1]<start&&cuts[index+2]>end){
+        cuts[index]=start
+        cuts[index+1]=end
+      }
+    }
+  }
+
   async function align(page,columns,neighbor=async()=>[]){
     const cache=new Map()
     function hash(word){
@@ -855,6 +896,10 @@ globalThis.VilnaLayout=(()=>{
         cuts=frame?[0,...path.map(n=>n+1)]:path
         matched=hits(rows,words,cuts,hash)
       }
+      if(!k){
+        separateChapters(column,rows,cuts)
+        matched=hits(rows,words,cuts,hash)
+      }
       const adv=offsets(words),size=rounded(median(rows.map(r=>r.h))*(k?1.15:1.12))
       const {confirmed,visual}=evidence(rows,words,cuts,hash)
       stats.push([k,rows.length,matched,words.length,visual,confirmed])
@@ -907,5 +952,5 @@ globalThis.VilnaLayout=(()=>{
     }
     return result
   }
-  return {prepare,printedOn,destinations,innerAuthor,fromJSON,align,sections,catchwords,firstPrinted,breaks,slots,separateSlots,identify,approximate}
+  return {isHadran,prepare,printedOn,destinations,innerAuthor,fromJSON,align,sections,catchwords,firstPrinted,breaks,slots,separateSlots,identify,approximate}
 })()

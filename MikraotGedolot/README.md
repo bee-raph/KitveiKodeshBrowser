@@ -21,6 +21,10 @@ All four translations under תרגומי המקרא start disabled and follow th
 
 ## Weekly and special readings and fonts
 
+Select **השבוע** for the upcoming Shabbat, including today if it is Saturday. Choose **ארץ ישראל** or **חוץ לארץ**. Both choices are shown even when the readings coincide. The date picker covers 1900–2200. The offline table includes combined portions and festival readings. To regenerate it, install `@hebcal/core@6.17.1` for development and run `node make-calendar.mjs`.
+
+![Different readings in Israel and the diaspora](docs/weekly.png)
+
 The פרשה and הפטרה menus include all 54 individual portions and seven combinations. Choose אשכנז, עדות המזרח, חב״ד, תימן, איטליה, בבל, תוניס or רומניא for the haftarah. See [reading sources and coverage](READINGS.md) for partial lists and local variants. עדות המזרח uses Hebcal’s general Sephardi readings. Individual communities may differ. The reader remembers the custom, initially Ashkenazi. The reading bar lists each segment in order. Choose a reference to jump to it, or use the arrows to move within the reading. The לפרשה and להפטרה buttons switch between the two. To leave this mode, use × or the original book and chapter selectors. A spread clipped to a reading boundary shares the note for the original spread.
 
 Both menus include שבתות מיוחדות, ימים טובים ומועדים and תלת דפורענותא ושבע דנחמתא. Select the occasion manually. When the Torah reading varies, choose the portion, date or location in the dialog. For a special maftir alongside a variable weekly portion, the מפטיר entry opens the additional reading directly. Use the regular פרשה list for the main portion. Choose the individual references to switch scrolls or move to the maftir. The choice is preserved when switching to the haftarah and back.

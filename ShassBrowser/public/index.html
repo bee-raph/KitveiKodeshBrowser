@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <title>ש״ס · צורת הדף</title>
-<link rel="stylesheet" href="reader.css?v=17">
+<link rel="stylesheet" href="reader.css?v=18">
 <header>
 <div class="brand"><img src="icon.svg" width="38" height="38" alt="" />ש״ס</div>
 <div class="group navigation"><button id="prev" aria-label="העמוד הקודם">‹</button><select aria-label="מסכת" id="tractate"></select><select aria-label="דף" id="daf"></select><select aria-label="עמוד" id="amud"></select><button id="next" aria-label="העמוד הבא">›</button></div>
+<div class="group yomi"><button id="todayDaf">דף יומי</button><button id="pickDaf" aria-label="לוח הדף היומי" title="לוח הדף היומי" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 1v6M14 1v6M2 9h16M6 13h3"/></svg></button></div>
 <div class="group zoom"><button id="panelToggle" aria-expanded="true" aria-controls="studyPanel" title="הסתרת חלונית הפירושים" aria-label="הסתרת חלונית הפירושים"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M9 4v16M17 9l-3 3 3 3"/></svg></button><button id="exportPage" title="שמירה כקובץ PDF או הדפסה" aria-label="שמירה כקובץ PDF או הדפסה">PDF</button><button id="minus" aria-label="הקטנה">−</button><button id="fit" title="התאמה לרוחב המסך">100%</button><button id="plus" aria-label="הגדלה">+</button></div>
 </header>
 <main>
@@ -53,6 +54,13 @@
 </div>
 
 <script src="catalog.js"></script>
+<script src="daf-yomi.js"></script>
+<dialog id="yomi" aria-labelledby="yomiTitle">
+  <div class="sidehead"><h2 id="yomiTitle">לוח הדף היומי</h2><button aria-label="סגירה">×</button></div>
+  <input type="date" id="yomiDate" aria-label="תאריך" min="1923-09-11">
+  <button id="yomiReset">היום</button>
+  <div id="yomiResult" aria-live="polite"></div>
+</dialog>
 <script src="blake.js"></script>
 <script src="alignment.js"></script>
 <script src="static.js"></script>
@@ -60,5 +68,5 @@
 <div role="status" id="copied" hidden></div>
 <script src="notes.js"></script>
 <script src="margins.js?v=2"></script>
-<script src="reader.js?v=16"></script>
+<script src="reader.js?v=17"></script>
 </html>

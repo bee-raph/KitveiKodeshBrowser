@@ -82,7 +82,30 @@ function measurePage({id,ref,width,height}){
   const opening=frame.get(id)
   const rows=printed.all(id)
   if(!rows.length||rows.some((r,i)=>r.seq!==i||!Object.hasOwn(roles,r.role)))throw Error('Incomplete '+ref)
+  if(ref==='Kiddushin 19a'){
+    // The first Tosafot baseline was joined to a marginal note. Below
+    // Rashi the Gemara widens, then Tosafot takes the entire footer.
+    for(const row of rows){
+      if(row.seq===6)Object.assign(row,{x0:112,role:'tosafot',first_key:null,last_key:null})
+      if(row.seq===213)row.role='other'
+      if(row.seq===214)Object.assign(row,{x0:413,last_key:null})
+      if(row.seq===227)row.role='gemara'
+      if(row.y0>573&&row.x0>105&&row.x1<525)row.role='tosafot'
+    }
+  }
+  // The opening Mishnah is one wide line below the Hadran. The
+  // smaller line below it is a commentary, not the Mishnah.
+  if(ref==='Keritot 17a'){
+    Object.assign(rows[301],{role:'gemara',x0:139,last_key:null})
+    rows[303].role='other'
+    rows[315].role='tosafot'
+  }
   const cue=findCue(rows,width)
+  // Rashi ends at לקרובים. The last two lines of Tosafot continue
+  // across the gutter below that catchword, ending above שאינו.
+  if(ref==='Kiddushin 19b'){
+    for(const row of rows)if(row.y0>697)row.role='tosafot'
+  }
   const sideCues=findSideCues(rows,cue)
   const sources=rows.map(()=>[])
   for(const f of links.all(id))sources[f.printed_seq].push(f)
@@ -116,9 +139,31 @@ function measurePage({id,ref,width,height}){
       ...(keys.size?{extraKeys:[...keys]}:{})
     })
   }
+  if(ref==='Kiddushin 19a'){
+    // Join the split Rashi ending so the indented וכי is recognized
+    // as a catchword. The last Tosafot line spans the whole page.
+    const footer=lines.find(r=>r.sources.includes(351)&&r.left<200)
+    const right=lines.find(r=>r.sources.includes(351)&&r.left>400)
+    footer.right=right.right
+    footer.firstKey=right.firstKey
+    lines.splice(lines.indexOf(right),1)
+  }
+  if(ref==='Makkot 7a'){
+    // The extracted box covers only the middle of הדרן עלך כיצד העדים.
+    const heading=lines.find(r=>r.role==='gemara'&&Math.abs(r.centerY-565)<2)
+    Object.assign(heading,{left:326,right:437,firstKey:null,lastKey:null})
+  }
   // These fragments share the Gemara baseline below the Rashi catchword.
   if(ref==='Berakhot 40a')for(const line of lines){
     if(line.sources.some(id=>[428,433,498,503].includes(id)))line.role='gemara'
+  }
+  if(ref==='Kiddushin 19b'){
+    // Join the fragments before margin voting can split this baseline.
+    const band=lines.filter(r=>r.centerY>700&&r.centerY<707)
+    const left=band.find(r=>r.sources.includes(343))
+    const right=band.reduce((a,b)=>a.right>b.right?a:b)
+    Object.assign(left,{right:right.right,firstKey:right.firstKey})
+    for(const r of band)if(r!==left)lines.splice(lines.indexOf(r),1)
   }
   if(!lines.length)throw Error('Empty '+ref)
   lines.push(...supplement)

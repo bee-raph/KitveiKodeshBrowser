@@ -16,6 +16,21 @@ Study the Hebrew Bible in Mikraot Gedolot or the complete Babylonian Talmud in t
 
 </div>
 
+## Offline calendars · לוחות לימוד
+
+[Illustrated help](https://bee-raph.github.io/KitveiKodeshBrowser/help/) · [מדריך מצולם](https://bee-raph.github.io/KitveiKodeshBrowser/he/help/)
+
+| Weekly Torah reading · פרשת השבוע | Daf Yomi · הדף היומי |
+| --- | --- |
+| Choose **השבוע** and select **ארץ ישראל** or **חוץ לארץ**. Pick a date to see that week’s Shabbat reading, including festivals and combined portions. | Choose **דף יומי** to open today’s amud aleph. The calendar button opens a different date. For Shekalim, Kinnim and Middot, the reader shows the assignment and offers the next available daf. |
+| [![Israel and diaspora readings on April 30, 2022](MikraotGedolot/docs/weekly.png)](MikraotGedolot/docs/weekly.png) | [![Daf Yomi calendar showing Berakhot 2](ShassBrowser/docs/screenshots/daf-yomi.png)](ShassBrowser/docs/screenshots/daf-yomi.png) |
+
+<div dir="rtl">
+
+במקראות גדולות לחצו על **השבוע** ובחרו בארץ ישראל או בחוץ לארץ. בש״ס לחצו על **דף יומי** ללימוד של היום או על סמל הלוח לבחירת תאריך אחר. שני הלוחות פועלים במחשב גם ללא חיבור לאינטרנט.
+
+</div>
+
 ## Downloads · הורדות
 
 | Reader | macOS · Apple Silicon and Intel | Windows · x64 |

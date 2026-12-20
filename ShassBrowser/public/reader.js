@@ -67,6 +67,7 @@ $('#vowels').onchange=()=>{
   for(const r of entries)for(const el of r.elements){
     for(const word of el.children)word.textContent=display(word.classList.contains('section-marker') ? r.marker : r.text[+word.dataset.n])
   }
+  for(const r of entries)if(r.supplement)r.supplement.textContent=display(r.text.join(' '))
   for(const cue of sheet.querySelectorAll('.catchword'))cue.textContent=display(cue.dataset.word)
   choose(selected)
   size()
@@ -170,7 +171,7 @@ function choose(item){
   }
   for(const r of item?family:missing){
     const box=node('div','entry '+r.type)
-    box.append(node('div','label',r.label+(r.partial?' · פירוש מלא':r.elements.length?'':' · בחלונית בלבד')))
+    box.append(node('div','label',r.label+(r.partial?' · פירוש מלא':r.elements.length?'':r.supplement?' · בסוף העמוד':' · בחלונית בלבד')))
     const excerpt=node('div','excerpt',display((r.marker ? r.marker+' ' : '')+r.text.join(' ')))
     excerpt.dir='rtl'
     excerpt.lang='he'
@@ -222,6 +223,15 @@ function fragment(r,chunk){
 // keeps every original cut that still fits and moves only whole words.
 function balanceColumn(lines,scale,w,bottom){
   lines.sort((a,b)=>a[0].chunk[7]-b[0].chunk[7])
+  // Reflow each chapter independently. Otherwise the width pass can
+  // pull the next Mishnah back into a correctly aligned Hadran.
+  if(!lines[0][0].entry.k){
+    const heading=lines.findIndex(row=>VilnaLayout.isHadran(row[0].entry.text))
+    if(heading>=0){
+      if(heading)bottom=balanceColumn(lines.slice(0,heading),scale,w,bottom)
+      return heading+1<lines.length?balanceColumn(lines.slice(heading+1),scale,w,bottom):bottom
+    }
+  }
   const words=[],slots=[]
   const unit=parseFloat(lines[0][0].style.fontSize)
   const gap=unit*.25
@@ -523,7 +533,24 @@ function size(){
     el.classList.toggle('picked',highlight.checked&&r===selected)
   }
 }
-function render(d,coords,adjacent,margins){
+// Keep source passages with no verified print position outside the scan coordinates.
+function renderSupplements(flow){
+  paper.querySelector('.supplements')?.remove()
+  const refs=new Set(Object.values(flow||{}).flatMap(f=>f.supplements||[]))
+  if(!refs.size)return
+  const section=node('section','supplements')
+  section.append(node('h2','','קטעים נוספים מנוסח המקור'))
+  for(const r of entries){
+    if(!refs.has(r.ref)||r.elements.length)continue
+    const excerpt=node('p',r.type,display(r.text.join(' ')))
+    r.supplement=excerpt
+    const link=node('button','',r.label)
+    link.onclick=()=>choose(r)
+    section.append(link,excerpt)
+  }
+  if(section.childElementCount>1)paper.append(section)
+}
+function render(d,coords,adjacent,margins,flow){
   const name=d.ref
   const author=VilnaLayout.innerAuthor(name)
   pageLinks=d.links
@@ -619,6 +646,7 @@ function render(d,coords,adjacent,margins){
     if(c)add(k,i,j,c.he,ref,extra)
   }
   entries.sort((a,b)=>a.k-b.k||a.i-b.i||a.j-b.j)
+  renderSupplements(flow)
   markGemaraTransitions()
   const rows=entries.flatMap(r=>r.elements.map(e=>e.chunk))
   if(!rows.length)throw Error('Text edition does not match this layout')
@@ -907,7 +935,7 @@ async function load(){
     const [coords,adjacent]=await positionPage(page,d,signal)
     if(!signal.aborted){
       const mask=liftPage(name)
-      render(d,coords,adjacent,margins)
+      render(d,coords,adjacent,margins,page?.flow)
       paper.inert=false
       animatePage(name,mask)
       previewReady=addCatchwords(d,coords.cues,adjacent[1],signal)
@@ -971,7 +999,7 @@ for(const [id,step] of [['minus',-.25],['fit',0],['plus',.25]])$('#'+id).onclick
 }
 $('#clear').onclick=()=>choose(null)
 document.onkeydown=e=>{
-  if(e.target.isContentEditable||$('#reading').open)return
+  if(e.target.isContentEditable||$('#reading').open||$('#yomi').open)return
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='c'&&selected&&!getSelection().toString()){
     e.preventDefault()
     copyText(display(selected.text.join(' ')))
@@ -1144,4 +1172,39 @@ $('#exportPage').onclick=async()=>{
     if(window.desktopPDF)clearPrintCopy()
     control.disabled=false
   }
+}
+
+function todayUTC(){
+  const now=new Date()
+  return Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())
+}
+const yomiDialog=$('#yomi'),yomiDate=$('#yomiDate')
+function yomiLabel(item){return item.label+' '+hebrew(item.daf)}
+function showYomi(){
+  const output=$('#yomiResult')
+  output.replaceChildren()
+  let day=yomiDate.valueAsNumber,item=dafYomi(day)
+  if(!item){
+    output.textContent='יש לבחור תאריך החל מ־11.9.1923'
+    return
+  }
+  let label=yomiLabel(item)
+  if(!titles[item.ref]){
+    output.append(node('p','',label+' · המסכת אינה כלולה במהדורה זו'))
+    do{day+=86400000;item=dafYomi(day)}while(!titles[item.ref])
+    label='הדף הזמין הבא · '+yomiLabel(item)+' · '+new Date(day).toLocaleDateString('he-IL',{timeZone:'UTC'})
+  }
+  const open=node('button','',label+' ←')
+  open.onclick=()=>{yomiDialog.close();setPage(item.ref)}
+  output.append(open)
+}
+function resetYomi(){yomiDate.valueAsNumber=todayUTC();showYomi()}
+$('#pickDaf').onclick=()=>{resetYomi();yomiDialog.showModal()}
+$('#yomi button').onclick=()=>yomiDialog.close()
+$('#yomiReset').onclick=resetYomi
+yomiDate.oninput=showYomi
+$('#todayDaf').onclick=()=>{
+  const item=dafYomi(todayUTC())
+  if(item&&titles[item.ref])setPage(item.ref)
+  else $('#pickDaf').click()
 }

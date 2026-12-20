@@ -7,6 +7,12 @@
   <link rel="icon" type="image/svg+xml" href="icon.svg">
   <title>מקראות גדולות</title
   ><link rel="stylesheet" href="reader.css" />
+  <dialog id="weekDialog" aria-labelledby="weekTitle">
+    <form method="dialog"><h2 id="weekTitle">פרשת השבוע</h2><button aria-label="סגירה">×</button></form>
+    <input id="weekDate" type="date" aria-label="תאריך בשבוע" min="1900-01-01" max="2200-12-31">
+    <button id="weekReset">השבוע</button>
+    <div id="weekChoices" aria-live="polite"></div>
+  </dialog>
   <header>
     <nav>
       <button id="settings">☰ הגדרות</button><button id="print">PDF</button>
@@ -19,6 +25,7 @@
       ><button id="next" title="כפולה הבאה">←</button>
     </nav>
     <nav id="weekly" aria-label="קריאות השבוע">
+      <button id="thisWeek" aria-haspopup="dialog" title="לוח פרשת השבוע">השבוע</button>
       <select id="parasha" aria-label="פרשה"></select>
       <select id="haftara" aria-label="הפטרה"></select>
       <select id="custom" aria-label="מנהג ההפטרה" title="מנהג ההפטרה">
@@ -100,7 +107,7 @@
     <details>
       <summary>פרשות והפטרות</summary>
       <p>
-        בתפריטי פרשה והפטרה בוחרים ידנית שבת מיוחדת, חג או פרשה לפי המנהג.
+        לחצו על השבוע ובחרו בארץ ישראל או בחוץ לארץ לפי התאריך. בתפריטי פרשה והפטרה בוחרים גם שבת מיוחדת, חג או פרשה לפי המנהג.
         הקריאה אינה מתחלפת אוטומטית לפי התאריך. עדות המזרח מציין את המנהג הספרדי
         במאגר Hebcal. מקורות נוספים הם מקרא על פי המסורה (תימן ואיטליה), עלוני
         קהל יוסף בלוס אנג׳לס (בבל), לוח קהילת תוניס לשנת תשפ״ה (CFJT) וטבלת

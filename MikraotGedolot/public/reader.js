@@ -1,3 +1,4 @@
+import { weekly } from "./weekly.js";
 import { readingAt, readingLimits, adjacent, contains } from "./readings.js";
 import { turnPage, cancelTurn } from "./turn.js";
 import { layout } from "./flow.js";
@@ -1077,6 +1078,7 @@ document.addEventListener("click", () => {
 });
 document.addEventListener("keydown", (e) => {
   if (
+    $("weekDialog").open ||
     $("chooseReading").open ||
     $("panel").open ||
     e.target.closest("select,input,.editor") ||
@@ -1137,3 +1139,42 @@ function start() {
 style();
 window.onhashchange = start;
 await start();
+
+const weekDate = $("weekDate"), weekDialog = $("weekDialog");
+function showWeek() {
+  const result = weekly(weekDate.valueAsNumber);
+  const choices = $("weekChoices");
+  choices.replaceChildren();
+  if (!result) {
+    choices.textContent = "יש לבחור תאריך בין השנים 1900–2200";
+    return;
+  }
+  const date = new Date(result.saturday);
+  choices.append(el("p", date.toLocaleDateString("he-IL", {
+    dateStyle: "full", timeZone: "UTC",
+  })));
+  for (const [region, { index, variant }] of [
+    ["ארץ ישראל", result.israel],
+    ["חוץ לארץ", result.diaspora],
+  ]) {
+    const button = el("button");
+    const name = index === 87 ? "שמחת תורה" : readings[index].name;
+    button.append(el("span", region), el("b", name + " ←"));
+    button.onclick = () => {
+      weekDialog.close();
+      chooseReading("torah", index, variant);
+    };
+    choices.append(button);
+  }
+}
+function resetWeek() {
+  const now = new Date();
+  weekDate.valueAsNumber = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  showWeek();
+}
+$("thisWeek").onclick = () => {
+  resetWeek();
+  weekDialog.showModal();
+};
+$("weekReset").onclick = resetWeek;
+weekDate.oninput = showWeek;

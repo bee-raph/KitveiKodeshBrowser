@@ -219,3 +219,15 @@ body{background:var(--desk)}
 .noHighlight .line:hover,.noHighlight .line:focus-visible,.noHighlight .source:hover,
 .noHighlight .source:focus-visible,.noHighlight .entry:hover{background:transparent}
 .noHighlight .line:focus-visible{outline:0}
+.supplements{margin-top:2em;padding-top:1em;border-top:1px solid var(--line)}
+.supplements h2{font-size:1.1em}
+.supplements p{font:1.25em/1.5 var(--face);color:var(--inkColor);margin:.4em 0 1em}
+.yomi{flex:none;background:#eef5ee}
+.yomi button,#yomi button{font-size:14px;padding:0 9px}
+#pickDaf{border-inline-start:1px solid var(--line);display:grid;place-items:center}
+#yomi{width:min(350px,94vw);color:var(--ink);border:1px solid var(--line);border-radius:12px}
+#yomi::backdrop{background:#172e2859}
+#yomi input{font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px}
+#yomiResult button{width:100%;height:auto;margin-top:14px;padding:12px;background:var(--ink);color:white;border-radius:8px}
+@media(max-width:910px){header .brand{display:none}}
+@media(max-width:380px){.zoom button{min-width:32px;padding:0 4px}.yomi button{padding:0 5px}}

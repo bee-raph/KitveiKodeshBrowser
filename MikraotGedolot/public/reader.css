@@ -976,3 +976,14 @@ summary {
 .edition .passage {
   unicode-bidi: isolate;
 }
+#thisWeek { background: #e6f2eb; white-space: nowrap }
+#weekDialog { margin: auto; height: auto; width: min(375px, 94vw) }
+#weekDialog form, #weekChoices button { display: flex; align-items: center; justify-content: space-between; gap: 10px }
+#weekDialog h2 { font-size: 1.25rem; margin: 0 }
+#weekDialog input { padding: 7px; border: 1px solid var(--line); border-radius: 6px }
+#weekChoices button { width: 100%; margin-top: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 8px }
+#weekChoices span { white-space: nowrap }
+@media (max-width: 420px) {
+  #weekly select, #weekly #custom { width: 21vw; min-width: 0 }
+}
+#weekDialog form { float: none; margin-bottom: 12px }
