@@ -250,21 +250,26 @@ function balanceColumn(lines,scale,w,bottom){
     }
     slots.push({left:row.at(-1).chunk[0],top,width,fs,index,end:words.length,extra:row[0].classList.contains("continuation")})
   }
-  function reserve(limit){
+  function reserve(limit,keepLines=false){
     let n=words.length
     for(let i=slots.length-1;i>=0;i--){
       const slot=slots[i]
       let free=slot.width*scale/limit+gap
-      while(n>0&&words[n-1].width<=free)free-=words[--n].width
+      const last=n
+      while(n>(keepLines?i:0)&&words[n-1].width<=free)free-=words[--n].width
+      if(keepLines&&last===n)return words.length
       slot.start=n
     }
     return n
   }
-  let limit=.74
-  while(reserve(limit)&&limit>.61)limit-=.04
+  // Preserve the original cuts where possible. Only relax the width
+  // target when even a full column of whole words cannot fit.
+  let limit=.77
+  while(reserve(limit)&&limit>.6)limit-=.03
   // Some source columns are only fragments. Add readable continuation
   // lines after the printed area instead of crushing text into the last box.
-  if(reserve(limit)){
+  const keepLines=reserve(limit,true)===0
+  if(!keepLines&&reserve(limit)){
     const last=slots.at(-1)
     let n=0
     for(const slot of slots){
@@ -292,8 +297,10 @@ function balanceColumn(lines,scale,w,bottom){
     const min=slots[i+1]?.start??words.length
     const cap=slot.width*scale/limit+gap
     let used=0,end=n
-    while(end<words.length&&used+words[end].width<=cap){
-      if(end>=min&&end>=slot.end&&used>cap*.49)break
+    // Keep a word on each remaining baseline where the column allows it.
+    const stop=keepLines ? words.length-(slots.length-i-1) : words.length
+    while(end<stop&&used+words[end].width<=cap){
+      if(end>n&&end>=min&&end>=slot.end)break
       used+=words[end++].width
     }
     if(n===end)continue
@@ -378,8 +385,14 @@ function fitRows(scale,x,y,w,sizes){
     for(const row of rows.values()){
       const room=scale*row.reduce((n,el)=>n+el.chunk[2],0)
       const gaps=row.reduce((n,el)=>n+el.children.length,0)-1
-      const need=row.reduce((n,el)=>n+widths.get(el),0)+gaps*parseFloat(row[0].style.fontSize)*.25
-      if(room<need*.63)dense.add(row[0].entry.k)
+      const need=row.reduce((n,el)=>n+widths.get(el),0)
+      // Use the same minimum spacing as the justification pass. Avoid
+      // moving words on rows that already fit at their printed positions.
+      const last=row.reduce((a,b)=>a.chunk[0]<b.chunk[0]?a:b)
+      const k=last.entry.k
+      const end=k&&/[:׃][\s\u200e\u200f]*$/.test(last.lastElementChild.textContent)
+      const gap=parseFloat(last.style.fontSize)*(end ? .25 : k ? .12 : .09)
+      if(room<(need+gap*gaps)*.75)dense.add(k)
     }
     if(dense.size){
       let bottom=Math.max(y+bounds[3],...[...rows.values()].map(row=>row[0].chunk[1]))+12

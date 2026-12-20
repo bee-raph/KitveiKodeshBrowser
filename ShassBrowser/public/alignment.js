@@ -79,6 +79,8 @@ globalThis.VilnaLayout=(()=>{
   // Indexed references follow the Gemara. These Tosafot actually print on
   // a different amud. Keep the original ID on the displayed passage.
   const printedOn={
+    'Tosafot on Niddah 24b:14:1':'Niddah 25b',
+    'Tosafot on Niddah 59b:15:1':'Niddah 60a',
     // Vilna 6a starts with the final Tosafot indexed on 5b and ends
     // with the only Tosafot indexed on 6b.
     "Tosafot on Berakhot 5b:25:1": "Berakhot 6a",

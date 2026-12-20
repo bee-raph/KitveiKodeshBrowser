@@ -643,3 +643,49 @@ test('genuine two-column openings and Tosafot continuations stay distinct',async
     assert.equal(result.filter(p=>p[0]===2).reduce((sum,p)=>sum+p[3],0),count,ref)
   }
 })
+
+test('restored scan blocks keep the full passage and the wider baselines',async()=>{
+  for(const [ref,k,count,words,top,bottom] of [
+    ['Pesachim 79b',0,54,494,104,743],
+    ['Niddah 63b',1,66,411,59,726],
+    ['Niddah 24b',1,46,345,43,504],
+    ['Niddah 25a',1,61,364,47,662],
+    ['Keritot 11a',2,16,163,59,613]
+  ]){
+    const {result}=await alignPage(ref)
+    const parts=result.filter(p=>p[0]===k)
+    const lines=new Map()
+    for(const [,y,width] of parts.flatMap(p=>p[5]))lines.set(y,(lines.get(y)||0)+width)
+    assert.equal(lines.size,count,ref)
+    assert.equal(parts.reduce((n,p)=>n+p[3],0),words,ref)
+    assert.ok(Math.min(...lines.keys())<top&&Math.max(...lines.keys())>bottom,ref)
+    if(ref==='Pesachim 79b')assert.equal([...lines].filter(([y,w])=>y>700&&w>400).length,4)
+    if(ref==='Niddah 24b')assert.equal([...lines].filter(([y,w])=>y<80&&w>400).length,4)
+  }
+})
+
+test('Nedarim 3b begins Tosafot at the outer margin without borrowing from 4a',async()=>{
+  for(const [ref,count] of [['Nedarim 3a',242],['Nedarim 3b',234]]){
+    const parts=(await alignPage(ref)).result.filter(p=>p[0]===2)
+    assert.equal(parts.reduce((n,p)=>n+p[3],0),count)
+    assert.ok(parts.every(p=>!p[6]))
+    if(ref==='Nedarim 3b'){
+      const outer=parts.flatMap(p=>p[5]).filter(([x,y])=>x>=526&&y<575)
+      assert.equal(new Set(outer.map(c=>c[1])).size,20)
+      assert.ok(parts.flatMap(p=>p[5]).every(([x,y])=>y<575||x>=317))
+    }
+  }
+})
+
+test('Niddah Tosafot retain their source IDs at the scan location only',async()=>{
+  const read=ref=>JSON.parse(readFileSync('public/texts/'+ref.replace(' ','_')+'.json','utf8'))
+  for(const [from,to,suffix] of [['Niddah 24b','Niddah 25b','14:1'],['Niddah 59b','Niddah 60a','15:1']]){
+    const ref='Tosafot on '+from+':'+suffix
+    const before=await VilnaLayout.prepare(read(from),read)
+    const after=await VilnaLayout.prepare(read(to),read)
+    assert.ok(!before.printedTosafot.some(c=>c.ref===ref))
+    assert.equal(after.printedTosafot.filter(c=>c.ref===ref).length,1)
+    const parts=(await alignPage(to)).result.filter(p=>p[0]===2)
+    assert.equal(parts.filter(p=>after.printedTosafot[p[1]].ref===ref).length,1)
+  }
+})
