@@ -73,3 +73,18 @@ figcaption{font-size:.76rem}
 }
 [dir=rtl] .hero{background-position:right}
 [dir=rtl] article p{text-align:right}
+.guides h2{grid-row:span 5}
+.contents{columns:2;column-gap:3rem;padding-inline-start:1.5rem;margin-block:2rem 3rem}
+.contents li{break-inside:avoid;padding:.35rem .5rem}
+.contents li::marker,.topic div>a{color:var(--gold)}
+.topic{border-top:1px solid var(--line);display:grid;grid-template-columns: .9fr 1.1fr;gap:5%;align-items:center;padding-block:clamp(2rem,5vw,4.5rem)}
+.topic h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.12}
+.topic picture{display:block;cursor:zoom-in}
+@media(max-width:900px){
+  .topic{grid-template-columns:1fr;gap:1.75rem}
+  .guides h2{grid-row:auto}
+}
+@media(max-width:620px){
+  .contents{columns:1}
+  nav{flex-wrap:wrap}
+}

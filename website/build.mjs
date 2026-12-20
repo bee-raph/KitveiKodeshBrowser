@@ -1,3 +1,4 @@
+import {topics} from './help.mjs'
 const {cpSync,readFileSync,writeFileSync,mkdirSync,existsSync,statSync,readdirSync}=await import('node:fs')
 const {dirname,join}=await import('node:path')
 const {default:assert}=await import('node:assert/strict')
@@ -11,7 +12,8 @@ const site='_site'
 const codes=['en','he'], labels=['English','עברית']
 const folders=['MikraotGedolot','ShassBrowser']
 // Give each new capture its own URL, including the WebP used by modern browsers.
-const shots=['genesis','pesachim-2a','berakhot-notes'].map((name,i)=>{
+const captures=new Map(topics.map(([,name])=>{
+  const i=Number(!['genesis','weekly','reading','translations','settings'].includes(name))
   const source=(i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png'
   const png=readFileSync(source)
   const key=name+'-'+createHash('sha256').update(png).digest('hex').slice(0,12)
@@ -19,8 +21,9 @@ const shots=['genesis','pesachim-2a','berakhot-notes'].map((name,i)=>{
   execFileSync('cwebp',['-quiet','-lossless',source,'-o',site+'/'+key+'.webp'])
   // Keep direct links and cached copies of older HTML working.
   for(const ext of ['.png','.webp'])cpSync(site+'/'+key+ext,site+'/'+name+ext)
-  return key
-})
+  return [name,{key,i}]
+}))
+const shots=['genesis','pesachim-2a','berakhot-notes'].map(name=>captures.get(name).key)
 const pages=Object.keys(languages.en.pages)
 const path=(lang,page)=>(lang==='en'?'':lang+'/')+(page==='home'?'':page+'/')
 const read=file=>readFileSync(file,'utf8')
@@ -90,7 +93,7 @@ function render(lang,page){
   const t=languages[lang], rtl=lang==='he'
   const [title,heading,summary,...sections]=t.pages[page]
   const dir=path(lang,page),url=base+dir
-  const home=page==='home', download=page==='download'
+  const home=page==='home', download=page==='download', help=page==='help'
   const shot=page==='daf-yomi'?2:page==='talmud'?1:0
   const app=Number(shot>0)
   const href=p=>root+path(lang,p)
@@ -116,6 +119,20 @@ ${['macOS-universal','Windows-x64'].map((os,k)=>`<a class="file" href="${release
   const downloads=`<section class="intro"><h1>${heading}</h1><p>${summary}</p></section>
 <div class="grid">${cards}</div><div class="grid instructions">${t.install.map((s,i)=>`<section><h2>${i?'Windows':'macOS'}</h2><p>${s}</p>${i?'':`<a href="${repo}/blob/main/ShassBrowser/README.md#mac-first-launch${rtl?'-he':''}">${t.help} ${arrow}</a>`}</section>`).join('')}</div>
 <p><a href="${release}SHA256SUMS.txt">${t.sums}</a> · <a href="${repo}/releases/latest">${t.releases}</a></p>`
+  const manual=help?`<section class="intro" id="topics"><h1>${heading}</h1><p>${summary}</p>
+<div class="actions">${t.study.map((label,i)=>`<a class="button" href="${root+reader[i]}">${label} ${arrow}</a>`).join('')}
+<a class="button" href="${href('download')}">${t.offline}</a></div></section>
+<ol class="contents">${topics.map(([id,,en,he])=>`<li><a href="#${id}">${(rtl?he:en)[0]}</a></li>`).join('')}</ol>
+${topics.map(([id,name,en,he])=>{
+    const [heading,...copy]=rtl?he:en
+    const {key,i}=captures.get(name)
+    const image=root+key
+    return `<section id="${id}" class="topic"><div><h2>${heading}</h2>${copy.map(p=>`<p>${esc(p)}</p>`).join('')}
+<a href="#topics">${rtl?'חזרה לנושאים':'Back to topics'} ↑</a></div>
+<figure><a class="screen" href="${image}.png"><picture><source type="image/webp" srcset="${image}.webp">
+<img loading="lazy" src="${image}.png" width="${i?1400:1440}" height="${i?897:890}" alt="${esc(heading)}"></picture></a>
+<figcaption><a href="${image}.png">${rtl?'פתיחה בגודל מלא':'View full size'} ${arrow}</a><a href="${root+reader[i]}">${t.study[i]} ${arrow}</a></figcaption></figure></section>`
+  }).join('')}`:''
   const guides=pages.slice(1,-1).filter(p=>p!==page).map(p=>`<a class="guide" href="${href(p)}"><strong>${t.pages[p][1]}</strong>${arrow}</a>`).join('')
   const faq=`<section class="faq"><h2>${t.questions}</h2>${t.faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>`
   const meta=esc(title+' | Kitvei Kodesh Browser')
@@ -139,20 +156,20 @@ ${[...codes,'x-default'].map(c=>`<link rel="alternate" hreflang="${c}" href="${b
 <meta property="og:image" content="${base+shots[shot]}.png">
 <meta property="og:image:alt" content="${t.alt[shot]}">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">${JSON.stringify((home||download?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
-${home||download?favicon:`<link rel="icon" type="image/svg+xml" href="${root+reader[app]}icon.svg">`}
-<link rel="stylesheet" href="${root}style.css?v=2">
+<script type="application/ld+json">${JSON.stringify((home||download||help?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
+${home||download||help?favicon:`<link rel="icon" type="image/svg+xml" href="${root+reader[app]}icon.svg">`}
+<link rel="stylesheet" href="${root}style.css?v=3">
 </head>
 <body><header><div class="bar">
 <a class="brand" href="${href('home')}"><picture><source type="image/webp" srcset="${root}kitvei-kodesh.webp"><img alt="${t.brand}" src="${root}kitvei-kodesh.png" width="2172" height="724"></picture></a>
-<nav>${['tanakh','talmud','download'].map((p,i)=>nav(p,(i===2?icon:'')+t.nav[i])).join('')}</nav>
+<nav>${['tanakh','talmud','download','help'].map((p,i)=>nav(p,(i===2?icon:'')+t.nav[i])).join('')}</nav>
 <div class="languages" dir="ltr">${codes.map((c,i)=>`<a href="${root+path(c,page)}" lang="${c}" hreflang="${c}" ${c===lang?'aria-current="page"':''}>${labels[i]}</a>`).join('')}</div>
 </div></header>
-<main>${download?downloads:hero}
+<main>${download?downloads:help?manual:hero}
 ${home?`<div class="feature">${shotHtml(1)}<section><div class="eyebrow">תלמוד בבלי</div><h2>${t.pages.talmud[1]}</h2><p>${t.pages.talmud[2]}</p><a href="${href('talmud')}">${t.study[1]} ${arrow}</a></section></div>`:''}
 ${sections.length?`<div class="grid instructions">${sections.map(([h,p])=>`<section><h2>${h}</h2><p>${p}</p></section>`).join('')}</div><a href="${repo}/tree/main/${folders[app]}">${t.source} ${arrow}</a>`:''}
 <section class="guides"><h2>${t.guides}</h2>${guides}</section>
-${home||download?faq:''}
+${home||download||help?faq:''}
 <p class="note">${t.note}</p></main>
 <footer><div class="bar"><a href="${href('home')}">Kitvei Kodesh Browser</a><a href="${href('download')}">${t.offline}</a><a href="${repo}">GitHub ${arrow}</a></div></footer>
 </body></html>`)
