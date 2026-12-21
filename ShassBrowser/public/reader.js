@@ -223,6 +223,15 @@ function fragment(r,chunk){
 // keeps every original cut that still fits and moves only whole words.
 function balanceColumn(lines,scale,w,bottom){
   lines.sort((a,b)=>a[0].chunk[7]-b[0].chunk[7])
+  // A dense side column must not borrow words from a separate lower block.
+  const split=lines[0][0].entry.split
+  if(split&&lines[0][0].chunk[7]<split){
+    const start=lines.findIndex(row=>row[0].chunk[7]>=split)
+    if(start>0){
+      bottom=balanceColumn(lines.slice(0,start),scale,w,bottom)
+      return balanceColumn(lines.slice(start),scale,w,bottom)
+    }
+  }
   // Reflow each chapter independently. Otherwise the width pass can
   // pull the next Mishnah back into a correctly aligned Hadran.
   if(!lines[0][0].entry.k){
@@ -337,7 +346,7 @@ function fitRows(scale,x,y,w,sizes){
       el.classList.add('opening')
       el.style.cssText='right:'+((x+w-left-width)*scale)+'px;top:'+((top-y)*scale)+'px;'+
         'width:'+width*scale+'px;height:'+height*scale+'px;font-size:'+height*scale*.49+'px'
-      el.firstElementChild.style.transform='none'
+      el.lastElementChild.style.transform='none'
       continue
     }
     const key=entry.k+','+el.chunk[1]+','+(el.chunk[7]??0)
@@ -376,7 +385,7 @@ function fitRows(scale,x,y,w,sizes){
   const widths=new Map()
   for(const row of rows.values())for(const el of row)widths.set(el,el.getBoundingClientRect().width)
   for(const el of sheet.querySelectorAll('.opening')){
-    const word=el.firstElementChild
+    const word=el.lastElementChild
     const fit=el.getBoundingClientRect().width*.77/word.getBoundingClientRect().width
     word.style.transform='scale('+Math.min(1,fit)+')'
   }
@@ -392,11 +401,11 @@ function fitRows(scale,x,y,w,sizes){
       const k=last.entry.k
       const end=k&&/[:׃][\s\u200e\u200f]*$/.test(last.lastElementChild.textContent)
       const gap=parseFloat(last.style.fontSize)*(end ? .25 : k ? .12 : .09)
-      if(room<(need+gap*gaps)*.75)dense.add(k)
+      if(!last.entry.closing&&room<(need+gap*gaps)*.75)dense.add(k)
     }
     if(dense.size){
       let bottom=Math.max(y+bounds[3],...[...rows.values()].map(row=>row[0].chunk[1]))+12
-      for(const k of dense)bottom=balanceColumn([...rows.values()].filter(row=>row[0].entry.k===k),scale,w,bottom)
+      for(const k of dense)bottom=balanceColumn([...rows.values()].filter(row=>row[0].entry.k===k&&!row[0].entry.closing),scale,w,bottom)
       return fitRows(scale,x,y,w,{mainSize,sideSize})
     }
   }
@@ -429,7 +438,10 @@ function fitRows(scale,x,y,w,sizes){
     // Justify the complete physical line, including gaps across separate
     // clickable comments. A single word stays at its measured right edge.
     const paragraphEnd=!gemara && /[:׃][\s\u200e\u200f]*$/.test(row.at(-1).lastElementChild.textContent)
-    const gap=paragraphEnd ? unit*.25
+    // A colon can end a comment in the middle of a full printed line.
+    // Use its measured width when it can be filled with normal word gaps.
+    const shortEnding=paragraphEnd&&(!spaces||(width-natural)/spaces>unit*.55)
+    const gap=shortEnding ? unit*.25
       : spaces ? Math.max(unit*(gemara ? .09 : .12),(width/base-natural)/spaces) : 0
     const stretch=Math.min(base,width/Math.max(.01,natural+gap*spaces))
     let offset=(x+w-right)*scale
@@ -458,7 +470,7 @@ function positionCatchwords(scale,x,y,w){
 // overlapping horizontal spans, including late-arriving next-page cues.
 function separateBaselines(scale,origin){
   const groups=new Map()
-  for(const el of sheet.querySelectorAll('.line,.catchword')){
+  for(const el of sheet.querySelectorAll('.line,.catchword,.diagram')){
     const top=el.chunk?.[1]??el.box[1]
     const key=el.chunk?el.entry.k+','+top+','+el.chunk[7]:el
     if(!groups.has(key))groups.set(key,{y:(top-origin)*scale,h:0,els:[],left:Infinity,right:-Infinity})
@@ -467,10 +479,20 @@ function separateBaselines(scale,origin){
     row.right=Math.max(row.right,b.right)
     row.h=Math.max(row.h,b.height)
     // Rashi descenders can paint beyond a line-height of one em.
-    row.guard=el.entry?.k===0 ? .025 : .085
+    row.guard=el.classList.contains('diagram')?0:el.entry?.k===0 ? .025 : .085
     row.els.push(el)
   }
   const rows=[...groups.values()].sort((a,b)=>a.y-b.y)
+  // The scan may have separate notes between two blocks of reader text.
+  // Leave one blank line at the break. Shift the whole lower block equally
+  // so parallel columns keep their baselines, even when cues arrive late.
+  let previous,removed=0
+  for(const row of rows){
+    const y=row.y
+    if(previous!==undefined)removed+=Math.max(0,y-previous-22*scale)
+    row.y-=removed
+    previous=y
+  }
   const maxAscent=Math.max(0,...rows.map(r=>r.h*r.guard))
   let bottom=0
   for(let i=0;i<rows.length;i++){
@@ -487,7 +509,10 @@ function separateBaselines(scale,origin){
     const center=row.top+row.h/2
     for(const el of row.els)el.style.top=center+'px'
   }
-  if(bottom>sheet.clientHeight)sheet.style.height=Math.ceil(bottom+scale*2)+'px'
+  // Rebalancing may have left an unused box below the last visible row.
+  const height=sheet.clientHeight
+  if(bottom>height||height-bottom>10*scale)
+    sheet.style.height=Math.ceil(bottom+scale*2)+'px'
 }
 
 async function addCatchwords(d,boxes,next,signal){
@@ -537,6 +562,11 @@ function size(){
   paper.style.width=Math.min(1050,view.clientWidth-(innerWidth<=800?16:48))*zoom+'px'
   const scale=sheet.clientWidth/w
   sheet.style.height=h*scale+'px'
+  for(const image of sheet.querySelectorAll('.diagram')){
+    const [left,,width,height]=image.box
+    image.style.cssText='position:absolute;transform:translateY(-50%);mix-blend-mode:multiply;left:'+
+      (left-x)*scale+'px;width:'+width*scale+'px;height:'+height*scale+'px'
+  }
   Margins.annotate()
   fitRows(scale,x,y,w)
   positionCatchwords(scale,x,y,w)
@@ -563,7 +593,38 @@ function renderSupplements(flow){
   }
   if(section.childElementCount>1)paper.append(section)
 }
-function render(d,coords,adjacent,margins,flow){
+// Some printed commentaries repeat the chapter closing in a shorter form.
+// Keep scan transcriptions separate from the indexed text and its line breaks.
+function renderPrintTitles(d,flow){
+  for(const k of [1,2,4])for(const kind of ['closing','heading']){
+    const rows=flow?.[k]?.[kind]
+    if(!rows)continue
+    const anchor=d.ref+':'+d.he.length
+    const r={k,i:d.he.length-1,j:0,type:k===2?'t':'r',anchor,
+      ref:anchor+'#'+kind+'-'+k,transcribed:true,closing:true,text:[],elements:[],
+      label:(k===2?'תוספות':k===4?'רש״י כת״י':$('#author').textContent)+
+        (kind==='closing'?' · הדרן':'')+' · תעתיק מדפוס וילנא'}
+    const lines=entries.filter(e=>e.k===k&&!e.closing).flatMap(e=>e.elements)
+      .sort((a,b)=>a.chunk[1]-b.chunk[1])
+    for(const [left,y,right,title,size=10] of rows){
+      const start=r.text.length
+      r.text.push(...words(title))
+      const end=r.text.length
+      // Keep inserted titles in reading order, including mid-page closings.
+      const next=lines.find(el=>el.chunk[1]>=y)
+      const index=next?next.chunk[7]-1+1/(2+next.chunk[1]-y):10000+r.elements.length
+      const el=fragment(r,[left,y,right-left,size,start,end,end,index])
+      for(let n=start;n<end;n++){
+        const word=node(size<10?'span':'b','',display(r.text[n]))
+        word.dataset.n=n
+        el.append(word)
+      }
+      sheet.append(el)
+    }
+    entries.push(r)
+  }
+}
+function render(d,coords,adjacent,margins,flow,diagrams=[]){
   const name=d.ref
   const author=VilnaLayout.innerAuthor(name)
   pageLinks=d.links
@@ -582,6 +643,13 @@ function render(d,coords,adjacent,margins,flow){
   $('h1').textContent=titles[name]
   entries=[]
   sheet.replaceChildren()
+  if(!coords.approximate)for(const [i,[left,top,width,height]] of diagrams.entries()){
+    const image=node('img','diagram')
+    image.src='diagrams/'+name.replaceAll(' ','_')+'-'+i+'.png'
+    image.alt='שרטוט מתוך דפוס וילנא · '+titles[name]+' · '+(i+1)
+    image.box=[left,top+height/2,width,height]
+    sheet.append(image)
+  }
   const transcribed=new Set(d.commentary.filter(c=>c.source==='Vilna scan').map(c=>c.ref))
   const map=new Map(coords.filter(a=>!a[6]).map(row=>[row.slice(0,3).join(),row]))
   function add(k,i,j,raw,ref,extra=null,indexedOnly=false){
@@ -601,6 +669,7 @@ function render(d,coords,adjacent,margins,flow){
     if(!data)return
     const offset=data[6]===0?data[7]:0
     if(data[3]!==text.slice(offset,data[6]===0?data[8]:undefined).length)return
+    r.split=flow?.[k]?.split?.[0]
     r.partial=data[3]!==text.length
     r.range=[offset,offset+data[3]]
     const emphasis=new Set()
@@ -617,7 +686,7 @@ function render(d,coords,adjacent,margins,flow){
       for(const j of [4,5,6])chunk[j]+=offset
       const [,,,,start,end,bold]=chunk
       const el=fragment(r,chunk)
-      if(manuscript&&!chunk[7]&&!sheet.querySelector('.manuscript-heading'))
+      if(manuscript&&!flow?.[4]?.heading&&!chunk[7]&&!sheet.querySelector('.manuscript-heading'))
         el.append(node('b','section-marker manuscript-heading','רש״י כת״י'))
       for(let n=start;n<end;n++){
         const word=node(chunk[8]||n<bold||emphasis.has(n)?'b':'span','',display(text[n]))
@@ -664,8 +733,13 @@ function render(d,coords,adjacent,margins,flow){
   entries.sort((a,b)=>a.k-b.k||a.i-b.i||a.j-b.j)
   renderSupplements(flow)
   markGemaraTransitions()
+  if(!coords.approximate)renderPrintTitles(d,flow)
   const rows=entries.flatMap(r=>r.elements.map(e=>e.chunk))
   if(!rows.length)throw Error('Text edition does not match this layout')
+  for(const image of sheet.querySelectorAll(".diagram")){
+    const [left,center,width,height]=image.box
+    rows.push([left,center-height/2,width],[left,center+height/2,width])
+  }
   const x=Math.min(...rows.map(r=>r[0])),y=Math.min(...rows.map(r=>r[1]))
   bounds=[x,y-8,Math.max(...rows.map(r=>r[0]+r[2]))-x,Math.max(...rows.map(r=>r[1]))-y+18]
   Margins.set(margins)
@@ -951,7 +1025,7 @@ async function load(){
     const [coords,adjacent]=await positionPage(page,d,signal)
     if(!signal.aborted){
       const mask=liftPage(name)
-      render(d,coords,adjacent,margins,page?.flow)
+      render(d,coords,adjacent,margins,page?.flow,page?.diagrams)
       paper.inert=false
       animatePage(name,mask)
       previewReady=addCatchwords(d,coords.cues,adjacent[1],signal)

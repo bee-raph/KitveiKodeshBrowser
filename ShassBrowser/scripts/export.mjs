@@ -205,6 +205,9 @@ writeFileSync('public/local-fonts.js',`if(location.protocol==='file:'){
   document.head.append(style)
 }\n`)
 mkdirSync('public/geometry',{recursive:true})
+const diagrams=JSON.parse(readFileSync('scripts/diagrams.json','utf8'))
+const balance=JSON.parse(readFileSync('scripts/line-balance.json','utf8'))
+const footer=JSON.parse(readFileSync('scripts/footer-rows.json','utf8'))
 const flow=JSON.parse(readFileSync('scripts/print-flow.json','utf8'))
 const recoveryLayouts=JSON.parse(readFileSync("scripts/scan-recovery.json","utf8"))
 const columns=JSON.parse(readFileSync("scripts/columns.json","utf8"))
@@ -228,6 +231,9 @@ for(const page of pages){
   if(ink[page.ref])data.ink=ink[page.ref]
   if(ocr[page.ref])data.ocr=ocr[page.ref]
   if(flow[page.ref])data.flow=flow[page.ref]
+  if(diagrams[page.ref])data.diagrams=diagrams[page.ref]
+  if(balance[page.ref])data.balance=balance[page.ref]
+  if(footer[page.ref])data.footer=footer[page.ref]
   if(data.cue)cues++
   if(data.frame)frames++
   const json=JSON.stringify(data,null,2)+'\n'

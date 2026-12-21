@@ -15,7 +15,7 @@ globalThis.VilnaLayout=(()=>{
       return values
     }
     return {
-      ref,width,flow:data.flow,readingOrder:data.readingOrder,coverage:data.coverage,columns:data.columns,repairs:data.repairs,ink:data.ink,ocr:data.ocr,
+      ref,width,balance:data.balance,diagrams:data.diagrams,footer:data.footer,flow:data.flow,readingOrder:data.readingOrder,coverage:data.coverage,columns:data.columns,repairs:data.repairs,ink:data.ink,ocr:data.ocr,
       frame:frame&&numbers(frame.left,frame.top,frame.width,frame.height),
       cue:cue&&numbers(cue.left,cue.centerY,cue.width,cue.bottom),
       sideCues:sideCues?.map(c=>numbers(c.left,c.centerY,c.width,c.columnLeft,c.lineCenterY,role(c.role))),
@@ -479,7 +479,11 @@ globalThis.VilnaLayout=(()=>{
           // leaving most of the printed line empty. Use the measured ink
           // distribution for columns where the scan shows this mismatch.
           let penalty=0
-          if(balance==='strict')penalty=diff*diff*6
+          if(balance==='column'){
+            // A long run of matching endpoints later in the column can
+            // otherwise push the entire width deficit onto its first rows.
+            penalty=diff*diff*6+Math.max(0,Math.abs(diff)-1)**2*70
+          }else if(balance==='strict')penalty=diff*diff*6
           else if(balance)penalty=Math.max(0,Math.abs(diff)-.52)**2*6
           else if(weights)penalty=Math.max(0,-diff-1.12)**2*2.8+Math.max(0,diff-1.2)**2*.8
           const value=cost+penalty+Math.abs(diff)*.65+.18*diff*diff+excess*excess*2-endReward[b]-(row.ink?shape(row.ink,widths,a,b)*4:0)
@@ -731,7 +735,13 @@ globalThis.VilnaLayout=(()=>{
     for(const part of column){
       const start=end
       end+=part.words.length
-      if(!isHadran(part.words)||end===cuts.at(-1))continue
+      if(!isHadran(part.words))continue
+      if(end===cuts.at(-1)){
+        // Do not pull the preceding sentence into a centered closing title.
+        if(cuts.at(-2)<start&&rows.length>1&&rows.at(-1).y-rows.at(-2).y>1.45*rows.at(-1).h)
+          cuts[cuts.length-2]=start
+        continue
+      }
       const first=lowerBound(cuts,start+1)-1,last=lowerBound(cuts,end)-1
       if(cuts[first]===start&&cuts[first+1]===end)continue
       // Some scans omit the centered heading between two normal lines.
@@ -864,11 +874,13 @@ globalThis.VilnaLayout=(()=>{
         }
       }
       const frame=!k&&words.length>1&&page.frame
+      // Keep the editorial Mishnah marker with the printed opening word.
+      const framedWords=frame&&column[0].words.length>1&&words.length>2&&clean(words[0])==='מתני'?2:1
       let cuts
       if(frame){
         const [x,y,w,h]=frame
-        rows=rows.slice(0,words.length-1)
-        cuts=[0,...breaks(rows,words.slice(1),hash).map(n=>n+1)]
+        rows=rows.slice(0,words.length-framedWords)
+        cuts=[0,...breaks(rows,words.slice(framedWords),hash).map(n=>n+framedWords)]
         rows.unshift({l:x,r:x+w,y:y+h/2,h})
       }else cuts=breaks(rows,words,hash)
       let matched=hits(rows,words,cuts,hash)
@@ -941,11 +953,46 @@ globalThis.VilnaLayout=(()=>{
         const weighted=rows.slice(offset)
         if(weighted.length!==weights.length||weights.some(w=>!Number.isFinite(w)||w<=0))
           throw Error('Invalid scan weights for '+page.ref+' column '+k)
-        const path=breaks(weighted,words.slice(offset),hash,null,weights,flow.balance)
-        cuts=frame?[0,...path.map(n=>n+1)]:path
+        const path=breaks(weighted,words.slice(frame?framedWords:0),hash,null,weights,flow.balance)
+        cuts=frame?[0,...path.map(n=>n+framedWords)]:path
         matched=hits(rows,words,cuts,hash)
       }
-      if(!k){
+      // Correct the scan boxes only after selecting the source passage.
+      // Each edit is [start, deleteCount, ...[left, centerY, right]] in
+      // descending index order. A framed opening has its own word and box.
+      const footer=page.footer?.[k]
+      const corrected=footer&&footer[0]===rows.length
+      if(corrected){
+        const height=median(rows.map(r=>r.h))
+        rows=rows.slice()
+        for(const [start,count,...boxes] of footer.slice(1)){
+          const replacement=printedRows(groups,k,boxes.map(([l,y,r])=>[l,r,y,height]),lines)
+          rows.splice(start,count,...replacement)
+        }
+        if(!rows.length||rows.length>words.length)throw Error('Invalid footer for '+page.ref+' column '+k)
+      }
+      // Refit only the reviewed columns after selecting the source range.
+      // A scan endpoint can otherwise attract a whole run of one-word lines.
+      const balance=page.balance?.includes(k)?'column':undefined
+      if(balance||corrected){
+        const offset=frame?1:0
+        const path=breaks(rows.slice(offset),words.slice(frame?framedWords:0),hash,null,null,balance)
+        cuts=frame?[0,...path.map(n=>n+framedWords)]:path
+        matched=hits(rows,words,cuts,hash)
+      }
+      // A separate printed block starts with a complete commentary entry.
+      // Fit each side of the boundary independently, preserving source offsets.
+      if(flow?.split){
+        const [row,part]=flow.split
+        const start=tokens(column.slice(0,part)).length
+        if(row<=0||row>=rows.length||part<=0||part>=column.length)
+          throw Error('Invalid printed block boundary for '+page.ref)
+        const first=breaks(rows.slice(0,row),words.slice(0,start),hash,null,null,'column')
+        const next=breaks(rows.slice(row),words.slice(start),hash,null,null,'column')
+        cuts=first.concat(next.slice(1).map(n=>n+start))
+        matched=hits(rows,words,cuts,hash)
+      }
+      if(!k||flow?.separateChapters){
         separateChapters(column,rows,cuts)
         matched=hits(rows,words,cuts,hash)
       }

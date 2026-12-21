@@ -119,11 +119,12 @@ test('nested OCR fragments do not create a second line over the Gemara',()=>{
   assert.deepEqual(side,[{l:400.5,r:520,y:234,h:9}])
 })
 
-async function alignPage(ref,reverse=false){
+async function alignPage(ref,reverse=false,skipFooter=false){
   const read=name=>JSON.parse(readFileSync('public/texts/'+name.replaceAll(' ','_')+'.json','utf8'))
   const tokenize=raw=>raw.replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').split(/\s+/)
     .filter(w=>/[א-ת]/.test(w.normalize('NFKD')))
   const data=await VilnaLayout.prepare(read(ref),read),page=readLayout(ref)
+  if(skipFooter)delete page.footer
   if(reverse)for(const widths of Object.values(page.ink))widths.reverse()
   return VilnaLayout.align(page,VilnaLayout.sections(data,tokenize),async delta=>{
     const next=delta<0?data.prev:data.next
@@ -750,6 +751,190 @@ test('corrected boundaries do not print the same source words twice',async()=>{
       for(const a of left)for(const b of right){
         if(a.id===b.id)assert.equal(a.end,b.start,ref+' '+a.id)
       }
+    }
+  }
+})
+
+test('scan footer corrections restore full lines and preserve the selected passages',async()=>{
+  for(const [ref,k,expected] of [
+    ['Berakhot 5a',0,[627,638]],
+    ['Yoma 41a',1,[599,609]],
+    ['Shabbat 24a',2,[680]],
+    ['Eruvin 33a',1,[728]]
+  ]){
+    const {result}=await alignPage(ref)
+    const chunks=result.filter(r=>r[0]===k).flatMap(r=>r[5])
+    for(const y of expected){
+      const width=chunks.filter(c=>Math.round(c[1])===y).reduce((n,c)=>n+c[2],0)
+      assert.ok(width>400,ref+' at '+y)
+    }
+    const original=await alignPage(ref,false,true)
+    const ranges=parts=>parts.map(([k,i,j,n,,chunks,...extra])=>
+      [k,i,j,n,chunks[0][4],chunks.at(-1)[5],...extra])
+    assert.deepEqual(ranges(result),ranges(original.result),ref)
+  }
+})
+
+test('footnote headings cannot take the last words of either commentary',async()=>{
+  const {result}=await alignPage('Yoma 77b')
+  for(const [k,y] of [[1,637],[2,218]]){
+    const last=Math.max(...result.filter(r=>r[0]===k).flatMap(r=>r[5].map(c=>c[1])))
+    assert.ok(Math.abs(last-y)<1)
+  }
+})
+
+test('offline diagrams have matching geometry and local PNG files',()=>{
+  const figures=JSON.parse(readFileSync('scripts/diagrams.json'))
+  assert.ok(figures['Eruvin 55a'].length>=5)
+  assert.ok(Object.keys(figures).length>=79)
+  for(const [ref,boxes] of Object.entries(figures)){
+    const page=readLayout(ref)
+    assert.deepEqual(page.diagrams,boxes,ref)
+    boxes.forEach(([x,y,w,h],i)=>{
+      assert.ok(x>=0&&y>=0&&w>0&&h>0&&x+w<=page.width,ref)
+      const png=readFileSync('public/diagrams/'+ref.replaceAll(' ','_')+'-'+i+'.png')
+      assert.equal(png.toString('hex',0,8),'89504e470d0a1a0a',ref)
+    })
+  }
+})
+
+test('Tosafot continues at the scanned Eruvin and Megillah page breaks',()=>{
+  for(const [left,right,end,start] of [['Eruvin 55a','Eruvin 55b',277,-33],['Megillah 30b','Megillah 31a',53,0]]){
+    assert.equal(readLayout(left).flow[2].range[1],end)
+    assert.equal(readLayout(right).flow[2].range[0],start)
+  }
+  assert.deepEqual(readLayout('Berakhot 54a').flow[2].supplements,['Tosafot on Berakhot 54a:9:1'])
+})
+
+test('scan corrections keep the selected word ranges across the reviewed pages',async()=>{
+  const pages=new Set(Object.keys(JSON.parse(readFileSync('scripts/diagrams.json'))))
+  for(const ref of ["Berakhot 57a","Rosh Hashanah 17b","Rosh Hashanah 31a","Yoma 17a","Yoma 35a","Megillah 11a","Nedarim 18b","Nedarim 59a","Nedarim 64a","Sotah 43a","Gittin 2b","Bava Kamma 31a","Bava Kamma 119b","Shevuot 38b","Avodah Zarah 70a","Horayot 6a","Zevachim 87b","Menachot 14a","Temurah 8a","Temurah 15b","Keritot 7b","Niddah 30a","Niddah 30b","Niddah 45a","Niddah 63a","Niddah 70b"])pages.add(ref)
+  const ranges=({result})=>result.map(([k,i,j,n,,chunks,...extra])=>
+    [k,i,j,n,chunks[0][4],chunks.at(-1)[5],...extra])
+  for(const ref of pages){
+    assert.deepEqual(ranges(await alignPage(ref)),ranges(await alignPage(ref,false,true)),ref)
+  }
+})
+
+test('reviewed line balancing preserves commentary ranges and word order',async()=>{
+  const columns=JSON.parse(readFileSync('scripts/line-balance.json','utf8'))
+  for(const [ref,keys] of Object.entries(columns)){
+    assert.deepEqual(readLayout(ref).balance,keys,ref)
+    const {result}=await alignPage(ref)
+    for(const k of keys){
+      const parts=result.filter(r=>r[0]===k)
+      assert.ok(parts.length,ref)
+      for(const part of parts){
+        const chunks=part[5]
+        let start=0
+        for(const chunk of chunks){
+          assert.equal(chunk[4],start,ref)
+          assert.ok(chunk[5]>start,ref)
+          start=chunk[5]
+        }
+        assert.equal(start,part[3],ref)
+      }
+    }
+  }
+})
+
+test('chapter titles and the next Rashi opening stay on separate lines',async()=>{
+  for(const [ref,k,section] of [['Megillah 17a',1,7],['Sanhedrin 39b',0,21]]){
+    const parts=(await alignPage(ref)).result.filter(r=>r[0]===k)
+    const title=parts.find(r=>r[1]===section)
+    assert.equal(title[5].length,1,ref)
+    const y=title[5][0][1]
+    for(const part of parts){
+      if(part===title)continue
+      for(const chunk of part[5])assert.ok(part[1]<section?chunk[1]<y:chunk[1]>y,ref)
+    }
+  }
+  const last=(await alignPage('Shabbat 143a')).result.filter(r=>r[0]===1).at(-1)
+  const first=(await alignPage('Shabbat 143b')).result.find(r=>r[0]===1)
+  assert.equal(last[6]??0,0)
+  assert.equal(first[5][0][4],0)
+})
+
+test('Rosh Hashanah 22a keeps the Hadran within its printed heading box',async()=>{
+  const {result}=await alignPage('Rosh Hashanah 22a')
+  const heading=result.find(r=>r[0]===0&&r[1]===11)
+  assert.equal(heading[5].length,1)
+  const [left,y,width]=heading[5][0]
+  assert.ok(Math.abs(y-562.17)<1)
+  assert.ok(Math.abs(left-241)<1&&Math.abs(left+width-393)<1)
+})
+
+test('printed commentary closings stay distinct from indexed passages',async()=>{
+  for(const [ref,k,expected] of [
+    ['Shabbat 143a',1,'הדרן עלך נוטל'],
+    ['Moed Katan 29a',1,'הדרן עלך ואלו מגלחין וסליקא לה מסכת מועד קטן'],
+    ['Nedarim 53b',1,'הדרן עלך הנודר מן המבושל'],
+    ['Nedarim 53b',2,'הדרן עלך הנודר מן המבושל']
+  ]){
+    const rows=readLayout(ref).flow[k].closing
+    assert.equal(rows.map(row=>row[3]).join(' '),expected)
+    const {result}=await alignPage(ref)
+    const chunks=result.filter(part=>part[0]===k).flatMap(part=>part[5])
+    assert.ok(chunks.length&&chunks.every(chunk=>chunk[1]<rows[0][1]),ref)
+  }
+})
+
+test('framed Mishnah openings retain the marker and the first printed word',async()=>{
+  for(const ref of ['Shabbat 2a','Pesachim 2a','Sanhedrin 2a','Avodah Zarah 2a','Chullin 2a','Tamid 25b']){
+    const {result}=await alignPage(ref)
+    const [first,second]=result.find(r=>r[0]===0)[5]
+    assert.ok(first[8]>0,ref)
+    assert.deepEqual([first[4],first[5],second[4]],[0,2,2],ref)
+  }
+})
+
+test('Tosafot on Bava Batra 162b continues at the top of 163a without overlap',async()=>{
+  const left=(await alignPage('Bava Batra 162b')).result.filter(r=>r[0]===2)
+  const right=(await alignPage('Bava Batra 163a')).result.filter(r=>r[0]===2)
+  assert.deepEqual(left.at(-1).slice(6),[0,0,182])
+  assert.deepEqual(right[0].slice(6),[-1,182,463])
+  assert.equal(right[0][5][0][7],0)
+  assert.equal(left.at(-1)[3]+right[0][3],463)
+})
+
+test('corrected commentary columns do not jump into the footer and back',async()=>{
+  for(const [ref,k] of [['Nedarim 81a',1],['Bava Metzia 55b',2],['Zevachim 76a',2],['Shabbat 109b',1]]){
+    const {result}=await alignPage(ref)
+    const chunks=result.filter(r=>r[0]===k).flatMap(r=>r[5])
+    assert.ok(chunks.length>20)
+    for(let i=1;i<chunks.length;i++)assert.ok(chunks[i][1]>=chunks[i-1][1],ref)
+  }
+})
+
+test('Keritot lower Tosafot blocks start at the printed comment and preserve every selected word',async()=>{
+  for(const [daf,i,j,count] of [
+    ['9a',9,2,232],['10b',4,1,193],['11a',4,1,163],['12b',5,1,402],
+    ['13a',4,1,436],['13b',5,1,358],['15a',4,1,188],['15b',3,2,304]
+  ]){
+    const ref='Keritot '+daf
+    const parts=(await alignPage(ref)).result.filter(r=>r[0]===2)
+    const lower=parts.find(r=>r[5][0][1]>510)
+    assert.deepEqual(lower.slice(1,3),[i-1,j-1],ref)
+    assert.ok(parts.every(r=>r[5].every(c=>(c[1]>510)===(r[5][0][1]>510))),ref)
+    assert.equal(new Set(parts.map(r=>[r[6]||0,r[1],r[2]].join())).size,parts.length,ref)
+    assert.equal(parts.reduce((n,r)=>n+r[5].reduce((a,c)=>a+c[5]-c[4],0),0),count,ref)
+  }
+})
+
+test('Vilna closings follow the completed commentary in both versions of Rashi and in Tosafot',async()=>{
+  for(const [ref,k,title] of [
+    ['Menachot 94a',1,'הדרן עלך שתי מדות'],['Menachot 94a',4,'הדרן עלך שתי מדות'],
+    ['Bava Metzia 119a',2,'הדרן עלך הבית והעלייה וסליקא לה מסכת בבא מציעא']
+  ]){
+    const {closing}=readLayout(ref).flow[k]
+    assert.equal(closing.map(c=>c[3]).join(' '),title)
+    const parts=(await alignPage(ref)).result.filter(r=>r[0]===k)
+    const before=parts.filter(r=>r[5][0][1]<closing[0][1])
+    assert.ok(before.length&&before.every(r=>r[5].at(-1)[1]<closing[0][1]),ref)
+    if(k===1){
+      assert.equal(before.at(-1)[1],8)
+      assert.equal(parts[before.length][1],10)
+      assert.ok(parts[before.length][5][0][1]>470)
     }
   }
 })
