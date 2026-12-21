@@ -8,12 +8,12 @@ export function createLibrary(prefs, save) {
     return el;
   }
   const tabs = {
-    all: "הכל",
-    early: "ראשונים",
-    rashi: "מפרשי רש״י",
-    late: "אחרונים",
-    targum: "תרגום",
-    writings: "כתובים ומגילות",
+    all: ReaderUI.t("הכל"),
+    early: ReaderUI.t("ראשונים"),
+    rashi: ReaderUI.t("מפרשי רש״י"),
+    late: ReaderUI.t("אחרונים"),
+    targum: ReaderUI.t("תרגום"),
+    writings: ReaderUI.t("כתובים ומגילות"),
     star: "★",
   };
   const favorites = new Set(prefs.favoriteCommentaries || []);
@@ -94,7 +94,7 @@ export function createLibrary(prefs, save) {
     return el;
   }
   function name(sid) {
-    return series[sid][1];
+    return series[sid][ReaderUI.en ? 0 : 1];
   }
   function normalize(s) {
     return s
@@ -119,7 +119,7 @@ export function createLibrary(prefs, save) {
           const src = child.getAttribute("src") || "";
           if (/^data:image\/png;base64,[\w+/=\s]+$/.test(src)) {
             const img = node("img");
-            img.alt = "תרשים";
+            img.alt = ReaderUI.t("תרשים");
             img.src = src;
             parent.append(img);
           }
@@ -146,13 +146,17 @@ export function createLibrary(prefs, save) {
   }
   function fail(error, id) {
     if (generation !== id) return;
-    text.textContent = "לא ניתן לקרוא את הקובץ המקומי. נסו לפתוח שוב.";
+    text.textContent = ReaderUI.t(
+      "לא ניתן לקרוא את הקובץ המקומי. נסו לפתוח שוב.",
+    );
     text.setAttribute("aria-busy", "false");
     console.error(error);
   }
   async function read(eid, rows, chunk = 0, variants) {
     const id = ++generation;
-    const [sid, , title, , version, license, count, chunks] = editions[eid];
+    const [sid, enTitle, heTitle, , version, license, count, chunks] =
+      editions[eid];
+    const title = ReaderUI.en ? enTitle : heTitle;
     const library = scope === "library";
     const slice = library
       ? [chunks[chunk]]
@@ -179,25 +183,27 @@ export function createLibrary(prefs, save) {
       },
       favorites.has(sid),
     );
-    star.setAttribute("aria-label", "מועדפים");
+    star.setAttribute("aria-label", ReaderUI.t("מועדפים"));
     tools.replaceChildren(star);
     if (library) {
       const opts = editions.flatMap(([s, , he], n) =>
-        sid === s ? [[n, he]] : [],
+        sid === s ? [[n, ReaderUI.en ? editions[n][1] : he]] : [],
       );
-      tools.append(select("חיבור וספר", opts, eid, (n) => read(n, [])));
+      tools.append(
+        select(ReaderUI.t("חיבור וספר"), opts, eid, (n) => read(n, [])),
+      );
       if (chunks.length > 1) {
         const prev = action("→", () => read(eid, [], chunk - 1)),
           next = action("←", () => read(eid, [], chunk + 1));
         prev.disabled = !chunk;
         next.disabled = chunk === chunks.length - 1;
-        prev.title = "הקודם";
-        next.title = "הבא";
+        prev.title = ReaderUI.t("הקודם");
+        next.title = ReaderUI.t("הבא");
         tools.append(
           prev,
           select(
-            "מתחיל בקטע",
-            chunks.map(([, a], i) => [i, a]),
+            ReaderUI.t("מתחיל בקטע"),
+            chunks.map(([, a], i) => [i, ReaderUI.address(a)]),
             chunk,
             (n) => read(eid, [], n),
           ),
@@ -206,15 +212,18 @@ export function createLibrary(prefs, save) {
       }
     } else {
       if (variants.size > 1) {
-        const options = [...variants.keys()].map((n) => [n, editions[n][2]]);
+        const options = [...variants.keys()].map((n) => [
+          n,
+          editions[n][ReaderUI.en ? 1 : 2],
+        ]);
         tools.append(
-          select("מהדורה", options, eid, (n) =>
+          select(ReaderUI.t("מהדורה"), options, eid, (n) =>
             read(n, [...variants.get(n)], 0, variants),
           ),
         );
       } else tools.append(node("strong", "", title));
       tools.append(
-        action("לחיבור המלא", () => {
+        action(ReaderUI.t("לחיבור המלא"), () => {
           scope = "library";
           filter.value = "";
           draw(
@@ -226,7 +235,7 @@ export function createLibrary(prefs, save) {
       );
     }
     text.setAttribute("aria-busy", "true");
-    text.textContent = "טוען…";
+    text.textContent = ReaderUI.t("טוען…");
     try {
       const parts = await Promise.all(
         slice.map(([start]) => load("t" + eid + "-" + start)),
@@ -240,23 +249,34 @@ export function createLibrary(prefs, save) {
           if (!library && !wanted.has(i)) return;
           const item = node("article"),
             head = node("div", "mfRef");
-          const ref = title + " · " + addr;
-          const src = ["לפי הפסוק", "קישור ישיר", "דרך פירוש לפסוק"][
-            wanted.get(i)
-          ];
+          const ref = title + " · " + ReaderUI.address(addr);
+          const src = [
+            ReaderUI.t("לפי הפסוק"),
+            ReaderUI.t("קישור ישיר"),
+            ReaderUI.t("דרך פירוש לפסוק"),
+          ][wanted.get(i)];
           const content = formatted(raw);
-          const copy = action("העתקה", async () => {
+          const copy = action(ReaderUI.t("העתקה"), async () => {
             try {
               await navigator.clipboard.writeText(
                 ref + "\n" + content.innerText,
               );
-              copy.textContent = "הועתק";
+              copy.textContent = ReaderUI.t("הועתק");
             } catch {
-              copy.textContent = "ההעתקה נכשלה";
+              copy.textContent = ReaderUI.t("ההעתקה נכשלה");
             }
           });
           head.append(
-            node("span", "", addr + (library ? "" : " · " + src)),
+            node(
+              "span",
+              "",
+              ReaderUI.address(addr) + (library ? "" : " · " + src),
+            ),
+            SourceSheets.checkbox(
+              "tanakh-mf:" + enTitle + ":" + addr,
+              ref,
+              () => content.innerText,
+            ),
             copy,
           );
           item.append(head, content);
@@ -267,7 +287,7 @@ export function createLibrary(prefs, save) {
         node(
           "p",
           "mfEdition",
-          ["ספריא", version, license].filter(Boolean).join(" · "),
+          [ReaderUI.t("ספריא"), version, license].filter(Boolean).join(" · "),
         ),
       );
       text.replaceChildren(body);
@@ -290,9 +310,9 @@ export function createLibrary(prefs, save) {
     }
     $("#mfScope").replaceChildren(
       ...[
-        ["segment", "הפסוק"],
-        ["page", "הפרק"],
-        ["library", "כל הספרייה"],
+        ["segment", ReaderUI.t("הפסוק")],
+        ["page", ReaderUI.t("הפרק")],
+        ["library", ReaderUI.t("כל הספרייה")],
       ].map(([k, label]) => {
         const b = action(
           label,
@@ -322,7 +342,7 @@ export function createLibrary(prefs, save) {
           tab === k,
         );
         b.disabled = ![...groups.keys()].some((sid) => belongs(k, sid));
-        if (k === "star") b.title = "מועדפים";
+        if (k === "star") b.title = ReaderUI.t("מועדפים");
         return b;
       }),
     );
@@ -375,18 +395,23 @@ export function createLibrary(prefs, save) {
     tools.replaceChildren();
     text.setAttribute("aria-busy", "false");
     text.textContent = query
-      ? "לא נמצאו מפרשים בחיפוש זה."
+      ? ReaderUI.t("לא נמצאו מפרשים בחיפוש זה.")
       : scope === "segment"
-        ? "אין קישור ישיר לפסוק זה."
-        : "אין פירושים בתצוגה זו.";
+        ? ReaderUI.t("אין קישור ישיר לפסוק זה.")
+        : ReaderUI.t("אין פירושים בתצוגה זו.");
     if (scope !== "library")
       text.append(
-        action(scope === "segment" ? "לכל הפרק" : "לכל הספרייה", () => {
-          scope = scope === "segment" ? "page" : "library";
-          tab = "all";
-          filter.value = "";
-          draw();
-        }),
+        action(
+          scope === "segment"
+            ? ReaderUI.t("לכל הפרק")
+            : ReaderUI.t("לכל הספרייה"),
+          () => {
+            scope = scope === "segment" ? "page" : "library";
+            tab = "all";
+            filter.value = "";
+            draw();
+          },
+        ),
       );
   }
   filter.oninput = () => draw(active);

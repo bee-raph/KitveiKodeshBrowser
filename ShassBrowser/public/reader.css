@@ -244,3 +244,12 @@ body{background:var(--desk)}
 .sources:has(.scanPage){direction:ltr}
 .scanPage{display:block;width:max(100%,1600px);max-width:none;cursor:zoom-out}
 .scanPage.overview{width:100%;cursor:zoom-in}
+
+/* Keep the Vilna page RTL and put study tools on its right in either language. */
+@media screen and (min-width:801px){
+  main:not(.collapsed){direction:rtl;grid-template-columns:330px minmax(0,1fr)}
+  #studyPanel{grid-area:1/1;border:0;border-left:1px solid var(--line)}
+  .readingArea{grid-area:1/2}
+  main.collapsed .readingArea{grid-column:1}
+}
+#panelToggle svg{transform:scaleX(-1)}

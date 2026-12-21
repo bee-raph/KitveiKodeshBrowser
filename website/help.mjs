@@ -1,5 +1,68 @@
 // Each topic links to a full-size capture from website/screenshots.mjs.
 export const topics = [
+  ['interface','english-reader',[
+    'Switch between Hebrew and English',
+    'Both readers start in Hebrew. Choose English in the toolbar to switch menus and controls, or עברית to switch back. The reader remembers your choice on this device.',
+    'Source texts keep their language. In the English Tanakh interface, the right page shows the reference in Hebrew and the left page shows it in English. To read a translation, choose one separately in Settings.'
+  ],[
+    'בחירת שפת הממשק',
+    'שני היישומים נפתחים בעברית כברירת מחדל. בחרו English בסרגל כדי לעבור לתפריטים ולכפתורים באנגלית, או עברית כדי לחזור. הבחירה נשמרת במכשיר.',
+    'שפת המקורות נשארת כפי שהיא. בממשק האנגלי של מקראות גדולות מראה המקום בעמוד הימני נשאר בעברית ובעמוד השמאלי הוא מופיע באנגלית. תרגומים בוחרים בנפרד בהגדרות.'
+  ]],
+  ['vowels','commentary-vowels',[
+    'Keep biblical vowels and cantillation visible',
+    'The biblical text always shows the source edition’s nikkud and taamim when the font supports them. Choose Romm or Shlomo STaM for a pointed text. Sephardi STaM shows unpointed scroll lettering.',
+    'In Settings, Commentary vowels controls the other commentaries and Targum. Vowels for Rashi works independently. The example shows unpointed commentaries alongside pointed Scripture and Rashi.'
+  ],[
+    'ניקוד וטעמי המקרא',
+    'המקרא מוצג תמיד בניקוד ובטעמים שבמקור כשהגופן תומך בהם. בחרו בגופן ראם או שלמה סת״ם להצגה מנוקדת. הגופן סת״ם ספרדי מציג כתב ללא ניקוד וטעמים.',
+    'בהגדרות, ניקוד למפרשים חל על הפירושים והתרגום הארמי. ניקוד לרש״י נקבע בנפרד. בדוגמה המקרא ורש״י מנוקדים ושאר הפירושים מוצגים ללא ניקוד.'
+  ]],
+  ['source-sheets','sheet-create',[
+    'Create a source sheet',
+    'Click + beside Source sheets in either reader. Enter a title, your name and a date. The Hebrew date updates automatically when you change the civil date.',
+    'Choose Save and collect sources. The toolbar shows the active sheet title and source count. The two desktop apps share sheets under the same computer account. The web readers share sheets in the same browser profile. Web and desktop libraries stay separate.'
+  ],[
+    'יצירת דף מקורות',
+    'לחצו על + ליד דפי מקורות באחד היישומים. הזינו כותרת, שם ותאריך. התאריך העברי מתעדכן אוטומטית לפי התאריך הלועזי.',
+    'לחצו על שמירה ובחירת מקורות. בסרגל יופיעו הכותרת ומספר המקורות. שני היישומים במחשב חולקים דפים באותו חשבון משתמש. באתר הדפים משותפים לשני הקוראים באותו פרופיל דפדפן. הדפים באתר ובמחשב נשמרים בנפרד.'
+  ]],
+  ['collect','sheet-select',[
+    'Collect passages from both readers',
+    'Check a verse, Gemara passage or comment. The full text and reference are saved immediately, even if a comment continues on another page. Clear a checkbox to remove that source.',
+    'For example, select Genesis 1:5, then open Berakhot 2a and select the first Mishnah in the right-hand study panel. The count rises to two. Finish hides the checkboxes and keeps the sheet.'
+  ],[
+    'איסוף מקורות משני היישומים',
+    'סמנו את התיבה ליד פסוק, קטע גמרא או פירוש. הטקסט המלא ומראה המקום נשמרים מיד, גם כשפירוש ממשיך בעמוד אחר. בטלו את הסימון כדי להסיר מקור.',
+    'לדוגמה, סמנו את בראשית א׳ ה׳, עברו לברכות ב ע״א וסמנו את המשנה הראשונה בחלונית הלימוד מימין. כעת יש בדף שני מקורות. לחיצה על סיום מסתירה את תיבות הסימון ושומרת את הדף.'
+  ]],
+  ['collect-commentary','sheet-popup',[
+    'Add a commentary from the popup',
+    'While collecting, open Commentaries in either reader. Choose a work and check the box beside its reference. The entire comment joins your sheet, including the work’s title and location.',
+    'Here Rashash is the third source. Close the popup and click Finish. The normal reader PDF still excludes popup content. Use the sheet preview to print your chosen sources together.'
+  ],[
+    'הוספת פירוש מחלון המפרשים',
+    'בזמן בחירת מקורות פתחו את חלון המפרשים באחד היישומים. בחרו חיבור וסמנו את התיבה ליד מראה המקום. הפירוש המלא יתווסף לדף עם שם החיבור ומראה המקום.',
+    'בדוגמה רש״ש הוא המקור השלישי. סגרו את החלון ולחצו על סיום. הדפסת עמוד הלימוד הרגיל אינה כוללת את חלון המפרשים. להדפסה משותפת של המקורות שבחרתם פתחו את התצוגה המקדימה של הדף.'
+  ]],
+  ['edit-sheet','sheet-edit',[
+    'Edit, reorder or delete a sheet',
+    'Open Source sheets or click the active title. Choose Collect sources to add more, or Edit to change the details and text of the saved copy. Move sources with the arrows or use Remove.',
+    'Choose Save and finish or Save and continue collecting. To delete a whole sheet, return to the list, choose Delete and confirm.'
+  ],[
+    'עריכה וסידור של דפי מקורות',
+    'פתחו את דפי מקורות או לחצו על כותרת הדף הפעיל. לחצו על בחירת מקורות להוספת קטעים, או על עריכה לשינוי פרטי הדף ותוכן העותק השמור. שנו את הסדר בחצים או לחצו על הסרה.',
+    'בחרו בשמירה וסיום או בשמירה והמשך בחירה. למחיקת דף שלם חזרו לרשימה, לחצו על מחיקה ואשרו.'
+  ]],
+  ['print-sheet','sheet-preview',[
+    'Preview, print or export a source sheet',
+    'Choose Preview in the sheet list. Check the header, both dates, numbered references and text before printing. Longer sheets continue onto numbered A4 pages.',
+    'Choose Print for a paper copy or Export PDF to save a file. In the browser, select Save as PDF in the print dialog. Export important sheets before clearing browser data.'
+  ],[
+    'תצוגה מקדימה, הדפסה וייצוא של דף מקורות',
+    'בחרו בתצוגה מקדימה ברשימת הדפים. בדקו את הכותרת, שני התאריכים, מראי המקום הממוספרים והטקסט. דפים ארוכים נפרסים על כמה עמודי A4 ממוספרים.',
+    'בחרו בהדפסה לעותק נייר או בייצוא ל־PDF לשמירת קובץ. בדפדפן בחרו בשמירה כ־PDF בחלון ההדפסה. לפני מחיקת נתוני הדפדפן ייצאו דפים חשובים.'
+  ]],
   ['tanakh-commentaries','tanakh-commentaries',[
     'Add a commentary to the Tanakh page',
     'Open הגדרות to choose from 12 additional collections. The choices depend on the book. If all ten places are taken, clear one selection and choose חזקוני in Genesis. Click a verse to highlight its comments on the facing page.',
@@ -66,11 +129,11 @@ export const topics = [
   ['spread','settings',[
     'Adjust the page and Hebrew text',
     'In הגדרות, כל המפרשים בכפולה אחת fits the openings of multiple works together. Read more with the arrows next to each heading, or focus its text and press Page Up or Page Down. Turn this option off for independent scrolling on each side.',
-    'Choose paper, fonts and highlighting colors. Toggle vowels, cantillation and Rashi pointing separately where the text includes them. Try Romm for accents, סת״ם ספרדי for unpointed script or שלמה סת״ם for pointed scroll lettering. The font preview shows the result. You can also turn off page motion or paper sound.'
+    'Choose paper, fonts and highlighting colors. Set commentary vowels and Rashi vowels independently. Scripture keeps its vowels and cantillation in supported fonts. Try Romm for accents, סת״ם ספרדי for unpointed script or שלמה סת״ם for pointed scroll lettering. The font preview shows the result. You can also turn off page motion or paper sound.'
   ],[
     'התאמת הכפולה והכתב',
     'בהגדרות הפעילו כל המפרשים בכפולה אחת כדי לראות את פתיחות החיבורים יחד. להמשך הקריאה לחצו על החצים לצד הכותרת או מקדו את הטקסט והשתמשו במקשי Page Up ו־Page Down. בטלו אפשרות זו לגלילה עצמאית בכל צד.',
-    'בחרו מראה דף, גופנים וצבעי סימון. אפשר לשנות ניקוד, טעמים וניקוד לרש״י בנפרד כשהם קיימים במקור. נסו גופן רום לטעמים, סת״ם ספרדי לכתב ללא ניקוד או שלמה סת״ם לכתב מנוקד. בדקו את התוצאה בדוגמת הגופן. אפשר גם לכבות את ההנפשה ואת צליל הדפדוף.'
+    'בחרו מראה דף, גופנים וצבעי סימון. בחרו ניקוד למפרשים וניקוד לרש״י בנפרד. המקרא נשאר מנוקד ומוטעם בגופנים התומכים בכך. נסו גופן ראם לטעמים, סת״ם ספרדי לכתב ללא ניקוד או שלמה סת״ם לכתב מנוקד. בדקו את התוצאה בדוגמת הגופן. אפשר גם לכבות את ההנפשה ואת צליל הדפדוף.'
   ]],
   ['vilna','pesachim-2a',[
     'Read a Vilna page',

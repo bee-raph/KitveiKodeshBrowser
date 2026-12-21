@@ -9,9 +9,19 @@ Open the packaged MikraotGedolot app, or from `MikraotGedolot/` run `npm start` 
 - Select a book, chapter and verse. The top arrows move between spreads. The keyboard arrows move between verses, left to advance. Browser links such as [Numbers 1:2](http://127.0.0.1:8791/#Numbers.1.2) return to a specific verse.
 - Click a verse or comment to highlight the corresponding passages. The compact view shows the opening of each available commentary. On desktop, the reader measures the rendered Hebrew at the current window size and distributes the available height between the biblical text, Rashi and the other commentaries. It can place additional works below Rashi. Each column on the facing page balances separately. Very short passages may still leave some whitespace. Use the arrows next to its heading to read successive pages or focus its text and use Page Up and Page Down. Settings → כל המפרשים בכפולה אחת switches between compact and continuous reading. In continuous mode each side scrolls independently. Narrow screens stack the two panes.
 - Double-click a passage to magnify the existing spread around the pointer. Scroll to pan. Double-click again to return. The zoom controls preserve the text layout and each commentary’s current page. Escape restores zoom or clears a selection. Drag across text to select exact words, or click a verse and Shift-click another to select whole verses on the same spread. Shift+Left and Shift+Right also extend the range. Cmd/Ctrl+C and the right-click copy command copy the selection in reading order. With no selection they copy the active passage. Right-click to copy or open the verse in its source work.
-- הגדרות controls commentary visibility, typefaces, highlight colors, vowels, accents, paper, motion and sound. ניקוד לרש״י controls Rashi independently from the other texts. Both settings show only vowel marks present in the source edition. The default Romm font supports cantillation.
+- In הגדרות, ניקוד למפרשים (למעט רש״י) controls vowel marks for commentaries and Targum. ניקוד לרש״י controls Rashi separately. Scripture keeps its source vowels and cantillation in supported fonts regardless of these choices.
 - הערות opens the rich-text notebook for this spread. Drag its upper grip to resize. Changes autosave. Use ↓ for a Markdown backup. Desktop notes are Markdown files in the app's user data directory under notes. Browser notes live in local storage for this origin.
 - PDF prints the full reading range followed by its visible commentaries on as many A4 sheets as needed. Highlights are included. Notes and controls stay private.
+
+## Language and source sheets
+
+Choose English or עברית in the toolbar. Hebrew is the default. With English controls, the right-hand page reference stays in Hebrew and the left-hand reference is in English.
+
+![Vowel settings in the English interface](docs/commentary-vowels.png)
+
+Click **+** to create a sheet. Check a verse or comment, including in the popup, to save its full text and reference. Click **Finish** to hide the checkboxes. Open **Source sheets** to edit, preview or export. [See the illustrated workflow](../README.md#from-genesis-to-berakhot-on-one-sheet).
+
+![New source sheet](docs/sheet-create.png)
 
 ## Commentaries and translations
 
@@ -43,7 +53,7 @@ Both menus include שבתות מיוחדות, ימים טובים ומועדים
 
 The [Sukkot Shabbat maftir in Israel](https://www.yeshiva.org.il/midrash/2759?desc=true) uses the offering for that day. The [first day of Pesach for Chabad](https://www.chabad.org/parshah/article_cdo/aid/3617742/jewish/First-Day-of-Passover-Haftarah-in-a-Nutshell.htm) includes Joshua 3:5–7. The offline index comes from [Hebcal leyning](https://github.com/hebcal/hebcal-leyning) 10.1.1, distributed with its [BSD notice](public/Hebcal-LICENSE.txt). To reproduce it, extract the tarball from `npm pack @hebcal/leyning@10.1.1` and run `node make-readings.mjs /path/to/extracted/package`. Where there is no separate Sephardi reading, use the general reading. Chabad uses the Sephardi reading unless the data specifies its own passage or explicitly points back to the general reading. Additional Chabad references follow [Vayetze](https://www.chabad.org/parshah/article_cdo/aid/593837/jewish/Haftorah-in-a-Nutshell.htm) and [Shemot](https://www.chabad.org/parshah/torahreading.asp?aid=1853753&jewish=&p=haftarah).
 
-Under הגדרות → גופנים וצבעי סימון → מקרא, choose סת״ם ספרדי for the unpointed [Culmus Stam Sefarad](https://culmus.sourceforge.io/summary.html) by Yoram Gnat ([license](public/fonts/StamSefaradCLM.txt)). Switching back restores the saved vowel and cantillation preferences. Choose שלמה סת״ם for scroll lettering with vowel marks and accents. The selections leave commentary fonts unchanged. The unmodified [Shlomo Stam font by Shlomo Orbach](https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20and%20Cantillation/Shlomo%20Orbach%20%28OFL%29) is bundled under the [SIL Open Font License](public/fonts/OFL-Shlomo.txt).
+Under הגדרות → גופנים וצבעי סימון → מקרא, choose סת״ם ספרדי for the unpointed [Culmus Stam Sefarad](https://culmus.sourceforge.io/summary.html) by Yoram Gnat ([license](public/fonts/StamSefaradCLM.txt)). Switching back to Romm restores both the vowels and cantillation automatically. Choose שלמה סת״ם for scroll lettering with vowel marks and accents. The selections leave commentary fonts unchanged. The unmodified [Shlomo Stam font by Shlomo Orbach](https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20and%20Cantillation/Shlomo%20Orbach%20%28OFL%29) is bundled under the [SIL Open Font License](public/fonts/OFL-Shlomo.txt).
 
 ## Texts and coverage
 

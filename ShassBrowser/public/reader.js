@@ -73,6 +73,7 @@ $('#vowels').onchange=()=>{
   }
   for(const r of entries)if(r.supplement)r.supplement.textContent=display(r.text.join(' '))
   for(const cue of sheet.querySelectorAll('.catchword'))cue.textContent=display(cue.dataset.word)
+  addSheetChoices()
   choose(selected)
   size()
 }
@@ -107,7 +108,7 @@ sheet.addEventListener('contextmenu',event=>{
   const selection=selectedText()
   $('#mfContext').onclick=()=>openMefarshim(line.entry.anchor)
   const copy=passageMenu.querySelector('.copy')
-  copy.textContent=selection?'העתקת הבחירה':'העתקת הקטע'
+  copy.textContent=selection?ReaderUI.t('העתקת הבחירה'):ReaderUI.t('העתקת הקטע')
   copy.onclick=()=>{
     closePassageMenu()
     copyText(selection||display(line.entry.text.join(' ')))
@@ -126,7 +127,7 @@ function closePassageMenu(){
 }
 view.addEventListener('scroll',closePassageMenu)
 window.addEventListener('resize',closePassageMenu)
-const authorLabels={'Rabbeinu Gershom':'רבינו גרשום','Ktav Yad Rashi':'רש״י כת״י',Rashi:'רש״י',Rashbam:'רשב״ם',Mefaresh:'המפרש',Tosafot:'תוספות',Ran:'ר״ן'}
+const authorLabels={'Rabbeinu Gershom':ReaderUI.t('רבינו גרשום'),'Ktav Yad Rashi':ReaderUI.t('רש״י כת״י'),Rashi:ReaderUI.t('רש״י'),Rashbam:ReaderUI.t('רשב״ם'),Mefaresh:ReaderUI.t('המפרש'),Tosafot:ReaderUI.t('תוספות'),Ran:ReaderUI.t('ר״ן')}
 let pageLinks=[]
 function appendReferences(item,family){
   const refs=new Set(family.map(r=>r.ref))
@@ -140,7 +141,7 @@ function appendReferences(item,family){
     const match=target.match(/^(?:(.+?) on )?(.+? \d+[ab])(?::(\d+))?(?::(\d+))?/)
     if(!match||!Object.hasOwn(titles,match[2]))continue
     const [,author,name,segment,comment]=match
-    const title=[authorLabels[author],titles[name],segment&&'קטע '+segment,comment&&'פירוש '+comment].filter(Boolean)
+    const title=[authorLabels[author],titles[name],segment&&ReaderUI.t('קטע ')+segment,comment&&ReaderUI.t('פירוש ')+comment].filter(Boolean)
     const button=node('button','more reference',title.join(' · '))
     button.onclick=async()=>{
       if(name!==currentPage())await setPage(name)
@@ -171,19 +172,19 @@ function choose(item){
   }
   const missing=entries.filter(r=>!r.elements.length)
   if(!item){
-    links.append(node('p','',entries.length+' קטעים'+(missing.length?' · ללא מיקום בדף: '+missing.length:'')))
-    if(missing.length)links.append(node('h3','','קטעים נוספים'))
+    links.append(node('p','',entries.length+ReaderUI.t(' קטעים')+(missing.length?ReaderUI.t(' · ללא מיקום בדף: ')+missing.length:'')))
+    if(missing.length)links.append(node('h3','',ReaderUI.t('קטעים נוספים')))
   }
   for(const r of item?family:missing){
     const box=node('div','entry '+r.type)
-    box.append(node('div','label',r.label+(r.partial?' · פירוש מלא':r.elements.length?'':r.supplement?' · בסוף העמוד':' · בחלונית בלבד')))
+    box.append(node('div','label',r.label+(r.partial?ReaderUI.t(' · פירוש מלא'):r.elements.length?'':r.supplement?ReaderUI.t(' · בסוף העמוד'):ReaderUI.t(' · בחלונית בלבד'))))
     const excerpt=node('div','excerpt',display((r.marker ? r.marker+' ' : '')+r.text.join(' ')))
     excerpt.dir='rtl'
     excerpt.lang='he'
-    const copy=node('button','copy','העתקה')
+    const copy=node('button','copy',ReaderUI.t('העתקה'))
     copy.onclick=event=>{event.stopPropagation();copyText(excerpt.textContent)}
     copy.onkeydown=event=>event.stopPropagation()
-    box.append(excerpt,copy)
+    box.append(excerpt,sheetChoice(r),copy)
     button(box,()=>{
       choose(r)
       const el=r.elements[0]||entries.find(g=>!g.k&&g.ref===r.anchor)?.elements[0]
@@ -192,7 +193,7 @@ function choose(item){
     const destination=r.k===2&&!r.elements.length&&(
       VilnaLayout.printedOn[r.ref]|| (r.ref==='Tosafot on Nazir 34a:4:1'?'Nazir 33a':VilnaLayout.destinations[currentPage()]))
     if(destination){
-      const jump=node('button','more','למיקום בדפוס וילנא · '+titles[destination])
+      const jump=node('button','more',ReaderUI.t('למיקום בדפוס וילנא · ')+titles[destination])
       jump.onclick=async event=>{
         event.stopPropagation()
         await setPage(destination)
@@ -205,12 +206,33 @@ function choose(item){
   }
   if(item)appendReferences(item,family)
   if(item&&missing.some(r=>r.i!==item.i)){
-    const b=node('button','more','הצגת קטעים ללא מיקום בדף')
+    const b=node('button','more',ReaderUI.t('הצגת קטעים ללא מיקום בדף'))
     b.onclick=()=>choose(null)
     links.append(b)
   }
   $('aside').scrollTop=0
 }
+function sheetChoice(r){
+  const [author,base]=r.ref.includes(' on ')?r.ref.split(' on '):['',r.ref]
+  const [page,...parts]=base.split(':')
+  const citation=[titles[page]||page,...parts].join(':')
+  const ref=r.closing?r.label+' · '+titles[r.anchor.split(':')[0]]
+    :ReaderUI.en?r.ref:author?(authorLabels[author]||author)+' על '+citation:citation
+  return SourceSheets.checkbox("bavli:"+r.ref,ref,()=>{
+    // Keep the complete source even when the Vilna layout prints only an excerpt.
+    const template=document.createElement("template")
+    if(!r.fullText)return r.text.join(" ")
+    template.innerHTML=r.fullText.replace(/<br\s*\/?>/gi," ")
+    return template.content.textContent.replace(/\s+/g," ").trim()
+  })
+}
+function addSheetChoices(){
+  for(const r of entries){
+    const word=r.elements[0]?.querySelector("[data-n]")
+    if(word&&!word.querySelector(".sourceCheck"))word.prepend(sheetChoice(r))
+  }
+}
+window.addEventListener("collectionmode",()=>{addSheetChoices();size()})
 function fragment(r,chunk){
   const el=node('span','line '+r.type)
   el.entry=r
@@ -538,7 +560,7 @@ async function addCatchwords(d,boxes,next,signal){
     cue.dataset.type=type
     cue.dataset.word=word
     cue.box=boxes[k]
-    cue.title='המילה הראשונה בעמוד הבא · '+['גמרא',$('#author').textContent,'תוספות','ר״ן','רש״י'][k]
+    cue.title=ReaderUI.t('המילה הראשונה בעמוד הבא · ')+[ReaderUI.t('גמרא'),$('#author').textContent,ReaderUI.t('תוספות'),ReaderUI.t('ר״ן'),ReaderUI.t('רש״י')][k]
     sheet.append(cue)
   }
   try{
@@ -594,14 +616,14 @@ function renderSupplements(flow){
   const refs=new Set(Object.values(flow||{}).flatMap(f=>f.supplements||[]))
   if(!refs.size)return
   const section=node('section','supplements')
-  section.append(node('h2','','קטעים נוספים מנוסח המקור'))
+  section.append(node('h2','',ReaderUI.t('קטעים נוספים מנוסח המקור')))
   for(const r of entries){
     if(!refs.has(r.ref)||r.elements.length)continue
     const excerpt=node('p',r.type,display(r.text.join(' ')))
     r.supplement=excerpt
     const link=node('button','',r.label)
     link.onclick=()=>choose(r)
-    section.append(link,excerpt)
+    section.append(sheetChoice(r),link,excerpt)
   }
   if(section.childElementCount>1)paper.append(section)
 }
@@ -622,8 +644,8 @@ function renderPrintTitles(d,flow){
     const anchor=d.ref+':'+d.he.length
     const r={k,i:d.he.length-1,j:0,type:k===2?'t':'r',anchor,
       ref:anchor+'#'+kind+'-'+k,transcribed:true,closing:true,text:[],elements:[],
-      label:(kind==='heading'?rows.map(row=>row[3]).join(' '):k===2?'תוספות':k===4?'רש״י כת״י':$('#author').textContent)+
-        (kind==='closing'?' · הדרן':'')+' · תעתיק מדפוס וילנא'}
+      label:(kind==='heading'?rows.map(row=>row[3]).join(' '):k===2?ReaderUI.t('תוספות'):k===4?ReaderUI.t('רש״י כת״י'):$('#author').textContent)+
+        (kind==='closing'?ReaderUI.t(' · הדרן'):'')+ReaderUI.t(' · תעתיק מדפוס וילנא')}
     const lines=entries.filter(e=>e.k===k&&!e.closing).flatMap(e=>e.elements)
       .sort((a,b)=>a.chunk[1]-b.chunk[1])
     for(const [left,y,right,title,size=10] of rows){
@@ -657,10 +679,10 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
     if(base&&comment&&comment.endsWith(' on '+base+':'+comment.split(':').at(-1)))anchors.set(comment,base)
   }
   $('#approx').hidden=!coords.approximate&&!coords.uncertain
-  $('#approx').textContent=coords.approximate?'עימוד משוער · אין עימוד וילנא זמין לעמוד זה':'חלק מחלוקת המילים לשורות משוער'
+  $('#approx').textContent=coords.approximate?ReaderUI.t('עימוד משוער · אין עימוד וילנא זמין לעמוד זה'):ReaderUI.t('חלק מחלוקת המילים לשורות משוער')
   $('#author').textContent=authorLabels[author]
-  $('#style-r').textContent=coords.some(row=>row[0]===4)?(author==='Rashbam'||d.printedRashbam?'רש״י ורשב״ם':name==='Makkot 24a'?'רש״י ורבינו גרשום':'רש״י ורש״י כת״י'):$('#author').textContent
-  $('#credit').textContent='גמרא מתוך מהדורת ויליאם דוידסון, תלמוד קורן נואֶה · ניקוד דיקטה · CC BY-NC · פירושי וילנא בסנהדרין CC BY-SA'
+  $('#style-r').textContent=coords.some(row=>row[0]===4)?(author==='Rashbam'||d.printedRashbam?ReaderUI.t('רש״י ורשב״ם'):name==='Makkot 24a'?ReaderUI.t('רש״י ורבינו גרשום'):ReaderUI.t('רש״י ורש״י כת״י')):$('#author').textContent
+  $('#credit').textContent=ReaderUI.t('גמרא מתוך מהדורת ויליאם דוידסון, תלמוד קורן נואֶה · ניקוד דיקטה · CC BY-NC · פירושי וילנא בסנהדרין CC BY-SA')
   const heading=paper.querySelector('h1')
   heading.textContent=titles[name]
   // In Nedarim the facing commentary is Ran. The narrow outer column
@@ -679,24 +701,24 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
   if(!coords.approximate)for(const [i,[left,top,width,height]] of diagrams.entries()){
     const image=node('img','diagram')
     image.src='diagrams/'+name.replaceAll(' ','_')+'-'+i+'.png'
-    image.alt='שרטוט מתוך דפוס וילנא · '+titles[name]+' · '+(i+1)
+    image.alt=ReaderUI.t('שרטוט מתוך דפוס וילנא · ')+titles[name]+' · '+(i+1)
     image.box=[left,top+height/2,width,height]
     sheet.append(image)
   }
   const transcribed=new Set(d.commentary.filter(c=>c.source==='Vilna scan').map(c=>c.ref))
   const map=new Map(coords.filter(a=>!a[6]).map(row=>[row.slice(0,3).join(),row]))
-  function add(k,i,j,raw,ref,extra=null,indexedOnly=false){
+  function add(k,i,j,raw,ref,extra=null,indexedOnly=false,fullText=raw){
     const text=extra?words(raw).slice(extra[7],extra[8]):words(raw).slice(d.overflow?.[i]?.skip||0,d.overflow?.[i]?.limit)
     if(!text.length)return
     const data=!indexedOnly&&(extra||map.get([k,i,j].join()))
     const type='grttrr'[k]
-    const label=d.overflow?'תוספות · המשך '+(i+1):(k?authorLabels[ref.split(' on ')[0]]:'גמרא')+' · קטע '+(i+1)+(k?' · פירוש '+(j+1):'')
-    const r={k,i:extra?extra[6]*10000+i:i,j,text,ref,type,
-      label:extra?label+(extra[6]<0?' · מהעמוד הקודם':' · מהעמוד הבא'):label,phrase:data?.[4]||[],elements:[]}
+    const label=d.overflow?ReaderUI.t('תוספות · המשך ')+(i+1):(k?authorLabels[ref.split(' on ')[0]]:ReaderUI.t('גמרא'))+ReaderUI.t(' · קטע ')+(i+1)+(k?ReaderUI.t(' · פירוש ')+(j+1):'')
+    const r={k,fullText,i:extra?extra[6]*10000+i:i,j,text,ref,type,
+      label:extra?label+(extra[6]<0?ReaderUI.t(' · מהעמוד הקודם'):ReaderUI.t(' · מהעמוד הבא')):label,phrase:data?.[4]||[],elements:[]}
     r.anchor=k?(anchors.get(ref)||ref.split(' on ')[1].split(':').slice(0,2).join(':')):ref
     if(transcribed.has(ref)){
       r.transcribed=true
-      r.label+=' · תעתיק מדפוס וילנא'
+      r.label+=ReaderUI.t(' · תעתיק מדפוס וילנא')
     }
     entries.push(r)
     if(!data)return
@@ -720,7 +742,7 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
       const [,,,,start,end,bold]=chunk
       const el=fragment(r,chunk)
       if(manuscript&&!flow?.[4]?.heading&&!chunk[7]&&!sheet.querySelector('.manuscript-heading'))
-        el.append(node('b','section-marker manuscript-heading','רש״י כת״י'))
+        el.append(node('b','section-marker manuscript-heading',ReaderUI.t('רש״י כת״י')))
       for(let n=start;n<end;n++){
         const word=node(chunk[8]||n<bold||emphasis.has(n)?'b':'span','',display(text[n]))
         word.dataset.n=n
@@ -736,7 +758,7 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
   const printed=(page,k)=>k===2?page.printedTosafot:k===3?page.printedRan:null
   for(const k of [2,3]){
     printed(d,k)?.forEach(({he,ref,skip,limit},i)=>{
-      add(k,i,0,words(he).slice(skip,limit).join(' '),ref)
+      add(k,i,0,words(he).slice(skip,limit).join(' '),ref,null,false,he)
       seen.add(ref)
     })
   }
@@ -753,7 +775,7 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
     if(!neighbor)continue
     if(printed(neighbor,k)){
       const c=printed(neighbor,k)[i]
-      if(c)add(k,i,j,words(c.he).slice(c.skip,c.limit).join(' '),c.ref,extra)
+      if(c)add(k,i,j,words(c.he).slice(c.skip,c.limit).join(' '),c.ref,extra,false,c.he)
       continue
     }
     const secondary=neighbor.ref.startsWith('Makkot ')?'Rabbeinu Gershom':
@@ -767,6 +789,7 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
   renderSupplements(flow)
   markGemaraTransitions()
   if(!coords.approximate)renderPrintTitles(d,flow)
+  addSheetChoices()
   const rows=entries.flatMap(r=>r.elements.map(e=>e.chunk))
   if(!rows.length)throw Error('Text edition does not match this layout')
   for(const image of sheet.querySelectorAll(".diagram")){
@@ -1038,11 +1061,11 @@ async function load(){
   if(new URLSearchParams(query).get('daf')!==ref){
     try{history.pushState(null,'','?daf='+ref)}catch{location.hash='daf='+ref}
   }
-  document.title=titles[name]+' · ש״ס'
+  document.title=titles[name]+ReaderUI.t(' · ש״ס')
   // Keep the last fitted page visible until its replacement is ready.
   paper.inert=true
   message.hidden=!paper.hidden
-  message.textContent='טעינת '+titles[name]+' וסידור העמוד…'
+  message.textContent=ReaderUI.t('טעינת ')+titles[name]+ReaderUI.t(' וסידור העמוד…')
   try{
     const [d,page,margins]=await Promise.all([
       loadText(name,signal),
@@ -1070,8 +1093,8 @@ async function load(){
     entries=[]
     links.replaceChildren()
     message.hidden=false
-    message.textContent='לא ניתן לטעון את הדף. '
-    const retry=node('button','','ניסיון חוזר')
+    message.textContent=ReaderUI.t('לא ניתן לטעון את הדף. ')
+    const retry=node('button','',ReaderUI.t('ניסיון חוזר'))
     retry.onclick=load
     message.append(retry)
   }
@@ -1085,12 +1108,12 @@ function setPage(name){
   tractate.value=name.slice(0,split)
   const numbers=catalog.get(tractate.value)
   if(daf.dataset.tractate!==tractate.value){
-    daf.replaceChildren(...Array.from(numbers.keys(),n=>new Option('דף '+hebrew(n),n)))
+    daf.replaceChildren(...Array.from(numbers.keys(),n=>new Option(ReaderUI.t('דף ')+(ReaderUI.en?n:hebrew(n)),n)))
     daf.dataset.tractate=tractate.value
   }
   daf.value=parseInt(name.slice(split+1))
   const sides=numbers.get(+daf.value)
-  amud.replaceChildren(...sides.map(s=>new Option(s==='a'?'עמוד א':'עמוד ב',s)))
+  amud.replaceChildren(...sides.map(s=>new Option(s==='a'?ReaderUI.t('עמוד א'):ReaderUI.t('עמוד ב'),s)))
   amud.value=name.at(-1)
   $('#prev').disabled=name===allPages[0]
   $('#next').disabled=name===allPages.at(-1)
@@ -1122,7 +1145,7 @@ for(const [id,step] of [['minus',-.25],['fit',0],['plus',.25]])$('#'+id).onclick
 }
 $('#clear').onclick=()=>choose(null)
 document.onkeydown=e=>{
-  if(e.target.isContentEditable||$('#mf').open||$('#reading').open||$('#yomi').open)return
+  if(SourceSheets.open||e.target.isContentEditable||$('#mf').open||$('#reading').open||$('#yomi').open)return
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='c'&&selected&&!getSelection().toString()){
     e.preventDefault()
     copyText(display(selected.text.join(' ')))
@@ -1134,7 +1157,7 @@ document.onkeydown=e=>{
   if(!keyboard.checked)return
   if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return
   if(paper.hidden||paper.inert||e.defaultPrevented||e.isComposing||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return
-  if(e.target.isContentEditable||e.target.closest?.('input:not([type=checkbox]), select, textarea'))return
+  if(SourceSheets.open||e.target.isContentEditable||e.target.closest?.('input:not([type=checkbox]), select, textarea'))return
 
   const forward=e.key==='ArrowLeft'
   const passages=entries.filter(r=>!r.k&&r.elements.length)
@@ -1152,7 +1175,7 @@ document.onkeydown=e=>{
 window.onresize=size
 function showPanel(open){
   const toggle=$('#panelToggle')
-  const title=open?'הסתרת חלונית הפירושים':'הצגת חלונית הפירושים'
+  const title=open?ReaderUI.t('הסתרת חלונית הפירושים'):ReaderUI.t('הצגת חלונית הפירושים')
   const previous=sheet.clientWidth
   const position=view.scrollTop
   $('#studyPanel').hidden=!open
@@ -1181,7 +1204,7 @@ async function initialize(){
   }
   const index=leaf=>2*parseInt(leaf)+(leaf.endsWith('b')?1:0)
   for(const [book,label,first,last] of shassCatalog){
-    tractate.add(new Option(label,book))
+    tractate.add(new Option(ReaderUI.en?book:label,book))
     const numbers=new Map()
     catalog.set(book,numbers)
     for(let n=index(first);n<=index(last);n++){
@@ -1190,7 +1213,7 @@ async function initialize(){
       numbers.get(number).push(side)
       const name=book+' '+number+side
       allPages.push(name)
-      titles[name]=label+' '+hebrew(number)+(side==='a'?' ע״א':' ע״ב')
+      titles[name]=ReaderUI.en?name:label+' '+hebrew(number)+(side==='a'?ReaderUI.t(' ע״א'):ReaderUI.t(' ע״ב'))
     }
   }
   window.onpopstate=fromURL
@@ -1198,7 +1221,7 @@ async function initialize(){
 }
 queueMicrotask(()=>initialize().catch(error=>{
   console.error(error)
-  message.textContent='לא ניתן לפתוח את הקורא. נסו לרענן את העמוד.'
+  message.textContent=ReaderUI.t('לא ניתן לפתוח את הקורא. נסו לרענן את העמוד.')
 }))
 
 const defaults={
@@ -1206,7 +1229,7 @@ const defaults={
   r:{font:'Rashi',ink:'#191919',color:'#a8e3c4'},
   t:{font:'Rashi',ink:'#191919',color:'#bad8ff'}
 }
-const fonts={Vilna:'מקורות וילנא',Romm:'וילנא ראָם',Rashi:'כתב רש״י',LegacyRashi:'מקורות רגיל',Frank:'פרנק ריהל',Arial:'אריאל'}
+const fonts={Vilna:ReaderUI.t('מקורות וילנא'),Romm:ReaderUI.t('וילנא ראָם'),Rashi:ReaderUI.t('כתב רש״י'),LegacyRashi:ReaderUI.t('מקורות רגיל'),Frank:ReaderUI.t('פרנק ריהל'),Arial:ReaderUI.t('אריאל')}
 let prefs=structuredClone(defaults)
 try{
   const saved=JSON.parse(localStorage.getItem('shass-style')||'{}')
@@ -1224,10 +1247,10 @@ function applyStyles(){
 function initStyles(){
   const grid=$('.controls')
   for(const k of 'grt'){
-    const label=node('span','',{g:'גמרא',r:'רש״י',t:'תוספות'}[k])
+    const label=node('span','',{g:ReaderUI.t('גמרא'),r:ReaderUI.t('רש״י'),t:ReaderUI.t('תוספות')}[k])
     label.id='style-'+k
     grid.append(label)
-    for(const [key,title] of [['font','גופן'],['ink','צבע הכתב'],['color','צבע הסימון']]){
+    for(const [key,title] of [['font',ReaderUI.t('גופן')],['ink',ReaderUI.t('צבע הכתב')],['color',ReaderUI.t('צבע הסימון')]]){
       const field=node(key==='font'?'select':'input')
       if(key==='font')for(const [f,name] of Object.entries(fonts))field.add(new Option(name,f))
       else field.type='color'
@@ -1257,7 +1280,7 @@ initStyles()
 
 // Freeze the fitted sheet so print-media reflow cannot change the line breaks.
 function makePrintCopy(){
-  if(paper.hidden||paper.inert||$('#printArea'))return
+  if(SourceSheets.open||paper.hidden||paper.inert||$('#printArea'))return
   stopTurn()
   zoomMotion?.cancel()
   const area=node('div')
@@ -1290,7 +1313,7 @@ $('#exportPage').onclick=async()=>{
     else window.print()
   }catch(error){
     console.error(error)
-    alert('לא ניתן לשמור את העמוד. נסו שוב.')
+    alert(ReaderUI.t('לא ניתן לשמור את העמוד. נסו שוב.'))
   }finally{
     if(window.desktopPDF)clearPrintCopy()
     control.disabled=false
@@ -1302,20 +1325,20 @@ function todayUTC(){
   return Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())
 }
 const yomiDialog=$('#yomi'),yomiDate=$('#yomiDate')
-function yomiLabel(item){return item.label+' '+hebrew(item.daf)}
+function yomiLabel(item){return ReaderUI.en?item.key+" "+item.daf:item.label+' '+hebrew(item.daf)}
 function showYomi(){
   const output=$('#yomiResult')
   output.replaceChildren()
   let day=yomiDate.valueAsNumber,item=dafYomi(day)
   if(!item){
-    output.textContent='יש לבחור תאריך החל מ־11.9.1923'
+    output.textContent=ReaderUI.t('יש לבחור תאריך החל מ־11.9.1923')
     return
   }
   let label=yomiLabel(item)
   if(!titles[item.ref]){
-    output.append(node('p','',label+' · המסכת אינה כלולה במהדורה זו'))
+    output.append(node('p','',label+ReaderUI.t(' · המסכת אינה כלולה במהדורה זו')))
     do{day+=86400000;item=dafYomi(day)}while(!titles[item.ref])
-    label='הדף הזמין הבא · '+yomiLabel(item)+' · '+new Date(day).toLocaleDateString('he-IL',{timeZone:'UTC'})
+    label=ReaderUI.t('הדף הזמין הבא · ')+yomiLabel(item)+' · '+new Date(day).toLocaleDateString(ReaderUI.en?'en-US':'he-IL',{timeZone:'UTC'})
   }
   const open=node('button','',label+' ←')
   open.onclick=()=>{yomiDialog.close();setPage(item.ref)}
@@ -1341,7 +1364,7 @@ async function openMefarshim(anchor){
   const dialog=$('#mf')
   if(dialog.open)return
   dialog.showModal()
-  $('#mfText').textContent='טוען מפרשים…'
+  $('#mfText').textContent=ReaderUI.t('טוען מפרשים…')
   try{
     mfScript??=new Promise((resolve,reject)=>{
       const script=node('script')
@@ -1354,6 +1377,6 @@ async function openMefarshim(anchor){
     if(dialog.open)await Mefarshim.open(currentPage(),anchor)
   }catch(error){
     console.error(error)
-    $('#mfText').textContent='לא ניתן לפתוח את ספריית המפרשים המקומית.'
+    $('#mfText').textContent=ReaderUI.t('לא ניתן לפתוח את ספריית המפרשים המקומית.')
   }
 }

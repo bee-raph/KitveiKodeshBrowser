@@ -1,9 +1,9 @@
 // Loaded only on first request. Never import a commentary into the Vilna sheet.
 const Mefarshim=(()=>{
   const dialog=$('#mf'),text=$('#mfText'),tools=$('#mfTools'),list=$('#mfList'),filter=$('#mfFilter')
-  const tabs={all:'הכל',early:'ראשונים',tos:'תוספות',late:'אחרונים',agg:'אגדה',rif:'רי״ף',rosh:'רא״ש',star:'★'}
-  const labels={'Chidushei Halachot':'מהרש״א · חידושי הלכות','Chidushei Agadot':'מהרש״א · חידושי אגדות',
-    'Chokhmat Shlomo':'מהרש״ל · חכמת שלמה','Rosh':'פסקי הרא״ש','Ran':'ר״ן על הרי״ף'}
+  const tabs={all:ReaderUI.t('הכל'),early:ReaderUI.t('ראשונים'),tos:ReaderUI.t('תוספות'),late:ReaderUI.t('אחרונים'),agg:ReaderUI.t('אגדה'),rif:ReaderUI.t('רי״ף'),rosh:ReaderUI.t('רא״ש'),star:'★'}
+  const labels={'Chidushei Halachot':ReaderUI.t('מהרש״א · חידושי הלכות'),'Chidushei Agadot':ReaderUI.t('מהרש״א · חידושי אגדות'),
+    'Chokhmat Shlomo':ReaderUI.t('מהרש״ל · חכמת שלמה'),'Rosh':ReaderUI.t('פסקי הרא״ש'),'Ran':ReaderUI.t('ר״ן על הרי״ף')}
   const favoriteKey={id:'mfFavorites'},sizeKey={id:'mfSize'}
   const favorites=new Set((preference(favoriteKey)||'').split(',').filter(Boolean).map(Number))
   const cache=new Map(),pending=new Map()
@@ -72,11 +72,11 @@ const Mefarshim=(()=>{
   }
   function name(sid){
     const [en,he]=series[sid]
-    return labels[en]||he
+    return labels[en]||(ReaderUI.en?en:he)
   }
   function normalize(s){return s.normalize('NFD').replace(/[\u0591-\u05c7"'׳״\s]/g,'').toLowerCase()}
   function address(addr){
-    return addr.replace(/^(\d+)([ab])/,(_,n,side)=>hebrew(+n)+(side==='a'?' ע״א':' ע״ב'))
+    return ReaderUI.en?addr:ReaderUI.address(addr).replace(/^(\d+)([ab])/,(_,n,side)=>hebrew(+n)+(side==='a'?ReaderUI.t(' ע״א'):ReaderUI.t(' ע״ב')))
   }
   // Copy only known text formatting and embedded offline diagrams. Never
   // insert source HTML, event handlers, remote images or external styles.
@@ -92,7 +92,7 @@ const Mefarshim=(()=>{
           const src=child.getAttribute('src')||''
           if(/^data:image\/png;base64,[\w+/=\s]+$/.test(src)){
             const img=node('img')
-            img.alt='תרשים'
+            img.alt=ReaderUI.t('תרשים')
             img.src=src
             parent.append(img)
           }
@@ -113,13 +113,14 @@ const Mefarshim=(()=>{
   }
   function fail(error,id){
     if(generation!==id)return
-    text.textContent='לא ניתן לקרוא את הקובץ המקומי. נסו לפתוח שוב.'
+    text.textContent=ReaderUI.t('לא ניתן לקרוא את הקובץ המקומי. נסו לפתוח שוב.')
     text.setAttribute('aria-busy','false')
     console.error(error)
   }
   async function read(eid,rows,chunk=0,variants){
     const id=++generation
-    const [sid,,title,,version,license,count,chunks,supplements]=editions[eid]
+    const [sid,enTitle,heTitle,,version,license,count,chunks,supplements]=editions[eid]
+    const title=ReaderUI.en?enTitle:heTitle
     const library=scope==='library'
     const slice=library?[chunks[chunk]]:chunks.filter(([start],n)=>rows.some(([i])=>i>=start&&i<(chunks[n+1]?.[0]??count)))
     const star=action(favorites.has(sid)?'★':'☆',()=>{
@@ -133,32 +134,32 @@ const Mefarshim=(()=>{
         star.setAttribute('aria-pressed',favorites.has(sid))
       }
     },favorites.has(sid))
-    star.setAttribute('aria-label','מועדפים')
+    star.setAttribute('aria-label',ReaderUI.t('מועדפים'))
     tools.replaceChildren(star)
     if(library){
-      const opts=editions.flatMap(([s,,he],n)=>sid===s?[[n,he]]:[])
-      tools.append(select('חיבור ומסכת',opts,eid,n=>read(n,[])))
+      const opts=editions.flatMap(([s,,he],n)=>sid===s?[[n,ReaderUI.en?editions[n][1]:he]]:[])
+      tools.append(select(ReaderUI.t('חיבור ומסכת'),opts,eid,n=>read(n,[])))
       if(chunks.length>1){
         const prev=action('→',()=>read(eid,[],chunk-1)),next=action('←',()=>read(eid,[],chunk+1))
         prev.disabled=!chunk
         next.disabled=chunk===chunks.length-1
-        prev.title='הקודם'
-        next.title='הבא'
-        tools.append(prev,select('מתחיל בקטע',chunks.map(([,a],i)=>[i,address(a)]),chunk,n=>read(eid,[],n)),next)
+        prev.title=ReaderUI.t('הקודם')
+        next.title=ReaderUI.t('הבא')
+        tools.append(prev,select(ReaderUI.t('מתחיל בקטע'),chunks.map(([,a],i)=>[i,address(a)]),chunk,n=>read(eid,[],n)),next)
       }
     }else{
       if(variants.size>1){
-        const options=[...variants.keys()].map(n=>[n,editions[n][2]])
-        tools.append(select('מהדורה',options,eid,n=>read(n,[...variants.get(n)],0,variants)))
+        const options=[...variants.keys()].map(n=>[n,editions[n][ReaderUI.en?1:2]])
+        tools.append(select(ReaderUI.t('מהדורה'),options,eid,n=>read(n,[...variants.get(n)],0,variants)))
       }else tools.append(node('strong','',title))
-      tools.append(action('לחיבור המלא',()=>{
+      tools.append(action(ReaderUI.t('לחיבור המלא'),()=>{
         scope='library'
         filter.value=''
         draw(sid,eid,chunks.findLastIndex(([start])=>start<=rows[0][0]))
       }))
     }
     text.setAttribute('aria-busy','true')
-    text.textContent='טוען…'
+    text.textContent=ReaderUI.t('טוען…')
     try{
       const parts=await Promise.all(slice.map(([start])=>load('t'+eid+'-'+start)))
       if(generation!==id)return
@@ -169,16 +170,17 @@ const Mefarshim=(()=>{
         if(!library&&!wanted.has(i))return
         const item=node('article'),head=node('div','mfRef')
         const ref=title+' · '+address(addr)
-        const src=['לפי העמוד','קישור ישיר','על פירוש בעמוד','דרך הרי״ף, הרא״ש או המאור'][wanted.get(i)]
+        const src=[ReaderUI.t('לפי העמוד'),ReaderUI.t('קישור ישיר'),ReaderUI.t('על פירוש בעמוד'),ReaderUI.t('דרך הרי״ף, הרא״ש או המאור')][wanted.get(i)]
         const content=formatted(raw)
         head.append(node('span','',address(addr)+(library?'':' · '+src)),
-          action('העתקה',()=>copyText(ref+'\n'+content.innerText)))
+          SourceSheets.checkbox("bavli-mf:"+enTitle+":"+addr,ref,()=>content.innerText),
+          action(ReaderUI.t('העתקה'),()=>copyText(ref+'\n'+content.innerText)))
         item.append(head,content)
         const extra=supplements[addr.split(':')[0]]
         if(extra)item.append(node('small','mfEdition',extra.filter(Boolean).join(' · ')))
         body.append(item)
       }))
-      body.append(node('p','mfEdition',['ספריא',version,license].filter(Boolean).join(' · ')))
+      body.append(node('p','mfEdition',[ReaderUI.t('ספריא'),version,license].filter(Boolean).join(' · ')))
       text.replaceChildren(body)
       text.scrollTop=0
       text.setAttribute('aria-busy','false')
@@ -194,7 +196,7 @@ const Mefarshim=(()=>{
       const items=works.get(eid)
       if(!items.has(i)||items.get(i)>via)items.set(i,via)
     }
-    $('#mfScope').replaceChildren(...[['segment','הקטע'],['page','העמוד'],['library','כל הספרייה']].map(([k,label])=>{
+    $('#mfScope').replaceChildren(...[['segment',ReaderUI.t('הקטע')],['page',ReaderUI.t('העמוד')],['library',ReaderUI.t('כל הספרייה')]].map(([k,label])=>{
       const b=action(label,()=>{scope=k;tab='all';filter.value='';draw()},scope===k)
       b.disabled=k==='segment'&&!segment
       return b
@@ -203,7 +205,7 @@ const Mefarshim=(()=>{
     $('#mfTabs').replaceChildren(...Object.entries(tabs).map(([k,label])=>{
       const b=action(label,()=>{tab=k;filter.value='';draw()},tab===k)
       b.disabled=![...groups.keys()].some(sid=>belongs(k,sid))
-      if(k==='star')b.title='מועדפים'
+      if(k==='star')b.title=ReaderUI.t('מועדפים')
       return b
     }))
     const query=normalize(filter.value)
@@ -232,8 +234,8 @@ const Mefarshim=(()=>{
     generation++
     tools.replaceChildren()
     text.setAttribute('aria-busy','false')
-    text.textContent=query?'לא נמצאו מפרשים בחיפוש זה.':scope==='segment'?'אין קישור ישיר לקטע זה.':'אין פירושים בתצוגה זו.'
-    if(scope!=='library')text.append(action(scope==='segment'?'לכל העמוד':'לכל הספרייה',()=>{
+    text.textContent=query?ReaderUI.t('לא נמצאו מפרשים בחיפוש זה.'):scope==='segment'?ReaderUI.t('אין קישור ישיר לקטע זה.'):ReaderUI.t('אין פירושים בתצוגה זו.')
+    if(scope!=='library')text.append(action(scope==='segment'?ReaderUI.t('לכל העמוד'):ReaderUI.t('לכל הספרייה'),()=>{
       scope=scope==='segment'?'page':'library';tab='all';filter.value='';draw()
     }))
   }
@@ -250,7 +252,7 @@ const Mefarshim=(()=>{
     page=match&&titles[match[1]]?match[1]:current
     segment=match?+match[2]:0
     book=page.slice(0,page.lastIndexOf(' '))
-    $('#mfTitle').textContent='מפרשים · '+titles[page]
+    $('#mfTitle').textContent=ReaderUI.t('מפרשים · ')+titles[page]
     filter.value=''
     filter.disabled=true
     try{

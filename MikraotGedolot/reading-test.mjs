@@ -106,7 +106,7 @@ try {
   );
   assert.match(await p.locator("#work2").textContent(), /[\u05b0-\u05bd]/);
   await p.locator(".base").screenshot({ path: "/tmp/mg-sefarad.png" });
-  for (const face of ["ShlomoStam"]) {
+  for (const face of ["Romm", "ShlomoStam"]) {
     await p.click("#settings");
     await p.getByLabel("גופן מקרא").selectOption(face);
     await p.evaluate(() => document.fonts.ready);
@@ -121,19 +121,17 @@ try {
         face,
       ),
     );
-    const marked = await p
-      .locator(".top")
-      .screenshot({ path: "/tmp/" + face + ".png" });
-    assert.match(await p.locator(".base").textContent(), /[\u0591-\u05af]/);
+    const marked = await p.locator(".base").textContent();
+    assert.match(marked, /[\u0591-\u05af]/);
+    assert.match(marked, /[\u05b0-\u05bd]/);
     await p.click("#settings");
-    await p.getByLabel("טעמי המקרא").uncheck();
+    await p.getByLabel("ניקוד למפרשים (למעט רש״י)").uncheck();
+    await p.getByLabel("ניקוד לרש״י").uncheck();
     await p.keyboard.press("Escape");
-    const unmarked = await p
-      .locator(".top")
-      .screenshot({ path: "/tmp/no" + face + ".png" });
-    assert.ok(!marked.equals(unmarked), face);
+    assert.equal(await p.locator(".base").textContent(), marked);
     await p.click("#settings");
-    await p.getByLabel("טעמי המקרא").check();
+    await p.getByLabel("ניקוד למפרשים (למעט רש״י)").check();
+    await p.getByLabel("ניקוד לרש״י").check();
     await p.keyboard.press("Escape");
   }
   await p.screenshot({ path: "/tmp/mg-new.png" });

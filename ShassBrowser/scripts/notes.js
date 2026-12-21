@@ -18,10 +18,10 @@ function save(){
     if(!notes.write(page,markdown))throw Error()
     dirty=false
     drafts.delete(page)
-    status.textContent='נשמר'
+    status.textContent=ReaderUI.t('נשמר')
   }catch{
     drafts.set(page,markdown)
-    status.textContent='השמירה נכשלה · הורידו גיבוי'
+    status.textContent=ReaderUI.t('השמירה נכשלה · הורידו גיבוי')
   }
 }
 function open(){
@@ -30,15 +30,15 @@ function open(){
   let markdown
   try{markdown=drafts.get(page)??notes.read(page)}catch{}
   const failed=typeof markdown!=='string'
-  status.textContent=failed?'לא ניתן לקרוא את ההערה':drafts.has(page)?'טרם נשמר':''
+  status.textContent=failed?ReaderUI.t('לא ניתן לקרוא את ההערה'):drafts.has(page)?ReaderUI.t('טרם נשמר'):''
   editor=new Editor({
     element:panel.querySelector('.editor'),
     extensions:[StarterKit.configure({link:false,underline:false,heading:{levels:[2]}}),Markdown],
     content:failed?'':markdown,contentType:'markdown',editable:!failed,
-    editorProps:{attributes:{dir:'rtl','aria-label':'הערות לעמוד',role:'textbox'}},
+    editorProps:{attributes:{dir:'rtl','aria-label':ReaderUI.t('הערות לעמוד'),role:'textbox'}},
     onUpdate(){
       dirty=true
-      status.textContent='שומר…'
+      status.textContent=ReaderUI.t('שומר…')
       clearTimeout(timer)
       timer=setTimeout(save,300)
     }
@@ -50,13 +50,13 @@ window.notePage=(ref,title)=>{
   save()
   dirty=false
   page=ref
-  panel.querySelector('summary').textContent='הערות · '+title
+  panel.querySelector('summary').textContent=ReaderUI.t('הערות · ')+title
   open()
 }
 panel.ontoggle=()=>panel.open?open():save()
 for(const [action,label,title] of [
-  ['bold','B','מודגש'],['italic','I','נטוי'],['heading','כותרת','כותרת'],
-  ['list','☷','רשימה'],['quote','❞','ציטוט'],['undo','↶','ביטול'],['download','↓','הורדת קובץ Markdown']
+  ['bold','B',ReaderUI.t('מודגש')],['italic','I',ReaderUI.t('נטוי')],['heading',ReaderUI.t('כותרת'),ReaderUI.t('כותרת')],
+  ['list','☷',ReaderUI.t('רשימה')],['quote','❞',ReaderUI.t('ציטוט')],['undo','↶',ReaderUI.en?'Undo':'ביטול פעולה'],['download','↓',ReaderUI.t('הורדת קובץ Markdown')]
 ]){
   const btn=document.createElement('button')
   btn.textContent=label

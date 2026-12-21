@@ -14,7 +14,7 @@ try {
   await p.evaluate(() => document.fonts.ready);
   const vowels = /[\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c7]/;
   const rashi = p.getByLabel("ניקוד לרש״י");
-  const others = p.getByLabel("הצגת ניקוד (למעט רש״י)");
+  const others = p.getByLabel("ניקוד למפרשים (למעט רש״י)");
   const text = (id) => p.locator("#work" + id + ">div").textContent();
   const original = await text(2);
   assert.match(original, vowels);
@@ -30,7 +30,10 @@ try {
   await others.uncheck();
   await rashi.check();
   assert.equal(await text(2), original);
-  for (const id of [0, 1, 10]) assert.doesNotMatch(await text(id), vowels);
+  assert.equal(await text(0), unchanged[0]);
+  assert.match(await text(0), vowels);
+  assert.match(await text(0), /[\u0591-\u05af]/);
+  for (const id of [1, 10]) assert.doesNotMatch(await text(id), vowels);
   await others.check();
   await p.keyboard.press("Escape");
   await p.screenshot({ path: "/tmp/mg-home.png" });
@@ -111,7 +114,8 @@ try {
   });
   await p.click("#settings");
   await p.locator("#options input").first().uncheck();
-  assert.doesNotMatch(await p.innerText("#work0"), /[\u0591-\u05bd]/);
+  assert.match(await text(0), vowels);
+  assert.match(await text(0), /[\u0591-\u05af]/);
   await p.keyboard.press("Escape");
   await p.setViewportSize({ width: 390, height: 780 });
   await p.screenshot({ path: "/tmp/mg-mobile.png" });

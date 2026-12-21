@@ -69,6 +69,15 @@ Open [Berakhot 2a](http://127.0.0.1:8790/?daf=Berakhot.2a) or [Sukkah 2a](http:/
 
 For direct use from disk, open `public/index.html` in a browser that supports folder selection. When prompted, select the entire `public` folder. The reader reads the JSON files locally. Hosted readers load them automatically.
 
+## Language and source sheets
+
+Use the toolbar to switch between עברית and English. Hebrew is the default and the choice is saved. The study panel appears on the right on wide screens.
+
+Click **+** to start a sheet or open **Source sheets** to continue one from Mikraot Gedolot. Check a passage in the daf, the panel or the commentary popup. Each selection includes the complete text and reference. **Finish** hides the checkboxes. Use the sheet list to edit, reorder, delete, preview, print or export to PDF. [See the full walkthrough](../README.md#from-genesis-to-berakhot-on-one-sheet).
+
+![Selecting a Gemara passage](docs/screenshots/sheet-select.png)
+![Preview of a mixed Tanakh and Talmud sheet](docs/screenshots/sheet-preview.png)
+
 ## Study a page
 
 Choose **דף יומי** to open today’s first side, or use the calendar icon to choose a date from September 11, 1923 onward. The calculation uses the local civil date and works offline. Shekalim, Kinnim and Middot are outside this edition. The calendar identifies those dates and offers the next available daf.

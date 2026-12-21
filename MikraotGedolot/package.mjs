@@ -17,6 +17,7 @@ mkdirSync("stage", { recursive: true });
 writeFileSync("stage/package.json", JSON.stringify({ name, version, main }));
 copyFileSync(main, "stage/" + main);
 copyFileSync("preload.cjs", "stage/preload.cjs");
+copyFileSync("../scripts/study-storage.cjs", "stage/study-storage.cjs");
 const target = process.argv[2] ?? "darwin-arm64";
 if (!["darwin-arm64", "darwin-universal", "win32-x64"].includes(target))
   throw new Error("Unsupported target " + target);

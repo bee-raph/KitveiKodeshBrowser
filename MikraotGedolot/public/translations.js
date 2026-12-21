@@ -1,8 +1,9 @@
+const translateEdition = globalThis.ReaderUI?.t ?? ((s) => s);
 const languages = {
-  en: "אנגלית",
-  fr: "צרפתית",
-  es: "ספרדית",
-  de: "גרמנית",
+  en: translateEdition("אנגלית"),
+  fr: translateEdition("צרפתית"),
+  es: translateEdition("ספרדית"),
+  de: translateEdition("גרמנית"),
 };
 export const editionName = (w) => languages[w.lang] + " · " + w.label;
 export async function fetchEdition(w, chapter, signal) {
@@ -48,7 +49,7 @@ export function chapterEditions(redraw) {
       for (const id of data.keys()) if (!ids.has(id)) data.delete(id);
       for (const [id, w] of selected) {
         if (data.has(id)) continue;
-        const state = { message: "התרגום בטעינה…" };
+        const state = { message: translateEdition("התרגום בטעינה…") };
         data.set(id, state);
         const request = w.local
           ? (local ??= fetch("texts/tr-" + key + ".json", { signal }).then(
@@ -62,11 +63,15 @@ export function chapterEditions(redraw) {
         request
           .then((lines) => {
             state.lines = lines;
-            state.message = "אין תרגום לפסוקים אלה במהדורה זו";
+            state.message = translateEdition(
+              "אין תרגום לפסוקים אלה במהדורה זו",
+            );
           })
           .catch(() => {
             if (w.local) local = null;
-            state.message = "טעינת התרגום נכשלה · נסו שוב בהגדרות";
+            state.message = translateEdition(
+              "טעינת התרגום נכשלה · נסו שוב בהגדרות",
+            );
           })
           .finally(() => {
             if (!signal.aborted && data.get(id) === state) redraw();

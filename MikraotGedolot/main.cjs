@@ -68,7 +68,8 @@ app.on("window-all-closed", () => {
   app.quit();
 });
 
-ipcMain.handle("save-amud", async (event) => {
+require("./study-storage.cjs")({ app, ipcMain, server, getWindow: () => win });
+ipcMain.handle("save-amud", async (event, title, english) => {
   if (
     !win ||
     event.sender !== win.webContents ||
@@ -77,9 +78,8 @@ ipcMain.handle("save-amud", async (event) => {
     return;
   const url = new URL(event.senderFrame.url);
   if (url.origin !== "http://127.0.0.1:" + server.address().port) return;
-  const name = win.webContents
-    .getTitle()
-    .replace(/[^א-ת0-9 ׳״]/g, "")
+  const name = (typeof title === "string" ? title : win.webContents.getTitle())
+    .replace(/[^א-תA-Za-z0-9 ׳״_-]/g, "")
     .trim();
   const bytes = await win.webContents.printToPDF({
     pageSize: "A4",
@@ -88,7 +88,7 @@ ipcMain.handle("save-amud", async (event) => {
     displayHeaderFooter: false,
   });
   const { canceled, filePath } = await dialog.showSaveDialog(win, {
-    title: "שמירת העמוד",
+    title: english ? "Save PDF" : "שמירת PDF",
     defaultPath: (name || "עמוד") + ".pdf",
     filters: [{ name: "PDF", extensions: ["pdf"] }],
   });

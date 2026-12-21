@@ -13,7 +13,7 @@ const codes=['en','he'], labels=['English','עברית']
 const folders=['MikraotGedolot','ShassBrowser']
 // Give each new capture its own URL, including the WebP used by modern browsers.
 const captures=new Map(topics.map(([,name])=>{
-  const i=Number(!['tanakh-commentaries','tanakh-library','genesis','weekly','reading','translations','settings'].includes(name))
+  const i=Number(!['english-reader','commentary-vowels','sheet-create','tanakh-commentaries','tanakh-library','genesis','weekly','reading','translations','settings'].includes(name))
   const source=(i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png'
   const png=readFileSync(source)
   const key=name+'-'+createHash('sha256').update(png).digest('hex').slice(0,12)

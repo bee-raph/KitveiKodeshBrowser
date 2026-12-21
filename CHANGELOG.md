@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+- Both readers now offer Hebrew and English controls. Hebrew is the default and the language selection is saved. In the English Tanakh reader the right page keeps its Hebrew reference and the left shows the English reference.
+- ShassBrowser places the study panel on the right on wide screens and below the daf on narrow screens.
+- Biblical text keeps its vowels and cantillation in supported fonts, including when upgrading with older display preferences. Rashi and the other on-page commentaries have independent vowel controls. Sephardi STaM remains unpointed.
+- Create a source sheet with a title, name, civil date and automatic Hebrew date. Collect full passages and references from either reader and both commentary popups. Finish hides the checkboxes.
+- Reopen, edit, reorder or delete saved sheets. Preview, print and export to A4 PDF with the Kitvei Kodesh header and page numbers. Desktop apps share sheets locally. The web readers use a separate browser library.
+- The English and Hebrew help pages and READMEs include updated screenshots and a walkthrough from Genesis 1:5 to Berakhot 2a.
+
 ## 1.0.0
 
 - Both readers now count individual commentary passages across all books in כל הספרייה. Verse, chapter, passage and daf counts still use the linked passages for that selection.

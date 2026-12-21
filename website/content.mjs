@@ -7,7 +7,7 @@ export const en = {
   github:'Source code on GitHub',
   license:'Only the original code owned by bee-raph is licensed under',
   exclusions:'Third-party code, texts, commentaries, fonts and other assets retain their own terms.',
-  note:'Both readers have Hebrew controls. Online notes stay in this browser. Save a Markdown backup before clearing site data.',
+  note:'Both readers start in Hebrew. Select English in the toolbar to switch languages. Before clearing browser data, export your source sheets as PDFs and your notes as Markdown.',
   faq:[
     ['Can I study without an account?','Yes. Open either reader for free. It loads the pages you visit. For study without internet, install the desktop edition.'],
     ['Can I read Tanakh in translation?','Open הגדרות and look for תרגומי המקרא. English, French and German are included. Spanish and external Sefaria links require internet access.'],
@@ -16,7 +16,7 @@ export const en = {
   install:['Extract the ZIP and drag the app to Applications. The Mac apps are ad hoc signed and have not been notarized by Apple.','Extract the whole ZIP and open the EXE inside. Keep the files together. The portable Windows apps are unsigned.'],
   help:'First launch on Mac', source:'Sources and editions', sums:'SHA-256 checksums', releases:'Release notes',
   pages:{
-    home:['Tanakh & Talmud online and offline for Mac and Windows','Study Tanakh & Talmud','Explore 73 collections of Talmud mefarshim and 46 in the Tanakh popup. Choose from 12 additional collections for the Tanakh page. Open today’s Daf Yomi or this week’s Torah reading for Israel or the diaspora. Study free in your browser. For a complete offline study experience at home or in the Beit HaMidrash, download both readers for Mac and Windows.'],
+    home:['Tanakh & Talmud online and offline for Mac and Windows','Study Tanakh & Talmud','Create a printable source sheet from Tanakh and Talmud. Explore 73 collections of Talmud mefarshim and 46 in the Tanakh popup. Choose from 12 additional collections for the Tanakh page. Open today’s Daf Yomi or this week’s Torah reading for Israel or the diaspora. Study free in your browser. For a complete offline study experience at home or in the Beit HaMidrash, download both readers for Mac and Windows.'],
     tanakh:['Read Tanakh online with Rashi and translations','Tanakh with Rashi','Explore all 24 books of Torah, Prophets and Writings. Follow the verses in Hebrew and compare translations on the same spread.',
       ['Tanakh mefarshim','Choose from 12 additional collections in הגדרות or open מפרשים to browse 46 more by verse, chapter or work. The desktop library works offline. PDF exports include only the reading and the works displayed on the spread.'],
       ['Find a reading','Choose השבוע for this Shabbat in Israel or the diaspora. You can also browse by book, chapter and verse or use פרשה. Switch to הפטרה to see the prophetic reading. Select your custom and check the references, especially for festivals and special Shabbatot.'],
@@ -44,7 +44,7 @@ export const he = {
   github:'קוד המקור ב־GitHub',
   license:'רק הקוד המקורי שבבעלות bee-raph מופץ ברישיון',
   exclusions:'על קוד של צדדים שלישיים, טקסטים, פירושים, גופנים ושאר התכנים חלים תנאי השימוש שלהם.',
-  note:'הממשק בשני היישומים בעברית. ההערות באתר נשמרות בדפדפן זה בלבד. לפני מחיקת נתוני האתר כדאי להוריד גיבוי בפורמט Markdown.',
+  note:'שני היישומים נפתחים בעברית. בחרו English בסרגל כדי לעבור לאנגלית. לפני מחיקת נתוני האתר ייצאו את דפי המקורות ל־PDF ואת ההערות ל־Markdown.',
   faq:[
     ['צריך להירשם כדי ללמוד?','הלימוד בחינם וללא הרשמה. הדפדפן טוען את העמודים שתפתחו. ללימוד ללא חיבור לאינטרנט הורידו את היישום למחשב.'],
     ['אילו תרגומים זמינים לתנ״ך?','בתפריט הגדרות פתחו את תרגומי המקרא. התרגומים לאנגלית, לצרפתית ולגרמנית כלולים ביישום. התרגום לספרדית וקישורים לאתר ספריא מצריכים חיבור לאינטרנט.'],
@@ -53,7 +53,7 @@ export const he = {
   install:['חלצו את קובץ ה־ZIP וגררו את היישום לתיקיית היישומים. היישומים חתומים בחתימה מקומית בלבד ולא עברו אישור של Apple.','חלצו את כל קובץ ה־ZIP ופתחו את קובץ ה־EXE מתוך התיקייה. השאירו את כל הקבצים יחד. היישומים ניידים וללא חתימה דיגיטלית.'],
   help:'פתיחה ראשונה ב־Mac', source:'מקורות ומהדורות', sums:'ערכי SHA-256 לאימות הקבצים', releases:'פרטי הגרסה',
   pages:{
-    home:['תנ״ך ותלמוד בבלי עם מפרשים אונליין ולהורדה בחינם','לימוד תנ״ך וגמרא','עיינו ב־73 אוספי מפרשים על התלמוד וב־46 אוספים בחלון מפרשי התנ״ך. במקראות גדולות אפשר גם לבחור מתוך 12 אוספים נוספים לעמוד עצמו. פתחו את הדף היומי או את פרשת השבוע בארץ ובחוץ לארץ. אפשר ללמוד בחינם בדפדפן או להוריד את שני היישומים למחשב Mac או Windows וללמוד ללא חיבור לאינטרנט, בבית או בבית המדרש.'],
+    home:['תנ״ך ותלמוד בבלי עם מפרשים אונליין ולהורדה בחינם','לימוד תנ״ך וגמרא','צרו דף מקורות להדפסה מהתנ״ך ומהתלמוד. עיינו ב־73 אוספי מפרשים על התלמוד וב־46 אוספים בחלון מפרשי התנ״ך. במקראות גדולות אפשר גם לבחור מתוך 12 אוספים נוספים לעמוד עצמו. פתחו את הדף היומי או את פרשת השבוע בארץ ובחוץ לארץ. אפשר ללמוד בחינם בדפדפן או להוריד את שני היישומים למחשב Mac או Windows וללמוד ללא חיבור לאינטרנט, בבית או בבית המדרש.'],
     tanakh:['תנ״ך עם רש״י ותרגומים לקריאה אונליין','תנ״ך עם רש״י','כל כ״ד ספרי התורה, הנביאים והכתובים. קראו את הפסוקים בעברית והשוו בין תרגומים באותה כפולה.',
       ['מפרשי התנ״ך','בהגדרות ניתן לבחור מתוך 12 אוספים נוספים לעמוד. לחצו על מפרשים כדי לעיין בעוד 46 אוספים לפי פסוק, פרק או חיבור. הספרייה זמינה במחשב גם ללא אינטרנט. בקובץ ה־PDF יופיעו רק המקרא והחיבורים המוצגים בכפולה.'],
       ['מהפרשה להפטרה','לחצו על השבוע ובחרו בארץ ישראל או בחוץ לארץ. אפשר גם לבחור ספר, פרק ופסוק או לפתוח את תפריט פרשה. עברו להפטרה ובחרו את המנהג שלכם. בשבתות מיוחדות ובמועדים כדאי לבדוק את מראי המקום לפי מנהג הקהילה.'],

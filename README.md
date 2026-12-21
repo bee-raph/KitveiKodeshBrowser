@@ -16,6 +16,43 @@ Study the Hebrew Bible in Mikraot Gedolot or the complete Babylonian Talmud in t
 
 </div>
 
+## Language and source sheets · שפה ודפי מקורות
+
+Both readers start in Hebrew. Choose **English** or **עברית** in the toolbar. The reader remembers your choice. In English, Mikraot Gedolot keeps the right-hand reference in Hebrew and shows the English reference on the left. The Gemara study panel opens on the right on wide screens.
+
+Scripture always keeps the source edition’s **nikkud and taamim** in supported fonts. In Settings, **Commentary vowels (except Rashi)** controls the other commentaries and Targum. **Vowels for Rashi** works independently. Choose Sephardi STaM for unpointed scroll lettering.
+
+| [English controls](https://bee-raph.github.io/KitveiKodeshBrowser/help/#interface) | [Independent vowel controls](https://bee-raph.github.io/KitveiKodeshBrowser/help/#vowels) |
+| --- | --- |
+| ![Genesis with Hebrew and English page headings](MikraotGedolot/docs/english-reader.png) | ![Pointed biblical text and Rashi with other commentaries unpointed](MikraotGedolot/docs/commentary-vowels.png) |
+
+### From Genesis to Berakhot on one sheet
+
+1. Click **+** beside **Source sheets**. Enter a title, name and date. The Hebrew date is calculated automatically.
+2. Choose **Save and collect sources**. Check Genesis 1:5, then open Berakhot 2a and check the first Mishnah. Open **Commentaries** to add a popup comment. Each selection saves the full passage and reference.
+3. Click **Finish** to hide the checkboxes. Open **Source sheets** to resume collecting, edit the saved text, reorder entries, remove a source or delete a sheet.
+4. Choose **Preview** to print or export the sheet as a numbered A4 PDF. In a browser, select **Save as PDF** in the print dialog.
+
+The desktop readers share sheets under the same computer account. The web readers share sheets in the same browser profile on the same site. Web and desktop sheets stay separate. Export important sheets before clearing browser data.
+
+| [Create a sheet](https://bee-raph.github.io/KitveiKodeshBrowser/help/#source-sheets) | [Collect on the daf](https://bee-raph.github.io/KitveiKodeshBrowser/help/#collect) |
+| --- | --- |
+| ![New sheet with automatic Hebrew date](MikraotGedolot/docs/sheet-create.png) | ![Berakhot with the study panel on the right](ShassBrowser/docs/screenshots/sheet-select.png) |
+| **[Add a popup commentary](https://bee-raph.github.io/KitveiKodeshBrowser/help/#collect-commentary)** | **[Edit and reorder](https://bee-raph.github.io/KitveiKodeshBrowser/help/#edit-sheet)** |
+| ![Adding Rashash from the popup](ShassBrowser/docs/screenshots/sheet-popup.png) | ![Source sheet editor](ShassBrowser/docs/screenshots/sheet-edit.png) |
+
+[![Print preview of Genesis, Berakhot and Rashash with their references](ShassBrowser/docs/screenshots/sheet-preview.png)](https://bee-raph.github.io/KitveiKodeshBrowser/help/#print-sheet)
+
+<div dir="rtl">
+
+שני הקוראים נפתחים בעברית ושומרים את שפת הממשק שתבחרו בסרגל. במקראות גדולות המקרא נשאר מנוקד ומוטעם בגופנים התומכים בכך. אפשר לבחור בנפרד ניקוד לרש״י וניקוד לשאר המפרשים והתרגום.
+
+לחצו על **+** ליד **דפי מקורות**. הזינו כותרת, שם ותאריך. התאריך העברי מחושב אוטומטית. לחצו על **שמירה ובחירת מקורות** וסמנו פסוקים, קטעי גמרא ופירושים, גם בחלון המפרשים. כל מקור נשמר במלואו עם מראה המקום. לחצו על **סיום** להסתרת התיבות. ברשימת הדפים אפשר להוסיף מקורות, לערוך, לסדר מחדש, למחוק, להציג תצוגה מקדימה, להדפיס ולייצא ל־PDF.
+
+[מדריך מצולם לדפי מקורות](https://bee-raph.github.io/KitveiKodeshBrowser/he/help/#source-sheets)
+
+</div>
+
 ## Offline calendars · לוחות לימוד
 
 [Illustrated help](https://bee-raph.github.io/KitveiKodeshBrowser/help/) · [מדריך מצולם](https://bee-raph.github.io/KitveiKodeshBrowser/he/help/)
@@ -125,7 +162,7 @@ Click **מפרשים** in the study panel or right-click a passage and choose **
 
 ## Frequently asked questions
 
-**Which languages are available?** The website and guides are in English and Hebrew. Both readers have Hebrew controls. Tanakh translations are optional. In settings (הגדרות), look for תרגומי המקרא.
+**Which languages are available?** The website and guides are in English and Hebrew. Both readers start in Hebrew and can switch to English. Tanakh translations are optional. In settings (הגדרות), look for תרגומי המקרא.
 
 **Do I need an internet connection?** The online readers load texts as you navigate. The desktop apps bundle the texts and layouts. The optional Spanish translation and external links need a connection.
 

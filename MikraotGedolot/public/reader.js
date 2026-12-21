@@ -16,12 +16,28 @@ const json = async (path) => {
   return r.json();
 };
 const { books, names } = await json("catalog.json");
+const hebrewBookNames = books.map((book) => book.name);
 const readings = await json("readings.json");
 const translations = await json("translations.json");
+if (ReaderUI.en) {
+  books.forEach((b) => (b.name = b.title));
+  names.forEach((name, i) => (names[i] = ReaderUI.t(name)));
+  for (const entry of readings) {
+    entry.name = ReaderUI.t(entry.name);
+    if (entry.category) entry.category = ReaderUI.t(entry.category);
+    for (const key of Object.keys(entry.labels || {}))
+      entry.labels[key] = ReaderUI.t(entry.labels[key]);
+    for (const variant of entry.variants || [])
+      variant.label = ReaderUI.t(variant.label);
+  }
+}
 let reading = null;
-const groups = ["תורה", "נביאים", "כתובים"];
+const groups = [ReaderUI.t("תורה"), ReaderUI.t("נביאים"), ReaderUI.t("כתובים")];
 const group = (i) => (i < 5 ? 0 : i < 26 ? 1 : 2);
 function num(n) {
+  return ReaderUI.en ? String(n) : hebrewNumber(n);
+}
+function hebrewNumber(n) {
   const letters = "אבגדהוזחטיכלמנסעפצ";
   const rem = n % 100;
   return (
@@ -42,7 +58,6 @@ const prefs = {
   zoom: 100,
   paper: 0,
   points: true,
-  accents: true,
   motion: true,
   sound: true,
   hidden: [],
@@ -59,6 +74,7 @@ const prefs = {
 };
 // Preserve the previous display when upgrading from a single vowel setting.
 prefs.rashiPoints ??= prefs.points;
+delete prefs.accents; // Old settings must never suppress biblical cantillation.
 if (["Shlomo", "ShlomoSemiStam"].includes(prefs.fonts[0]))
   prefs.fonts[0] = "ShlomoStam";
 const save = () => {
@@ -160,8 +176,10 @@ function refreshChecks() {
   const full = visibleWorks.size === maximumWorks;
   $("workCount").textContent = visibleWorks.size + " / " + maximumWorks;
   $("workLimit").textContent = full
-    ? "נבחרו 10 פירושים כולל רש״י. להוספת פירוש או תרגום יש להסיר סימון אחד."
-    : "ניתן לבחור עד 10 פירושים ותרגומים כולל רש״י.";
+    ? ReaderUI.t(
+        "נבחרו 10 פירושים כולל רש״י. להוספת פירוש או תרגום יש להסיר סימון אחד.",
+      )
+    : ReaderUI.t("ניתן לבחור עד 10 פירושים ותרגומים כולל רש״י.");
   for (const input of document.querySelectorAll("[data-work]")) {
     const j = +input.dataset.work;
     input.checked = visibleWorks.has(j);
@@ -309,53 +327,55 @@ $("paper").onchange = (e) => {
   style();
 };
 for (const [key, label] of Object.entries({
-  points: "הצגת ניקוד (למעט רש״י)",
-  rashiPoints: "ניקוד לרש״י",
-  accents: "טעמי המקרא",
-  highlighting: "הדגשת פסוקים ופירושים",
-  motion: "הנפשה במעבר עמוד ובהגדלה",
-  sound: "רשרוש דפדוף",
-  compact: "כל המפרשים בכפולה אחת",
+  points: ReaderUI.t("ניקוד למפרשים (למעט רש״י)"),
+  rashiPoints: ReaderUI.t("ניקוד לרש״י"),
+  highlighting: ReaderUI.t("הדגשת פסוקים ופירושים"),
+  motion: ReaderUI.t("הנפשה במעבר עמוד ובהגדלה"),
+  sound: ReaderUI.t("רשרוש דפדוף"),
+  compact: ReaderUI.t("כל המפרשים בכפולה אחת"),
 }))
   toggle("options", label, prefs[key], (on) => {
     prefs[key] = on;
     if (key === "highlighting") applyHighlighting();
     else render();
   });
-["מקרא", "רש״י", "מפרשים"].forEach((title, k) => {
-  const label = el("label", title),
-    select = el("select"),
-    color = el("input");
-  for (const [value, text] of Object.entries({
-    Frank: "פרנק",
-    Vilna: "וילנא",
-    Romm: "ראם",
-    Rashi: "כתב רש״י",
-    ...(k === 0
-      ? {
-          StamSefarad: "סת״ם ספרדי (ללא ניקוד וטעמים)",
-          ShlomoStam: "שלמה סת״ם",
-        }
-      : {}),
-  }))
-    select.append(new Option(text, value));
-  select.setAttribute("aria-label", "גופן " + title);
-  select.value = prefs.fonts[k];
-  color.type = "color";
-  color.value = prefs.colors[k];
-  select.onchange = () => {
-    prefs.fonts[k] = select.value;
-    save();
-    render();
-  };
-  color.onchange = () => {
-    prefs.colors[k] = color.value;
-    save();
-    render();
-  };
-  label.append(select, color);
-  $("fonts").append(label);
-});
+[ReaderUI.t("מקרא"), ReaderUI.t("רש״י"), ReaderUI.t("מפרשים")].forEach(
+  (title, k) => {
+    const label = el("label", title),
+      select = el("select"),
+      color = el("input");
+    for (const [value, text] of Object.entries({
+      Frank: ReaderUI.t("פרנק"),
+      Vilna: ReaderUI.t("וילנא"),
+      Romm: ReaderUI.t("ראם"),
+      Rashi: ReaderUI.t("כתב רש״י"),
+      ...(k === 0
+        ? {
+            StamSefarad: ReaderUI.t("סת״ם ספרדי (ללא ניקוד וטעמים)"),
+            ShlomoStam: ReaderUI.t("שלמה סת״ם"),
+          }
+        : {}),
+    }))
+      select.append(new Option(text, value));
+    select.setAttribute("aria-label", ReaderUI.t("גופן ") + title);
+    select.value = prefs.fonts[k];
+    color.type = "color";
+    color.setAttribute("aria-label", ReaderUI.t("צבע הסימון") + " · " + title);
+    color.value = prefs.colors[k];
+    select.onchange = () => {
+      prefs.fonts[k] = select.value;
+      save();
+      render();
+    };
+    color.onchange = () => {
+      prefs.colors[k] = color.value;
+      save();
+      render();
+    };
+    label.append(select, color);
+    $("fonts").append(label);
+  },
+);
 $("settings").onclick = () => $("panel").showModal();
 $("print").onclick = () =>
   window.desktopPDF ? window.desktopPDF.save() : window.print();
@@ -407,18 +427,19 @@ function fillReadingMenu(id, key, title) {
   entries.sort(([, a], [, b]) => Number(!!b.category) - Number(!!a.category));
   for (const [index, r] of entries) {
     const label =
-      r.category ?? (index >= 54 ? "פרשות מחוברות" : books[r.torah[0][0]].name);
+      r.category ??
+      (index >= 54 ? ReaderUI.t("פרשות מחוברות") : books[r.torah[0][0]].name);
     if (group?.label !== label) {
       group = el("optgroup");
       group.label = label;
       menu.append(group);
     }
     const refs = !r[key]
-      ? "אין מקור זמין"
+      ? ReaderUI.t("אין מקור זמין")
       : r.variants?.[0][key]
-        ? "בחירת קריאה…"
-        : (key === "torah" && r.supplement ? "מפטיר · " : "") +
-          (r.openings?.includes(key) ? "פתיחה בלבד · " : "") +
+        ? ReaderUI.t("בחירת קריאה…")
+        : (key === "torah" && r.supplement ? ReaderUI.t("מפטיר · ") : "") +
+          (r.openings?.includes(key) ? ReaderUI.t("פתיחה בלבד · ") : "") +
           r[key].map(citation).join(" · ");
     const option = new Option(
       (r.labels?.[key] ?? r.name) + " — " + refs,
@@ -440,7 +461,7 @@ function chooseReading(key, index, variant = null) {
     return openReading(readingAt(readings, key, index, 0, variant));
   const select = $("variants");
   $("occasion").textContent = entry.name;
-  select.replaceChildren(new Option("בחירת קריאה…", ""));
+  select.replaceChildren(new Option(ReaderUI.t("בחירת קריאה…"), ""));
   entry.variants.forEach(({ label, [key]: parts }, i) =>
     select.append(
       new Option(label + " — " + parts.map(citation).join(" · "), i),
@@ -468,20 +489,23 @@ function updateReading() {
   $("readingName").textContent =
     (torah
       ? entry.supplement
-        ? "מפטיר · "
+        ? ReaderUI.t("מפטיר · ")
         : entry.category
-          ? "קריאת "
-          : "פרשת "
-      : "הפטרת ") +
+          ? ReaderUI.t("קריאת ")
+          : ReaderUI.t("פרשת ")
+      : ReaderUI.t("הפטרת ")) +
     (entry.labels?.[reading.key] ?? entry.name) +
-    (reading.opening ? " · פתיחה בלבד" : "") +
+    (reading.opening ? ReaderUI.t(" · פתיחה בלבד") : "") +
     (choice?.[reading.key] ? " · " + choice.label : "") +
     (torah ? "" : " · " + $("custom").selectedOptions[0].text);
   $("parts").replaceChildren();
   reading.parts.forEach((range, n) => {
     const maftir =
       torah && entry.category && n > 0 && n === reading.parts.length - 1;
-    const button = el("button", (maftir ? "מפטיר · " : "") + citation(range));
+    const button = el(
+      "button",
+      (maftir ? ReaderUI.t("מפטיר · ") : "") + citation(range),
+    );
     button.setAttribute("aria-current", String(n === reading.part));
     button.onclick = () =>
       openReading(
@@ -492,12 +516,12 @@ function updateReading() {
   const missing = torah && !entry[prefs.custom];
   $("counterpart").disabled = missing;
   $("counterpart").textContent = missing
-    ? "אין הפטרה מתועדת למנהג זה"
+    ? ReaderUI.t("אין הפטרה מתועדת למנהג זה")
     : torah
-      ? "להפטרה"
+      ? ReaderUI.t("להפטרה")
       : entry.category
-        ? "לקריאה בתורה"
-        : "לפרשה";
+        ? ReaderUI.t("לקריאה בתורה")
+        : ReaderUI.t("לפרשה");
   $("counterpart").onclick = () =>
     chooseReading(
       torah ? prefs.custom : "torah",
@@ -507,9 +531,9 @@ function updateReading() {
 }
 function customMenu() {
   $("custom").value = prefs.custom;
-  fillReadingMenu("haftara", prefs.custom, "הפטרה");
+  fillReadingMenu("haftara", prefs.custom, ReaderUI.t("הפטרה"));
 }
-fillReadingMenu("parasha", "torah", "פרשה");
+fillReadingMenu("parasha", "torah", ReaderUI.t("פרשה"));
 customMenu();
 $("custom").onchange = async () => {
   prefs.custom = $("custom").value;
@@ -521,11 +545,11 @@ $("custom").onchange = async () => {
     const name = reading.name;
     await load(book, chapter, active ?? first, true, false);
     $("readingNotice").textContent =
-      "אין מקור זמין להפטרת " +
+      ReaderUI.t("אין מקור זמין להפטרת ") +
       name +
-      " במנהג " +
+      ReaderUI.t(" במנהג ") +
       $("custom").selectedOptions[0].text +
-      " · מוצג רצף המקרא";
+      ReaderUI.t(" · מוצג רצף המקרא");
     $("readingNotice").hidden = false;
     return;
   }
@@ -574,9 +598,9 @@ async function load(i, c, v, select = false, animate = true, route = null) {
     last = Math.min(bounds[index] - 1, upper);
     updateReading();
     $("book").value = i;
-    list("chapter", b.counts.length, "פרק");
+    list("chapter", b.counts.length, ReaderUI.t("פרק"));
     $("chapter").value = c;
-    list("verse", rows.length, "פסוק");
+    list("verse", rows.length, ReaderUI.t("פסוק"));
     $("prev").disabled = !i && !c && !first;
     $("next").disabled =
       i === books.length - 1 &&
@@ -589,15 +613,17 @@ async function load(i, c, v, select = false, animate = true, route = null) {
         last === upper && reading.part === reading.parts.length - 1;
     }
     $("division").textContent = groups[group(i)];
-    const title =
-      b.name +
+    const hebrewTitle =
+      hebrewBookNames[i] +
       " " +
-      num(c + 1) +
+      hebrewNumber(c + 1) +
       " ׀ " +
-      num(first + 1) +
-      (first === last ? "" : "–" + num(last + 1));
-    document.title = title + " · מקראות גדולות";
-    document.querySelectorAll(".range").forEach((x) => (x.textContent = title));
+      hebrewNumber(first + 1) +
+      (first === last ? "" : "–" + hebrewNumber(last + 1));
+    const title = ReaderUI.en ? citation([i, c, first, c, last]) : hebrewTitle;
+    document.title = title + ReaderUI.t(" · מקראות גדולות");
+    $("right").querySelector(".range").textContent = hebrewTitle;
+    $("left").querySelector(".range").textContent = title;
     window.notePage(
       b.title + " " + (c + 1) + "-" + (bounds[index - 1] + 1),
       title,
@@ -654,12 +680,13 @@ $("verse").onchange = (e) => {
   else step(v, true);
 };
 function format(str, work) {
-  const scroll = work === 0 && prefs.fonts[0] === "StamSefarad";
-  const points = work === 2 ? prefs.rashiPoints : prefs.points && !scroll;
-  if (!points)
-    str = str.replace(/[\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c7]/g, "");
-  if (!points || !prefs.accents) str = str.replace(/[\u0591-\u05af]/g, "");
-  return str;
+  // Scripture keeps the edition's marks except in the unpointed scroll font.
+  if (work === 0) {
+    if (prefs.fonts[0] !== "StamSefarad") return str;
+  } else if (work === 2 ? prefs.rashiPoints : prefs.points) {
+    return str;
+  }
+  return str.replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c7]/g, "");
 }
 function section(j) {
   const s = el("section"),
@@ -691,6 +718,21 @@ function section(j) {
       (edition ? str : format(str, j))
         .split("\u0001")
         .forEach((part, n) => span.append(n % 2 ? el("b", part) : part));
+      const key = [books[book].title, chapter + 1, v + 1, j, index].join(":");
+      const work = edition ? edition.versionTitle : names[j];
+      const reference =
+        books[book].name +
+        " " +
+        (chapter + 1) +
+        ":" +
+        (v + 1) +
+        (j && !edition ? ":" + (index + 1) : "");
+      const ref = j ? work + " · " + reference : reference;
+      span.prepend(
+        SourceSheets.checkbox("tanakh:" + key, ref, () =>
+          str.replaceAll("\u0001", ""),
+        ),
+      );
       body.append(span, " ");
     });
   }
@@ -737,10 +779,10 @@ function paginate(section) {
     count = el("small"),
     next = el("button", "←");
   controls.className = "pager";
-  const label = title?.textContent || "מקרא";
+  const label = title?.textContent || ReaderUI.t("מקרא");
   const direction = text.dir === "ltr" ? 1 : -1;
-  back.title = label + " · הקודם";
-  next.title = label + " · הבא";
+  back.title = label + ReaderUI.t(" · הקודם");
+  next.title = label + ReaderUI.t(" · הבא");
   controls.append(back, count, next);
   if (title) title.append(controls);
   else section.append(controls);
@@ -789,6 +831,9 @@ function paginate(section) {
 let reflow;
 const flowObserver = new ResizeObserver(() => reflow?.());
 document.fonts.addEventListener("loadingdone", () => reflow?.());
+window.addEventListener("collectionmode", () => {
+  if (rows) render();
+});
 function render() {
   $("sample").style.fontFamily = prefs.fonts[0] + ", Vilna";
   $("sample").textContent = format("בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים", 0);
@@ -805,7 +850,7 @@ function render() {
   right.replaceChildren(top);
   left.replaceChildren();
   $("authors").replaceChildren();
-  $("jump").replaceChildren(new Option("מעבר למפרש", ""));
+  $("jump").replaceChildren(new Option(ReaderUI.t("מעבר למפרש"), ""));
   for (const j of [0, ...[...visibleWorks].sort((a, b) => a - b)]) {
     const s = section(j);
     if (!s) continue;
@@ -826,7 +871,9 @@ function render() {
     left.append(
       el(
         "p",
-        "אין פירושים להצגה בפסוקים אלה. ניתן לבדוק את בחירת המפרשים בהגדרות.",
+        ReaderUI.t(
+          "אין פירושים להצגה בפסוקים אלה. ניתן לבדוק את בחירת המפרשים בהגדרות.",
+        ),
       ),
     );
   if (prefs.compact) {
@@ -874,7 +921,9 @@ const scrollUpdates = ["scripture", "comments"].map((id) => {
   slider.min = 0;
   slider.setAttribute(
     "aria-label",
-    id === "scripture" ? "מיקום במקרא וברש״י" : "מיקום במפרשים",
+    id === "scripture"
+      ? ReaderUI.t("מיקום במקרא וברש״י")
+      : ReaderUI.t("מיקום במפרשים"),
   );
   slider.oninput = () => (page.scrollTop = Number(slider.value));
   function control(text, label, move) {
@@ -884,20 +933,24 @@ const scrollUpdates = ["scripture", "comments"].map((id) => {
     btn.onclick = move;
     return btn;
   }
-  const top = control("ראש", "ראש העמוד", () => (page.scrollTop = 0));
+  const top = control(
+    ReaderUI.t("ראש"),
+    ReaderUI.t("ראש העמוד"),
+    () => (page.scrollTop = 0),
+  );
   const up = control(
     "↑",
-    "מסך קודם",
+    ReaderUI.t("מסך קודם"),
     () => (page.scrollTop -= page.clientHeight * 0.88),
   );
   const down = control(
     "↓",
-    "מסך הבא",
+    ReaderUI.t("מסך הבא"),
     () => (page.scrollTop += page.clientHeight * 0.88),
   );
   const end = control(
-    "סוף",
-    "סוף העמוד",
+    ReaderUI.t("סוף"),
+    ReaderUI.t("סוף העמוד"),
     () => (page.scrollTop = page.scrollHeight),
   );
   bar.append(top, up, slider, down, end);
@@ -1038,7 +1091,13 @@ function copyText(p) {
   return p || target ? plain(p || target) : "";
 }
 document.addEventListener("copy", (e) => {
-  if (e.target.closest(".editor") || $("panel").open || $("mf").open) return;
+  if (
+    SourceSheets.open ||
+    e.target.closest(".editor") ||
+    $("panel").open ||
+    $("mf").open
+  )
+    return;
   const sel = getSelection();
   if (
     !sel.isCollapsed &&
@@ -1091,6 +1150,7 @@ document.addEventListener("click", () => {
 });
 document.addEventListener("keydown", (e) => {
   if (
+    SourceSheets.open ||
     $("mf").open ||
     $("weekDialog").open ||
     $("chooseReading").open ||
@@ -1161,25 +1221,25 @@ function showWeek() {
   const choices = $("weekChoices");
   choices.replaceChildren();
   if (!result) {
-    choices.textContent = "יש לבחור תאריך בין השנים 1900–2200";
+    choices.textContent = ReaderUI.t("יש לבחור תאריך בין השנים 1900–2200");
     return;
   }
   const date = new Date(result.saturday);
   choices.append(
     el(
       "p",
-      date.toLocaleDateString("he-IL", {
+      date.toLocaleDateString(ReaderUI.en ? "en-US" : "he-IL", {
         dateStyle: "full",
         timeZone: "UTC",
       }),
     ),
   );
   for (const [region, { index, variant }] of [
-    ["ארץ ישראל", result.israel],
-    ["חוץ לארץ", result.diaspora],
+    [ReaderUI.t("ארץ ישראל"), result.israel],
+    [ReaderUI.t("חוץ לארץ"), result.diaspora],
   ]) {
     const button = el("button");
-    const name = index === 87 ? "שמחת תורה" : readings[index].name;
+    const name = index === 87 ? ReaderUI.t("שמחת תורה") : readings[index].name;
     button.append(el("span", region), el("b", name + " ←"));
     button.onclick = () => {
       weekDialog.close();
@@ -1219,8 +1279,8 @@ async function openLibrary(v) {
       num(chapter + 1) +
       (v == null ? "" : " · " + num(v + 1)),
   };
-  $("mfTitle").textContent = "מפרשים · " + location.label;
-  $("mfText").textContent = "טוען מפרשים…";
+  $("mfTitle").textContent = ReaderUI.t("מפרשים · ") + location.label;
+  $("mfText").textContent = ReaderUI.t("טוען מפרשים…");
   dialog.showModal();
   try {
     const { createLibrary } = await import("./mefarshim.js");
@@ -1228,7 +1288,9 @@ async function openLibrary(v) {
     if (dialog.open) await library.open(location);
   } catch (error) {
     console.error(error);
-    $("mfText").textContent = "לא ניתן לפתוח את ספריית המפרשים המקומית.";
+    $("mfText").textContent = ReaderUI.t(
+      "לא ניתן לפתוח את ספריית המפרשים המקומית.",
+    );
   }
 }
 $("mfOpen").onclick = () => openLibrary(active);

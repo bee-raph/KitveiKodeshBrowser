@@ -7,7 +7,7 @@ function selectReaderFolder(container){
     input.webkitdirectory=true
     input.accept='.json,.bin'
     const label=document.createElement('label')
-    label.textContent='בחרו בתיקיית public כדי לפתוח את הטקסטים ואת העימוד מהמחשב.'
+    label.textContent=ReaderUI.t('בחרו בתיקיית public כדי לפתוח את הטקסטים ואת העימוד מהמחשב.')
     label.append(document.createElement('br'),input)
     container.replaceChildren(label)
     input.onchange=()=>{
@@ -20,7 +20,7 @@ function selectReaderFolder(container){
       if(['texts','geometry'].every(dir=>localFiles.has(dir+'/Berakhot_2a.json')))return resolve()
       localFiles.clear()
       input.value=''
-      label.firstChild.textContent='לא נמצאו טקסטים ועימוד. בחרו בתיקיית public.'
+      label.firstChild.textContent=ReaderUI.t('לא נמצאו טקסטים ועימוד. בחרו בתיקיית public.')
     }
   })
 }

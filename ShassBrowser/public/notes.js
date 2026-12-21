@@ -25986,10 +25986,10 @@ ${line}
       if (!notes.write(page, markdown)) throw Error();
       dirty = false;
       drafts.delete(page);
-      status.textContent = "\u05E0\u05E9\u05DE\u05E8";
+      status.textContent = ReaderUI.t("\u05E0\u05E9\u05DE\u05E8");
     } catch {
       drafts.set(page, markdown);
-      status.textContent = "\u05D4\u05E9\u05DE\u05D9\u05E8\u05D4 \u05E0\u05DB\u05E9\u05DC\u05D4 \xB7 \u05D4\u05D5\u05E8\u05D9\u05D3\u05D5 \u05D2\u05D9\u05D1\u05D5\u05D9";
+      status.textContent = ReaderUI.t("\u05D4\u05E9\u05DE\u05D9\u05E8\u05D4 \u05E0\u05DB\u05E9\u05DC\u05D4 \xB7 \u05D4\u05D5\u05E8\u05D9\u05D3\u05D5 \u05D2\u05D9\u05D1\u05D5\u05D9");
     }
   }
   function open() {
@@ -26001,17 +26001,17 @@ ${line}
     } catch {
     }
     const failed = typeof markdown !== "string";
-    status.textContent = failed ? "\u05DC\u05D0 \u05E0\u05D9\u05EA\u05DF \u05DC\u05E7\u05E8\u05D5\u05D0 \u05D0\u05EA \u05D4\u05D4\u05E2\u05E8\u05D4" : drafts.has(page) ? "\u05D8\u05E8\u05DD \u05E0\u05E9\u05DE\u05E8" : "";
+    status.textContent = failed ? ReaderUI.t("\u05DC\u05D0 \u05E0\u05D9\u05EA\u05DF \u05DC\u05E7\u05E8\u05D5\u05D0 \u05D0\u05EA \u05D4\u05D4\u05E2\u05E8\u05D4") : drafts.has(page) ? ReaderUI.t("\u05D8\u05E8\u05DD \u05E0\u05E9\u05DE\u05E8") : "";
     editor = new Editor({
       element: panel.querySelector(".editor"),
       extensions: [src_default.configure({ link: false, underline: false, heading: { levels: [2] } }), Markdown],
       content: failed ? "" : markdown,
       contentType: "markdown",
       editable: !failed,
-      editorProps: { attributes: { dir: "rtl", "aria-label": "\u05D4\u05E2\u05E8\u05D5\u05EA \u05DC\u05E2\u05DE\u05D5\u05D3", role: "textbox" } },
+      editorProps: { attributes: { dir: "rtl", "aria-label": ReaderUI.t("\u05D4\u05E2\u05E8\u05D5\u05EA \u05DC\u05E2\u05DE\u05D5\u05D3"), role: "textbox" } },
       onUpdate() {
         dirty = true;
-        status.textContent = "\u05E9\u05D5\u05DE\u05E8\u2026";
+        status.textContent = ReaderUI.t("\u05E9\u05D5\u05DE\u05E8\u2026");
         clearTimeout(timer);
         timer = setTimeout(save, 300);
       }
@@ -26023,18 +26023,18 @@ ${line}
     save();
     dirty = false;
     page = ref;
-    panel.querySelector("summary").textContent = "\u05D4\u05E2\u05E8\u05D5\u05EA \xB7 " + title;
+    panel.querySelector("summary").textContent = ReaderUI.t("\u05D4\u05E2\u05E8\u05D5\u05EA \xB7 ") + title;
     open();
   };
   panel.ontoggle = () => panel.open ? open() : save();
   for (const [action, label, title] of [
-    ["bold", "B", "\u05DE\u05D5\u05D3\u05D2\u05E9"],
-    ["italic", "I", "\u05E0\u05D8\u05D5\u05D9"],
-    ["heading", "\u05DB\u05D5\u05EA\u05E8\u05EA", "\u05DB\u05D5\u05EA\u05E8\u05EA"],
-    ["list", "\u2637", "\u05E8\u05E9\u05D9\u05DE\u05D4"],
-    ["quote", "\u275E", "\u05E6\u05D9\u05D8\u05D5\u05D8"],
-    ["undo", "\u21B6", "\u05D1\u05D9\u05D8\u05D5\u05DC"],
-    ["download", "\u2193", "\u05D4\u05D5\u05E8\u05D3\u05EA \u05E7\u05D5\u05D1\u05E5 Markdown"]
+    ["bold", "B", ReaderUI.t("\u05DE\u05D5\u05D3\u05D2\u05E9")],
+    ["italic", "I", ReaderUI.t("\u05E0\u05D8\u05D5\u05D9")],
+    ["heading", ReaderUI.t("\u05DB\u05D5\u05EA\u05E8\u05EA"), ReaderUI.t("\u05DB\u05D5\u05EA\u05E8\u05EA")],
+    ["list", "\u2637", ReaderUI.t("\u05E8\u05E9\u05D9\u05DE\u05D4")],
+    ["quote", "\u275E", ReaderUI.t("\u05E6\u05D9\u05D8\u05D5\u05D8")],
+    ["undo", "\u21B6", ReaderUI.en ? "Undo" : "\u05D1\u05D9\u05D8\u05D5\u05DC \u05E4\u05E2\u05D5\u05DC\u05D4"],
+    ["download", "\u2193", ReaderUI.t("\u05D4\u05D5\u05E8\u05D3\u05EA \u05E7\u05D5\u05D1\u05E5 Markdown")]
   ]) {
     const btn = document.createElement("button");
     btn.textContent = label;

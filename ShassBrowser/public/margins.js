@@ -5,7 +5,7 @@ async function copyText(text){
   if(toast.parentNode!==host)host.append(toast)
   try{
     await navigator.clipboard.writeText(text)
-    toast.textContent='הטקסט הועתק'
+    toast.textContent=ReaderUI.t('הטקסט הועתק')
   }catch{
     // Local file and non-secure browser contexts may lack async clipboard access.
     const area=node('textarea')
@@ -14,7 +14,7 @@ async function copyText(text){
     area.select()
     const ok=document.execCommand('copy')
     area.remove()
-    toast.textContent=ok?'הטקסט הועתק':'ההעתקה נכשלה'
+    toast.textContent=ok?ReaderUI.t('הטקסט הועתק'):ReaderUI.t('ההעתקה נכשלה')
   }
   toast.hidden=false
   clearTimeout(copyTimer)
@@ -22,7 +22,7 @@ async function copyText(text){
 }
 
 const Margins=(()=>{
-  const names={chananel:'רבנו חננאל',masoret:'מסורת הש״ס',ein:'עין משפט נר מצוה',verses:'פסוקים מלאים'}
+  const names={chananel:ReaderUI.t('רבנו חננאל'),masoret:ReaderUI.t('מסורת הש״ס'),ein:ReaderUI.t('עין משפט נר מצוה'),verses:ReaderUI.t('פסוקים מלאים')}
   const controls={}
   const dialog=document.querySelector('#reading')
   let data,layout,scanColumn
@@ -95,8 +95,11 @@ const Margins=(()=>{
   }
   const symbol=group=>group.sign+(group.kind==='masoret'?')':'')
   function explain(group){
-    const source={reviewed:'לפי הדפוס',scan:'זיהוי מהסריקה',quotation:'לפי לשון הפסוק',segment:'סימון משוחזר לפי הקטע'}
+    const source={reviewed:ReaderUI.t('לפי הדפוס'),scan:ReaderUI.t('זיהוי מהסריקה'),quotation:ReaderUI.t('לפי לשון הפסוק'),segment:ReaderUI.t('סימון משוחזר לפי הקטע')}
     return names[group.kind]+' · '+symbol(group)+' · '+source[group.method]
+  }
+  function sourceChoice(item){
+    return SourceSheets.checkbox("margin:"+item.ref,ReaderUI.en||!item.label?item.ref:item.label+" · "+item.ref,()=>item.text)
   }
   function annotate(){
     // Empty superscripts use generated content so copy, vocalization and word
@@ -206,7 +209,7 @@ const Margins=(()=>{
       body.classList.add('scrollable')
       const title=body.previousElementSibling
       title.textContent+=' ↕'
-      title.title+=' · גלילה לקריאת המשך הפסוקים'
+      title.title+=ReaderUI.t(' · גלילה לקריאת המשך הפסוקים')
     }
   }
   function fit(scale,[,top]){
@@ -242,7 +245,7 @@ const Margins=(()=>{
           continue
         }
         const title=node('button','railTitle',names[kind]+(estimated?' ⁎':''))
-        title.title='לקריאת כל המקורות'+(estimated?' · מיקום משוער':'')
+        title.title=ReaderUI.t('לקריאת כל המקורות')+(estimated?ReaderUI.t(' · מיקום משוער'):'')
         title.onclick=()=>show(kind)
         box.append(title)
         const body=node('div','railBody')
@@ -259,9 +262,10 @@ const Margins=(()=>{
             marker.title=explain(group)
             link.prepend(marker)
           }
+          if(item.text)link.prepend(sourceChoice(item))
           link.record=item
           link.segment=group?.segment
-          link.title=group?explain(group):names[kind]+' · לקריאה מלאה'
+          link.title=group?explain(group):names[kind]+ReaderUI.t(' · לקריאה מלאה')
           button(link,()=>{
             const base=entries.find(r=>!r.k&&(group?r.i+1===group.segment:related(item,r.ref)))
             if(base)choose(base)
@@ -274,7 +278,7 @@ const Margins=(()=>{
           append(data[kind][index],group,i===0)
         })
         if(kind==='verses'&&groups.length&&listed.size<data[kind].length)
-          body.append(node('strong','additionalVerses','פסוקים נוספים'))
+          body.append(node('strong','additionalVerses',ReaderUI.t('פסוקים נוספים')))
         data[kind].forEach((item,index)=>{
           if(!listed.has(index))append(item)
         })
@@ -308,17 +312,17 @@ const Margins=(()=>{
     image.src='margins/'+data.ref.replaceAll(' ','_')+'-tosafot.png'
     Object.assign(image.style,{left:-100*x/w+'%',width:100*width/w+'%',
       transform:'translateY('+(-100*y/height)+'%)'})
-    const title=node('button','railTitle','תוספות')
-    title.append(node('small','',' צילום ↗'))
+    const title=node('button','railTitle',ReaderUI.t('תוספות'))
+    title.append(node('small','',ReaderUI.t(' צילום ↗')))
     const preview=node('button','scanPreview')
     preview.style.aspectRatio=w+'/'+h
-    preview.setAttribute('aria-label','תוספות · פתיחת צילום הדף המלא')
+    preview.setAttribute('aria-label',ReaderUI.t('תוספות · פתיחת צילום הדף המלא'))
     preview.append(image)
     box.append(title,preview)
     title.onclick=preview.onclick=()=>{
       const sources=dialog.querySelector('.sources')
       const page=node('img','scanPage')
-      page.alt='תוספות · צילום דפוס וילנא · '+titles[data.ref]
+      page.alt=ReaderUI.t('תוספות · צילום דפוס וילנא · ')+titles[data.ref]
       dialog.querySelector('h2').textContent=page.alt
       sources.replaceChildren(page)
       function focusColumn(){
@@ -335,7 +339,7 @@ const Margins=(()=>{
     if(!data)return
     const sources=dialog.querySelector('.sources')
     sources.replaceChildren()
-    dialog.querySelector('h2').textContent=(names[kind]||'מקורות')+' · '+titles[data.ref]
+    dialog.querySelector('h2').textContent=(names[kind]||ReaderUI.t('מקורות'))+' · '+titles[data.ref]
     let target
     for(const key of kind?[kind]:Object.keys(names)){
       if(!data[key]?.length)continue
@@ -368,18 +372,19 @@ const Margins=(()=>{
         }
         const text=[item.label,key==='verses'?item.text:display(item.text||'')].filter(Boolean).join(' · ')
         card.append(node('p','',text))
-        const copy=node('button','copy','העתקה')
+        const copy=node('button','copy',ReaderUI.t('העתקה'))
         copy.onclick=()=>copyText(text)
+        if(item.text)card.append(sourceChoice(item))
         card.append(copy)
         const anchor=entries.find(r=>!r.k&&(group?r.i+1===group.segment:related(item,r.ref)))
         if(anchor){
-          const locate=node('button','copy',item.inferred?'התאמה משוערת בגמרא':'הצגה בגמרא')
+          const locate=node('button','copy',item.inferred?ReaderUI.t('התאמה משוערת בגמרא'):ReaderUI.t('הצגה בגמרא'))
           locate.onclick=()=>{dialog.close();choose(anchor);anchor.elements[0]?.scrollIntoView({block:'center'})}
           card.append(locate)
         }
         const dest=item.ref.split(':')[0]
         if(titles[dest]){
-          const jump=node('button','copy','מעבר לעמוד')
+          const jump=node('button','copy',ReaderUI.t('מעבר לעמוד'))
           jump.onclick=async()=>{
             dialog.close()
             await setPage(dest)
@@ -388,7 +393,7 @@ const Margins=(()=>{
           }
           card.append(jump)
         }
-        const external=node('a','copy','ספריא ↖')
+        const external=node('a','copy',ReaderUI.t('ספריא ↖'))
         external.target='_blank'
         external.rel='noopener noreferrer'
         external.href='https://www.sefaria.org/'+encodeURIComponent(item.ref.replaceAll(' ','_'))
@@ -396,7 +401,7 @@ const Margins=(()=>{
         sources.append(card)
       }
     }
-    if(!sources.childElementCount)sources.append(node('p','','אין מקורות נוספים לעמוד זה'))
+    if(!sources.childElementCount)sources.append(node('p','',ReaderUI.t('אין מקורות נוספים לעמוד זה')))
     dialog.showModal()
     sources.scrollTop=0
     target?.scrollIntoView({block:'center'})
