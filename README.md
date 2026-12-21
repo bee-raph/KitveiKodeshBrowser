@@ -81,6 +81,18 @@ Availability varies by book and verse.
 
 *Genesis 1 in Mikraot Gedolot. The verses and Rashi appear on the right, with additional commentaries on the left.*
 
+### Tanakh mefarshim · מפרשי התנ״ך
+
+In **הגדרות**, choose from 12 additional collections by book. To try חזקוני in Genesis, clear one choice if all ten slots are full. Right-click a verse and choose **מפרשים על הפסוק** or click **מפרשים** above the commentary page to explore 46 more collections offline. Browse by verse, chapter or complete work, search by name and star favorites. Sections without verse links remain available in the library.
+
+בהגדרות אפשר לבחור מתוך 12 אוספים נוספים לעמוד. לחצו על מפרשים כדי לעיין ב־46 אוספים נוספים לפי פסוק, פרק או חיבור. בייצוא ל־PDF נכללים רק המקרא והחיבורים המוצגים בכפולה.
+
+PDF export includes the reading and the works displayed on the spread. Opening the library leaves the PDF unchanged.
+
+| Chizkuni on the facing page | Abarbanel in the offline library |
+| --- | --- |
+| ![Chizkuni](MikraotGedolot/docs/tanakh-commentaries.png) | ![Abarbanel](MikraotGedolot/docs/tanakh-library.png) |
+
 ## <img src="ShassBrowser/public/icon.svg" width="36" height="36" align="absmiddle" alt=""> Shass · תלמוד בבלי
 
 [Open Pesachim 2a](https://bee-raph.github.io/KitveiKodeshBrowser/read/talmud/?daf=Pesachim.2a) · [Vilna layout guide](https://bee-raph.github.io/KitveiKodeshBrowser/talmud/) · [Daf Yomi study guide](https://bee-raph.github.io/KitveiKodeshBrowser/daf-yomi/)

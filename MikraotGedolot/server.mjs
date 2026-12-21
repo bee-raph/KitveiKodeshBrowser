@@ -6,6 +6,7 @@ const mime = {
   ".css": "text/css",
   ".js": "application/javascript",
   ".json": "application/json",
+  ".bin": "application/octet-stream",
   ".svg": "image/svg+xml",
   ".ttf": "font/ttf",
 };
@@ -13,7 +14,7 @@ createServer(async (req, res) => {
   const file =
     new URL(req.url, "http://localhost").pathname.slice(1) || "index.html";
   const type = mime[extname(file)];
-  if (!type || !/^(?:(?:fonts|texts)\/)?[\w.-]+$/.test(file))
+  if (!type || !/^(?:(?:fonts|mefarshim|texts)\/)?[\w.-]+$/.test(file))
     return res.writeHead(404).end();
   try {
     const body = await readFile(new URL("public/" + file, import.meta.url));

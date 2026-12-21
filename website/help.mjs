@@ -1,5 +1,23 @@
 // Each topic links to a full-size capture from website/screenshots.mjs.
 export const topics = [
+  ['tanakh-commentaries','tanakh-commentaries',[
+    'Add a commentary to the Tanakh page',
+    'Open הגדרות to choose from 12 additional collections. The choices depend on the book. If all ten places are taken, clear one selection and choose חזקוני in Genesis. Click a verse to highlight its comments on the facing page.',
+    'PDF includes the reading and the commentaries and translations selected for the spread. The popup library, notes and controls stay out of the PDF.'
+  ],[
+    'הוספת פירוש לעמוד במקראות גדולות',
+    'פתחו את ההגדרות ובחרו מתוך 12 אוספים נוספים לפי הספר הנוכחי. אם כבר נבחרו עשרה חיבורים, בטלו בחירה אחת ובחרו למשל בחזקוני בספר בראשית. לחצו על פסוק כדי להדגיש את הפירושים בעמוד שממול.',
+    'קובץ ה־PDF כולל את פסוקי המקרא ואת הפירושים והתרגומים שנבחרו לכפולה. חלון המפרשים, ההערות וכפתורי הניווט נשארים מחוץ לקובץ.'
+  ]],
+  ['tanakh-library','tanakh-library',[
+    'Study a verse with the Tanakh mefarshim',
+    'Right-click a verse and choose מפרשים על הפסוק, or click מפרשים above the facing page. Choose הפסוק for verse links, הפרק for the chapter or כל הספרייה to browse all 46 collections. Sections without a verse link are available in the library.',
+    'Search by name, filter by category or mark favorites with the star. Choose לחיבור המלא to continue reading. The desktop app includes the full library offline.'
+  ],[
+    'עיון במפרשי התנ״ך בחלון נפרד',
+    'לחצו בלחצן הימני על פסוק ובחרו במפרשים על הפסוק, או לחצו על מפרשים בראש העמוד שממול. בחרו בפסוק, בפרק או בכל הספרייה כדי לעיין בכל 46 האוספים, כולל קטעים שאין להם קישור לפסוק.',
+    'חפשו לפי שם, סננו לפי קבוצה או סמנו מועדפים בכוכב. לחצו על לחיבור המלא כדי להמשיך לקרוא. כל הספרייה זמינה במחשב ללא חיבור לאינטרנט.'
+  ]],
   ['weekly','weekly',[
     'Find this week’s Torah reading',
     'Open השבוע in Mikraot Gedolot. The calendar uses your device’s local date and shows the coming Saturday, including today on Shabbat. Choose ארץ ישראל for Israel or חוץ לארץ for the diaspora. Both options remain visible when the readings agree.',

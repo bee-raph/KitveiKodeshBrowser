@@ -1,0 +1,283 @@
+#mfContext {
+  display: block;
+  width: 100%;
+  height: auto;
+  text-align: start;
+  padding: 9px 13px;
+  border-radius: 5px;
+  font: 600 14px Arial;
+  color: var(--ink);
+}
+#mfOpen {
+  text-align: start;
+  justify-self: start;
+  font: inherit;
+  letter-spacing: inherit;
+  height: auto;
+  min-width: 0;
+  padding: 0;
+  text-decoration: underline dotted #749086 1px;
+  text-underline-offset: 4px;
+}
+#mf {
+  margin: auto;
+  --ink: #163d36;
+  --line: #d7dfd8;
+  background: #fffdf7;
+  color: var(--ink);
+  width: min(1050px, 95vw);
+  height: min(790px, 90dvh);
+  padding: 0;
+  border: 1px solid #bdc9be;
+  border-radius: 14px;
+  box-shadow: 0 15px 65px #102b2633;
+  overflow: hidden;
+}
+@media screen {
+  #mf[open] {
+    display: grid;
+    grid-template-rows: auto auto minmax(0, 1fr);
+  }
+}
+#mf::backdrop {
+  background: #0b29266b;
+}
+#mf button,
+#mf select {
+  font:
+    600 14px system-ui,
+    sans-serif;
+  border-radius: 6px;
+  padding: 0 10px;
+}
+#mf button:disabled {
+  opacity: 0.36;
+  cursor: default;
+}
+#mf button[aria-pressed="true"] {
+  background: var(--ink);
+  color: white;
+}
+#mf button:focus-visible,
+#mf select:focus-visible {
+  outline: 2px solid #be8c3e;
+  outline-offset: -2px;
+}
+#mf .mfTop,
+#mfTools,
+.mfChoices,
+.mfRef {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+#mf .mfTop {
+  padding: 14px 18px;
+  background: #fbfcf9;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+#mfTitle {
+  margin-inline-end: auto;
+  font: bold 25px Vilna;
+}
+#mfScope {
+  background: #e6eee7;
+  padding: 3px;
+  border-radius: 9px;
+}
+#mf #mfClose {
+  font-size: 24px;
+}
+#mfTabs {
+  border-bottom: 1px solid var(--line);
+  padding: 6px 14px;
+  overflow: auto;
+}
+#mfTabs button {
+  white-space: nowrap;
+}
+.mfBody {
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr);
+  min-height: 0;
+}
+.mfRail,
+.mfReading {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.mfRail {
+  background: #f2f5f0;
+  border-inline-end: 1px solid var(--line);
+  padding: 12px;
+}
+#mfFilter {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  width: 100%;
+  margin-bottom: 9px;
+}
+#mfList,
+#mfText {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#mfList button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  width: 100%;
+  height: auto;
+  min-height: 40px;
+  text-align: start;
+  padding-block: 8px;
+}
+#mfList small {
+  font-weight: 400;
+  opacity: 0.8;
+}
+#mfTools {
+  flex-wrap: wrap;
+  padding: 7px 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: 16px;
+}
+#mfTools strong {
+  margin-inline-end: auto;
+}
+#mfTools select {
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: #fff;
+  text-overflow: ellipsis;
+}
+#mfTools button:first-child {
+  font-size: 20px;
+}
+#mfText {
+  padding: 0 25px 20px;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+#mfText article {
+  border-bottom: 1px solid #e7e3d8;
+  padding: 12px 0 18px;
+}
+#mfText article:last-of-type {
+  border: 0;
+}
+.mfContent {
+  font:
+    var(--mfSize, 23px)/1.55 Vilna,
+    serif;
+  color: #25241e;
+}
+.mfContent img {
+  display: block;
+  max-width: 100%;
+  margin: auto;
+}
+.mfRef {
+  justify-content: space-between;
+  color: #526d63;
+  font-size: 13px;
+}
+#mf .mfRef button,
+.mfEdition {
+  color: #64736c;
+  font-size: 12px;
+}
+#mf button {
+  min-height: 34px;
+}
+#mfTools strong {
+  font: 600 17px system-ui;
+}
+#mfText {
+  user-select: text;
+}
+@media print {
+  #mf,
+  #mf::backdrop {
+    display: none !important;
+  }
+  #mfOpen {
+    text-decoration: none;
+  }
+}
+@media (max-width: 760px) {
+  #mf .mfTop {
+    padding: 6px 9px;
+  }
+  #mfTitle {
+    font-size: 20px;
+  }
+  #mfScope {
+    order: 5;
+    width: 100%;
+  }
+  #mfScope button {
+    flex: 1;
+  }
+  #mf button,
+  #mf select {
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+  #mfTabs {
+    padding: 4px;
+  }
+  .mfBody {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .mfRail {
+    padding: 5px;
+    flex-direction: row;
+    gap: 4px;
+  }
+  #mfFilter {
+    flex: 0 0 28%;
+    min-width: 0;
+    margin: 0;
+    padding: 5px;
+  }
+  #mfList {
+    display: flex;
+    min-width: 0;
+    gap: 5px;
+  }
+  #mfList button {
+    white-space: nowrap;
+    min-width: max-content;
+  }
+  #mfText {
+    padding-inline: 14px;
+  }
+  #mfTools {
+    padding: 5px;
+  }
+  #mfTools select {
+    max-width: 47%;
+    flex: 1;
+  }
+}
+#mf .mfContent strong {
+  display: inline;
+  font: inherit;
+  font-weight: bold;
+}
+#mf .mfContent sup {
+  user-select: auto;
+}
+#mfText article {
+  display: block;
+  overflow: visible;
+  background: transparent;
+}

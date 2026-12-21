@@ -108,4 +108,4 @@ jobs:
           for f in "${files[@]}"; do unzip -tq "$f"; done
           gh release create "$tag" "${files[@]}" SHA256SUMS.txt --target "$GITHUB_SHA" --latest \
             --title "Kitvei Kodesh Browser $VERSION" \
-            --notes "Tanakh and Shass readers for macOS Universal and Windows x64. [Download and installation guide](https://github.com/$GH_REPO/blob/$GITHUB_SHA/README.md)."
+            --notes "Tanakh and Shass readers for macOS Universal and Windows x64. [Changelog](https://github.com/$GH_REPO/blob/$GITHUB_SHA/CHANGELOG.md) · [Download and installation guide](https://github.com/$GH_REPO/blob/$GITHUB_SHA/README.md)."

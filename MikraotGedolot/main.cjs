@@ -10,6 +10,7 @@ const mime = {
   ".js": "application/javascript",
   ".svg": "image/svg+xml",
   ".json": "application/json",
+  ".bin": "application/octet-stream",
   ".ttf": "font/ttf",
 };
 const server = createServer(async (req, res) => {
@@ -23,7 +24,10 @@ const server = createServer(async (req, res) => {
     let file =
       new URL(req.url, "http://127.0.0.1").pathname.slice(1) || "index.html";
     const type = mime[path.extname(file)];
-    if (!type || !/^(?:(?:fonts|geometry|texts|margins)\/)?[\w.-]+$/.test(file))
+    if (
+      !type ||
+      !/^(?:(?:fonts|mefarshim|geometry|texts|margins)\/)?[\w.-]+$/.test(file)
+    )
       return res.writeHead(404).end();
     const body = await fs.readFile(path.join(root, file));
     res

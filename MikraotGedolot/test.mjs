@@ -203,3 +203,43 @@ test("every weekly calendar link resolves to a Torah passage", async () => {
   }
   for (let i = 54; i <= 60; i++) assert.ok(codes.has(i));
 });
+
+import { gunzipSync } from "node:zlib";
+test("offline commentary slices and verse indexes agree across all 39 parts", () => {
+  const load = (key) =>
+    JSON.parse(gunzipSync(readFileSync("public/mefarshim/" + key + ".bin")));
+  const [series, editions] = load("catalog");
+  assert.equal(series.length, 46);
+  assert.equal(editions.length, 155);
+  const seen = new Set(),
+    page = new Set();
+  let total = 0;
+  for (const [id, edition] of editions.entries()) {
+    let next = 0;
+    for (const [start, heading] of edition[7]) {
+      assert.equal(start, next);
+      const slice = load("t" + id + "-" + start);
+      assert.equal(slice[0][0], heading);
+      assert.ok(slice.every(([, text]) => text.trim()));
+      next += slice.length;
+    }
+    assert.equal(next, edition[6]);
+    total += next;
+  }
+  assert.equal(total, 114150);
+  for (const [b, book] of books.entries()) {
+    for (const w of Object.values(book.works))
+      if (w?.collection) page.add(w.collection);
+    const index = load("book" + b);
+    assert.equal(index.length, book.counts.length);
+    for (const [c, links] of index.entries()) {
+      for (const [id, pos, start, end] of links) {
+        assert.ok(pos >= 0 && pos < editions[id][6]);
+        assert.ok(start >= 1 && start <= end && end <= book.counts[c]);
+        seen.add(series[editions[id][0]][0]);
+      }
+    }
+  }
+  assert.equal(seen.size, 46);
+  assert.equal(page.size, 12);
+});

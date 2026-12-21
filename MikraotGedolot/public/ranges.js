@@ -14,6 +14,8 @@ export function ranges(rows) {
       weight = comments = 0;
     }
     for (const [k, a] of Object.entries(r)) {
+      // Optional additions must never change existing spread boundaries.
+      if (+k >= 18) continue;
       const length = a
         .join("")
         .replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c7]/g, "").length;

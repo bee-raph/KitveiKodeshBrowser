@@ -4,12 +4,22 @@
     name="viewport"
     content="width=device-width, initial-scale=1"
   />
-  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
   <title>מקראות גדולות</title
   ><link rel="stylesheet" href="reader.css" />
+  <link rel="stylesheet" href="mefarshim.css" />
   <dialog id="weekDialog" aria-labelledby="weekTitle">
-    <form method="dialog"><h2 id="weekTitle">פרשת השבוע</h2><button aria-label="סגירה">×</button></form>
-    <input id="weekDate" type="date" aria-label="תאריך בשבוע" min="1900-01-01" max="2200-12-31">
+    <form method="dialog">
+      <h2 id="weekTitle">פרשת השבוע</h2>
+      <button aria-label="סגירה">×</button>
+    </form>
+    <input
+      id="weekDate"
+      type="date"
+      aria-label="תאריך בשבוע"
+      min="1900-01-01"
+      max="2200-12-31"
+    />
     <button id="weekReset">השבוע</button>
     <div id="weekChoices" aria-live="polite"></div>
   </dialog>
@@ -25,7 +35,9 @@
       ><button id="next" title="כפולה הבאה">←</button>
     </nav>
     <nav id="weekly" aria-label="קריאות השבוע">
-      <button id="thisWeek" aria-haspopup="dialog" title="לוח פרשת השבוע">השבוע</button>
+      <button id="thisWeek" aria-haspopup="dialog" title="לוח פרשת השבוע">
+        השבוע
+      </button>
       <select id="parasha" aria-label="פרשה"></select>
       <select id="haftara" aria-label="הפטרה"></select>
       <select id="custom" aria-label="מנהג ההפטרה" title="מנהג ההפטרה">
@@ -68,7 +80,9 @@
       </article>
       <article id="left">
         <div class="running">
-          <span>מפרשים</span><b class="range"></b
+          <button id="mfOpen" title="ספריית מפרשים" aria-haspopup="dialog">
+            מפרשים</button
+          ><b class="range"></b
           ><select id="jump" aria-label="מעבר למפרש"></select>
         </div>
         <div id="authors" role="group" aria-label="מפרשים בכפולה"></div>
@@ -107,13 +121,13 @@
     <details>
       <summary>פרשות והפטרות</summary>
       <p>
-        לחצו על השבוע ובחרו בארץ ישראל או בחוץ לארץ לפי התאריך. בתפריטי פרשה והפטרה בוחרים גם שבת מיוחדת, חג או פרשה לפי המנהג.
-        הקריאה אינה מתחלפת אוטומטית לפי התאריך. עדות המזרח מציין את המנהג הספרדי
-        במאגר Hebcal. מקורות נוספים הם מקרא על פי המסורה (תימן ואיטליה), עלוני
-        קהל יוסף בלוס אנג׳לס (בבל), לוח קהילת תוניס לשנת תשפ״ה (CFJT) וטבלת
-        ההפטרות ההיסטורית למנהג רומניא. ייתכנו הבדלים בין קהילות. כשידועה רק
-        הפתיחה, הקריאה ממשיכה ברצף המקרא ללא סימון סוף ההפטרה. קריאות ללא מקור
-        מופיעות באפור.
+        לחצו על השבוע ובחרו בארץ ישראל או בחוץ לארץ לפי התאריך. בתפריטי פרשה
+        והפטרה בוחרים גם שבת מיוחדת, חג או פרשה לפי המנהג. הקריאה אינה מתחלפת
+        אוטומטית לפי התאריך. עדות המזרח מציין את המנהג הספרדי במאגר Hebcal.
+        מקורות נוספים הם מקרא על פי המסורה (תימן ואיטליה), עלוני קהל יוסף בלוס
+        אנג׳לס (בבל), לוח קהילת תוניס לשנת תשפ״ה (CFJT) וטבלת ההפטרות ההיסטורית
+        למנהג רומניא. ייתכנו הבדלים בין קהילות. כשידועה רק הפתיחה, הקריאה ממשיכה
+        ברצף המקרא ללא סימון סוף ההפטרה. קריאות ללא מקור מופיעות באפור.
       </p>
     </details>
     <h3>מפרשים ותרגומים <span id="workCount" role="status"></span></h3>
@@ -136,9 +150,35 @@
     </p>
   </dialog>
   <div id="menu" hidden>
+    <button id="mfContext" aria-haspopup="dialog">מפרשים על הפסוק</button>
     <button id="copy">העתקה</button
     ><a id="source" target="_blank" rel="noopener">פתיחה בספריא ↗</a>
   </div>
+  <dialog id="mf" aria-labelledby="mfTitle">
+    <div class="mfTop">
+      <h2 id="mfTitle">מפרשים</h2>
+      <div id="mfScope" class="mfChoices"></div>
+      <button id="mfLess" aria-label="הקטנת הגופן">א−</button>
+      <button id="mfMore" aria-label="הגדלת הגופן">א+</button>
+      <button id="mfClose" aria-label="סגירה" autofocus>×</button>
+    </div>
+    <div id="mfTabs" class="mfChoices" aria-label="קבוצות מפרשים"></div>
+    <div class="mfBody">
+      <div class="mfRail">
+        <input
+          type="search"
+          id="mfFilter"
+          placeholder="חיפוש מפרש…"
+          aria-label="חיפוש מפרש"
+        />
+        <div id="mfList"></div>
+      </div>
+      <div class="mfReading">
+        <div id="mfTools"></div>
+        <div id="mfText" tabindex="0" aria-busy="false"></div>
+      </div>
+    </div>
+  </dialog>
   <script src="notes.js"></script>
   <script type="module" src="reader.js"></script>
 </html>

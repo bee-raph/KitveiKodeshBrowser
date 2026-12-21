@@ -47,6 +47,7 @@ const prefs = {
   sound: true,
   hidden: [],
   paused: {},
+  extraWorks: [],
   translations: [],
   fonts: ["Romm", "Vilna", "Vilna"],
   colors: ["#ffe294", "#a8e3c4", "#bad8ff"],
@@ -125,7 +126,13 @@ function workSelection() {
   const works = books[book].works;
   const enabled = Object.keys(works)
     .map(Number)
-    .filter((j) => j > 0 && j !== 2 && !prefs.hidden.includes(j));
+    .filter(
+      (j) =>
+        j > 0 &&
+        j !== 2 &&
+        (!works[j].collection || prefs.extraWorks.includes(j)) &&
+        !prefs.hidden.includes(j),
+    );
   const catalog = translations[book];
   const selected = prefs.translations
     .map((title) =>
@@ -177,6 +184,10 @@ function workCheckbox(parent, j, label, edition) {
       );
       if (box.checked) prefs.translations.unshift(edition.versionTitle);
     } else {
+      if (books[book].works[j].collection) {
+        prefs.extraWorks = prefs.extraWorks.filter((id) => id !== j);
+        if (box.checked) prefs.extraWorks.push(j);
+      }
       prefs.hidden = prefs.hidden.filter((id) => id !== j);
       if (!box.checked) prefs.hidden.push(j);
     }
@@ -1027,7 +1038,7 @@ function copyText(p) {
   return p || target ? plain(p || target) : "";
 }
 document.addEventListener("copy", (e) => {
-  if (e.target.closest(".editor") || $("panel").open) return;
+  if (e.target.closest(".editor") || $("panel").open || $("mf").open) return;
   const sel = getSelection();
   if (
     !sel.isCollapsed &&
@@ -1052,9 +1063,10 @@ main.oncontextmenu = (e) => {
   const { v, j } = p.dataset,
     w = books[book].works[j] ?? translations[book][j];
   const title =
-    w.title === "Siftei Chakhamim"
+    w.ref ??
+    (w.title === "Siftei Chakhamim"
       ? w.title + ", " + books[book].title
-      : w.title;
+      : w.title);
   $("source").href =
     "https://www.sefaria.org/" +
     encodeURIComponent(title.replaceAll(" ", "_")) +
@@ -1067,6 +1079,7 @@ main.oncontextmenu = (e) => {
     url.searchParams.set("ven", w.lang + "|" + w.versionTitle);
     $("source").href = url.href;
   }
+  $("mfContext").onclick = () => openLibrary(+v);
   $("copy").onclick = () => navigator.clipboard.writeText(text);
   const menu = $("menu");
   menu.hidden = false;
@@ -1078,6 +1091,7 @@ document.addEventListener("click", () => {
 });
 document.addEventListener("keydown", (e) => {
   if (
+    $("mf").open ||
     $("weekDialog").open ||
     $("chooseReading").open ||
     $("panel").open ||
@@ -1140,7 +1154,8 @@ style();
 window.onhashchange = start;
 await start();
 
-const weekDate = $("weekDate"), weekDialog = $("weekDialog");
+const weekDate = $("weekDate"),
+  weekDialog = $("weekDialog");
 function showWeek() {
   const result = weekly(weekDate.valueAsNumber);
   const choices = $("weekChoices");
@@ -1150,9 +1165,15 @@ function showWeek() {
     return;
   }
   const date = new Date(result.saturday);
-  choices.append(el("p", date.toLocaleDateString("he-IL", {
-    dateStyle: "full", timeZone: "UTC",
-  })));
+  choices.append(
+    el(
+      "p",
+      date.toLocaleDateString("he-IL", {
+        dateStyle: "full",
+        timeZone: "UTC",
+      }),
+    ),
+  );
   for (const [region, { index, variant }] of [
     ["ארץ ישראל", result.israel],
     ["חוץ לארץ", result.diaspora],
@@ -1169,7 +1190,11 @@ function showWeek() {
 }
 function resetWeek() {
   const now = new Date();
-  weekDate.valueAsNumber = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  weekDate.valueAsNumber = Date.UTC(
+    now.getFullYear(),
+    now.getMonth(),
+    now.getDate(),
+  );
   showWeek();
 }
 $("thisWeek").onclick = () => {
@@ -1178,3 +1203,33 @@ $("thisWeek").onclick = () => {
 };
 $("weekReset").onclick = resetWeek;
 weekDate.oninput = showWeek;
+
+// Only load the library after the reader requests it.
+let library;
+async function openLibrary(v) {
+  const dialog = $("mf");
+  if (dialog.open || !rows) return;
+  const location = {
+    book,
+    chapter,
+    verse: v,
+    label:
+      books[book].name +
+      " " +
+      num(chapter + 1) +
+      (v == null ? "" : " · " + num(v + 1)),
+  };
+  $("mfTitle").textContent = "מפרשים · " + location.label;
+  $("mfText").textContent = "טוען מפרשים…";
+  dialog.showModal();
+  try {
+    const { createLibrary } = await import("./mefarshim.js");
+    library ??= createLibrary(prefs, save);
+    if (dialog.open) await library.open(location);
+  } catch (error) {
+    console.error(error);
+    $("mfText").textContent = "לא ניתן לפתוח את ספריית המפרשים המקומית.";
+  }
+}
+$("mfOpen").onclick = () => openLibrary(active);
+$("mfClose").onclick = () => $("mf").close();

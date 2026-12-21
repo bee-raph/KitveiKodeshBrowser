@@ -17,6 +17,18 @@ Open the packaged MikraotGedolot app, or from `MikraotGedolot/` run `npm start` 
 
 In הגדרות, select up to ten works including Rashi, the Aramaic Targum and any translations. The biblical text is separate. When all ten slots are in use, uncheck a work to make room. Rashi stays enabled. The default Torah selection keeps Onkelos through Ramban and leaves Kli Yakar available in settings. The number of visible sections can be smaller when a commentator has no text on the spread.
 
+### Tanakh mefarshim · מפרשי התנ״ך
+
+In **הגדרות**, choose from 12 additional collections by book. To try חזקוני in Genesis, clear one choice if all ten slots are full. Right-click a verse and choose **מפרשים על הפסוק** or click **מפרשים** above the commentary page to explore 46 more collections offline. Browse by verse, chapter or complete work, search by name and star favorites. Sections without verse links remain available in the library.
+
+בהגדרות אפשר לבחור מתוך 12 אוספים נוספים לעמוד. לחצו על מפרשים כדי לעיין ב־46 אוספים נוספים לפי פסוק, פרק או חיבור. בייצוא ל־PDF נכללים רק המקרא והחיבורים המוצגים בכפולה.
+
+PDF export includes the reading and the works displayed on the spread. Opening the library leaves the PDF unchanged.
+
+| Chizkuni on the facing page | Abarbanel in the offline library |
+| --- | --- |
+| ![Chizkuni](docs/tanakh-commentaries.png) | ![Abarbanel](docs/tanakh-library.png) |
+
 All four translations under תרגומי המקרא start disabled and follow the current verses. English (JPS 1917), French (Bible du Rabbinat 1899) and German (Zunz 1838) are bundled public-domain editions. Two blank French entries at Joshua 21:36–37 are supplied from the [same Rabbinat edition on Wikisource](https://fr.wikisource.org/wiki/Bible_du_Rabbinat/Josu%C3%A9). Spanish ([Rav Yehuda Ribco, 2026](https://serjudio.com), [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/)) loads by chapter via [Sefaria](https://developers.sefaria.org/reference/get-v3-texts) only when selected. The reader sends the book, chapter and edition to Sefaria and keeps that response in memory. Edition metadata is in [the translation catalog](public/translations.json). The importer checks coverage of every verse before exporting.
 
 ## Weekly and special readings and fonts
@@ -45,6 +57,6 @@ Eight supplemental entries have no corresponding verse in the selected edition a
 
 ## Development
 
-Run `npm ci`. The bundled data is ready to read. To reimport, run `npm run build` with TEXTS set to the path of Sefaria texts.bson. By default it uses the adjacent ShassBrowser snapshot. Changes to the grouping algorithm or source editions can change spread boundaries and note keys.
+Run `npm ci`. The bundled data is ready to read. To reimport, run `npm run build` with Python 3.10+ and TEXTS and LINKS pointing to Sefaria texts.bson and links.bson from the same dump. To rebuild just the added collections, run `npm run collections`. The source titles and editions are pinned in [collections.json](collections.json). By default it uses the adjacent ShassBrowser snapshot. Changes to the grouping algorithm or source editions can change spread boundaries and note keys.
 
-Run `npm test` for full-corpus checks. With the server running and Chrome installed, run `npm run test:browser` and `node fluid-test.mjs`. The latter measures occupied text height on ten full-screen spreads and checks the active passage after resizing. Run `npm run package:mac` on macOS or `npm run package:windows` for Windows x64. Output is in dist. The Mac build is ad-hoc signed. Run `node desktop-test.mjs` on macOS for a temporary-profile restart test.
+Run `npm test` for full-corpus checks. With the server running and Chrome installed, run `npm run test:collections` (requires pdftotext), `npm run test:browser` and `node fluid-test.mjs`. The latter measures occupied text height on ten full-screen spreads and checks the active passage after resizing. Run `npm run package:mac` on macOS or `npm run package:windows` for Windows x64. Output is in dist. The Mac build is ad-hoc signed. Run `node desktop-test.mjs` on macOS for a temporary-profile restart test.

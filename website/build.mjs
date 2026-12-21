@@ -13,7 +13,7 @@ const codes=['en','he'], labels=['English','עברית']
 const folders=['MikraotGedolot','ShassBrowser']
 // Give each new capture its own URL, including the WebP used by modern browsers.
 const captures=new Map(topics.map(([,name])=>{
-  const i=Number(!['genesis','weekly','reading','translations','settings'].includes(name))
+  const i=Number(!['tanakh-commentaries','tanakh-library','genesis','weekly','reading','translations','settings'].includes(name))
   const source=(i?'ShassBrowser/docs/screenshots/':'MikraotGedolot/docs/')+name+'.png'
   const png=readFileSync(source)
   const key=name+'-'+createHash('sha256').update(png).digest('hex').slice(0,12)
@@ -118,7 +118,7 @@ ${['macOS-universal','Windows-x64'].map((os,k)=>`<a class="file" href="${release
 <a href="${root+reader[i]}">${t.online} ${arrow}</a></article>`).join('')
   const downloads=`<section class="intro"><h1>${heading}</h1><p>${summary}</p></section>
 <div class="grid">${cards}</div><div class="grid instructions">${t.install.map((s,i)=>`<section><h2>${i?'Windows':'macOS'}</h2><p>${s}</p>${i?'':`<a href="${repo}/blob/main/ShassBrowser/README.md#mac-first-launch${rtl?'-he':''}">${t.help} ${arrow}</a>`}</section>`).join('')}</div>
-<p><a href="${release}SHA256SUMS.txt">${t.sums}</a> · <a href="${repo}/releases/latest">${t.releases}</a></p>`
+<p><a href="${release}SHA256SUMS.txt">${t.sums}</a> · <a href="${repo}/releases/latest">${t.releases}</a> · <a href="${repo}/blob/main/CHANGELOG.md">${rtl?'יומן שינויים':'Changelog'}</a></p>`
   const manual=help?`<section class="intro" id="topics"><h1>${heading}</h1><p>${summary}</p>
 <div class="actions">${t.study.map((label,i)=>`<a class="button" href="${root+reader[i]}">${label} ${arrow}</a>`).join('')}
 <a class="button" href="${href('download')}">${t.offline}</a></div></section>

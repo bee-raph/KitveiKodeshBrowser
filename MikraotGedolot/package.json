@@ -1,15 +1,17 @@
 {
   "name": "mikraot-gedolot",
   "private": true,
-  "version": "0.4.7",
+  "version": "0.4.8",
   "main": "main.cjs",
   "scripts": {
     "start": "node server.mjs",
-    "build": "node import.mjs && node import-translations.mjs",
+    "build": "node import.mjs && node import-translations.mjs && npm run collections",
     "test": "node --test test.mjs",
     "package:mac": "node package.mjs darwin-universal",
     "package:windows": "node package.mjs win32-x64",
-    "test:browser": "node smoke.mjs && node copy-test.mjs && node turn-test.mjs && node reading-test.mjs && node translation-test.mjs"
+    "test:browser": "node smoke.mjs && node copy-test.mjs && node turn-test.mjs && node reading-test.mjs && node translation-test.mjs",
+    "collections": "sh build-collections.sh",
+    "test:collections": "node collection-test.mjs"
   },
   "devDependencies": {
     "@electron/packager": "^20.3.1",

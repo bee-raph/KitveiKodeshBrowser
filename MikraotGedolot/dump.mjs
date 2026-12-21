@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import { deserialize } from "bson";
-export function* documents() {
+export function* documents(file) {
   const fd = fs.openSync(
-    process.env.TEXTS ||
+    file ||
+      process.env.TEXTS ||
       "../ShassBrowser/.sefaria/dump/sefaria/texts.bson",
     "r",
   );
