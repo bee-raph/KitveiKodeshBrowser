@@ -55,7 +55,7 @@ def signs(data,segments,scan,words,gematria):
                 s=int(anchor.split(':')[1].split('-')[0])
                 if s<1 or s>len(segments) or not segments[s-1]:continue
                 if kind=='verses':
-                    pos=quote(segments[s-1],words(item['text']))
+                    pos=quote(segments[s-1],words(item['text'].replace('־',' ')))
                     if pos is not None:groups[s,pos].append(i)
                 else:
                     groups[s,0].append(i)

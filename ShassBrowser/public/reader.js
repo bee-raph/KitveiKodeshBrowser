@@ -105,6 +105,7 @@ sheet.addEventListener('contextmenu',event=>{
   event.preventDefault()
   const link=passageMenu.querySelector('a')
   const selection=selectedText()
+  $('#mfContext').onclick=()=>openMefarshim(line.entry.anchor)
   const copy=passageMenu.querySelector('.copy')
   copy.textContent=selection?'העתקת הבחירה':'העתקת הקטע'
   copy.onclick=()=>{
@@ -1121,7 +1122,7 @@ for(const [id,step] of [['minus',-.25],['fit',0],['plus',.25]])$('#'+id).onclick
 }
 $('#clear').onclick=()=>choose(null)
 document.onkeydown=e=>{
-  if(e.target.isContentEditable||$('#reading').open||$('#yomi').open)return
+  if(e.target.isContentEditable||$('#mf').open||$('#reading').open||$('#yomi').open)return
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='c'&&selected&&!getSelection().toString()){
     e.preventDefault()
     copyText(display(selected.text.join(' ')))
@@ -1329,4 +1330,30 @@ $('#todayDaf').onclick=()=>{
   const item=dafYomi(todayUTC())
   if(item&&titles[item.ref])setPage(item.ref)
   else $('#pickDaf').click()
+}
+
+// The popup and its index stay out of the page-turn path.
+let mfScript
+$('#mfOpen').onclick=()=>openMefarshim(selected?.anchor)
+$('#mfClose').onclick=()=>$('#mf').close()
+async function openMefarshim(anchor){
+  closePassageMenu()
+  const dialog=$('#mf')
+  if(dialog.open)return
+  dialog.showModal()
+  $('#mfText').textContent='טוען מפרשים…'
+  try{
+    mfScript??=new Promise((resolve,reject)=>{
+      const script=node('script')
+      script.onload=resolve
+      script.onerror=()=>{mfScript=null;reject(Error('Missing commentary reader'))}
+      script.src='mefarshim.js'
+      document.head.append(script)
+    })
+    await mfScript
+    if(dialog.open)await Mefarshim.open(currentPage(),anchor)
+  }catch(error){
+    console.error(error)
+    $('#mfText').textContent='לא ניתן לפתוח את ספריית המפרשים המקומית.'
+  }
 }

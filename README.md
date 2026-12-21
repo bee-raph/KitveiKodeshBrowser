@@ -97,6 +97,20 @@ Study 5,350 amudim of the Babylonian Talmud in the Vilna layout. Select a passag
 
 *Pesachim 2a. Select a passage to highlight the corresponding comments by Rashi and Tosafot.*
 
+### Offline commentary library · ספריית מפרשים
+
+Click **מפרשים** in the study panel or right-click a passage and choose **מפרשים על הקטע**. Browse 73 collections, search by commentator and star favorites. The desktop library works offline. Full verses in **פסוקים מלאים** retain their nikkud even with Gemara vowels off.
+
+<div dir="rtl">
+
+לחצו על **מפרשים** בכותרת חלונית הלימוד או בחרו **מפרשים על הקטע** בלחיצה ימנית. אפשר לחפש מפרש, לעיין ב־73 אוספים ולשמור מועדפים. הספרייה זמינה במחשב ללא חיבור לרשת. **פסוקים מלאים** מוצגים בניקוד גם כשהניקוד בגמרא כבוי.
+
+</div>
+
+| [Rashba on Nedarim 55a](https://bee-raph.github.io/KitveiKodeshBrowser/help/#mefarshim) | [כל הספרייה ומועדפים](https://bee-raph.github.io/KitveiKodeshBrowser/he/help/#library) |
+| --- | --- |
+| ![Nedarim 55a with the Rashba selected](ShassBrowser/docs/screenshots/mefarshim.png) | ![Full commentary library with the Rashba starred](ShassBrowser/docs/screenshots/mefarshim-library.png) |
+
 ## Frequently asked questions
 
 **Which languages are available?** The website and guides are in English and Hebrew. Both readers have Hebrew controls. Tanakh translations are optional. In settings (הגדרות), look for תרגומי המקרא.

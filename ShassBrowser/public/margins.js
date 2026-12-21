@@ -149,7 +149,8 @@ const Margins=(()=>{
     }
   }
   function caption(item,kind){
-    if(kind==='verses')return display(item.text)
+    // Scripture retains its nikkud independently of the Gemara vowel switch.
+    if(kind==='verses')return item.text
 
     return item.label?.replace('משנה תורה, הלכות ','רמב״ם ').replace('שולחן ערוך, ','שו״ע ')
       .replace('ספר מצוות גדול, ','סמ״ג ').replace('אורח חיים','או״ח').replace('יורה דעה','יו״ד')
@@ -365,7 +366,7 @@ const Margins=(()=>{
             card.append(badges)
           }
         }
-        const text=[item.label,display(item.text||'')].filter(Boolean).join(' · ')
+        const text=[item.label,key==='verses'?item.text:display(item.text||'')].filter(Boolean).join(' · ')
         card.append(node('p','',text))
         const copy=node('button','copy','העתקה')
         copy.onclick=()=>copyText(text)

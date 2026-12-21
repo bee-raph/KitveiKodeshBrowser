@@ -5,7 +5,7 @@ function selectReaderFolder(container){
     const input=document.createElement('input')
     input.type='file'
     input.webkitdirectory=true
-    input.accept='.json'
+    input.accept='.json,.bin'
     const label=document.createElement('label')
     label.textContent='בחרו בתיקיית public כדי לפתוח את הטקסטים ואת העימוד מהמחשב.'
     label.append(document.createElement('br'),input)
@@ -13,6 +13,7 @@ function selectReaderFolder(container){
     input.onchange=()=>{
       for(const file of input.files){
         const [,dir,name,...more]=file.webkitRelativePath.split('/')
+        if(!more.length&&dir==='mefarshim'&&name?.endsWith('.bin'))localFiles.set(dir+'/'+name,file)
         if(!more.length&&['texts','geometry','margins'].includes(dir)&&name?.endsWith('.json'))
           localFiles.set(dir+'/'+name,file)
       }

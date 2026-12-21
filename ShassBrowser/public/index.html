@@ -6,6 +6,7 @@
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <title>ש״ס · צורת הדף</title>
 <link rel="stylesheet" href="reader.css?v=20">
+<link rel="stylesheet" href="mefarshim.css">
 <header>
 <div class="brand"><img src="icon.svg" width="38" height="38" alt="" />ש״ס</div>
 <div class="group navigation"><button id="prev" aria-label="העמוד הקודם">‹</button><select aria-label="מסכת" id="tractate"></select><select aria-label="דף" id="daf"></select><select aria-label="עמוד" id="amud"></select><button id="next" aria-label="העמוד הבא">›</button></div>
@@ -22,7 +23,7 @@
 </details>
 </div>
 <aside id="studyPanel">
-<div class="sidehead"><h2>גמרא ומפרשים</h2><button id="clear">ניקוי בחירה</button></div>
+<div class="sidehead"><h2>גמרא ו<button id="mfOpen" aria-haspopup="dialog" title="מפרשים על הקטע ועל העמוד">מפרשים</button></h2><button id="clear">ניקוי בחירה</button></div>
 <details id="margins">
 <summary>מפרשים בשולי הדף</summary>
 <div class="choices"></div>
@@ -50,6 +51,7 @@
 </aside>
 </main>
 <div id="passageMenu" popover>
+  <button id="mfContext" aria-haspopup="dialog">מפרשים על הקטע</button>
   <button class="copy">העתקת הקטע</button><a target="_blank" rel="noopener noreferrer">פתיחת הפירושים בספריא ↖</a>
 </div>
 
@@ -63,10 +65,30 @@
 </dialog>
 <script src="blake.js"></script>
 <script src="alignment.js"></script>
-<script src="static.js"></script>
+<script src="static.js?v=2"></script>
 <dialog id="reading"><div class="sidehead"><h2>מקורות</h2><button aria-label="סגירה">×</button></div><div class="sources"></div></dialog>
 <div role="status" id="copied" hidden></div>
+<dialog id="mf" aria-labelledby="mfTitle">
+  <div class="mfTop">
+    <h2 id="mfTitle">מפרשים</h2>
+    <div id="mfScope" class="mfChoices"></div>
+    <button id="mfLess" aria-label="הקטנת הגופן">א−</button>
+    <button id="mfMore" aria-label="הגדלת הגופן">א+</button>
+    <button id="mfClose" aria-label="סגירה" autofocus>×</button>
+  </div>
+  <div id="mfTabs" class="mfChoices" aria-label="קבוצות מפרשים"></div>
+  <div class="mfBody">
+    <div class="mfRail">
+      <input type="search" id="mfFilter" placeholder="חיפוש מפרש…" aria-label="חיפוש מפרש">
+      <div id="mfList"></div>
+    </div>
+    <div class="mfReading">
+      <div id="mfTools"></div>
+      <div id="mfText" tabindex="0" aria-busy="false"></div>
+    </div>
+  </div>
+</dialog>
 <script src="notes.js"></script>
-<script src="margins.js?v=4"></script>
-<script src="reader.js?v=20"></script>
+<script src="margins.js?v=5"></script>
+<script src="reader.js?v=21"></script>
 </html>

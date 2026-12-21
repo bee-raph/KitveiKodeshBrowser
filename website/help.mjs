@@ -63,14 +63,32 @@ export const topics = [
     'בחרו מסכת, דף ועמוד או דפדפו בחצי הסרגל. לחצו על הגמרא להצגת רש״י ותוספות המקושרים בחלונית הלימוד. לחצו על פירוש לאיתור המקור. כשניווט במקלדת פעיל, החץ השמאלי מתקדם לקטע הגמרא הבא בעמוד והימני חוזר לקודם. העתיקו את הקישור לשיתוף העמוד.',
     'בחלונית אפשר לקרוא פירוש מלא גם כשרק חלקו מופיע בעמוד. חפשו המשכים בעמודים הסמוכים. בחלק מהעמודים מופיעים מתחת לדף קטעים נוספים מנוסח המקור שמיקומם בדפוס אינו ודאי. הודעת עימוד משוער מציינת שמיקום הטקסט מקורב.'
   ]],
+  ['mefarshim','mefarshim',[
+    'Read commentaries on a passage or page',
+    'Click מפרשים in the study panel heading to open the commentary window. To start with a specific passage, right-click a line and choose מפרשים על הקטע. Switch between הקטע for the selected passage and העמוד for the whole amud.',
+    'Try Nedarim 55a and choose Rashba. The labels distinguish direct links from comments located by folio or through another work. If no passage links appear, try the page or the full library. Use א+ and א− to change the text size in this window. Click העתקה to copy a comment with its reference.'
+  ],[
+    'קריאת מפרשים על קטע או על עמוד',
+    'לחצו על מפרשים בכותרת חלונית הלימוד. כדי לפתוח פירושים על קטע מסוים, לחצו בלחצן הימני על שורה ובחרו מפרשים על הקטע. עברו בין הקטע הנבחר לבין העמוד כולו.',
+    'פתחו נדרים נה ע״א ובחרו ברשב״א. ליד כל פירוש מצוין אם הקישור ישיר, לפי העמוד או דרך חיבור אחר. אם אין קישורים לקטע, עברו לעמוד או לספרייה המלאה. שנו את גודל האותיות בחלונית בעזרת א+ וא−. לחצו על העתקה להעתקת הפירוש עם מראה המקום.'
+  ]],
+  ['library','mefarshim-library',[
+    'Browse all 73 collections and save favorites',
+    'Choose כל הספרייה to browse works even when there is no direct link to the current daf. Search by commentator in Hebrew or English, or choose a category. Select a work, then use the menus above the text to choose a tractate and a starting section.',
+    'Click the star beside a work to save it. The star in the category bar shows your favorites. From a linked comment, choose לחיבור המלא to continue reading in context. Both desktop apps for Shass include the library offline.'
+  ],[
+    'עיון ב־73 אוספים ושמירת מועדפים',
+    'בחרו כל הספרייה כדי לעיין גם בחיבורים שאין להם קישור ישיר לדף. חפשו מפרש בעברית או באנגלית, או בחרו קבוצה. בחרו חיבור והשתמשו בתפריטים שמעל הטקסט לבחירת מסכת וקטע התחלה.',
+    'לחצו על הכוכב שליד שם החיבור כדי לשמור אותו במועדפים. הכוכב בשורת הקבוצות מציג את המועדפים שלכם. מתוך פירוש מקושר לחצו על לחיבור המלא כדי להמשיך לקרוא ברצף. הספרייה זמינה ללא חיבור לרשת בגרסאות ש״ס למק ולחלונות.'
+  ]],
   ['references','pesachim-verses',[
     'Explore the margins',
     'Expand מפרשים בשולי הדף to toggle Rabbeinu Chananel, parallel passages in מסורת הש״ס, halachic references in עין משפט נר מצוה and full verses in פסוקים מלאים. Raised letters point to Ein Mishpat, letters with a parenthesis to Masoret HaShas and numbers to verses. An asterisk marks an estimated position.',
-    'Select a reference to read a verse or follow a parallel passage. Click the margin heading for the full list, including entries that did not fit. כל המקורות בעמוד opens the sources for the entire amud.'
+    'Full verses retain their nikkud even when Gemara vowels are off. Select a reference to read a verse or follow a parallel passage. Click the margin heading for the full list, including entries that did not fit. כל המקורות בעמוד opens the sources for the entire amud.'
   ],[
     'עיון במראי מקום',
     'פתחו מפרשים בשולי הדף ובחרו אילו שכבות להציג. אפשר לעיין ברבנו חננאל, בסוגיות מקבילות במסורת הש״ס, במקורות הלכתיים בעין משפט נר מצוה ובפסוקים מלאים. אותיות עיליות מפנות לעין משפט, אותיות עם סוגר למסורת הש״ס ומספרים לפסוקים. כוכבית מציינת מיקום משוער.',
-    'לחצו על מראה מקום לקריאת פסוק או למעבר לסוגיה מקבילה. לחצו על כותרת השוליים לרשימה המלאה, כולל מקורות שלא נכנסו בדף. כל המקורות בעמוד פותח את הרשימה לכל העמוד.'
+    'הפסוקים המלאים מוצגים בניקוד גם כשהניקוד בגמרא כבוי. לחצו על מראה מקום לקריאת פסוק או למעבר לסוגיה מקבילה. לחצו על כותרת השוליים לרשימה המלאה, כולל מקורות שלא נכנסו בדף. כל המקורות בעמוד פותח את הרשימה לכל העמוד.'
   ]],
   ['display','styles',[
     'Customize Shass and zoom in either reader',

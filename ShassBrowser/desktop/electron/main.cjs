@@ -5,14 +5,17 @@ const fs=require('node:fs/promises')
 const path=require('node:path')
 const root=path.join(process.resourcesPath,'public')
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'application/javascript',
-  '.png':'image/png','.svg':'image/svg+xml','.json':'application/json','.ttf':'font/ttf'}
+  '.bin':'application/octet-stream','.png':'image/png','.svg':'image/svg+xml','.json':'application/json','.ttf':'font/ttf'}
 const server=createServer(async(req,res)=>{
   try{
     if(req.method!=='GET'||req.headers.host!==server.address().address+':'+server.address().port)
       return res.writeHead(403).end()
     let file=new URL(req.url,'http://127.0.0.1').pathname.slice(1)||'index.html'
     const type=mime[path.extname(file)]
-    if(!type||!/^(?:(?:fonts|diagrams|geometry|texts|margins)\/)?[\w.-]+$/.test(file))return res.writeHead(404).end()
+    const allowed=file.endsWith('.bin')
+      ?/^mefarshim\/[\w-]+\.bin$/.test(file)
+      :/^(?:(?:fonts|diagrams|geometry|texts|margins)\/)?[\w.-]+$/.test(file)
+    if(!type||!allowed)return res.writeHead(404).end()
     const body=await fs.readFile(path.join(root,file))
     res.writeHead(200,{'Content-Type':type,'Content-Length':body.length}).end(body)
   }catch{res.writeHead(404).end()}

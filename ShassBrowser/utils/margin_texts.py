@@ -23,7 +23,7 @@ def export():
     for d in docs('texts'):
         if d.get('language')!='he': continue
         title = d['title']
-        if d.get('versionTitle')=='Tanach with Text Only':
+        if d.get('versionTitle')=='Tanach with Nikkud':
             bible[title] = d['chapter']
         elif title.startswith(PREFIX) and d.get('versionTitle')=='Vilna Edition':
             for n,comments in enumerate(d['chapter'],2):

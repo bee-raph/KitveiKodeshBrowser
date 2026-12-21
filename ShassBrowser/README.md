@@ -83,7 +83,7 @@ Select a tractate, daf and amud. Copy the page URL to share your place.
 | Click a commentary | Highlight the Gemara passage it explains. |
 | Press **←** or **→** | Move to the next or previous Gemara passage on the current amud, respectively. |
 | Select words and copy | Copy the selection in reading order. With no selection, Cmd+C or Ctrl+C copies the active passage. |
-| Right-click a passage | Copy the text or open the source in Sefaria. |
+| Right-click a passage | Open **מפרשים על הקטע** offline, copy the passage, or follow the external Sefaria link. |
 | Open **הערות** | Edit a Markdown note for the current amud. |
 | Open **מפרשים בשולי הדף** | Enable individual margins or read all sources for this amud. |
 | Double-click Gemara, Rashi or Tosafot | Zoom to the passage. Double-click it again to restore the previous view. |
@@ -95,6 +95,16 @@ Use **גופנים וצבעים** to customize fonts and colors for Gemara, Rash
 **מראה הדף** selects the original paper, sepia, old book, newsprint or black and white. The PDF keeps the paper style and current highlights. It includes the amud without navigation or the study panel.
 
 **הנפשה במעבר עמוד** controls the page turn. Uncheck **רשרוש דפדוף** to silence the paper sound while keeping motion enabled. The sound is generated locally. The reader respects the system preference for reduced motion.
+
+## Offline commentary library
+
+Click **מפרשים** in the study panel heading or right-click a line and choose **מפרשים על הקטע**. Switch between the selected passage, the whole amud, and **כל הספרייה**. The full library includes 73 classical collections, including works with no direct Gemara links. Filter by author in Hebrew or English, star favorites, and use **א−** and **א+** to adjust the popup independently. Choose **לחיבור המלא** to continue reading a work. In library view, use the tractate and section menus to navigate.
+
+A passage may have no links in the available edition. The amud view also offers material identified by folio. Indirect references via the Rif, Rosh or HaMaor have their own label. The app loads the local index and text slices on demand. The separate Sefaria link requires a connection.
+
+![Rashba on Nedarim 55a in the page view](docs/screenshots/mefarshim.png)
+
+![The full library with a favorite and section picker](docs/screenshots/mefarshim-library.png)
 
 ## A notebook for each amud
 
@@ -121,6 +131,8 @@ The editor is bundled locally. Run `npm run notes` after changing `scripts/notes
 | פסוקים מלאים | Read a cited verse in full. |
 
 All four layers are enabled by default. Change them separately in **מפרשים בשולי הדף**. Press a margin heading to read the full list, including any material that does not fit on paper. Select a citation to read its verse or follow a related Gemara passage. The printed copy includes the visible margins.
+
+Full verses retain their nikkud even when Gemara vowels are off.
 
 ![The full Hebrew verses linked to Pesachim 2a, with controls to return to the relevant Gemara passage](docs/screenshots/pesachim-verses.png)
 
@@ -161,6 +173,19 @@ npm run check:reader
 ```
 
 The import checks the pinned archive checksum and restores only `texts` and `links` inside a network-isolated container. Staging files live under `.sefaria/` and database files in the Docker volume `shass-sefaria-data`. Retain the verified archive in case the upstream snapshot rotates. For a new generation, update the checksum, expected counts and edition manifest, verify the selected editions and recheck the Nazir 33b split. To regenerate page files from an existing local extraction, use `node scripts/sefaria.mjs`.
+
+### Rebuild the offline commentary library
+
+The release includes prebuilt data in `public/mefarshim/`. To rebuild, install the locked dependencies in the sibling MikraotGedolot project and use the same Sefaria dump as `scripts/import-sefaria.sh`. Run from ShassBrowser with Python 3.10+ and Node.js.
+
+```sh
+scratch=$(mktemp -d)
+node scripts/mefarshim-extract.cjs .sefaria/dump/sefaria "$scratch"
+python3 scripts/mefarshim.py "$scratch"
+node --test test/mefarshim.test.mjs
+```
+
+The title and edition selections live in `scripts/mefarshim.json`. The builder fills only entirely empty folios from alternate Hebrew editions, records their provenance, and skips links without a matching text address. Check the unresolved counts before publishing. The compressed files include a catalog, an index per tractate, and independently readable text slices.
 
 ## JavaScript development
 
@@ -275,6 +300,16 @@ npm start
 
 האפשרות **הנפשה במעבר עמוד** שולטת בתנועת הדפדוף. כדי להשתיק את הצליל ולהשאיר את ההנפשה פעילה, בטלו את הסימון של **רשרוש דפדוף**. היישום מפיק את הצליל במחשב ומתחשב בהעדפת מערכת ההפעלה לצמצום תנועה.
 
+## ספריית מפרשים ללא חיבור לרשת
+
+לחצו על **מפרשים** בכותרת חלונית הלימוד או לחצו בלחצן הימני על שורה ובחרו **מפרשים על הקטע**. אפשר לעבור בין הקטע הנבחר, העמוד כולו ו**כל הספרייה**. בספרייה 73 אוספים, כולל חיבורים שאין להם קישור ישיר לגמרא. חפשו מפרש לפי שמו, סמנו מועדפים בכוכב ושנו את גודל האותיות בחלונית באמצעות **א−** ו**א+**. לחצו על **לחיבור המלא** כדי להמשיך לקרוא ולבחור מסכת וקטע.
+
+כשאין קישור לקטע במהדורה הזמינה, אפשר לעבור לתצוגת העמוד או לעיין בחיבור המלא. קישורים דרך הרי״ף, הרא״ש או המאור מסומנים בנפרד. רק הקישור החיצוני לספריא דורש חיבור לרשת.
+
+![רשב״א על נדרים נה ע״א בתצוגת העמוד](docs/screenshots/mefarshim.png)
+
+![הספרייה המלאה עם בחירת קטע וסימון מועדפים](docs/screenshots/mefarshim-library.png)
+
 ## מחברת לכל עמוד
 
 פתחו את **הערות** בחלונית האופקית שמתחת לדף. החלונית מקופלת כברירת מחדל וזמינה גם כשחלונית הלימוד הצדדית מוסתרת. הכותרת מציינת לאיזה עמוד שייכת ההערה. לדוגמה, לברכות ב ע״א ולברכות ב ע״ב יש הערות נפרדות. גררו את הידית שבקצה העליון של החלונית למעלה או למטה כדי לשנות את גובהה. היישום זוכר את הגובה שבחרתם.
@@ -300,6 +335,8 @@ npm start
 | פסוקים מלאים | קריאת הפסוק המצוטט במלואו. |
 
 כל ארבעת המדורים פעילים כברירת מחדל. אפשר להפעיל או להסתיר כל אחד בנפרד דרך **מפרשים בשולי הדף**. לחצו על כותרת מדור כדי לקרוא את הרשימה המלאה, לרבות מקורות שאין להם מקום בשולי הדף המודפס. בחרו הפניה כדי לקרוא את הפסוק או לעבור לקטע הקשור אליו בגמרא. בהדפסה נכלל החלק הגלוי של שולי הדף.
+
+הפסוקים המלאים מוצגים בניקוד גם כשהניקוד בגמרא כבוי.
 
 ![הפסוקים המלאים הקשורים לפסחים ב ע״א וכפתורי החזרה לקטע המתאים בגמרא](docs/screenshots/pesachim-verses.png)
 

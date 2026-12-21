@@ -73,6 +73,7 @@ test('scan margins and Sefaria sources are addressable on every amud',()=>{
         assert.ok(item.ref&&item.anchors.every(a=>a.split(':')[0]===data.ref))
         if(key!=='chananel')assert.match(item.label,/[א-ת]/)
         if(key==='chananel'||key==='verses')assert.match(item.text,/[א-ת]/)
+        if(key==='verses')assert.match(item.text,/[\u05b0-\u05bb]/u,item.ref)
       }
     }
   }
@@ -80,9 +81,9 @@ test('scan margins and Sefaria sources are addressable on every amud',()=>{
   const megillah=JSON.parse(file('margins/Megillah_30a.json'))
   const kings=megillah.verses.find(v=>v.ref==='II Kings 12:1-22')
   assert.equal(kings.label,'מלכים ב יב:א-כב')
-  assert.match(kings.text,/וימלך אמציה בנו תחתיו$/)
+  assert.match(kings.text,/וַיִּמְלֹךְ אֲמַצְיָה בְנוֹ תַּחְתָּיו׃$/)
   const berakhot=JSON.parse(file('margins/Berakhot_2a.json'))
-  assert.match(berakhot.verses.find(v=>v.ref==='Genesis 1:5').text,/ויקרא/)
+  assert.match(berakhot.verses.find(v=>v.ref==='Genesis 1:5').text,/וַיִּקְרָא/)
   assert.ok(berakhot.ein.some(x=>x.label.includes('טור')))
   const pesachim=JSON.parse(file('margins/Pesachim_2a.json'))
   assert.ok(pesachim.scan.left.regions.some(r=>r.kind==='chananel'))
