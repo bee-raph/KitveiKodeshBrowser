@@ -519,6 +519,11 @@ async function addCatchwords(d,boxes,next,signal){
   if(!boxes||!Object.keys(boxes).length||!d.next||d.next!==allPages[allPages.indexOf(d.ref)+1]||
      d.next.replace(/ \d+[ab]$/,'')!==d.ref.replace(/ \d+[ab]$/,''))return
   const commentary=Object.keys(boxes).some(k=>+k>0)
+  function updateCues(){
+    const height=sheet.clientHeight,scale=sheet.clientWidth/bounds[2]
+    positionCatchwords(scale,...bounds)
+    if(height!==sheet.clientHeight)Margins.fit(scale,bounds)
+  }
   function append(k,word){
     if(!word||signal.aborted||currentPage()!==d.ref)return
     const type='grttrr'[k]
@@ -534,7 +539,7 @@ async function addCatchwords(d,boxes,next,signal){
     if(signal.aborted||next.ref!==d.next||currentPage()!==d.ref)return
     if(boxes[0]){
       append(0,next.he.map(words).find(part=>part.length)?.[0])
-      positionCatchwords(sheet.clientWidth/bounds[2],...bounds)
+      updateCues()
     }
     if(!commentary)return
     const page=await loadLayout(d.next,signal)
@@ -550,7 +555,7 @@ async function addCatchwords(d,boxes,next,signal){
     for(const k of [1,2,3,4]){
       if(boxes[k])append(k,VilnaLayout.firstPrinted(result,current,previous,k,following?VilnaLayout.sections(following,words,w=>w):[]))
     }
-    positionCatchwords(sheet.clientWidth/bounds[2],...bounds)
+    updateCues()
   }catch{
     // A missing preview must never prevent reading the current amud.
   }
@@ -640,7 +645,19 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
   $('#author').textContent=authorLabels[author]
   $('#style-r').textContent=coords.some(row=>row[0]===4)?(author==='Rashbam'||d.printedRashbam?'רש״י ורשב״ם':name==='Makkot 24a'?'רש״י ורבינו גרשום':'רש״י ורש״י כת״י'):$('#author').textContent
   $('#credit').textContent='גמרא מתוך מהדורת ויליאם דוידסון, תלמוד קורן נואֶה · ניקוד דיקטה · CC BY-NC · פירושי וילנא בסנהדרין CC BY-SA'
-  $('h1').textContent=titles[name]
+  const heading=paper.querySelector('h1')
+  heading.textContent=titles[name]
+  // In Nedarim the facing commentary is Ran. The narrow outer column
+  // carries Tosafot. Preserve the printed left/right order on each amud.
+  const hasRan=name.startsWith('Nedarim ')&&coords.some(row=>row[0]===3)
+  $('#ranTitle').hidden=!hasRan
+  heading.classList.toggle('withAuthors',hasRan)
+  if(hasRan){
+    const labels=[authorLabels[author],authorLabels.Ran]
+    if(name.endsWith('b'))labels.reverse()
+    heading.prepend(node('span','',labels[0]))
+    heading.append(node('span','',labels[1]))
+  }
   entries=[]
   sheet.replaceChildren()
   if(!coords.approximate)for(const [i,[left,top,width,height]] of diagrams.entries()){

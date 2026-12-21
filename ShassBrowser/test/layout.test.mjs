@@ -938,3 +938,14 @@ test('Vilna closings follow the completed commentary in both versions of Rashi a
     }
   }
 })
+
+test('Nedarim 55a distinguishes the narrow Tosafot column from Ran',async()=>{
+  const ref='Nedarim 55a'
+  const [left,y,right,title]=readLayout(ref).flow[2].heading[0]
+  assert.equal(title,'תוספות')
+  const {result}=await alignPage(ref)
+  const first=k=>result.filter(row=>row[0]===k).flatMap(row=>row[5]).sort((a,b)=>a[1]-b[1])[0]
+  assert.ok(first(2)[1]>y+8&&first(2)[0]<right)
+  assert.ok(first(3)[0]>right&&first(3)[0]<first(1)[0])
+  assert.ok(left<right)
+})

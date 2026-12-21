@@ -44,6 +44,7 @@ const Margins=(()=>{
       label.append(input,title,node('small'))
       $('#margins .choices').append(label)
     }
+    $('#chananelTitle').onclick=()=>show('chananel')
     $('#allMargins').onclick=()=>show()
     dialog.querySelector('button').onclick=()=>dialog.close()
   }
@@ -53,6 +54,7 @@ const Margins=(()=>{
     const sides=['left','right']
     layout={left:[],right:[]}
     for(const side of sides)folio.querySelector('.'+side).replaceChildren()
+    $('#chananelTitle').hidden=!enabled('chananel')
     $('#allMargins').disabled=!data
     for(const kind of Object.keys(names)){
       const count=data?.[kind]?.length||0
@@ -148,8 +150,63 @@ const Margins=(()=>{
       .replace('ספר מצוות גדול, ','סמ״ג ').replace('אורח חיים','או״ח').replace('יורה דעה','יו״ד')
       .replace('חושן משפט','חו״מ').replace('אבן העזר','אה״ע')||display(item.text)
   }
-  function fit(scale,[,top,,height]){
-    if(!data)return
+  // Use unoccupied space before enabling independent scrolling. Keep the
+  // measured positions where possible and preserve each neighbour's visible text.
+  function fitVerses(body){
+    const box=body.parentElement,rail=box.parentElement
+    const overflows=()=>body.scrollHeight>body.clientHeight
+    if(!overflows())return
+    function measure(side){
+      const blocks=[...side.children].filter(b=>b!==box).map(b=>{
+        const content=b.lastElementChild
+        const spare=Math.max(0,b.offsetHeight-content.offsetTop-content.scrollHeight-2)
+        return {box:b,height:b.offsetHeight-spare}
+      })
+      const room=side.clientHeight-blocks.reduce((sum,b)=>sum+b.height,0)
+      return {blocks,room}
+    }
+    const needed=()=>body.offsetTop+body.scrollHeight+1
+    let {blocks,room}=measure(rail)
+    if(room<needed()){
+      // The verses are supplementary. They can fit below the printed
+      // references in the other margin even when this one is full.
+      const other=paper.querySelector(rail.classList.contains('left')?'.rail.right':'.rail.left')
+      if(other.clientWidth){
+        const alt=measure(other)
+        const next=box.nextSibling
+        other.append(box)
+        if(alt.room>=needed()){
+          blocks=alt.blocks
+          room=alt.room
+        }else rail.insertBefore(box,next)
+      }
+    }
+    const height=Math.min(room,needed())
+    if(box.parentElement!==rail||height>box.offsetHeight){
+      const items=[...box.parentElement.children]
+      const sizes=new Map(blocks.map(b=>[b.box,b.height]))
+      sizes.set(box,height)
+      let cursor=0,slack=room-height
+      for(const item of items){
+        const gap=Math.min(slack,Math.max(0,item.offsetTop-cursor))
+        cursor+=gap
+        slack-=gap
+        item.style.top=cursor+'px'
+        item.style.height=sizes.get(item)+'px'
+        cursor+=sizes.get(item)
+      }
+    }
+    if(overflows()){
+      body.classList.add('scrollable')
+      const title=body.previousElementSibling
+      title.textContent+=' ↕'
+      title.title+=' · גלילה לקריאת המשך הפסוקים'
+    }
+  }
+  function fit(scale,[,top]){
+    if(!data||!scale)return
+    // Line fitting and late catchwords can change the actual page height.
+    const height=sheet.clientHeight/scale
     for(const side of ['left','right']){
       const rail=paper.querySelector('.rail.'+side)
       rail.replaceChildren()
@@ -217,11 +274,7 @@ const Margins=(()=>{
     // Clamp at a whole baseline. A heading always opens every source even
     // when the original margin is too short for the Sefaria wording.
     const verses=paper.querySelector('.verses .railBody')
-    if(verses&&verses.scrollHeight>verses.clientHeight){
-      const title=verses.previousElementSibling
-      title.textContent+=' ↕'
-      title.title+=' · גלילה לקריאת המשך הפסוקים'
-    }
+    if(verses)fitVerses(verses)
     const bodies=[...paper.querySelectorAll('.marginBlock:not(.verses) .railBody')]
     const heights=bodies.map(body=>{
       if(body.scrollHeight<=body.clientHeight)return null

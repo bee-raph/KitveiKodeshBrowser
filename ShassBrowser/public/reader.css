@@ -22,6 +22,8 @@ main{display:grid;grid-template-columns:1fr 330px;height:calc(100dvh - 70px)}
 #paper{background:#f8f5ee;box-shadow:0 2px 12px #253c3120;margin:auto;padding:3.7%;color:#191915;box-sizing:border-box;max-width:none}
 #sheet{position:relative;direction:rtl}
 h1{font:normal 30px Romm;text-align:center;margin:0 0 14px;border-bottom:1px solid #bbb6a7;padding-bottom:8px}
+h1.withAuthors{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline}
+h1.withAuthors span{font:bold .68em Vilna}
 .line{position:absolute;white-space:pre;transform-origin:right center;line-height:1;cursor:pointer;user-select:text}
 .line.r,.line.t{font-family:Rashi}
 .line.g{font-family:Vilna}
@@ -36,7 +38,7 @@ aside{background:#fbfcf9;border-left:1px solid var(--line);padding:24px}
 .sidehead{justify-content:space-between}
 h2{font:26px Georgia;margin:0}
 p,small{line-height:1.55;color:#536660}
-.legend{gap:15px;font-size:12px;font-weight:600;margin:20px 0}
+.legend{flex-wrap:wrap;gap:7px 12px;font-size:12px;font-weight:600;margin:20px 0}
 .legend span:before,.label:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--color);margin-right:6px}
 .entry{border-top:1px solid var(--line);padding:15px 0;cursor:pointer}
 .entry:hover{background:#f0f4ee}
@@ -170,6 +172,8 @@ body{background:var(--desk)}
 .marginBlock{position:absolute;inset-inline:5%;display:flex;flex-direction:column;overflow:hidden;color:inherit}
 .railTitle{font:bold 1.15em/1.08 Vilna;min-width:0;height:auto;padding:0 0 .18em;border-top:1px solid currentColor;flex:none}
 .railBody{font:1em/1.12 Vilna;text-align:justify;overflow:hidden;overflow-wrap:anywhere}
+#chananelTitle{font:inherit;height:auto;padding:0;text-decoration:underline;text-underline-offset:3px}
+.chananel .railTitle{font-size:1.35em;border-bottom:1px solid currentColor;padding:.12em 0;margin-bottom:.18em}
 .chananel .railBody{font-family:Rashi}
 .source{cursor:pointer}
 .source:hover,.source:focus-visible,.linked{background:var(--gold)}
@@ -193,7 +197,8 @@ body{background:var(--desk)}
 #copied{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:9px 18px;background:var(--ink);color:white;border-radius:8px;z-index:30}
 .railBody:not([hidden]){display:-webkit-box;-webkit-box-orient:vertical}
 .railTitle{overflow-wrap:anywhere}
-.verses .railBody:not([hidden]){display:block;min-height:0;overflow-y:auto;scrollbar-width:thin;position:relative;line-height:1.2}
+.verses .railBody:not([hidden]){display:block;min-height:0;overflow:clip;scrollbar-width:thin;position:relative;line-height:1.2}
+@media screen{.verses .railBody.scrollable{overflow-y:auto}}
 .verses .source{display:block;margin-bottom:.5em}
 .verses .citation{font-size:.92em;font-weight:bold}
 .verses .additionalVerses{display:block;text-align:center;border-top:1px solid currentColor;padding:.25em 0}

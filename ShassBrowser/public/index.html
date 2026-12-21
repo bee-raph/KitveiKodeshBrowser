@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <title>ש״ס · צורת הדף</title>
-<link rel="stylesheet" href="reader.css?v=18">
+<link rel="stylesheet" href="reader.css?v=19">
 <header>
 <div class="brand"><img src="icon.svg" width="38" height="38" alt="" />ש״ס</div>
 <div class="group navigation"><button id="prev" aria-label="העמוד הקודם">‹</button><select aria-label="מסכת" id="tractate"></select><select aria-label="דף" id="daf"></select><select aria-label="עמוד" id="amud"></select><button id="next" aria-label="העמוד הבא">›</button></div>
@@ -30,7 +30,7 @@
 <button class="more" id="allMargins">כל המקורות בעמוד</button>
 </details>
 <p id="hint">לחצו על קטע בגמרא כדי להדגיש את פירושיו. לחצו על פירוש כדי לראות את המילים שהוא מבאר. לחיצה כפולה מגדילה קטע ולחיצה כפולה נוספת מחזירה לגודל הקודם. <span id="keyboardHint">החץ השמאלי עובר לקטע הבא והחץ הימני חוזר לקטע הקודם.</span></p>
-<div class="legend"><span class="g">גמרא</span><span class="r" id="author">רש״י</span><span class="t">תוספות</span></div>
+<div class="legend"><span class="g">גמרא</span><span class="r" id="author">רש״י</span><span class="t">תוספות</span><span class="t" id="ranTitle" hidden>ר״ן</span><button id="chananelTitle" hidden>רבנו חננאל</button></div>
 <label class="vowels"><input type="checkbox" id="highlight" checked autocomplete="off"> הדגשת קטעים ומקורות</label>
 <label class="vowels"><input type="checkbox" id="vowels" autocomplete="off"> הצגת ניקוד</label>
 <label class="vowels"><input type="checkbox" id="keyboard" checked autocomplete="off"> ניווט באמצעות מקשי החצים</label>
@@ -67,6 +67,6 @@
 <dialog id="reading"><div class="sidehead"><h2>מקורות</h2><button aria-label="סגירה">×</button></div><div class="sources"></div></dialog>
 <div role="status" id="copied" hidden></div>
 <script src="notes.js"></script>
-<script src="margins.js?v=2"></script>
-<script src="reader.js?v=18"></script>
+<script src="margins.js?v=3"></script>
+<script src="reader.js?v=19"></script>
 </html>
