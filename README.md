@@ -150,3 +150,9 @@ npm --prefix ShassBrowser test
 | Shass | `npm --prefix ShassBrowser start` | [Open Shass](http://127.0.0.1:8790/) |
 
 The app directories contain independent package manifests, tests, desktop launchers and documentation. See the individual guides for data sources, licensing, font notices and optional regeneration steps. The raw Sefaria database and source PDFs are excluded.
+
+## License
+
+[bee-raph](https://github.com/bee-raph) licenses the original code they own in this repository under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). This covers their code for both readers, the desktop launchers, the website, tests and build tools. The software comes without warranty.
+
+This grant excludes texts, translations, commentaries, source data, scans, diagrams, fonts, screenshots and artwork. Third-party code, including libraries embedded in generated bundles, retains its own license terms. See the [Tanakh source notes](MikraotGedolot/README.md), [Shass source notes](ShassBrowser/README.md), [Hebcal license](MikraotGedolot/public/Hebcal-LICENSE.txt) and [Blakejs license](ShassBrowser/public/blake-LICENSE.txt).

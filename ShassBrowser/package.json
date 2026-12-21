@@ -1,6 +1,7 @@
 {
   "name": "shass-browser",
   "private": true,
+  "license": "GPL-3.0-only",
   "scripts": {
     "build": "node scripts/export.mjs",
     "start": "http-server public -a 127.0.0.1 -p 8790 -c-1",
