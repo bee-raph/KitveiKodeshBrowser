@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.4.8
+## 1.0.0
+
+- Both readers now count individual commentary passages across all books in כל הספרייה. Verse, chapter, passage and daf counts still use the linked passages for that selection.
 
 - Mikraot Gedolot adds 12 optional on-page commentary collections. Availability varies by book. Existing selections and all 5,216 spread boundaries are preserved.
 - The new Tanakh מפרשים popup includes 46 offline collections with verse and chapter links, full works, search and favorites. Unlinked sections remain accessible through the library.

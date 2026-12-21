@@ -353,8 +353,10 @@ export function createLibrary(prefs, save) {
     list.replaceChildren(
       ...choices.map((sid) => {
         const b = action(name(sid), () => show(sid));
-        const count = [...groups.get(sid).values()].reduce(
-          (n, r) => n + r.size,
+        // Library groups have one entry per edition, without individual links.
+        const count = [...groups.get(sid)].reduce(
+          (n, [eid, items]) =>
+            n + (scope === "library" ? editions[eid][6] : items.size),
           0,
         );
         b.append(node("small", "", String(count)));

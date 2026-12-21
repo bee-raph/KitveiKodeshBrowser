@@ -20,6 +20,21 @@ try {
     await page.locator('header img').evaluate(el=>el.decode())
     return page
   }
+  async function verifyCounts(page,app){
+    const {readFileSync}=await import('node:fs')
+    const {gunzipSync}=await import('node:zlib')
+    const {deepStrictEqual}=await import('node:assert')
+    const [series,editions]=JSON.parse(gunzipSync(readFileSync(resolve(root,app,'mefarshim/catalog.bin'))))
+    const expected=series.map(()=>0)
+    for(const edition of editions)expected[edition[0]]+=edition[6]
+    const actual=await page.locator('#mfList button').evaluateAll(buttons=>{
+      const counts=[]
+      for(const b of buttons)counts[+b.dataset.sid]=Number(b.querySelector('small').textContent)
+      return counts
+    })
+    deepStrictEqual(actual,expected)
+    console.log(app,actual.length,'library counts verified',actual.reduce((a,b)=>a+b,0))
+  }
   async function save(page,path){
     await page.mouse.move(0,0)
     await page.screenshot({path,animations:'disabled',caret:'hide'})
@@ -36,6 +51,8 @@ try {
   await study.locator('#mfList button').filter({hasText:'אברבנאל'}).first().click()
   await study.waitForSelector('#mfText article')
   await save(study,'MikraotGedolot/docs/tanakh-library.png')
+  await study.locator('#mfScope button').last().click()
+  await verifyCounts(study,'tanakh')
   const tanakh=await render('tanakh/#Genesis.1.1',1440,890)
   await tanakh.keyboard.press("Escape")
   await save(tanakh,'MikraotGedolot/docs/genesis.png')
@@ -57,6 +74,7 @@ try {
   await save(library,shots+'mefarshim.png')
   await library.locator('#mfTools button').first().click()
   await library.locator('#mfScope button').last().click()
+  await verifyCounts(library,'talmud')
   await library.locator('#mfList button').filter({hasText:/רשב.א/}).first().click()
   await library.waitForSelector('#mfTools select')
   await library.waitForSelector('#mfText article')
