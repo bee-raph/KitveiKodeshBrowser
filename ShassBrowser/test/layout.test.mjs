@@ -949,3 +949,42 @@ test('Nedarim 55a distinguishes the narrow Tosafot column from Ran',async()=>{
   assert.ok(first(3)[0]>right&&first(3)[0]<first(1)[0])
   assert.ok(left<right)
 })
+
+test('Nedarim prints Tosafot above the indexed text or its Vilna scan',()=>{
+  let indexed=0,scanned=0
+  for(let i=4;i<=183;i++){
+    const ref='Nedarim '+Math.floor(i/2)+(i%2?'b':'a')
+    const column=readLayout(ref).flow?.[2]
+    if(['Nedarim 22a','Nedarim 23a','Nedarim 32a','Nedarim 40b'].includes(ref)){
+      assert.ok(!column?.heading&&!column?.scanColumn,ref)
+    }else if(column?.scanColumn){
+      const [x,y,w,h]=column.scanColumn
+      const file='public/margins/'+ref.replace(' ','_')
+      const {scan}=JSON.parse(readFileSync(file+'.json'))
+      assert.ok(w>0&&h>0&&x>=0&&y>=0&&x+w<=scan.width&&y+h<=scan.height,ref)
+      assert.equal(readFileSync(file+'-tosafot.png').readUInt32BE(0),0x89504e47)
+      scanned++
+    }else{
+      assert.equal(column?.heading?.[0][3],'תוספות',ref)
+      indexed++
+    }
+  }
+  assert.deepEqual([indexed,scanned],[161,15])
+})
+
+test('printed commentary headings survive geometry export and have a body',async()=>{
+  const flow=JSON.parse(readFileSync('scripts/print-flow.json'))
+  for(const [ref,columns] of Object.entries(flow)){
+    for(const [k,column] of Object.entries(columns)){
+      if(!column.heading&&!column.inlineTitle&&!column.scanColumn)continue
+      assert.deepEqual(readLayout(ref).flow[k],column,ref)
+    }
+  }
+  for(const [ref,k] of [['Pesachim 102b',1],['Horayot 4a',2],['Keritot 6a',2],['Nedarim 24b',2]]){
+    const column=flow[ref][k]
+    const {result}=await alignPage(ref)
+    const chunks=result.filter(row=>row[0]===k).flatMap(row=>row[5])
+    if(column.inlineTitle)assert.ok(chunks.some(c=>c[7]===column.inlineTitle[0]),ref)
+    else assert.ok(Math.min(...chunks.map(c=>c[1]))>column.heading[0][1],ref)
+  }
+})

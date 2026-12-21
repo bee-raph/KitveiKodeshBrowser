@@ -25,7 +25,7 @@ const Margins=(()=>{
   const names={chananel:'רבנו חננאל',masoret:'מסורת הש״ס',ein:'עין משפט נר מצוה',verses:'פסוקים מלאים'}
   const controls={}
   const dialog=document.querySelector('#reading')
-  let data,layout
+  let data,layout,scanColumn
   const enabled=k=>controls[k].checked&&data?.[k]?.length
   function init(){
     for(const [kind,title] of Object.entries(names)){
@@ -37,7 +37,7 @@ const Margins=(()=>{
       input.checked=preference(input)!=='0'
       input.onchange=()=>{
         preference(input,Number(input.checked))
-        set(data)
+        set(data,scanColumn)
         size()
         mark(selected?.anchor)
       }
@@ -48,7 +48,8 @@ const Margins=(()=>{
     $('#allMargins').onclick=()=>show()
     dialog.querySelector('button').onclick=()=>dialog.close()
   }
-  function set(page){
+  function set(page,column){
+    scanColumn=column
     data=page
     const folio=paper.querySelector('.folio')
     const sides=['left','right']
@@ -68,6 +69,10 @@ const Margins=(()=>{
       const outer=data.ref.endsWith('a')?'left':'right'
       const side=best?.side||(['ein','chananel'].includes(kind)?outer:outer==='left'?'right':'left')
       layout[side].push({kind,rows:best?.rows})
+    }
+    if(data&&scanColumn){
+      const [,y,,h]=scanColumn
+      layout[data.ref.endsWith('a')?'left':'right'].push({kind:'tosafotScan',rows:[y-11,y+h]})
     }
     for(const side of sides){
       const rail=data?.scan[side]
@@ -215,7 +220,7 @@ const Margins=(()=>{
       // Reserve a minimum for each heading. If OCR missed a heading, allocate
       // the remaining strip in proportion to the printed rows and text length.
       const min=Math.min(40,height/(blocks.length*2))
-      const weights=blocks.map(b=>b.rows?.length||Math.min(55,4+data[b.kind].reduce((n,x)=>n+caption(x,b.kind).length,0)/18))
+      const weights=blocks.map(b=>b.kind==='tosafotScan'?scanColumn[3]/8:b.rows?.length||Math.min(55,4+data[b.kind].reduce((n,x)=>n+caption(x,b.kind).length,0)/18))
       const total=weights.reduce((a,b)=>a+b)
       let cursor=0
       for(const [i,{kind,rows}] of blocks.entries()){
@@ -230,6 +235,11 @@ const Margins=(()=>{
         const steps=rows?.slice(1).map((v,j)=>v-rows[j]).filter(x=>x>4&&x<13).sort((a,b)=>a-b)
         const pitch=steps?.[Math.floor(steps.length/2)]||7.3
         Object.assign(box.style,{top:start*scale+'px',height:(end-start)*scale+'px',fontSize:Math.max(5,Math.min(8,pitch*.91))*scale+'px'})
+        if(kind==='tosafotScan'){
+          appendScan(box)
+          rail.append(box)
+          continue
+        }
         const title=node('button','railTitle',names[kind]+(estimated?' ⁎':''))
         title.title='לקריאת כל המקורות'+(estimated?' · מיקום משוער':'')
         title.onclick=()=>show(kind)
@@ -286,6 +296,39 @@ const Margins=(()=>{
       else body.style.webkitLineClamp=heights[i]
     })
     mark(selected?.anchor)
+  }
+  // Some Nedarim columns survive only in the scan. Keep the complete page
+  // accessible because the last lines can continue outside the narrow strip.
+  function appendScan(box){
+    const [x,y,w,h]=scanColumn
+    const {width,height}=data.scan
+    const image=node('img')
+    image.alt=''
+    image.src='margins/'+data.ref.replaceAll(' ','_')+'-tosafot.png'
+    Object.assign(image.style,{left:-100*x/w+'%',width:100*width/w+'%',
+      transform:'translateY('+(-100*y/height)+'%)'})
+    const title=node('button','railTitle','תוספות')
+    title.append(node('small','',' צילום ↗'))
+    const preview=node('button','scanPreview')
+    preview.style.aspectRatio=w+'/'+h
+    preview.setAttribute('aria-label','תוספות · פתיחת צילום הדף המלא')
+    preview.append(image)
+    box.append(title,preview)
+    title.onclick=preview.onclick=()=>{
+      const sources=dialog.querySelector('.sources')
+      const page=node('img','scanPage')
+      page.alt='תוספות · צילום דפוס וילנא · '+titles[data.ref]
+      dialog.querySelector('h2').textContent=page.alt
+      sources.replaceChildren(page)
+      function focusColumn(){
+        sources.scrollLeft=x/width*page.clientWidth-30
+        sources.scrollTop=(y-25)/height*page.clientHeight
+      }
+      page.onload=focusColumn
+      page.onclick=()=>{if(!page.classList.toggle('overview'))focusColumn()}
+      dialog.showModal()
+      page.src=image.src
+    }
   }
   function show(kind,focus,group){
     if(!data)return

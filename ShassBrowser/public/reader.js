@@ -65,7 +65,11 @@ $('#vowels').checked=false
 $('#vowels').onchange=()=>{
   if(!entries.length)return
   for(const r of entries)for(const el of r.elements){
-    for(const word of el.children)word.textContent=display(word.classList.contains('section-marker') ? r.marker : r.text[+word.dataset.n])
+    for(const word of el.children){
+      if(word.classList.contains('section-marker')){
+        if(r.marker)word.textContent=display(r.marker)
+      }else word.textContent=display(r.text[+word.dataset.n])
+    }
   }
   for(const r of entries)if(r.supplement)r.supplement.textContent=display(r.text.join(' '))
   for(const cue of sheet.querySelectorAll('.catchword'))cue.textContent=display(cue.dataset.word)
@@ -445,6 +449,7 @@ function fitRows(scale,x,y,w,sizes){
       : spaces ? Math.max(unit*(gemara ? .09 : .12),(width/base-natural)/spaces) : 0
     const stretch=Math.min(base,width/Math.max(.01,natural+gap*spaces))
     let offset=(x+w-right)*scale
+    if(!spaces&&row[0].classList.contains('printHeading'))offset+=(width-natural*stretch)/2
     for(const el of row){
       el.style.gap=gap+'px'
       el.style.right=offset+'px'
@@ -489,7 +494,8 @@ function separateBaselines(scale,origin){
   let previous,removed=0
   for(const row of rows){
     const y=row.y
-    if(previous!==undefined)removed+=Math.max(0,y-previous-22*scale)
+    const spacing=row.els[0].classList.contains('printHeading')?16:22
+    if(previous!==undefined)removed+=Math.max(0,y-previous-spacing*scale)
     row.y-=removed
     previous=y
   }
@@ -601,13 +607,21 @@ function renderSupplements(flow){
 // Some printed commentaries repeat the chapter closing in a shorter form.
 // Keep scan transcriptions separate from the indexed text and its line breaks.
 function renderPrintTitles(d,flow){
+  // Inline print labels share a row with indexed words, outside their numbering.
+  const inline=flow?.[2]?.inlineTitle
+  if(inline){
+    const [index,title]=inline
+    const first=entries.filter(e=>e.k===2).flatMap(e=>e.elements)
+      .filter(el=>el.chunk[7]===index).sort((a,b)=>b.chunk[0]-a.chunk[0])[0]
+    first?.prepend(node('b','section-marker commentary-heading',title))
+  }
   for(const k of [1,2,4])for(const kind of ['closing','heading']){
     const rows=flow?.[k]?.[kind]
     if(!rows)continue
     const anchor=d.ref+':'+d.he.length
     const r={k,i:d.he.length-1,j:0,type:k===2?'t':'r',anchor,
       ref:anchor+'#'+kind+'-'+k,transcribed:true,closing:true,text:[],elements:[],
-      label:(k===2?'תוספות':k===4?'רש״י כת״י':$('#author').textContent)+
+      label:(kind==='heading'?rows.map(row=>row[3]).join(' '):k===2?'תוספות':k===4?'רש״י כת״י':$('#author').textContent)+
         (kind==='closing'?' · הדרן':'')+' · תעתיק מדפוס וילנא'}
     const lines=entries.filter(e=>e.k===k&&!e.closing).flatMap(e=>e.elements)
       .sort((a,b)=>a.chunk[1]-b.chunk[1])
@@ -619,6 +633,7 @@ function renderPrintTitles(d,flow){
       const next=lines.find(el=>el.chunk[1]>=y)
       const index=next?next.chunk[7]-1+1/(2+next.chunk[1]-y):10000+r.elements.length
       const el=fragment(r,[left,y,right-left,size,start,end,end,index])
+      if(kind==='heading')el.classList.add('printHeading')
       for(let n=start;n<end;n++){
         const word=node(size<10?'span':'b','',display(r.text[n]))
         word.dataset.n=n
@@ -759,7 +774,7 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
   }
   const x=Math.min(...rows.map(r=>r[0])),y=Math.min(...rows.map(r=>r[1]))
   bounds=[x,y-8,Math.max(...rows.map(r=>r[0]+r[2]))-x,Math.max(...rows.map(r=>r[1]))-y+18]
-  Margins.set(margins)
+  Margins.set(margins,flow?.[2]?.scanColumn)
   window.notePage(name,titles[name])
   message.hidden=true
   paper.hidden=false

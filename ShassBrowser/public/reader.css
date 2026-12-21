@@ -238,3 +238,9 @@ body{background:var(--desk)}
 #yomiResult button{width:100%;height:auto;margin-top:14px;padding:12px;background:var(--ink);color:white;border-radius:8px}
 @media(max-width:910px){header .brand{display:none}}
 @media(max-width:380px){.zoom button{min-width:32px;padding:0 4px}.yomi button{padding:0 5px}}
+.tosafotScan .railTitle small{display:block}
+.scanPreview{position:relative;overflow:hidden;padding:0;width:100%;height:auto;min-height:0;mix-blend-mode:multiply}
+.scanPreview img{position:absolute;top:0;max-width:none}
+.sources:has(.scanPage){direction:ltr}
+.scanPage{display:block;width:max(100%,1600px);max-width:none;cursor:zoom-out}
+.scanPage.overview{width:100%;cursor:zoom-in}
