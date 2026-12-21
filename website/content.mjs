@@ -4,6 +4,9 @@ export const en = {
   online:'Read online', offline:'Download for desktop', guides:'Study guides', questions:'Common questions',
   caption:['Genesis 1 · Rashi and Onkelos','Pesachim 2a · Rashi and Tosafot','Berakhot · Notes on the daf'],
   alt:['Genesis in the Hebrew Mikraot Gedolot reader with Rashi below the verses','Highlighted Gemara, Rashi and Tosafot on a Vilna page of Pesachim','Berakhot with the notebook open alongside the page'],
+  github:'Source code on GitHub',
+  license:'Only the original code owned by bee-raph is licensed under',
+  exclusions:'Third-party code, texts, commentaries, fonts and other assets retain their own terms.',
   note:'Both readers have Hebrew controls. Online notes stay in this browser. Save a Markdown backup before clearing site data.',
   faq:[
     ['Can I study without an account?','Yes. Open either reader for free. It loads the pages you visit. For study without internet, install the desktop edition.'],
@@ -38,6 +41,9 @@ export const he = {
   online:'לפתיחה בדפדפן', offline:'להורדה למחשב', guides:'מדריכי לימוד', questions:'שאלות נפוצות',
   caption:['בראשית א׳ · רש״י ואונקלוס','פסחים ב ע״א · רש״י ותוספות','ברכות · הערות לצד הדף'],
   alt:['בראשית במקראות גדולות עם פירוש רש״י מתחת לפסוקים','סימון מקביל בגמרא, ברש״י ובתוספות בעמוד ממסכת פסחים בדפוס וילנא','דף ממסכת ברכות ולצדו מחברת ההערות'],
+  github:'קוד המקור ב־GitHub',
+  license:'רק הקוד המקורי שבבעלות bee-raph מופץ ברישיון',
+  exclusions:'על קוד של צדדים שלישיים, טקסטים, פירושים, גופנים ושאר התכנים חלים תנאי השימוש שלהם.',
   note:'הממשק בשני היישומים בעברית. ההערות באתר נשמרות בדפדפן זה בלבד. לפני מחיקת נתוני האתר כדאי להוריד גיבוי בפורמט Markdown.',
   faq:[
     ['צריך להירשם כדי ללמוד?','הלימוד בחינם וללא הרשמה. הדפדפן טוען את העמודים שתפתחו. ללימוד ללא חיבור לאינטרנט הורידו את היישום למחשב.'],

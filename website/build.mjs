@@ -158,7 +158,7 @@ ${[...codes,'x-default'].map(c=>`<link rel="alternate" hreflang="${c}" href="${b
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify((home||download||help?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
 ${home||download||help?favicon:`<link rel="icon" type="image/svg+xml" href="${root+reader[app]}icon.svg">`}
-<link rel="stylesheet" href="${root}style.css?v=3">
+<link rel="stylesheet" href="${root}style.css?v=4">
 </head>
 <body><header><div class="bar">
 <a class="brand" href="${href('home')}"><picture><source type="image/webp" srcset="${root}kitvei-kodesh.webp"><img alt="${t.brand}" src="${root}kitvei-kodesh.png" width="2172" height="724"></picture></a>
@@ -171,7 +171,9 @@ ${sections.length?`<div class="grid instructions">${sections.map(([h,p])=>`<sect
 <section class="guides"><h2>${t.guides}</h2>${guides}</section>
 ${home||download||help?faq:''}
 <p class="note">${t.note}</p></main>
-<footer><div class="bar"><a href="${href('home')}">Kitvei Kodesh Browser</a><a href="${href('download')}">${t.offline}</a><a href="${repo}">GitHub ${arrow}</a></div></footer>
+<footer><div class="bar"><a href="${href('home')}">Kitvei Kodesh Browser</a><a href="${href('download')}">${t.offline}</a><a href="${repo}">${t.github} ${arrow}</a>
+<p>${t.license} <a dir="ltr" href="${repo}/blob/main/LICENSE">GPL-3.0-only</a>. ${t.exclusions}</p>
+</div></footer>
 </body></html>`)
   paths.push(dir)
 }

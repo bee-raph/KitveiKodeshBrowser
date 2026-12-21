@@ -54,6 +54,8 @@ summary{cursor:pointer;font-weight:600}
 .note{font-size:.94rem;margin-bottom:3rem}
 footer{background:var(--ink);color:white}
 footer .bar{flex-wrap:wrap}
+footer p{flex-basis:100%;max-width:none;margin:0;color:#dbe7df;font-size:.9em}
+footer p a{color:white;text-decoration:underline}
 @media(max-width:900px){
 .hero,.feature,.grid,.faq,.guides{grid-template-columns:1fr;gap:1.4rem}
 .feature section{grid-row:1}
