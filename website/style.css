@@ -31,7 +31,9 @@ p{color:#40594f;max-width:61ch;font-size:1.08rem}
 .button:hover,.file:hover{background:#286651;color:white;text-decoration:none}
 figure{margin:0;min-width:0}
 .screen{display:block;padding:6px;background:white;box-shadow:0 22px 46px -15px #203c303d,0 1px 4px #203c302b;border-radius:9px}
-img{display:block;width:100%;height:auto}
+img,.tour{display:block;width:100%;height:auto}
+.tour{aspect-ratio:16/9;padding:0;outline:1px solid var(--line)}
+.tour:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 figcaption{font-size:.85rem;margin-top:1.2rem;flex-wrap:wrap;gap:.4rem}
 figcaption bdi{color:#52645c}
 .grid{grid-template-columns:1fr 1fr;align-items:start;gap:2rem}

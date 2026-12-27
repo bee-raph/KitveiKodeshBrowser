@@ -34,6 +34,7 @@ function write(file,data){
 const verify=process.env.GOOGLE_SITE_VERIFICATION
 if(verify) assert.match(verify,/^[a-zA-Z0-9_-]+$/)
 const favicon='<link rel="icon" type="image/svg+xml" href="'+root+'favicon.svg">'
+cpSync('website/media',site+'/media',{recursive:true})
 cpSync('website/favicon.svg',site+'/favicon.svg')
 cpSync('website/kitvei-kodesh.png',site+'/kitvei-kodesh.png')
 execFileSync('cwebp',['-quiet','-q','94','website/kitvei-kodesh.png','-o',site+'/kitvei-kodesh.webp'])
@@ -78,7 +79,7 @@ ${paths.map(dir=>`  <url><loc>${base+dir}</loc></url>`).join('\n')}
 write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
 for(const dir of paths){
   const html=read(join(site,dir,'index.html'))
-  for(const [,link] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+  for(const [,link] of html.matchAll(/(?:href|src|poster)="([^"]+)"/g)){
     const u=new URL(link,base+dir)
     if(u.host!=='bee-raph.github.io')continue
     assert(u.pathname.startsWith(root),link)
@@ -104,11 +105,18 @@ function render(lang,page){
   const nav=(p,label)=>`<a href="${href(p)}" ${page===p?'aria-current="page"':''}>${label}</a>`
   const actions=home?t.study.map((label,i)=>`<a class="button" href="${root+reader[i]}">${label} ${arrow}</a>`).join(''):
     `<a class="button" href="${open(shot)}">${t.online} ${arrow}</a><a class="button" href="${href('download')}">${t.offline}</a>`
+  const tourUrl=root+'media/tour-'+lang
+  const tour=`<figure>
+<video class="screen tour" controls playsinline preload="none" width="1280" height="720"
+  aria-label="${t.tour}" poster="${tourUrl}.jpg" src="${tourUrl}.mp4">
+  <a href="${tourUrl}.mp4">${t.tour}</a>
+</video>
+<figcaption><bdi>${t.tour}</bdi><a href="${href('download')}">${t.offline} ${arrow}</a></figcaption></figure>`
   const hero=`<section class="hero">
 <div><div class="eyebrow">${home?(rtl?'Kitvei Kodesh Browser':'כתבי קודש'):folders[app]}</div>
 <h1>${esc(heading)}</h1><p>${summary}</p>
 <div class="actions">${actions}</div></div>
-${shotHtml(shot)}</section>`
+${home?tour:shotHtml(shot)}</section>`
   const cards=folders.map((name,i)=>`<article>
 <div class="app-title">
 <img src="${root+reader[i]}icon.svg" width="64" height="64" alt="">
@@ -158,7 +166,7 @@ ${[...codes,'x-default'].map(c=>`<link rel="alternate" hreflang="${c}" href="${b
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify((home||download||help?[0,1]:[app]).map(i=>schema(i,t,lang)))}</script>
 ${home||download||help?favicon:`<link rel="icon" type="image/svg+xml" href="${root+reader[app]}icon.svg">`}
-<link rel="stylesheet" href="${root}style.css?v=4">
+<link rel="stylesheet" href="${root}style.css?v=5">
 </head>
 <body><header><div class="bar">
 <a class="brand" href="${href('home')}"><picture><source type="image/webp" srcset="${root}kitvei-kodesh.webp"><img alt="${t.brand}" src="${root}kitvei-kodesh.png" width="2172" height="724"></picture></a>

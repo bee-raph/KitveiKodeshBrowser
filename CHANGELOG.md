@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- Watch a 30-second tour in English or Hebrew on the homepage. It covers offline study, notes, shared source sheets and PDF export.
+- Added a macOS integration test that collects Genesis 1:5 and Berakhot 2a:1 in separate readers and checks both references in the same PDF.
+
 ## 1.1.0
 
 - Both readers now offer Hebrew and English controls. Hebrew is the default and the language selection is saved. In the English Tanakh reader the right page keeps its Hebrew reference and the left shows the English reference.

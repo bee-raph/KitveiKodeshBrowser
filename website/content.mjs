@@ -1,5 +1,6 @@
 // Each page has a search title, heading, summary and optional study directions.
 export const en = {
+  tour:'Explore both readers in 30 seconds',
   brand:'Kitvei Kodesh', nav:['Tanakh','Talmud','Downloads','Help'], study:['Read Tanakh','Read Talmud'],
   online:'Read online', offline:'Download for desktop', guides:'Study guides', questions:'Common questions',
   caption:['Genesis 1 · Rashi and Onkelos','Pesachim 2a · Rashi and Tosafot','Berakhot · Notes on the daf'],
@@ -37,6 +38,7 @@ export const en = {
 }
 
 export const he = {
+  tour:'הכירו את שתי האפליקציות ב־30 שניות',
   brand:'כתבי קודש', nav:['תנ״ך','תלמוד בבלי','הורדות','עזרה'], study:['לימוד תנ״ך','לימוד גמרא'],
   online:'לפתיחה בדפדפן', offline:'להורדה למחשב', guides:'מדריכי לימוד', questions:'שאלות נפוצות',
   caption:['בראשית א׳ · רש״י ואונקלוס','פסחים ב ע״א · רש״י ותוספות','ברכות · הערות לצד הדף'],
