@@ -220,7 +220,6 @@ function workCheckbox(parent, j, label, edition) {
 function options() {
   workSelection();
   $("works").replaceChildren();
-  $("sources").replaceChildren();
   $("editions").replaceChildren();
   const b = books[book];
   for (const key of Object.keys(b.works)) {
@@ -235,16 +234,6 @@ function options() {
     workCheckbox($("editions"), j, caption, w);
   }
   refreshChecks();
-  for (const w of [
-    ...Object.values(b.works),
-    ...Object.values(translations[book]),
-  ]) {
-    const p = el("p", w.title + " · " + w.versionTitle + " · " + w.license);
-    p.dir = "ltr";
-    if (w.versionSource) p.append(" · " + w.versionSource);
-    if (w.supplement) p.append(" · Joshua 21:36–37 · " + w.supplement);
-    $("sources").append(p);
-  }
 }
 function applyHighlighting() {
   document.body.classList.toggle("no-highlight", !prefs.highlighting);

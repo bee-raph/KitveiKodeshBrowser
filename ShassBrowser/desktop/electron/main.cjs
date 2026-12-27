@@ -22,13 +22,15 @@ const server=createServer(async(req,res)=>{
 })
 let win
 app.whenReady().then(()=>server.listen(0,'127.0.0.1',()=>{
-  win=new BrowserWindow({title:'ShassBrowser',width:1230,height:820,minWidth:680,minHeight:480,
+  const desktop=require('./desktop.cjs').setup()
+  win=new BrowserWindow({title:'ShassBrowser',...desktop.bounds,minWidth:680,minHeight:480,
     webPreferences:{preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false,devTools:false}})
+  desktop.attach(win)
   win.webContents.setWindowOpenHandler(({url})=>{
     if(new URL(url).origin==='https://www.sefaria.org')shell.openExternal(url)
     return {action:'deny'}
   })
-  win.webContents.on('will-navigate',event=>event.preventDefault())
+  win.webContents.on('will-navigate',(event,url)=>{if(url!==win.webContents.getURL())event.preventDefault()})
   win.loadURL('http://127.0.0.1:'+server.address().port+'/')
 }))
 app.on('window-all-closed',()=>{server.close();app.quit()})

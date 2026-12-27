@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Tur · Orach Chayim | Page review</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f8f7f2;color:#183c34;margin:0;font:16px/1.5 system-ui}
+main{max-width:1120px;margin:auto;padding:36px 18px}
+h1{font: bold clamp(32px,5vw,48px) Georgia;margin:8px 0}
+header{display:flex;justify-content:space-between;border-bottom:2px solid;padding-bottom:12px;font-weight:600}
+p{max-width:78ch}small,summary{color:#42655a}
+summary{cursor:pointer;font-weight:600}
+#numbers{display:flex;gap:14px;flex-wrap:wrap;margin:24px 0}
+#numbers div{flex:1;min-width:138px;background:white;padding:13px 18px;border:1px solid #deded3;border-radius:8px}
+b{display:block;font-size:24px}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}
+td,th{padding:10px;border-bottom:1px solid #dee3da;vertical-align:top}
+th{background:#19473b;color:white;font-weight:500;white-space:nowrap}
+tr{background:white}tr:nth-child(even){background:#fafbf8}
+td:first-child{font-weight:bold}
+a{color:#075f55;text-underline-offset:3px}
+select,input{background:white;color:inherit;border:1px solid #9faea9;border-radius:5px;font:inherit;padding:7px}
+input{min-width:100px;max-width:180px}
+label{font-size:14px;display:grid;gap:4px}
+nav{display:flex;align-items:end;flex-wrap:wrap;gap:14px;margin:22px 0 12px}
+output{margin-left:auto;padding:8px}
+.scroll{overflow:auto}
+[data-level="2"]{color:#902d18}
+[data-level="1"]{color:#80550b}
+</style>
+<main>
+<header><span>Tur &nbsp; / &nbsp; Orach Chayim &nbsp; / &nbsp; 1–127</span><span lang="he" dir="rtl">טור אורח חיים</span></header>
+<h1>Page review</h1>
+<span>PDF pages 75–548 &nbsp; · &nbsp; Select a page number to open the selectable text.</span>
+<div id="numbers"></div>
+<details><summary>Word coverage and review criteria</summary>
+<p>Coverage counts words placed from the local Sefaria editions. It does not measure placement accuracy. Front matter (1–74) and the separate section after 548 are excluded. Only matched Sefaria passages appear in the reader.</p>
+<table><thead><tr><th>Work</th><th>Placed</th><th>Available</th><th>Coverage</th></tr></thead><tbody id="works"></tbody></table>
+<p>High priority includes missing Tur words, backward jumps in source order, gaps of 80+ words in one commentary, three or more weak Tur lines, fewer than 30 mapped lines or under 45% of detected line width mapped.</p>
+<p>Review flags include smaller gaps of 20+ words in one commentary, collisions, under 60% line coverage, weak Tur matches or many weak commentary lines. Weak lines score below 65 for Tur or 68 for commentary on a 100-point text similarity scale. The calibrated Tur lines for simanim 1–10 have no automatic score.</p>
+<p>Gaps are assigned to the nearest available anchor and can span multiple pages or reflect edition differences. The siman column gives the navigation location. A page may contain several simanim. Vertical positions (y) are measured from the top of a 2,600 pixel page.</p>
+</details>
+<nav>
+<label>Priority<select id="priority"><option value="flag">All flagged</option><option value="2">High</option><option value="1">Review</option><option value="0">Below thresholds</option><option value="all">Every page</option></select></label>
+<label>Find page, siman or reason<input id="query" type="search" placeholder="e.g. Tur gap"></label>
+<label>Order<select id="order"><option value="priority">Priority first</option><option value="page">Page number</option><option value="tur">Largest Tur gaps</option><option value="comm">Largest commentary gaps</option></select></label>
+<output id="result"></output></nav>
+<div class="scroll"><table><thead><tr><th>PDF</th><th>Siman</th><th>Priority</th><th>Lines</th><th>Tur gaps¹</th><th>Other gaps¹</th><th>Reason</th></tr></thead><tbody id="pages"></tbody></table></div>
+<small>¹ Unmapped words attributed to this page or its vicinity. Pages below thresholds may still contain errors.</small>
+</main>
+<script>
+const [data,totals]=/*DATA*/;
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en');
+const names=['Below thresholds','Review','High'];
+$('numbers').innerHTML=[[data.length,'Pages'],...[2,1,0].map(i=>[data.filter(r=>r[2]===i).length,names[i]])].map(([v,k])=>'<div><b>'+v+'</b>'+k+'</div>').join('');
+$('works').innerHTML=totals.map(([w,m,t])=>'<tr><td>'+w+'</td><td>'+fmt(m)+'</td><td>'+fmt(t)+'</td><td>'+(100*m/t).toFixed(2)+'%</td></tr>').join('');
+function refresh(){
+ const q=$('query').value.toLowerCase().trim(),level=$('priority').value,sort=$('order').value;
+ const rows=data.filter(([p,n,s,l,g,c,w,reason])=>(level==='all'||(level==='flag'?s>0:s===Number(level)))&&(!q||String(p)===q||String(n)===q||reason.toLowerCase().includes(q)));
+ const col={priority:2,tur:4,comm:5}[sort];
+ rows.sort((a,b)=>(col && b[col]-a[col])||a[0]-b[0]);
+ $('result').textContent=rows.length+' pages';
+ const base=location.protocol==='file:'?'http://127.0.0.1:8793/':'./';
+ $('pages').innerHTML=rows.map(([p,n,s,l,g,c,w,reason])=>'<tr><td><a target="_blank" rel="noopener" href="'+base+'?layout=printed#0/0/'+n+'/'+p+'">'+p+'</a></td><td>'+n+'</td><td data-level="'+s+'">'+names[s]+'</td><td>'+l+'</td><td>'+g+'</td><td>'+c+'</td><td>'+(reason||'—')+'</td></tr>').join('');
+}
+document.querySelector('nav').oninput=refresh;
+refresh();
+</script></html>

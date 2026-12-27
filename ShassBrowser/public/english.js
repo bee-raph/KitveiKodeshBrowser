@@ -94,8 +94,6 @@ window.readerEnglish = {
   "רש״י ורשב״ם": "Rashi and Rashbam",
   "רש״י ורבינו גרשום": "Rashi and Rabbeinu Gershom",
   "רש״י ורש״י כת״י": "Rashi and manuscript Rashi",
-  "גמרא מתוך מהדורת ויליאם דוידסון, תלמוד קורן נואֶה · ניקוד דיקטה · CC BY-NC · פירושי וילנא בסנהדרין CC BY-SA":
-    "Gemara from the William Davidson edition, Koren Noé Talmud · Vowels by Dicta · CC BY-NC · Vilna commentaries on Sanhedrin CC BY-SA",
   "שרטוט מתוך דפוס וילנא ·": "Diagram from the Vilna edition ·",
   "תוספות · המשך": "Tosafot · Continued",
   "· קטע": "· Passage",
@@ -249,8 +247,8 @@ window.readerEnglish = {
     "Choose This week and select Israel or Diaspora for the date. The Parashah and Haftarah menus include special Shabbatot, festivals and readings by custom. The reading does not switch automatically. Sephardi follows Hebcal. Other sources include Miqra According to the Masorah (Yemen and Italy), Kahal Joseph bulletins from Los Angeles (Babylon), the 5785 Tunis calendar (CFJT) and the historical Romaniote haftarah table. Customs vary. When only the opening is known, the text continues without an end marker. Unavailable readings appear in gray.",
   "מפרשים ותרגומים": "Commentaries and translations",
   "תרגומי המקרא · ספריא": "Bible translations · Sefaria",
-  "התרגום לספרדית ↗ מאת הרב יהודה ריבקו נטען מספריא דרך האינטרנט לפי הפרק הנוכחי (CC BY-NC-ND). שאר התרגומים זמינים גם ללא חיבור.":
-    "The Spanish translation by Rabbi Yehuda Ribco ↗ loads the current chapter online from Sefaria (CC BY-NC-ND). Other translations are available offline.",
+  "התרגום לספרדית ↗ מאת הרב יהודה ריבקו נטען מספריא דרך האינטרנט לפי הפרק הנוכחי. שאר התרגומים זמינים גם ללא חיבור.":
+    "The Spanish translation by Rabbi Yehuda Ribco ↗ loads the current chapter online from Sefaria. Other translations are available offline.",
   "מקורות ומהדורות · Sefaria": "Sources and editions · Sefaria",
   "הטקסטים מובאים ממאגר ספריא. סימני עיצוב הותאמו לתצוגה.":
     "Texts from Sefaria. Formatting has been adapted for display.",

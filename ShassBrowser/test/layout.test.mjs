@@ -879,9 +879,16 @@ test('printed commentary closings stay distinct from indexed passages',async()=>
   }
 })
 
-test('framed Mishnah openings retain the marker and the first printed word',async()=>{
+test('chapter openings omit the editorial label without shifting the source offsets',async()=>{
+  const read=ref=>JSON.parse(readFileSync('public/texts/'+ref.replaceAll(' ','_')+'.json','utf8'))
+  assert.deepEqual(await VilnaLayout.chapterOpenings(read('Berakhot 2a'),read),[])
+  assert.ok((await VilnaLayout.chapterOpenings(read('Pesachim 58a'),read)).includes(0))
+  const within=await VilnaLayout.chapterOpenings(read('Arakhin 13b'),read)
+  assert.ok(within.includes(16))
+  assert.ok(!within.includes(5))
   for(const ref of ['Shabbat 2a','Pesachim 2a','Sanhedrin 2a','Avodah Zarah 2a','Chullin 2a','Tamid 25b']){
     const {result}=await alignPage(ref)
+    assert.ok((await VilnaLayout.chapterOpenings(read(ref),read)).includes(0),ref)
     const [first,second]=result.find(r=>r[0]===0)[5]
     assert.ok(first[8]>0,ref)
     assert.deepEqual([first[4],first[5],second[4]],[0,2,2],ref)
@@ -950,8 +957,8 @@ test('Nedarim 55a distinguishes the narrow Tosafot column from Ran',async()=>{
   assert.ok(left<right)
 })
 
-test('Nedarim prints Tosafot above the indexed text or its Vilna scan',()=>{
-  let indexed=0,scanned=0
+test('Nedarim distinguishes printed Tosafot titles, editorial labels and scanned columns',()=>{
+  let indexed=0,editorial=0,scanned=0
   for(let i=4;i<=183;i++){
     const ref='Nedarim '+Math.floor(i/2)+(i%2?'b':'a')
     const column=readLayout(ref).flow?.[2]
@@ -966,10 +973,11 @@ test('Nedarim prints Tosafot above the indexed text or its Vilna scan',()=>{
       scanned++
     }else{
       assert.equal(column?.heading?.[0][3],'תוספות',ref)
-      indexed++
+      if(column.editorialHeading)editorial++
+      else indexed++
     }
   }
-  assert.deepEqual([indexed,scanned],[161,15])
+  assert.deepEqual([indexed,editorial,scanned],[133,28,15])
 })
 
 test('printed commentary headings survive geometry export and have a body',async()=>{
@@ -987,4 +995,78 @@ test('printed commentary headings survive geometry export and have a body',async
     if(column.inlineTitle)assert.ok(chunks.some(c=>c[7]===column.inlineTitle[0]),ref)
     else assert.ok(Math.min(...chunks.map(c=>c[1]))>column.heading[0][1],ref)
   }
+})
+
+test('PDF chapter repairs match the packaged plans and preserve Gemara ranges',async()=>{
+  const edits=JSON.parse(readFileSync('scripts/chapter-rows.json','utf8'))
+  const previous=globalThis.printPlans
+  try{
+    const scope={}
+    runInNewContext(readFileSync('public/print-plans.js','utf8'),scope)
+    globalThis.printPlans=scope.printPlans
+    for(const [ref,edit] of Object.entries(edits)){
+      assert.deepEqual(readLayout(ref).chapterRows,edit,ref)
+      const {result}=await alignPage(ref)
+      const chunks=result.filter(r=>!r[0]).flatMap(r=>r[5])
+      for(const [i,[left,y,right,,end]] of edit.lines.entries()){
+        const t=edit.start+i
+        const line=chunks.filter(c=>c[7]===t)
+        assert.ok(line.length,ref)
+        assert.ok(Math.abs(Math.min(...line.map(c=>c[0]))-left)<.01,ref)
+        assert.ok(Math.abs(Math.max(...line.map(c=>c[0]+c[2]))-right)<.01,ref)
+        assert.ok(line.every(c=>Math.abs(c[1]-y)<.01),ref)
+        assert.equal(chunks.reduce((n,c)=>n+(c[7]<=t?c[5]-c[4]:0),0),end,ref)
+      }
+    }
+    const {result}=await alignPage('Pesachim 2a')
+    const [frame,first,second]=result.find(r=>!r[0])[5]
+    assert.deepEqual([frame[5],first[4],first[5]],[2,2,9])
+    assert.ok(Math.abs(first[0]-second[0])<1)
+    assert.ok(first[1]>frame[1]+frame[8]/2)
+  }finally{
+    globalThis.printPlans=previous
+  }
+})
+
+test('scan edge repairs preserve cuts, support either edge and ignore stale boxes',async()=>{
+  const page={width:500,lines:[
+    [120,260,80,12,0,1,null,null,[]],
+    [100,240,92,12,0,1,null,null,[]]
+  ]}
+  const columns=VilnaLayout.sections({ref:'Berakhot 2b',he:['א ב ג ד ה ו'],commentary:[]},s=>s.split(' '))
+  const align=async edits=>(await VilnaLayout.align({...page,edges:{0:edits}},columns)).result[0][5]
+  const original=await align([])
+  const fixed=await align([[0,120,80,260,100,260],[1,100,92,240,100,260]])
+  assert.deepEqual(fixed.map(c=>c.slice(0,3)),[[100,80,160],[100,92,160]])
+  assert.deepEqual(fixed.map(c=>c.slice(4,8)),original.map(c=>c.slice(4,8)))
+  assert.deepEqual(fixed.map(c=>c[9]),[140,140])
+  assert.deepEqual(await align([[0,120,81,260,100,260],[1,100,92,240,270,260]]),original)
+})
+
+test('reviewed PDF breaks keep the transferred commentary on exactly one amud',async()=>{
+  for(const [left,right,words] of [['Pesachim 47b','Pesachim 48a',39],['Bekhorot 8a','Bekhorot 8b',31]]){
+    const parts=ref=>alignPage(ref).then(({result})=>result.filter(p=>p[0]===2))
+    const a=await parts(left),b=await parts(right)
+    assert.equal(a.reduce((n,p)=>n+p[3],0),left==='Pesachim 47b'?750:521)
+    assert.equal(b.reduce((n,p)=>n+p[3],0),words)
+    assert.ok(b.every(p=>!p[6]))
+    assert.equal(b[0][5][0][1],left==='Pesachim 47b'?105.5:113)
+  }
+  const left=(await alignPage('Bava Kamma 31a')).result.filter(p=>p[0]===1)
+  const right=(await alignPage('Bava Kamma 31b')).result.filter(p=>p[0]===1)
+  assert.ok(left.every(p=>p[1]!==17))
+  assert.deepEqual(right.slice(1,6).map(p=>[p[6],p[1],p[2],p[3]]),
+    [10,13,10,7,9].map((n,j)=>[-1,17,j,n]))
+  assert.equal(right.filter(p=>p[6]===-1).length,5)
+})
+
+test('reviewed commentary ends above catchwords and resumes below the printed Hadran',async()=>{
+  for(const [ref,k,last] of [['Megillah 25b',2,271],['Kiddushin 47a',2,438],
+    ['Bava Kamma 25a',1,556],['Keritot 8b',1,316],['Niddah 25a',2,582]]){
+    const rows=(await alignPage(ref)).result.filter(p=>p[0]===k).flatMap(p=>p[5])
+    assert.ok(Math.abs(rows.at(-1)[1]-last)<1,ref)
+  }
+  const y=readLayout('Niddah 31b').flow[1].closing[0][1]
+  const rows=(await alignPage('Niddah 31b')).result.filter(p=>p[0]===1).flatMap(p=>p[5])
+  assert.ok(rows.every(c=>Math.abs(c[1]-y)>14))
 })

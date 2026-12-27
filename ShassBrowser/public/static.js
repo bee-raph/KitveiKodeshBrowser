@@ -51,7 +51,16 @@ async function loadText(name,signal){
   const data=await readPageFile('texts',name,signal)
   if(data.ref!==name||!Array.isArray(data.he)||!Array.isArray(data.commentary)||!Array.isArray(data.links))
     throw Error('Invalid text for '+name)
-  return VilnaLayout.prepare(data,ref=>readPageFile('texts',ref,signal))
+  const read=ref=>readPageFile('texts',ref,signal)
+  const prepared=await VilnaLayout.prepare(data,read)
+  prepared.chapterOpenings=await VilnaLayout.chapterOpenings(prepared,async ref=>{
+    try{return await read(ref)}
+    catch(error){
+      signal.throwIfAborted()
+      return {he:[]} // A missing previous page must not block the current one.
+    }
+  })
+  return prepared
 }
 
 // Keep one idle worker. Concurrent requests always use separate workers.

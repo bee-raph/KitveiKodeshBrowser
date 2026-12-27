@@ -1,0 +1,20 @@
+{
+  "name": "tur-browser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "main.cjs",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "build": "node extract.mjs && node build.mjs",
+    "start": "node server.mjs",
+    "test": "node verify.mjs && node smoke.mjs && node classic-test.mjs",
+    "test:desktop": "node desktop-test.mjs",
+    "scans": "python3 scans.py",
+    "package:mac": "node package.mjs darwin-universal",
+    "package:windows": "node package.mjs win32-x64",
+    "layout:all": "python3 classic/edition.py && python3 classic/recover.py && node verify-edition.mjs && python3 classic/review_edition.py",
+    "test:edition": "node verify-edition.mjs && node edition-test.mjs",
+    "scan:all": "python3 classic/batch.py"
+  }
+}

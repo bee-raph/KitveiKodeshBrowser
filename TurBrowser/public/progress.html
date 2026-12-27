@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Tur · Local scan progress</title
+  ><link rel="icon" href="sheet-logo.svg" />
+  <style>
+    body {
+      font: 16px/1.55 system-ui;
+      background: #f7f6ef;
+      color: #193d33;
+      margin: 0;
+    }
+    main {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 2px solid;
+      padding-bottom: 12px;
+      font-weight: 600;
+    }
+    h1 {
+      font: bold 36px Georgia;
+      margin: 22px 0 8px;
+    }
+    section {
+      padding: 20px;
+      background: white;
+      border: 1px solid #deded3;
+      border-radius: 8px;
+    }
+    progress {
+      display: block;
+      accent-color: #187457;
+      width: 100%;
+      height: 18px;
+      margin: 10px auto;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 14px;
+      background: white;
+    }
+    td,
+    th {
+      padding: 9px;
+      border-bottom: 1px solid #dee3da;
+      text-align: left;
+    }
+    td:last-child,
+    th:last-child {
+      text-align: right;
+    }
+    th {
+      background: #19473b;
+      color: white;
+    }
+    .active {
+      background: #e1eee2;
+      font-weight: bold;
+    }
+    small {
+      color: #47635c;
+    }
+    a {
+      color: inherit;
+    }
+    select {
+      font: inherit;
+      background: white;
+      padding: 6px;
+      border: 1px solid #c3cdc5;
+      border-radius: 4px;
+      color: inherit;
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin: 16px 0;
+    }
+    .tableWrap {
+      overflow: auto;
+      max-height: 540px;
+    }
+    thead {
+      position: sticky;
+      top: 0;
+    }
+    .warn {
+      color: #933c12;
+    }
+    h2 {
+      font: bold 26px Georgia;
+      margin: 28px 0 8px;
+    }
+  </style>
+  <main>
+    <header>
+      <span>Tur · Local page recognition</span
+      ><span lang="he">ארבעה טורים</span>
+    </header>
+    <h1 id="count">Reading local progress…</h1>
+    <section>
+      <strong id="current"></strong><progress id="bar"></progress
+      ><small id="updated"></small>
+    </section>
+    <p>
+      This tracks scan recognition on this Mac. Matching lines to Sefaria and
+      checking the layout are separate steps.
+      <a href="?view=gaps#index">Check space below the Tur</a> ·
+      <a href="?view=mapping#index">Check mapping flags</a> ·
+      <a href="review.html">Detailed Orach Chayim 1–127 report</a>
+    </p>
+    <p><a href="#index">Go to the opening and page review</a></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Chelek</th>
+          <th>Simanim</th>
+          <th>PDF pages processed</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <h2 id="index">Siman openings and page review</h2>
+    <p id="summary">Reading the index…</p>
+    <p>
+      Siman links open the Sefaria reader. Candidate page numbers refer to the
+      original PDFs. A weak match can indicate a different edition, a table or
+      an unclear scan.
+    </p>
+    <div class="filters">
+      <select id="chelek" aria-label="Chelek">
+        <option value="">All parts</option>
+      </select>
+      <select id="view" aria-label="Review type">
+        <option value="gaps">Space below the Tur</option>
+        <option value="spacing">All spacing flags</option>
+        <option value="reflow">Reflowed columns</option>
+        <option value="mapping">Mapping flags</option>
+        <option value="recovered">Recovered passages</option>
+        <option value="missing">No matched text</option>
+        <option value="review">Flagged openings</option>
+        <option value="all">All openings</option>
+        <option value="pages">Weak pages</option>
+      </select>
+      <small id="shown"></small>
+    </div>
+    <div class="tableWrap">
+      <table>
+        <thead id="columns"></thead>
+        <tbody id="results"></tbody>
+      </table>
+    </div>
+    <p>
+      <small
+        >Support counts lines that share distinctive letter sequences with
+        Sefaria. For an opening, this includes the following page. The index
+        excludes the duplicate excerpt. Printed layouts cover all four parts of
+        Tur.</small
+      >
+    </p>
+  </main>
+  <script>
+    const names = [
+      "Orach Chayim",
+      "Yoreh Deah",
+      "Even HaEzer",
+      "Choshen Mishpat",
+    ];
+    const $ = (id) => document.getElementById(id),
+      fmt = (n) => n.toLocaleString("en");
+    async function refresh() {
+      try {
+        const s = await (
+            await fetch("progress.json", { cache: "no-store" })
+          ).json(),
+          v = s.volumes.at(-1),
+          active = s.phase === "recognizing";
+        $("count").textContent =
+          fmt(s.recognized) +
+          " of " +
+          fmt(s.pages) +
+          " pages · " +
+          ((100 * s.recognized) / s.pages).toFixed(1) +
+          "%";
+        $("bar").max = s.pages;
+        $("bar").value = s.recognized;
+        $("current").textContent = active
+          ? names[v.part] +
+            " " +
+            v.from +
+            "–" +
+            v.to +
+            " · PDF page " +
+            v.recognized +
+            " of " +
+            v.pages
+          : s.phase;
+        $("updated").textContent =
+          "Last update " +
+          new Date(s.updated).toLocaleString() +
+          " · " +
+          s.errors +
+          " errors";
+        document.querySelector("tbody").innerHTML = s.volumes
+          .reverse()
+          .map(
+            (r) =>
+              '<tr class="' +
+              (active && r === v ? "active" : "") +
+              '"><td>' +
+              names[r.part] +
+              "</td><td>" +
+              r.from +
+              "–" +
+              r.to +
+              "</td><td>" +
+              r.recognized +
+              " / " +
+              r.pages +
+              "</td></tr>",
+          )
+          .join("");
+        if (!active) return;
+      } catch {
+        $("updated").textContent = "Waiting for the local scan job…";
+      }
+      setTimeout(refresh, 4000);
+    }
+    for (const name of names) $("chelek").add(new Option(name, name));
+    let index, layout;
+    const filters = {
+      gaps: (r) => r[5].includes("space below Tur"),
+      spacing: (r) => r[5],
+      reflow: (r) => r[6],
+      mapping: (r) => r[4],
+      recovered: (r) => r[4].startsWith("Reviewed partial alignment"),
+      missing: (r) => !r[3],
+    };
+    const initial = new URLSearchParams(location.search).get("view");
+    if (Object.hasOwn(filters, initial)) $("view").value = initial;
+    fetch("tur-review.json")
+      .then((r) => r.json())
+      .then((data) => {
+        layout = data;
+        render();
+      });
+    function showLayout(mode, part) {
+      if (!layout) return;
+      const rows = layout.filter(
+        (r) => (!part || part === r[0]) && filters[mode](r),
+      );
+      $("summary").textContent =
+        "Open a PDF page number to check the selectable text. Unlinked pages had no reliable match. Review flags can reflect differences between editions.";
+      $("columns").innerHTML =
+        "<tr><th>Chelek</th><th>Vol. ID</th><th>PDF</th><th>Siman</th><th>Reflowed groups</th><th>Spacing</th><th>Mapping</th></tr>";
+      $("shown").textContent = fmt(rows.length) + " results";
+      const table = document.createDocumentFragment();
+      for (const [name, vol, page, n, reason, spacing, reflow] of rows) {
+        const tr = document.createElement("tr");
+        for (const value of [
+          name,
+          vol,
+          page,
+          n || "—",
+          reflow,
+          spacing || "—",
+          reason || "—",
+        ]) {
+          const td = document.createElement("td");
+          if (n && tr.children.length === 2) {
+            const a = document.createElement("a");
+            a.href =
+              "./?layout=printed#0/" +
+              names.indexOf(name) +
+              "/" +
+              n +
+              "/" +
+              page;
+            a.target = "_blank";
+            a.rel = "noopener";
+            a.textContent = page;
+            td.append(a);
+          } else td.textContent = value;
+          tr.append(td);
+        }
+        table.append(tr);
+      }
+      $("results").replaceChildren(table);
+    }
+    function render() {
+      if (!index) return;
+      const { openings, issues } = index;
+      const mode = $("view").value,
+        isPage = mode === "pages",
+        part = $("chelek").value;
+      if (filters[mode]) return showLayout(mode, part);
+      $("summary").textContent =
+        fmt(openings.length) +
+        " simanim checked · " +
+        fmt(openings.filter((row) => row[8]).length) +
+        " openings to review · " +
+        fmt(issues.length) +
+        " weak pages";
+      const fields = isPage
+        ? ["Chelek", "Vol. ID", "PDF", "Lines", "Support"]
+        : ["Chelek", "Vol. ID", "Siman", "PDF", "Support", "Review"];
+      $("columns").innerHTML =
+        "<tr>" + fields.map((c) => "<th>" + c + "</th>").join("") + "</tr>";
+      const rows = (isPage ? issues : openings).filter(
+        (r) => (!part || r[0] === part) && (mode !== "review" || r[8]),
+      );
+      $("shown").textContent = fmt(rows.length) + " results";
+      $("results").innerHTML = rows
+        .map((row) => {
+          const [name, volume, n, prior, pdf, x, y, support, reason] = row;
+          const values = isPage
+            ? row
+            : [
+                name,
+                volume,
+                '<a href="./?layout=printed#0/' +
+                  names.indexOf(name) +
+                  "/" +
+                  n +
+                  '" target="_blank" rel="noopener">' +
+                  n +
+                  "</a>",
+                pdf || "—",
+                support,
+                reason || "—",
+              ];
+          return (
+            '<tr class="' +
+            (reason ? "warn" : "") +
+            '">' +
+            values.map((v) => "<td>" + v + "</td>").join("") +
+            "</tr>"
+          );
+        })
+        .join("");
+    }
+    $("chelek").onchange = $("view").onchange = render;
+    async function updateIndex() {
+      try {
+        const next = await (
+          await fetch("scan-index.json", { cache: "no-store" })
+        ).json();
+        if (JSON.stringify(next) !== JSON.stringify(index)) {
+          index = next;
+          render();
+        }
+        if (index.openings.length === 1704) return;
+      } catch {
+        $("summary").textContent = "Waiting for the first volume…";
+      }
+      setTimeout(updateIndex, 12000);
+    }
+    updateIndex();
+    refresh();
+  </script>
+</html>

@@ -1,3 +1,4 @@
+import { prepareReader } from "../scripts/reader-resources.mjs";
 import { packager } from "@electron/packager";
 import { join } from "node:path";
 import {
@@ -38,10 +39,12 @@ const [dest] = await packager({
 });
 if (platform === "win32") {
   cpSync("public", join(dest, "resources", "public"), { recursive: true });
+  prepareReader(join(dest, "resources"), true);
   console.log(dest);
 } else {
   const app = dest + "/" + product + ".app";
   execFileSync("cp", ["-cR", "public", app + "/Contents/Resources/"]);
+  prepareReader(join(app, "Contents/Resources"), true);
   if (arch === "universal") {
     const slices = execFileSync(
       "lipo",

@@ -4,6 +4,8 @@ import {createRequire} from 'node:module'
 import assert from 'node:assert/strict'
 import {performance} from 'node:perf_hooks'
 import '../public/alignment.js'
+import '../public/print-plans.js'
+import '../public/line-edges.js'
 globalThis.Blake=createRequire(import.meta.url)('blakejs')
 const read=(dir,ref)=>JSON.parse(readFileSync('public/'+dir+'/'+ref.replaceAll(' ','_')+'.json','utf8'))
 const words=raw=>raw.replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').split(/\s+/).filter(w=>/[א-ת]/.test(w.normalize('NFKD')))
@@ -18,12 +20,13 @@ for(const file of files){
     const page=VilnaLayout.fromJSON(read('geometry',ref),ref)
     const columns=VilnaLayout.sections(d,words)
     const nearby=new Map()
-    const {result,stats}=await VilnaLayout.align(page,columns,async delta=>{
+    const {result,stats,applied}=await VilnaLayout.align(page,columns,async delta=>{
       const other=delta<0?d.prev:d.next
       if(!other)return []
       if(!nearby.has(delta))nearby.set(delta,VilnaLayout.sections(await VilnaLayout.prepare(read('texts',other),r=>read('texts',r)),words))
       return nearby.get(delta)
     })
+    assert.deepEqual(applied,Object.keys(page.plan||{}).map(Number),ref)
     if(!result.length||d.he.some(Boolean)&&!result.some(r=>!r[0])){
       assert.ok(VilnaLayout.approximate(ref,columns).length)
       estimated++

@@ -68,7 +68,7 @@ $('#vowels').onchange=()=>{
     for(const word of el.children){
       if(word.classList.contains('section-marker')){
         if(r.marker)word.textContent=display(r.marker)
-      }else word.textContent=display(r.text[+word.dataset.n])
+      }else if(!word.hasAttribute('data-printed'))word.textContent=display(r.text[+word.dataset.n])
     }
   }
   for(const r of entries)if(r.supplement)r.supplement.textContent=display(r.text.join(' '))
@@ -284,13 +284,16 @@ function balanceColumn(lines,scale,w,bottom){
         marker=null
       }
     }
-    slots.push({left:row.at(-1).chunk[0],top,width,fs,index,end:words.length,extra:row[0].classList.contains("continuation")})
+    // Keep the existing word allocation when a scan repair changes only
+    // the printed edge. Justification uses the entire corrected width.
+    const wrapWidth=row[0].chunk[9]??width
+    slots.push({left:row.at(-1).chunk[0],top,width,wrapWidth,fs,index,end:words.length,extra:row[0].classList.contains("continuation")})
   }
   function reserve(limit,keepLines=false){
     let n=words.length
     for(let i=slots.length-1;i>=0;i--){
       const slot=slots[i]
-      let free=slot.width*scale/limit+gap
+      let free=slot.wrapWidth*scale/limit+gap
       const last=n
       while(n>(keepLines?i:0)&&words[n-1].width<=free)free-=words[--n].width
       if(keepLines&&last===n)return words.length
@@ -309,7 +312,7 @@ function balanceColumn(lines,scale,w,bottom){
     const last=slots.at(-1)
     let n=0
     for(const slot of slots){
-      let free=slot.width*scale/limit+gap
+      let free=slot.wrapWidth*scale/limit+gap
       while(n<words.length&&words[n].width<=free)free-=words[n++].width
       slot.end=n
     }
@@ -319,19 +322,22 @@ function balanceColumn(lines,scale,w,bottom){
       while(n<words.length&&words[n].width<=free)free-=words[n++].width
       if(n===start)n++
       bottom+=unit*1.5/scale
-      slots.push({left:bounds[0],top:bottom,width:w,fs:last.fs,index:slots.length,end:n,extra:true})
+      slots.push({left:bounds[0],top:bottom,width:w,wrapWidth:w,fs:last.fs,index:slots.length,end:n,extra:true})
     }
     reserve(limit)
   }
   const touched=new Set(words.map(v=>v.entry))
+  // A Hadran may begin on the previous row and continue in its own
+  // block (Bava Kamma 119b). Only replace fragments in this reflow.
+  const replaced=new Set(lines.flat())
   for(const r of touched){
-    for(const el of r.elements)if(!el.chunk[8])el.remove()
-    r.elements=r.elements.filter(el=>el.chunk[8])
+    for(const el of r.elements)if(replaced.has(el))el.remove()
+    r.elements=r.elements.filter(el=>!replaced.has(el))
   }
   let n=0
   for(const [i,slot] of slots.entries()){
     const min=slots[i+1]?.start??words.length
-    const cap=slot.width*scale/limit+gap
+    const cap=slot.wrapWidth*scale/limit+gap
     let used=0,end=n
     // Keep a word on each remaining baseline where the column allows it.
     const stop=keepLines ? words.length-(slots.length-i-1) : words.length
@@ -344,6 +350,7 @@ function balanceColumn(lines,scale,w,bottom){
     while(n<end){
       const r=words[n].entry,first=+words[n].word.dataset.n
       const chunk=[0,slot.top,0,slot.fs,first,first,first,slot.index]
+      if(slot.wrapWidth!==slot.width)chunk.push(0,slot.wrapWidth)
       const el=fragment(r,chunk)
       let width=0
       while(n<end&&words[n].entry===r){
@@ -361,9 +368,16 @@ function balanceColumn(lines,scale,w,bottom){
     }
   }
   if(n!==words.length)throw Error('Incomplete word flow')
+  for(const r of touched){
+    r.elements.sort((a,b)=>a.chunk[4]-b.chunk[4])
+    r.elements.forEach((el,i)=>{el.tabIndex=i?-1:0})
+  }
   return bottom
 }
 
+function printedCount(el){
+  return el.children.length-(el.joined||0)
+}
 // Fit the entire physical line as one unit. Each segment remains clickable.
 function fitRows(scale,x,y,w,sizes){
   const rows=new Map()
@@ -419,8 +433,8 @@ function fitRows(scale,x,y,w,sizes){
   if(!sizes){
     const dense=new Set()
     for(const row of rows.values()){
-      const room=scale*row.reduce((n,el)=>n+el.chunk[2],0)
-      const gaps=row.reduce((n,el)=>n+el.children.length,0)-1
+      const room=scale*(row[0].chunk[9]??row.reduce((n,el)=>n+el.chunk[2],0))
+      const gaps=row.reduce((n,el)=>n+printedCount(el),0)-1
       const need=row.reduce((n,el)=>n+widths.get(el),0)
       // Use the same minimum spacing as the justification pass. Avoid
       // moving words on rows that already fit at their printed positions.
@@ -445,7 +459,7 @@ function fitRows(scale,x,y,w,sizes){
   const fits=[]
   for(const row of rows.values()){
     if(row[0].entry.k)continue
-    const count=row.reduce((sum,el)=>sum+el.children.length,0)
+    const count=row.reduce((sum,el)=>sum+printedCount(el),0)
     if(count<4)continue
     const available=row.reduce((sum,el)=>sum+el.chunk[2],0)*scale
     const natural=row.reduce((sum,el)=>sum+widths.get(el),0)
@@ -458,7 +472,7 @@ function fitRows(scale,x,y,w,sizes){
     const right=row[0].chunk[0]+row[0].chunk[2]
     const width=(right-row.at(-1).chunk[0])*scale
     const natural=row.reduce((sum,el)=>sum+widths.get(el),0)
-    const spaces=row.reduce((sum,el)=>sum+el.children.length,0)-1
+    const spaces=row.reduce((sum,el)=>sum+printedCount(el),0)-1
     const gemara=row[0].entry.k===0
     const unit=parseFloat(row[0].style.fontSize)
     const base=gemara?common:1
@@ -475,9 +489,10 @@ function fitRows(scale,x,y,w,sizes){
     if(!spaces&&row[0].classList.contains('printHeading'))offset+=(width-natural*stretch)/2
     for(const el of row){
       el.style.gap=gap+'px'
+      if(el.joined)el.style.setProperty('--date-gap',-gap+'px')
       el.style.right=offset+'px'
       el.style.transform='translateY(-50%) scaleX('+stretch+')'
-      offset+=(widths.get(el)+el.children.length*gap)*stretch
+      offset+=(widths.get(el)+printedCount(el)*gap)*stretch
     }
   }
 }
@@ -492,6 +507,52 @@ function positionCatchwords(scale,x,y,w){
     cue.style.transform='translateY(-50%) scaleX('+Math.min(1,fit)+')'
   }
   separateBaselines(scale,y)
+  settleCollisions()
+}
+
+// Verify the final transformed bounds before paint, including words that
+// overhang their line boxes. Move a full baseline together, preserving
+// clickable fragments, font size and source order. Runs again for late cues.
+function settleCollisions(){
+  const groups=new Map()
+  const box=sheet.getBoundingClientRect()
+  const scale=box.width/sheet.clientWidth
+  if(!scale)return
+  for(const el of sheet.querySelectorAll('.line,.catchword,.diagram')){
+    const key=el.chunk?[el.entry.k,el.chunk[1],el.chunk[7]].join(','):el
+    const rect=el.getBoundingClientRect()
+    if(!groups.has(key))groups.set(key,{els:[],top:rect.top,bottom:rect.bottom,left:rect.left,right:rect.right})
+    const row=groups.get(key)
+    row.els.push(el)
+    // RTL flex lines never wrap. Their two outer words bound the text.
+    for(const b of [rect,el.firstElementChild?.getBoundingClientRect(),el.lastElementChild?.getBoundingClientRect()]){
+      if(!b)continue
+      row.left=Math.min(row.left,b.left)
+      row.right=Math.max(row.right,b.right)
+      row.top=Math.min(row.top,b.top)
+      row.bottom=Math.max(row.bottom,b.bottom)
+    }
+  }
+  const rows=[...groups.values()].sort((a,b)=>a.top-b.top)
+  let count=0,lowest=box.bottom
+  for(let i=0;i<rows.length;i++){
+    const row=rows[i]
+    let shift=0
+    for(let j=i-1;j>=0&&rows[j].limit>row.top+.6;j--){
+      const prev=rows[j]
+      if(Math.min(prev.right,row.right)-Math.max(prev.left,row.left)>1)
+        shift=Math.max(shift,prev.bottom-row.top)
+    }
+    if(shift>.6){
+      count++
+      for(const el of row.els)el.style.top=(parseFloat(el.style.top)+shift/scale)+'px'
+      row.bottom+=shift
+      lowest=Math.max(lowest,row.bottom)
+    }
+    row.limit=Math.max(row.bottom,rows[i-1]?.limit??-Infinity)
+  }
+  if(lowest>box.bottom)sheet.style.height=Math.ceil((lowest-box.top)/scale)+'px'
+  sheet.dataset.collisions=count
 }
 
 // Keep fragments on the same baseline together. Resolve only rows with
@@ -567,7 +628,7 @@ async function addCatchwords(d,boxes,next,signal){
     next=next||await loadText(d.next,signal)
     if(signal.aborted||next.ref!==d.next||currentPage()!==d.ref)return
     if(boxes[0]){
-      append(0,next.he.map(words).find(part=>part.length)?.[0])
+      append(0,next.he.map(words).find(part=>part.length)?.[next.chapterOpenings?.includes(0)?1:0])
       updateCues()
     }
     if(!commentary)return
@@ -639,6 +700,8 @@ function renderPrintTitles(d,flow){
     first?.prepend(node('b','section-marker commentary-heading',title))
   }
   for(const k of [1,2,4])for(const kind of ['closing','heading']){
+    // Some commentary labels identify a section with no title on the scan.
+    if(kind==='heading'&&flow?.[k]?.editorialHeading)continue
     const rows=flow?.[k]?.[kind]
     if(!rows)continue
     const anchor=d.ref+':'+d.he.length
@@ -682,7 +745,6 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
   $('#approx').textContent=coords.approximate?ReaderUI.t('עימוד משוער · אין עימוד וילנא זמין לעמוד זה'):ReaderUI.t('חלק מחלוקת המילים לשורות משוער')
   $('#author').textContent=authorLabels[author]
   $('#style-r').textContent=coords.some(row=>row[0]===4)?(author==='Rashbam'||d.printedRashbam?ReaderUI.t('רש״י ורשב״ם'):name==='Makkot 24a'?ReaderUI.t('רש״י ורבינו גרשום'):ReaderUI.t('רש״י ורש״י כת״י')):$('#author').textContent
-  $('#credit').textContent=ReaderUI.t('גמרא מתוך מהדורת ויליאם דוידסון, תלמוד קורן נואֶה · ניקוד דיקטה · CC BY-NC · פירושי וילנא בסנהדרין CC BY-SA')
   const heading=paper.querySelector('h1')
   heading.textContent=titles[name]
   // In Nedarim the facing commentary is Ran. The narrow outer column
@@ -707,6 +769,9 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
   }
   const transcribed=new Set(d.commentary.filter(c=>c.source==='Vilna scan').map(c=>c.ref))
   const map=new Map(coords.filter(a=>!a[6]).map(row=>[row.slice(0,3).join(),row]))
+  // The Vilna dates in Megillah 2a take five spaces on the page.
+  // Keep both indexed source tokens for each date and show the expansion on hover.
+  const dates=name==='Megillah 2a'?['בי״א','בי״ב','בי״ג','בי״ד','בט״ו']:null
   function add(k,i,j,raw,ref,extra=null,indexedOnly=false,fullText=raw){
     const text=extra?words(raw).slice(extra[7],extra[8]):words(raw).slice(d.overflow?.[i]?.skip||0,d.overflow?.[i]?.limit)
     if(!text.length)return
@@ -726,7 +791,10 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
     if(data[3]!==text.slice(offset,data[6]===0?data[8]:undefined).length)return
     r.split=flow?.[k]?.split?.[0]
     r.partial=data[3]!==text.length
-    r.range=[offset,offset+data[3]]
+    const printDates=dates&&!k&&!i&&!extra&&
+      unpointed(text.slice(2,12).join(' ')).replace(/[.,]/g,'')==='באחד עשר בשנים עשר בשלשה עשר בארבעה עשר בחמשה עשר'
+    const printStart=!k&&d.chapterOpenings?.includes(i)?1:offset
+    r.range=[printStart,offset+data[3]]
     const emphasis=new Set()
     if(!k){
       for(const match of raw.matchAll(/<(strong|b)\b[^>]*>(.*?)<\/\1>/gis)){
@@ -739,12 +807,27 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
     for(const original of data[5]){
       const chunk=original.slice()
       for(const j of [4,5,6])chunk[j]+=offset
+      // Suppress the label without renumbering the first real word.
+      chunk[4]=Math.max(chunk[4],printStart)
+      if(chunk[4]>=chunk[5])continue
       const [,,,,start,end,bold]=chunk
       const el=fragment(r,chunk)
       if(manuscript&&!flow?.[4]?.heading&&!chunk[7]&&!sheet.querySelector('.manuscript-heading'))
         el.append(node('b','section-marker manuscript-heading',ReaderUI.t('רש״י כת״י')))
       for(let n=start;n<end;n++){
         const word=node(chunk[8]||n<bold||emphasis.has(n)?'b':'span','',display(text[n]))
+        if(printDates&&n>=2&&n<12&&start<=2&&end>=12){
+          const date=dates[(n-2)>>1]
+          const first=n-n%2
+          word.title=text.slice(first,first+2).join(' ')
+          word.setAttribute('aria-label',text[n])
+          word.dataset.printed=''
+          word.textContent=n%2?date.slice(-1):date.slice(0,-1)
+          if(n%2){
+            word.style.marginInlineStart='var(--date-gap,0px)'
+            el.joined=(el.joined||0)+1
+          }
+        }
         word.dataset.n=n
         el.append(word)
       }
@@ -797,7 +880,8 @@ function render(d,coords,adjacent,margins,flow,diagrams=[]){
     rows.push([left,center-height/2,width],[left,center+height/2,width])
   }
   const x=Math.min(...rows.map(r=>r[0])),y=Math.min(...rows.map(r=>r[1]))
-  bounds=[x,y-8,Math.max(...rows.map(r=>r[0]+r[2]))-x,Math.max(...rows.map(r=>r[1]))-y+18]
+  // Trimming the outermost line must not enlarge the sheet and rewrap its neighbors.
+  bounds=[x,y-8,Math.max(...rows.map(r=>Math.max(r[0]+r[2],r[10]??0)))-x,Math.max(...rows.map(r=>r[1]))-y+18]
   Margins.set(margins,flow?.[2]?.scanColumn)
   window.notePage(name,titles[name])
   message.hidden=true

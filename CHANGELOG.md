@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- ShassBrowser aligns Gemara, Rashi and Tosafot more closely with the printed Vilna pages. The layout was checked across all 5,350 amudim.
+- Chapter openings now frame the first printed word. The reader also corrects misplaced headings, commentary crossing page boundaries and gaps at the ends of lines.
+- The desktop readers include updates to shared study tools and PDF export.
+
 ## 1.1.1
 
 - Watch a 30-second tour in English or Hebrew on the homepage. It covers offline study, notes, shared source sheets and PDF export.

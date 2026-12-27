@@ -1,0 +1,140 @@
+#classicNav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #fffdf6;
+  gap: 6px;
+  border-bottom: 1px solid var(--line);
+  padding: 3px;
+  font-size: 14px;
+}
+#classicNav nav {
+  display: flex;
+  align-items: center;
+}
+#classicNav button,
+#classicNav select {
+  padding: 5px 10px;
+}
+#tools #classic[aria-pressed="true"] {
+  background: var(--ink);
+  color: white;
+}
+#classicNav small {
+  color: #526c60;
+}
+#classicView {
+  position: relative;
+  margin: 14px auto;
+  overflow: hidden;
+  box-shadow: 0 3px 20px #183f3621;
+  background: white;
+}
+#printedPage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1838px;
+  height: 2600px;
+  transform-origin: top left;
+  color: #171510;
+}
+.printLine {
+  position: absolute;
+  font-family: Rashi;
+  font-size: 27px;
+  line-height: 34px;
+  white-space: nowrap;
+  text-align: right;
+}
+.printLine[data-work="Prisha"] {
+  font-size: 24px;
+  line-height: 30px;
+}
+.printLine[data-work="Drisha"] {
+  line-height: 31px;
+  font-family: Vilna;
+}
+.printLine.turLine {
+  font-family: var(--font);
+  font-size: 36px;
+  line-height: 41px;
+  font-weight: bold;
+}
+.printLine .ink {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: max-content;
+  white-space: nowrap;
+}
+.printLine .ink.typeset {
+  width: 100%;
+  white-space: normal;
+  text-align: justify;
+  text-justify: inter-word;
+  text-align-last: justify;
+}
+.printLine .ink.shortLine {
+  text-align-last: start;
+}
+.printLine .sourceCheck {
+  position: absolute;
+  top: 3px;
+  z-index: 3;
+  width: 26px !important;
+  height: 26px !important;
+}
+.printLine .marker {
+  font-size: 0.47em;
+  vertical-align: super;
+  font-weight: 400;
+  color: #34493d;
+}
+.printLine .passage {
+  cursor: text;
+}
+@media print {
+  #classicNav {
+    display: none;
+  }
+  #classicView {
+    width: 184mm !important;
+    height: 261mm !important;
+    margin: 0;
+    box-shadow: none;
+    print-color-adjust: exact;
+  }
+  #printedPage {
+    transform: scale(0.378) !important;
+  }
+}
+@media screen and (max-width: 640px) {
+  #classicNav small {
+    display: none;
+  }
+  #classicNav {
+    font-size: 12px;
+    gap: 2px;
+  }
+  #classicNav button,
+  #classicNav select {
+    padding: 5px;
+  }
+}
+.dafTitle {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-family: Vilna;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  direction: rtl;
+  color: #171510;
+}
+.turLine.topicTitle {
+  font-size: 43px;
+  line-height: 48px;
+  font-family: Vilna;
+}

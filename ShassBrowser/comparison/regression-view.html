@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vilna · 132 reviewed amudim</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ef;color:#203b35;font:15px/1.5 system-ui}
+main{max-width:1050px;margin:auto;padding:36px 22px}
+h1,h2{font:normal 36px Georgia;margin:8px 0}h2{font-size:29px}
+small{letter-spacing:.11em;font-size:12px;font-weight:650;text-transform:uppercase;color:#556d65}
+p{margin:10px 0;color:#52625d}nav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;padding:14px 0;background:#f6f4ef}
+select,button{background:white;border:1px solid #b3c1bb;color:inherit;padding:8px 12px;border-radius:7px;font:inherit}
+button:hover{background:#235345;color:white}article{background:white;border:1px solid #d8ddda;border-radius:10px;padding:18px 22px;margin:14px 0}
+img{max-width:100%;display:block;margin:18px auto}
+section{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:10px 0;border-top:1px solid #eee}
+div[dir]{font:23px/1.45 Arial;flex:1;min-width:200px}
+mark{color:#412d17;background:#ffebba}section:last-child{background:#eff7f2;padding:10px}
+#note{color:#78451c}#status{background:#dcebe4;border-radius:6px;padding:6px 10px;display:inline-block}
+</style>
+<main>
+<small>ShassBrowser · Vilna review</small>
+<h1>132 flagged amudim</h1>
+<p>Compare the PDF with the original reader, the first alignment experiment and the revised layout. Amber marks words that differ between the two experiments. Hebrew is shown without vowels or punctuation.</p>
+<nav><select id="filter" aria-label="Outcome"><option value="">All outcomes</option><option>improved</option><option>baseline retained</option><option>equal</option><option>print confirmed</option></select>
+<select id="page" aria-label="Amud"></select><button id="prev">Previous</button><button id="next">Next</button></nav>
+<h2 id="heading"></h2><span id="status"></span>
+<p id="note"></p><p id="score"></p><div id="lines"></div>
+<p>Both OCR checks count character edits on the affected rows. A lower number means a closer match to that reading. The scan is the reference when OCR disagrees. The 216 dpi check uses a different Hebrew model and the union of affected rows from both experiments.</p>
+</main>
+<script>
+const data=/*DATA*/{}, $=id=>document.getElementById(id)
+function display(){
+ const name=$('page').value,d=data[name]
+ $('heading').textContent=name
+ $('status').textContent=d.outcome
+ $('note').textContent=d.notes
+ $('score').textContent='216 dpi check · original '+d.control_baseline+' edits · first experiment '+d.control_previous+' · revised '+d.control_final
+ $('lines').replaceChildren()
+ for(const [k,t,a,b,c,png] of d.lines){
+  const card=document.createElement('article')
+  card.innerHTML='<b>'+['Gemara','Inner commentary','Tosafot','Ran','Additional commentary'][k]+' · line '+t+'</b><img alt="Local printed scan">'
+  card.querySelector('img').src='data:image/png;base64,'+png
+  for(const [label,line,other] of [['Original',a,null],['First experiment',b,c],['Revised',c,b]]){
+   const row=document.createElement('section')
+   row.innerHTML='<small>'+label+'</small><div dir="rtl" lang="he"></div>'
+   const words=line.split(' '),cmp=(other||line).split(' ')
+   let best=0,n=-1
+   for(let i=-words.length;i<=cmp.length;i++){
+    const hits=words.filter((w,j)=>w===cmp[i+j]).length
+    if(hits>n){best=i;n=hits}
+   }
+   words.forEach((w,i)=>{
+    const item=document.createElement(w===cmp[i+best]?'span':'mark')
+    item.textContent=w
+    row.lastChild.append(item,' ')
+   })
+   card.append(row)
+  }
+  $('lines').append(card)
+ }
+ window.scrollTo(0,0)
+}
+function list(){
+ const opts=Object.keys(data).filter(n=>!$('filter').value||data[n].outcome===$('filter').value)
+ $('page').replaceChildren(...opts.map(n=>new Option(n,n)))
+ if(!opts.length){$('lines').textContent='No pages in this group';return}
+ if(opts.includes('Gittin 8a'))$('page').value='Gittin 8a'
+ display()
+}
+$('filter').onchange=list
+$('page').onchange=display
+for(const [id,step] of [['prev',-1],['next',1]])$(id).onclick=()=>{
+ const el=$('page')
+ if(el.length){el.selectedIndex=(el.selectedIndex+step+el.length)%el.length;display()}
+}
+list()
+</script>
+</html>

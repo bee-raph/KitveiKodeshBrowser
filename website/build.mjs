@@ -35,6 +35,7 @@ const verify=process.env.GOOGLE_SITE_VERIFICATION
 if(verify) assert.match(verify,/^[a-zA-Z0-9_-]+$/)
 const favicon='<link rel="icon" type="image/svg+xml" href="'+root+'favicon.svg">'
 cpSync('website/media',site+'/media',{recursive:true})
+cpSync('website/privacy.html',site+'/privacy.html')
 cpSync('website/favicon.svg',site+'/favicon.svg')
 cpSync('website/kitvei-kodesh.png',site+'/kitvei-kodesh.png')
 execFileSync('cwebp',['-quiet','-q','94','website/kitvei-kodesh.png','-o',site+'/kitvei-kodesh.webp'])

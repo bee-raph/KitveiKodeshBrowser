@@ -119,7 +119,7 @@ const Mefarshim=(()=>{
   }
   async function read(eid,rows,chunk=0,variants){
     const id=++generation
-    const [sid,enTitle,heTitle,,version,license,count,chunks,supplements]=editions[eid]
+    const [sid,enTitle,heTitle,,,,count,chunks]=editions[eid]
     const title=ReaderUI.en?enTitle:heTitle
     const library=scope==='library'
     const slice=library?[chunks[chunk]]:chunks.filter(([start],n)=>rows.some(([i])=>i>=start&&i<(chunks[n+1]?.[0]??count)))
@@ -176,11 +176,8 @@ const Mefarshim=(()=>{
           SourceSheets.checkbox("bavli-mf:"+enTitle+":"+addr,ref,()=>content.innerText),
           action(ReaderUI.t('העתקה'),()=>copyText(ref+'\n'+content.innerText)))
         item.append(head,content)
-        const extra=supplements[addr.split(':')[0]]
-        if(extra)item.append(node('small','mfEdition',extra.filter(Boolean).join(' · ')))
         body.append(item)
       }))
-      body.append(node('p','mfEdition',[ReaderUI.t('ספריא'),version,license].filter(Boolean).join(' · ')))
       text.replaceChildren(body)
       text.scrollTop=0
       text.setAttribute('aria-busy','false')

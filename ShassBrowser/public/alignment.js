@@ -15,7 +15,7 @@ globalThis.VilnaLayout=(()=>{
       return values
     }
     return {
-      ref,width,balance:data.balance,diagrams:data.diagrams,footer:data.footer,flow:data.flow,readingOrder:data.readingOrder,coverage:data.coverage,columns:data.columns,repairs:data.repairs,ink:data.ink,ocr:data.ocr,
+      ref,width,edges:globalThis.scanEdges?.[ref],chapterRows:data.chapterRows,plan:globalThis.printPlans?.[ref],balance:data.balance,diagrams:data.diagrams,footer:data.footer,flow:data.flow,readingOrder:data.readingOrder,coverage:data.coverage,columns:data.columns,repairs:data.repairs,ink:data.ink,ocr:data.ocr,
       frame:frame&&numbers(frame.left,frame.top,frame.width,frame.height),
       cue:cue&&numbers(cue.left,cue.centerY,cue.width,cue.bottom),
       sideCues:sideCues?.map(c=>numbers(c.left,c.centerY,c.width,c.columnLeft,c.lineCenterY,role(c.role))),
@@ -724,6 +724,21 @@ globalThis.VilnaLayout=(()=>{
     })
   }
 
+  // Keep source offsets intact. Only the displayed daf omits the editorial
+  // Mishnah label at a tractate start or after a chapter closing.
+  async function chapterOpenings(data,read){
+    const starts=[]
+    const tokens=raw=>(raw||'').replace(/<[^>]*>/g,'').trim().split(/\s+/)
+    for(let i=0;i<data.he.length;i++){
+      const part=tokens(data.he[i])
+      if(part.length<2||!/^מתני[׳’']$/.test(part[0].normalize('NFKD').replace(/[\u0591-\u05c7]/g,'')))continue
+      if(!i&&!data.prev){starts.push(i);continue}
+      const last=i?data.he[i-1]:(await read(data.prev)).he.at(-1)
+      if(isHadran(tokens(last)))starts.push(i)
+    }
+    return starts
+  }
+
   function isHadran(words){
     return words.length>=2&&clean(words[0])==='הדרן'&&/^עלי?ך$/.test(clean(words[1]))
   }
@@ -771,13 +786,62 @@ globalThis.VilnaLayout=(()=>{
     }
   }
 
-  async function align(page,columns,neighbor=async()=>[]){
+  // A plan is bound to the selected passage, scan geometry and baseline
+  // breaks. If any input changes, retain the live match for this column.
+  function applyPlan(plan,words,cuts,rows){
+    if(!Array.isArray(plan)||!Array.isArray(plan[1]))return cuts
+    const boxes=rows.map(r=>[r.l,r.y,r.r,r.h])
+    if(Blake.blake2bHex(JSON.stringify([words,cuts,boxes]),null,12)!==plan[0])return cuts
+    const path=cuts.slice()
+    for(const edit of plan[1]){
+      if(!Array.isArray(edit))return cuts
+      const [t,n]=edit
+      if(!Number.isInteger(t)||t<=0||t>=cuts.length-1||!Number.isInteger(n))return cuts
+      path[t]=n
+    }
+    return path.every((n,i)=>!i||n>path[i-1])?path:cuts
+  }
+
+  // A PDF opening can include a dropped word, a false row from a margin,
+  // or two fragments on one baseline. Replace the verified span only when
+  // the entire input still matches, including any accepted OCR plan.
+  function restoreChapterRows(edit,words,cuts,rows){
+    const {start,remove,lines,digest}=edit
+    const boxes=rows.map(r=>[r.l,r.y,r.r,r.h])
+    if(Blake.blake2bHex(JSON.stringify([words,cuts,boxes]),null,12)!==digest)return false
+    if(!Number.isInteger(start)||!Number.isInteger(remove)||start<0||remove<1||
+       start+remove>rows.length||!Array.isArray(lines))return false
+    let previous=cuts[start]
+    for(const line of lines){
+      if(!Array.isArray(line)||line.length!==5||!line.every(Number.isFinite))return false
+      const [l,y,r,h,end]=line
+      if(l>=r||h<=0||!Number.isInteger(end)||end<=previous)return false
+      previous=end
+    }
+    if(previous!==cuts[start+remove])return false
+    rows.splice(start,remove,...lines.map(([l,y,r,h])=>({l,y,r,h})))
+    cuts.splice(start+1,remove,...lines.map(line=>line[4]))
+    return true
+  }
+
+  // Edges were measured on the final physical lines, after OCR and chapter
+  // repairs. A different layout must not inherit a correction by row number.
+  function restoreEdges(rows,edits){
+    for(const [t,l,y,r,left,right] of edits){
+      const row=rows[t]
+      if(!row||Math.abs(row.l-l)>.003||Math.abs(row.r-r)>.003||Math.abs(row.y-y)>.003)continue
+      if(!Number.isFinite(left)||!Number.isFinite(right)||left<0||left>=right)continue
+      rows[t]={...row,l:left,r:right,wrapWidth:r-l,wrapRight:r}
+    }
+  }
+
+  async function align(page,columns,neighbor=async()=>[],inspect){
     const cache=new Map()
     function hash(word){
       if(!cache.has(word))cache.set(word,Blake.blake2bHex(word,null,12))
       return cache.get(word)
     }
-    const lines=identify(page,columns.slice(0,4),hash),result=[],stats=[]
+    const lines=identify(page,columns.slice(0,4),hash),result=[],stats=[],applied=[]
     // A late heading or isolated footer can inherit the role of the margin
     // above it. Only discard uncorroborated tails separated by several rows.
     if(page.columns&&page.ref.startsWith('Nedarim ')){
@@ -874,7 +938,7 @@ globalThis.VilnaLayout=(()=>{
         }
       }
       const frame=!k&&words.length>1&&page.frame
-      // Keep the editorial Mishnah marker with the printed opening word.
+      // Reserve both source offsets so the first body line starts after the framed word.
       const framedWords=frame&&column[0].words.length>1&&words.length>2&&clean(words[0])==='מתני'?2:1
       let cuts
       if(frame){
@@ -996,6 +1060,19 @@ globalThis.VilnaLayout=(()=>{
         separateChapters(column,rows,cuts)
         matched=hits(rows,words,cuts,hash)
       }
+      inspect?.(k,rows,words,cuts,!!frame)
+      const plan=page.plan?.[k]
+      if(plan){
+        const path=applyPlan(plan,words,cuts,rows)
+        if(path!==cuts){
+          applied.push(k)
+          cuts=path
+          matched=hits(rows,words,cuts,hash)
+        }
+      }
+      if(!k&&page.chapterRows&&restoreChapterRows(page.chapterRows,words,cuts,rows))
+        matched=hits(rows,words,cuts,hash)
+      if(page.edges?.[k])restoreEdges(rows,page.edges[k])
       const adv=offsets(words),size=rounded(median(rows.map(r=>r.h))*(k?1.15:1.12))
       const {confirmed,visual}=evidence(rows,words,cuts,hash)
       stats.push([k,rows.length,matched,words.length,visual,confirmed])
@@ -1012,13 +1089,17 @@ globalThis.VilnaLayout=(()=>{
           const chunk=[rounded(x),rounded(row.y),rounded((adv[b]-adv[a])*unit),size,
             a-offset,b-offset,Math.max(a-offset,Math.min(b-offset,bold)),t]
           if(frame&&!t)chunk.push(frame[3])
+          else if(row.wrapWidth){
+            chunk.push(0,rounded(row.wrapWidth))
+            if(row.wrapRight>row.r)chunk.push(rounded(row.wrapRight))
+          }
           chunks.push(chunk)
         }
         if(chunks.length)result.push([k,i,j,part.words.length,opening,chunks,...(extra||[])])
         offset=end
       }
     }
-    return {result,stats}
+    return {result,stats,applied}
   }
   // Keep the text readable if an individual layout asset cannot be loaded.
   function approximate(ref,columns){
@@ -1048,5 +1129,5 @@ globalThis.VilnaLayout=(()=>{
     }
     return result
   }
-  return {isHadran,prepare,printedOn,destinations,innerAuthor,fromJSON,align,sections,catchwords,firstPrinted,breaks,slots,separateSlots,identify,approximate}
+  return {applyPlan,chapterOpenings,isHadran,prepare,printedOn,destinations,innerAuthor,fromJSON,align,sections,catchwords,firstPrinted,breaks,slots,separateSlots,identify,approximate}
 })()

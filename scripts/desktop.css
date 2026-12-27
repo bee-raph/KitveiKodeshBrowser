@@ -1,0 +1,175 @@
+/* The screen palette must never affect the printed daf or a sheet PDF. */
+@media screen {
+  :focus-visible {
+    outline: 3px solid #087465 !important;
+    outline-offset: -3px;
+  }
+  #viewport:focus-visible {
+    outline-offset: -4px;
+  }
+}
+@media screen and (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root,
+  #mf {
+    color-scheme: dark;
+    --ink: #e1efe8 !important;
+    --line: #465d58 !important;
+    --rule: #998669;
+    --night: #101b1c;
+    --panel: #192929;
+    --raised: #263b38;
+  }
+  :focus-visible {
+    outline-color: #ffda80 !important;
+  }
+  body,
+  #viewport {
+    background: var(--night) !important;
+    color: var(--ink);
+  }
+  :is(
+    header,
+    aside,
+    .studyBar,
+    details,
+    dialog,
+    #notes,
+    #menu,
+    #passageMenu,
+    #reading,
+    #yomi,
+    #mf,
+    #sheets,
+    #sheets .sheetHead,
+    #sheets .sheetActions,
+    .sheetPreview .sheetBody,
+    .mfRail,
+    .mfTop,
+    .mfReading,
+    #mfScope,
+    #mfTabs,
+    #mfTools,
+    .editor .tiptap,
+    #notes .editor .tiptap,
+    .group,
+    .yomi,
+    #thisWeek,
+    #parts,
+    #readingNotice
+  ) {
+    background: var(--panel) !important;
+    color: var(--ink) !important;
+    border-color: var(--line) !important;
+  }
+  :is(#right, #left, #paper, .turnLeaf, .facsimile) {
+    background: #1c2425 !important;
+    color: #f3ecda !important;
+  }
+  :is(#sheet, .facsimile, .entry, .supplements)
+    :is(.line, .catchword, .excerpt, p),
+  .sourceCard p,
+  .mfContent,
+  .mfRef,
+  .passage,
+  .running,
+  .source,
+  .entry,
+  .link,
+  summary,
+  #hint,
+  #mfList button,
+  #notes output,
+  aside p,
+  aside footer,
+  .tools button,
+  #menu button,
+  #menu a,
+  #passageMenu a,
+  #sheets .sheetHint,
+  .sheetMeta,
+  .sheetFields label,
+  #mf .mfRef button {
+    color: var(--ink) !important;
+  }
+  :is(
+    #sheets .sheetRow,
+    #sheets .sourceEdit,
+    #sheets output,
+    .compact .pager button:enabled,
+    #workLimit,
+    #sheets button,
+    .controls select,
+    .edition select,
+    #mfTools select,
+    #mfFilter,
+    .studyBar button,
+    .studyBar select,
+    textarea,
+    input:not([type="checkbox"], [type="color"], [type="radio"]),
+    select,
+    option
+  ) {
+    background: var(--raised) !important;
+    color: var(--ink) !important;
+    border-color: var(--line) !important;
+  }
+  :is(
+    #sheets button:hover,
+    #sheets .primary,
+    #authors button[aria-pressed="true"],
+    #reading button[aria-current="true"],
+    #mf button[aria-pressed="true"],
+    #mfList .selected,
+    .collecting #sheetList,
+    button:hover,
+    .entry:hover,
+    .line:hover,
+    .line:focus-visible,
+    .chosen h3,
+    #yomiResult button,
+    #copied,
+    .linked,
+    .source:hover
+  ) {
+    background: #376457 !important;
+    color: #fff !important;
+  }
+  #sheets button.danger {
+    color: #ffb4ae !important;
+  }
+  body:not(.no-highlight) .passage.active,
+  body:not(.noHighlight) #sheet .line.active {
+    background: color-mix(in srgb, var(--color) 34%, #081516) !important;
+    color: #fff !important;
+  }
+  .line.active strong,
+  .excerpt [style*="background:"],
+  .line [style*="background:"] {
+    color: #161a18 !important;
+  }
+  .passage sup,
+  .running b,
+  .marginBlock a {
+    color: #f6d792 !important;
+  }
+  a {
+    color: #9fe2cb;
+  }
+  .sourcePage {
+    color-scheme: light;
+    --ink: #103f35;
+  }
+  ::selection {
+    background: #8bdcc6;
+    color: #112a22;
+  }
+}

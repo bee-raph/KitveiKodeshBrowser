@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vilna • Scan review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ef;color:#233832;font:15px/1.5 system-ui}
+main{max-width:1030px;margin:auto;padding:32px 22px}
+header{border-bottom:1px solid #b9c6bd;padding-bottom:18px}
+h1,h2,p{margin:0 0 10px}h1,h2{font-family:Georgia,serif;font-weight:500}h1{font-size:38px}h2{font-size:30px}
+small{letter-spacing:.12em;font-weight:650;color:#45635b;text-transform:uppercase}p{color:#536159}
+nav{display:flex;gap:10px;flex-wrap:wrap;position:sticky;top:0;background:#f5f3ef;padding:18px 0;z-index:1}
+input,select,button{font:inherit;max-width:100%;border:1px solid #bcc7bf;border-radius:7px;background:white;padding:8px 12px;color:inherit}
+button{cursor:pointer}button:hover,button.primary{background:#184e43;color:white}
+article{background:white;padding:22px;border:1px solid #d7dfd8;border-radius:10px;margin:14px 0}
+section{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+img{display:block;max-width:100%;margin:18px auto}
+div[dir]{font-family:Arial,sans-serif;font-size:23px;flex:1;min-width:220px}
+.row{border-top:1px solid #eee;padding:12px 0}.tag{background:#e3f0e9;color:#17604b;padding:4px 9px;border-radius:5px;font-size:13px}.warn{background:#f8eddb;color:#83420c}
+footer{font-size:13px;color:#65726b}mark{background:#ffe5b5;color:#412d17;padding:2px}
+</style>
+<main>
+<header>
+<small>ShassBrowser &nbsp; / &nbsp; Local experiment</small>
+<h1>Vilna line review</h1>
+<p id="summary"></p>
+<p>Compare each scan strip with the two word ranges. Highlighting shows the words that moved. Vowels and punctuation are omitted. OCR can misread type, especially Rashi script.</p>
+</header>
+<nav>
+<input id="search" list="refs" aria-label="Amud" placeholder="Find an amud">
+<datalist id="refs"></datalist>
+<button id="go" class="primary">Open</button>
+<button id="back">Previous</button><button id="next">Next</button>
+<select id="filter" aria-label="Show"><option value="all">All changed lines</option><option value="old">OCR favors baseline</option><option value="clear">Strong baseline match</option><option value="ink">Outside strict ink selection</option></select>
+</nav>
+<h2 id="title"></h2>
+<div id="cards"></div>
+<footer>Only changed rows are shown. Line numbers count measured slots in each column, including an opening frame when present. The OCR label describes which text needs fewer character edits to match the independent rescan. A strong match has at most 30 edits per 100 recognized letters.</footer>
+</main>
+<script>
+const index=/*INDEX*/{},totals=/*TOTALS*/{}
+const $=id=>document.getElementById(id), names=Object.keys(index)
+$('summary').textContent=totals.lines.toLocaleString()+' changed rows across '+names.length.toLocaleString()+' amudim. The second OCR pass favors the candidate on '+totals.wins.toLocaleString()+', the baseline on '+totals.losses.toLocaleString()+', and gives equal scores to '+totals.ties.toLocaleString()+'.'
+let current='',list=names
+function request(name){
+ if(!name)return
+ current=name
+ $('search').value=name
+ $('title').textContent=name
+ $('cards').replaceChildren()
+ const s=document.createElement('script')
+ s.src=index[name][0]+'.js'
+ s.onload=()=>s.remove()
+ document.head.append(s)
+ window.scrollTo(0,0)
+}
+function show([name,rows]){
+ if(name!==current)return
+ const mode=$('filter').value
+ const view=rows.filter(r=>mode==='all'||mode==='ink'&&!r[8]||mode==='old'&&r[4]<r[5]||mode==='clear'&&r[4]<r[5]&&r[6])
+ if(!view.length){$('cards').textContent='No lines match the filter on this page.';return}
+ if(['Eruvin 38a','Megillah 14b'].includes(name)){
+  const note=document.createElement('p')
+  note.className='warn'
+  note.textContent='The scan confirms לא at the start of the second line. OCR missed this word.'
+  $('cards').append(note)
+ }
+ for(const [k,t,a,b,x,y,clear,png,strict] of view){
+  const card=document.createElement('article')
+  const label=['Gemara','Inner commentary','Tosafot','Ran','Additional commentary'][k]
+  const result=x===y?'Equal score':x<y?'OCR favors baseline':'OCR favors candidate'
+  card.innerHTML='<section><b>'+label+' · line '+t+'</b><span class="tag '+(x<y?'warn':'')+'">'+result+(clear?' · strong match':' · uncertain')+'</span></section><img alt="Printed scan"><footer>'+(strict?'Passed strict ink check':'Outside strict ink selection')+'</footer>'
+  card.querySelector('img').src='data:image/png;base64,'+png
+  const old=a.split(' '),now=b.split(' ')
+  for(const [title,words,other] of [['Baseline',old,now],['Candidate',now,old]]){
+   const row=document.createElement('section')
+   row.className='row'
+   row.innerHTML='<small>'+title+'</small><div dir="rtl" lang="he"></div>'
+   let best=0,score=-1
+   for(let i=-words.length;i<=other.length;i++){
+    const n=words.filter((w,j)=>w===other[i+j]).length
+    if(n>score){score=n;best=i}
+   }
+   words.forEach((w,i)=>{
+    const item=document.createElement(other[i+best]===w?'span':'mark')
+    item.textContent=w
+    row.lastChild.append(item,' ')
+   })
+   card.append(row)
+  }
+  $('cards').append(card)
+ }
+}
+function refresh(){
+ const mode=$('filter').value
+ list=names.filter(n=>mode==='all'||index[n][{old:2,clear:3,ink:4}[mode]])
+ $('refs').replaceChildren(...list.map(n=>new Option(n,n)))
+ request(list.includes(current)?current:list[0])
+}
+$('filter').onchange=refresh
+$('go').onclick=()=>{const n=$('search').value.trim().toLowerCase();request(list.find(s=>s.toLowerCase()===n)||list.find(s=>s.toLowerCase().startsWith(n)))}
+$('search').onkeydown=e=>{if(e.key==='Enter')$('go').click()}
+$('back').onclick=()=>request(list[(list.indexOf(current)+list.length-1)%list.length])
+$('next').onclick=()=>request(list[(list.indexOf(current)+1)%list.length])
+current='Berakhot 5b'
+refresh()
+</script>
+</html>

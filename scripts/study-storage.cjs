@@ -7,7 +7,17 @@ module.exports = function registerStudyStorage({
   ipcMain,
   server,
   getWindow,
+  // App Group access is resolved in the main process only. Never fall back to
+  // separate sandbox containers when the shared entitlement is unavailable.
+  groupRoot = process.mas ? require("./group.node").directory() : undefined,
 }) {
+  if (process.mas && !groupRoot) throw Error("Missing study App Group");
+  const directory = () =>
+    path.join(
+      groupRoot ?? app.getPath("appData"),
+      "KitveiKodeshBrowser",
+      "study",
+    );
   function access(event, key, value, previous) {
     const win = getWindow();
     if (
@@ -20,11 +30,7 @@ module.exports = function registerStudyStorage({
       !["language", "sheets"].includes(key)
     )
       return null;
-    const dir = path.join(
-      app.getPath("appData"),
-      "KitveiKodeshBrowser",
-      "study",
-    );
+    const dir = directory();
     const file = path.join(dir, key + ".json");
     const tmp = file + ".tmp";
     const read = () =>

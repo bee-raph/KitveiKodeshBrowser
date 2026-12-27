@@ -2,7 +2,7 @@
   "name": "mikraot-gedolot",
   "private": true,
   "license": "GPL-3.0-only",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "main": "main.cjs",
   "scripts": {
     "start": "node server.mjs",
@@ -15,9 +15,11 @@
     "test:collections": "node collection-test.mjs"
   },
   "devDependencies": {
+    "@electron/osx-sign": "2.7.2",
     "@electron/packager": "^20.3.1",
     "bson": "^7.4.0",
     "playwright-core": "^1.66.1",
+    "plist": "3.1.1",
     "prettier": "^3.10.3"
   },
   "type": "module"

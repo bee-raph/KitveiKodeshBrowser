@@ -154,7 +154,7 @@ export function createLibrary(prefs, save) {
   }
   async function read(eid, rows, chunk = 0, variants) {
     const id = ++generation;
-    const [sid, enTitle, heTitle, , version, license, count, chunks] =
+    const [sid, enTitle, heTitle, , , , count, chunks] =
       editions[eid];
     const title = ReaderUI.en ? enTitle : heTitle;
     const library = scope === "library";
@@ -282,13 +282,6 @@ export function createLibrary(prefs, save) {
           item.append(head, content);
           body.append(item);
         }),
-      );
-      body.append(
-        node(
-          "p",
-          "mfEdition",
-          [ReaderUI.t("ספריא"), version, license].filter(Boolean).join(" · "),
-        ),
       );
       text.replaceChildren(body);
       text.scrollTop = 0;

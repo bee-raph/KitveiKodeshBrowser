@@ -1,3 +1,4 @@
+import {prepareReader} from '../../../scripts/reader-resources.mjs'
 import {packager} from '@electron/packager'
 import {join} from 'node:path'
 import {cpSync,mkdirSync,copyFileSync,writeFileSync,readFileSync} from 'node:fs'
@@ -20,10 +21,12 @@ const [dest]=await packager({dir:'stage',out:'../../dist',name:product,arch,
   icon:platform==='darwin'?'../icon.icns':'../icon.ico'})
 if(platform==='win32'){
   cpSync('../../public',join(dest,'resources','public'),{recursive:true})
+  prepareReader(join(dest,'resources'),false)
   console.log(dest)
 }else{
   const app=dest+'/'+product+'.app'
   execFileSync('cp',['-cR','../../public',app+'/Contents/Resources/'])
+  prepareReader(join(app,'Contents/Resources'),false)
   if(arch==='universal'){
     const slices=execFileSync('lipo',['-archs',app+'/Contents/MacOS/'+product],{encoding:'utf8'}).trim().split(/\s+/)
     if(!slices.includes('arm64')||!slices.includes('x86_64'))throw new Error('Missing universal architecture: '+slices)

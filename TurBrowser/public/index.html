@@ -1,0 +1,101 @@
+<!doctype html>
+<html dir="rtl" lang="he">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <link rel="icon" href="sheet-logo.svg" /><title>טור ושולחן ערוך</title
+  ><link rel="stylesheet" href="classic.css" />
+  <link rel="stylesheet" href="reader.css" /><link
+    rel="stylesheet"
+    href="study.css"
+  />
+  <body>
+    <header>
+      <nav class="navigation">
+        <button id="prev">→</button
+        ><select id="book"></select
+        ><select id="part"></select
+        ><select id="chapter"></select
+        ><button id="next">←</button>
+      </nav>
+      <nav><button id="settings"></button><button id="print">PDF</button></nav>
+      <nav>
+        <button id="minus">−</button><button id="zoom"></button
+        ><button id="plus">+</button>
+      </nav>
+      <strong>טור ושולחן ערוך</strong>
+    </header>
+    <div id="tools">
+      <button id="comments"></button><button id="notebook"></button
+      ><button id="classic" hidden></button><button id="parallel"></button
+      ><span id="status" role="status"></span>
+    </div>
+    <div id="classicNav" hidden>
+      <nav dir="rtl">
+        <button id="older">→</button
+        ><select id="folio"></select
+        ><button id="newer">←</button>
+      </nav>
+      <small id="sourceInfo"></small>
+    </div>
+    <div id="workspace">
+      <aside hidden>
+        <div class="row">
+          <b id="panelTitle"></b><button id="close">×</button>
+        </div>
+        <section id="noteArea" hidden>
+          <details id="notes">
+            <summary></summary>
+            <div class="tools"></div>
+            <div class="editor"></div>
+            <output></output>
+          </details>
+        </section>
+        <section id="commentArea">
+          <select id="author"></select
+          ><input id="mfFilter" type="search" />
+          <div id="mfText"></div>
+        </section>
+      </aside>
+      <main tabindex="0">
+        <div id="classicView" hidden></div>
+        <article id="paper" dir="rtl"></article>
+      </main>
+    </div>
+    <dialog id="prefs">
+      <form method="dialog">
+        <div class="row"><b id="prefTitle"></b><button>×</button></div>
+        <label
+          ><span id="fontLabel"></span
+          ><select id="font">
+            <option>Vilna</option>
+            <option>Romm</option>
+            <option>Frank</option>
+          </select></label
+        >
+        <label
+          ><input id="rashi" type="checkbox" /><span id="rashiLabel"></span
+        ></label>
+        <label
+          ><input id="vowels" type="checkbox" /><span id="vowelLabel"></span
+        ></label>
+        <label
+          ><input id="links" type="checkbox" /><span id="linkLabel"></span
+        ></label>
+        <fieldset>
+          <legend id="workLabel"></legend>
+          <div id="works"></div>
+        </fieldset>
+        <details>
+          <summary id="sources"></summary>
+          <div id="credits" dir="ltr"></div>
+        </details>
+      </form>
+    </dialog>
+    <script src="english.js"></script>
+    <script src="study.js"></script>
+    <script src="notes.js"></script>
+    <script type="module" src="reader.js"></script>
+  </body>
+</html>

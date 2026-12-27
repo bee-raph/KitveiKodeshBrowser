@@ -40,10 +40,10 @@ const server = createServer(async (req, res) => {
 let win;
 app.whenReady().then(() =>
   server.listen(0, "127.0.0.1", () => {
+    const desktop = require("./desktop.cjs").setup();
     win = new BrowserWindow({
       title: "Mikraot Gedolot",
-      width: 1230,
-      height: 820,
+      ...desktop.bounds,
       minWidth: 680,
       minHeight: 480,
       webPreferences: {
@@ -54,12 +54,15 @@ app.whenReady().then(() =>
         devTools: false,
       },
     });
+    desktop.attach(win);
     win.webContents.setWindowOpenHandler(({ url }) => {
       if (new URL(url).origin === "https://www.sefaria.org")
         shell.openExternal(url);
       return { action: "deny" };
     });
-    win.webContents.on("will-navigate", (event) => event.preventDefault());
+    win.webContents.on("will-navigate", (event, url) => {
+      if (url !== win.webContents.getURL()) event.preventDefault();
+    });
     win.loadURL("http://127.0.0.1:" + server.address().port + "/");
   }),
 );

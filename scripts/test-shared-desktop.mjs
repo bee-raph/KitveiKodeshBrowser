@@ -42,10 +42,10 @@ try {
   const tanakh = await open("MikraotGedolot", "/#Genesis.1.5");
   const shass = await open("ShassBrowser", "/?daf=Berakhot.2a");
   assert.deepEqual(await sheets(tanakh), []);
-  assert.ok(
-    await tanakh.evaluate(() => window.desktopStudy.write("language", "en")),
-  );
-  await tanakh.reload();
+  await Promise.all([
+    tanakh.waitForEvent("load"),
+    tanakh.selectOption("#uiLanguage", "en"),
+  ]);
   assert.equal(await tanakh.inputValue("#uiLanguage"), "en");
   await tanakh.click("#sheetNew");
   await tanakh.fill("#sheet-name", "Test");
