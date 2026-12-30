@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1
+
+- Smaller offline installations for macOS and Windows. Both readers now decompress each chapter or page as it opens. ShassBrowser also compresses the Vilna layout and margin data.
+- The full offline library stays available without an internet connection. Existing notes and source sheets are unchanged.
+
 ## 1.2.0
 
 - ShassBrowser aligns Gemara, Rashi and Tosafot more closely with the printed Vilna pages. The layout was checked across all 5,350 amudim.

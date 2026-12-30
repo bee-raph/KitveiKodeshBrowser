@@ -3,6 +3,7 @@ const { app, BrowserWindow, shell, ipcMain, dialog } = require("electron");
 const { createServer } = require("node:http");
 const fs = require("node:fs/promises");
 const path = require("node:path");
+const { sendResource } = require("./reader-data.cjs");
 const root = path.join(process.resourcesPath, "public");
 const mime = {
   ".html": "text/html; charset=utf-8",
@@ -29,10 +30,7 @@ const server = createServer(async (req, res) => {
       !/^(?:(?:fonts|mefarshim|geometry|texts|margins)\/)?[\w.-]+$/.test(file)
     )
       return res.writeHead(404).end();
-    const body = await fs.readFile(path.join(root, file));
-    res
-      .writeHead(200, { "Content-Type": type, "Content-Length": body.length })
-      .end(body);
+    await sendResource(res, root, file, type);
   } catch {
     res.writeHead(404).end();
   }

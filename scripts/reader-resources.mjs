@@ -2,6 +2,7 @@
 // importers, reference checks and the browser edition.
 import {
   copyFileSync,
+  readdirSync,
   appendFileSync,
   readFileSync,
   writeFileSync,
@@ -10,10 +11,37 @@ import {
 import { join } from "node:path";
 import { gzipSync, gunzipSync } from "node:zlib";
 
+import readerData from "./reader-data.cjs";
+
+// One independently decodable resource per page or chapter. Compact only
+// the packaged copy, before signing. Never touch PNGs or commentary archives.
+export function compressPages(root) {
+  let files = 0, before = 0, after = 0;
+  for (const folder of readerData.folders) {
+    if (!readdirSync(root).includes(folder)) continue;
+    const dir = join(root, folder);
+    for (const name of readdirSync(dir)) {
+      if (!name.endsWith(".json")) continue;
+      const path = join(dir, name);
+      const raw = readFileSync(path);
+      const compact = JSON.stringify(JSON.parse(raw));
+      const compressed = gzipSync(compact);
+      writeFileSync(path + ".gz", compressed, { flag: "wx" });
+      unlinkSync(path);
+      files++;
+      before += raw.length;
+      after += compressed.length;
+    }
+  }
+  return { files, before, after };
+}
+
 export function prepareReader(resources, tanakh) {
   const root = join(resources, "public");
   const app = join(resources, "app");
   const scripts = import.meta.dirname;
+  copyFileSync(join(scripts, "reader-data.cjs"), join(app, "reader-data.cjs"));
+  console.log("Offline JSON compression", compressPages(root));
   copyFileSync(join(scripts, "desktop.cjs"), join(app, "desktop.cjs"));
   copyFileSync(
     join(scripts, "../website/privacy.html"),
