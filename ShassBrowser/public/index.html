@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <title>ש״ס · צורת הדף</title>
-<link rel="stylesheet" href="reader.css?v=21">
+<link rel="stylesheet" href="reader.css?v=22">
 <link rel="stylesheet" href="study.css">
 <link rel="stylesheet" href="mefarshim.css">
 <header>
+<button id="panelToggle" aria-expanded="true" aria-controls="studyPanel" title="הסתרת חלונית הפירושים" aria-label="הסתרת חלונית הפירושים"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M19.53,9.98 22.27,10.37 22.27,13.63 19.53,14.02 19.02,14.91 18.75,15.9 20.41,18.11 18.11,20.41 15.9,18.75 14.91,19.02 14.02,19.53 13.63,22.27 10.37,22.27 9.98,19.53 9.09,19.02 8.1,18.75 5.89,20.41 3.59,18.11 5.25,15.9 4.98,14.91 4.47,14.02 1.73,13.63 1.73,10.37 4.47,9.98 4.98,9.09 5.25,8.1 3.59,5.89 5.89,3.59 8.1,5.25 9.09,4.98 9.98,4.47 10.37,1.73 13.63,1.73 14.02,4.47 14.91,4.98 15.9,5.25 18.11,3.59 20.41,5.89 18.75,8.1 19.02,9.09Z"/><circle cx="12" cy="12" r="3.5"/></svg></button>
 <div class="brand"><img src="icon.svg" width="38" height="38" alt="" />ש״ס</div>
 <div class="group navigation"><button id="prev" aria-label="העמוד הקודם">‹</button><select aria-label="מסכת" id="tractate"></select><select aria-label="דף" id="daf"></select><select aria-label="עמוד" id="amud"></select><button id="next" aria-label="העמוד הבא">›</button></div>
 <div class="group yomi"><button id="todayDaf">דף יומי</button><button id="pickDaf" aria-label="לוח הדף היומי" title="לוח הדף היומי" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 1v6M14 1v6M2 9h16M6 13h3"/></svg></button></div>
-<div class="group zoom"><button id="panelToggle" aria-expanded="true" aria-controls="studyPanel" title="הסתרת חלונית הפירושים" aria-label="הסתרת חלונית הפירושים"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M9 4v16M17 9l-3 3 3 3"/></svg></button><button id="exportPage" title="שמירה כקובץ PDF או הדפסה" aria-label="שמירה כקובץ PDF או הדפסה">PDF</button><button id="minus" aria-label="הקטנה">−</button><button id="fit" title="התאמה לרוחב המסך">100%</button><button id="plus" aria-label="הגדלה">+</button></div>
+<div class="group zoom"><button id="exportPage" title="שמירה כקובץ PDF או הדפסה" aria-label="שמירה כקובץ PDF או הדפסה">PDF</button><button id="minus" aria-label="הקטנה">−</button><button id="fit" title="התאמה לרוחב המסך">100%</button><button id="plus" aria-label="הגדלה">+</button></div>
 </header>
 <main>
 <div class="readingArea">
@@ -37,7 +38,6 @@
 <label class="vowels"><input type="checkbox" id="vowels" autocomplete="off"> הצגת ניקוד</label>
 <label class="vowels"><input type="checkbox" id="keyboard" checked autocomplete="off"> ניווט באמצעות מקשי החצים</label>
 <label class="vowels"><input type="checkbox" id="pageMotion" checked autocomplete="off"> הנפשה במעבר עמוד</label>
-<label class="vowels"><input type="checkbox" id="sound" checked autocomplete="off"> רשרוש דפדוף</label>
 <div class="edition"><label for="theme">מראה הדף</label>
 <select id="theme"><option value="classic">רגיל</option><option value="sepia">ספיה</option><option value="antique">ספר עתיק</option><option value="press">נייר עיתון</option><option value="mono">שחור ולבן</option></select></div>
 <details id="styleMenu">
@@ -67,8 +67,8 @@
 <script src="blake.js"></script>
 <script src="line-edges.js"></script>
 <script src="print-plans.js"></script>
-<script src="alignment.js"></script>
-<script src="static.js?v=3"></script>
+<script src="alignment.js?v=2"></script>
+<script src="static.js?v=4"></script>
 <dialog id="reading"><div class="sidehead"><h2>מקורות</h2><button aria-label="סגירה">×</button></div><div class="sources"></div></dialog>
 <div role="status" id="copied" hidden></div>
 <dialog id="mf" aria-labelledby="mfTitle">
@@ -91,9 +91,9 @@
     </div>
   </div>
 </dialog>
-<script src="english.js"></script>
+<script src="english.js?v=2"></script>
 <script src="study.js"></script>
 <script src="notes.js"></script>
 <script src="margins.js?v=6"></script>
-<script src="reader.js?v=22"></script>
+<script src="reader.js?v=23"></script>
 </html>

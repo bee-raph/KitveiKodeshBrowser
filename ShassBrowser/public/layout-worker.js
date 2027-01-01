@@ -1,4 +1,4 @@
-importScripts('blake.js','alignment.js')
+importScripts('blake.js','alignment.js?v=2')
 const pending=new Map()
 self.onmessage=async({data})=>{
   if(data.delta){

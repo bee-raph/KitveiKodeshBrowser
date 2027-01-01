@@ -1086,7 +1086,10 @@ globalThis.VilnaLayout=(()=>{
           if(a>=b)continue
           const row=rows[t],unit=span(row)/(adv[cuts[t+1]]-adv[cuts[t]])
           const x=row.r-(adv[b]-adv[cuts[t]])*unit
-          const chunk=[rounded(x),rounded(row.y),rounded((adv[b]-adv[a])*unit),size,
+          // An inset may switch to smaller type within the same column.
+          const inset=flow?.smallPrint
+          const fs=inset&&t>=inset[0]&&t<=inset[1]?inset[2]:size
+          const chunk=[rounded(x),rounded(row.y),rounded((adv[b]-adv[a])*unit),fs,
             a-offset,b-offset,Math.max(a-offset,Math.min(b-offset,bold)),t]
           if(frame&&!t)chunk.push(frame[3])
           else if(row.wrapWidth){

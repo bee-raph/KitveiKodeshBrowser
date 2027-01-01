@@ -1,6 +1,6 @@
 import { weekly } from "./weekly.js";
 import { readingAt, readingLimits, adjacent, contains } from "./readings.js";
-import { turnPage, cancelTurn } from "./turn.js";
+import { turnPage, cancelTurn } from "./turn.js?v=2";
 import { layout } from "./flow.js";
 import { editionName, chapterEditions } from "./translations.js";
 import { ranges } from "./ranges.js";
@@ -59,7 +59,6 @@ const prefs = {
   paper: 0,
   points: true,
   motion: true,
-  sound: true,
   hidden: [],
   paused: {},
   extraWorks: [],
@@ -74,6 +73,7 @@ const prefs = {
 };
 // Preserve the previous display when upgrading from a single vowel setting.
 prefs.rashiPoints ??= prefs.points;
+delete prefs.sound;
 delete prefs.accents; // Old settings must never suppress biblical cantillation.
 if (["Shlomo", "ShlomoSemiStam"].includes(prefs.fonts[0]))
   prefs.fonts[0] = "ShlomoStam";
@@ -90,8 +90,7 @@ let book,
   active,
   token = 0,
   target,
-  previousZoom,
-  audio;
+  previousZoom;
 const ref = (v) =>
   books[book].title.replaceAll(" ", "_") + "." + (chapter + 1) + "." + (v + 1);
 function place(v) {
@@ -320,7 +319,6 @@ for (const [key, label] of Object.entries({
   rashiPoints: ReaderUI.t("ניקוד לרש״י"),
   highlighting: ReaderUI.t("הדגשת פסוקים ופירושים"),
   motion: ReaderUI.t("הנפשה במעבר עמוד ובהגדלה"),
-  sound: ReaderUI.t("רשרוש דפדוף"),
   compact: ReaderUI.t("כל המפרשים בכפולה אחת"),
 }))
   toggle("options", label, prefs[key], (on) => {
@@ -383,19 +381,6 @@ $("grip").onpointerdown = (e) => {
 $("grip").onlostpointercapture = () => {
   $("grip").onpointermove = null;
 };
-function paperSound() {
-  if (!prefs.sound || !navigator.userActivation.hasBeenActive) return;
-  audio ??= new AudioContext();
-  const src = audio.createBufferSource(),
-    buf = audio.createBuffer(1, audio.sampleRate * 0.18, audio.sampleRate),
-    data = buf.getChannelData(0);
-  for (let i = 0; i < data.length; i++)
-    data[i] =
-      (Math.random() - 0.5) * 0.045 * Math.sin((Math.PI * i) / data.length);
-  src.buffer = buf;
-  src.connect(audio.destination);
-  src.start();
-}
 function citation([i, c, v, end, last]) {
   return (
     books[i].name +
@@ -622,7 +607,7 @@ async function load(i, c, v, select = false, animate = true, route = null) {
     options();
     render();
   };
-  if (animate && prefs.motion && rows) turnPage(back, show, paperSound);
+  if (animate && prefs.motion && rows) turnPage(back, show);
   else {
     cancelTurn();
     show();

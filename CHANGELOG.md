@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.2
+
+- Fixed extra space where commentary widens beneath the Gemara. Checked all six Gemara fonts across 5,350 amudim and corrected the printed line positions on 23 pages.
+- Both readers now have a settings gear at the top right. In Shass it opens and closes the study panel.
+- Removed page-turn sound and its setting in both readers. Page-turn animation remains optional.
+
 ## 1.2.1
 
 - Smaller offline installations for macOS and Windows. Both readers now decompress each chapter or page as it opens. ShassBrowser also compresses the Vilna layout and margin data.

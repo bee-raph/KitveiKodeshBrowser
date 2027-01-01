@@ -72,7 +72,6 @@ try{
    await previewReady
    history.pushState=()=>{}
    document.querySelector('#pageMotion').checked=false
-   document.querySelector('#sound').checked=false
    return allPages
   })
   if(!base)await tab.evaluate(()=>{

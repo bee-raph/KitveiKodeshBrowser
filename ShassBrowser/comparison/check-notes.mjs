@@ -12,7 +12,6 @@ async function exercise(second){
   const pause=()=>new Promise(r=>setTimeout(r,80))
   while(paper.hidden&&!message.querySelector('button'))await pause()
   check(!paper.hidden,message.textContent)
-  sound.checked=false
   pageMotion.checked=false
   const panel=$('#notes')
   check(!panel.open,'collapsed')
@@ -80,7 +79,6 @@ async function exercise(second){
   check(document.querySelectorAll('#printArea .marginBlock').length===4,'print margins')
   check(document.querySelector('#printArea .refSign'),'printed signs')
   clearPrintCopy()
-  check(!audioContext,'quiet')
   await new Promise(r=>setTimeout(r,1800))
   return 'saved'
 }

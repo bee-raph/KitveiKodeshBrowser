@@ -103,7 +103,7 @@ Use **גופנים וצבעים** to customize fonts and colors for Gemara, Rash
 
 **מראה הדף** selects the original paper, sepia, old book, newsprint or black and white. The PDF keeps the paper style and current highlights. It includes the amud without navigation or the study panel.
 
-**הנפשה במעבר עמוד** controls the page turn. Uncheck **רשרוש דפדוף** to silence the paper sound while keeping motion enabled. The sound is generated locally. The reader respects the system preference for reduced motion.
+**הנפשה במעבר עמוד** controls the page turn. The reader respects the system preference for reduced motion.
 
 ## Offline commentary library
 
@@ -307,7 +307,7 @@ npm start
 
 בתפריט **מראה הדף** אפשר לבחור בנייר המקורי, בגוון ספיה, במראה של ספר ישן, בנייר עיתון או בשחור־לבן. קובץ ה־PDF שומר על מראה הנייר ועל ההדגשות הנוכחיות. הוא כולל את העמוד ללא סרגל הניווט וחלונית הלימוד.
 
-האפשרות **הנפשה במעבר עמוד** שולטת בתנועת הדפדוף. כדי להשתיק את הצליל ולהשאיר את ההנפשה פעילה, בטלו את הסימון של **רשרוש דפדוף**. היישום מפיק את הצליל במחשב ומתחשב בהעדפת מערכת ההפעלה לצמצום תנועה.
+האפשרות **הנפשה במעבר עמוד** שולטת בתנועת הדפדוף. היישום מתחשב בהעדפת מערכת ההפעלה לצמצום תנועה.
 
 ## ספריית מפרשים ללא חיבור לרשת
 

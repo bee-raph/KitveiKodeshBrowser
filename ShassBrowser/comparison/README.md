@@ -46,7 +46,7 @@ npm --prefix desktop/electron run build
 AUDIT_MARGINS=1 npm run audit:mac
 ```
 
-The Electron audit uses isolated profiles and muted windows. It disables page-turn sound before navigating and checks that no audio context starts. It measures the rendered boxes with the margins enabled. See `comparison/results/overlaps.json` and `comparison/results/review.csv`. A complete rendered word sequence only establishes coverage of the selected ranges. The scan check separately identifies ranges that were never selected.
+The Electron audit uses isolated profiles and muted windows. It measures the rendered boxes with the margins enabled. See `comparison/results/overlaps.json` and `comparison/results/review.csv`. A complete rendered word sequence only establishes coverage of the selected ranges. The scan check separately identifies ranges that were never selected.
 
 ## Reviewed scan regions
 
@@ -57,3 +57,20 @@ For Chullin 131b the Vilna scan shows two Tosafot passages in the upper right. T
 Column 4 holds a second inner commentary. The manuscript Rashi pages are listed in `scripts/manuscript-pages.json`. Makkot 24a continues with Rabbeinu Gershom indexed on 24a and 24b. Menachot 13a prints the Rashbam supplement indexed on 12a and 12b. The offline export stores this last group in `printedRashbam` with the original references. The printed arrangement can differ from the page used for links.
 
 Sanhedrin 73b ends with the opening 220 words indexed on 74a. The comments מחוי and לא יגלחו indexed on Makkot 21a appear on 21b. The layout tests verify these boundaries and the secondary commentaries.
+
+## Font spacing across the Vilna pages
+
+From ShassBrowser, run `npm start` and then `node comparison/font-check.mjs comparison/results/raw/fonts.jsonl` in a second terminal. Use a new output file for a changed build. The script resumes completed pages when given an existing file. Run `node comparison/check-tosafot.mjs` for the desktop and narrow-screen regression on Berakhot 2a.
+
+The full run uses Chrome at 1230 × 820 with the default commentary faces. It measures rendered centers against the PDF positions for each Gemara font. For adjacent ordinary lines in one column, it subtracts the printed spacing from the displayed spacing. It checks printed intervals from 5 through 17 points, excluding frames, titles and added continuations. A widening is a gain of more than 30 points in line width. The log records differences of at least two points in either direction. The table counts added spaces of at least five points, about half a typical commentary line.
+
+| Gemara font | 1.2.1 gaps | Of these, at widenings | 1.2.2 gaps | Intervals checked in 1.2.2 |
+| --- | ---: | ---: | ---: | ---: |
+| Vilna | 31 | 13 | 0 | 783,063 |
+| Romm | 6,013 | 5,765 | 0 | 783,051 |
+| Frank Rühl | 3,586 | 3,424 | 0 | 782,975 |
+| Rashi | 275 | 243 | 0 | 782,940 |
+| Legacy Rashi | 275 | 243 | 0 | 782,938 |
+| Arial | 155 | 129 | 0 | 782,938 |
+
+The 1.2.2 run covered 32,100 renders. The largest measured increase was 4.93 points. No overlap exceeded one horizontal pixel and 15% of the shorter box's height. The source range checks found no missing or reordered indexed words. The PDF ink check used the dark masks from `line-scans.py` within two points of each row center. Three final corrections on Pesachim 111b, Horayot 12a and Chullin 142a were rechecked separately in all six fonts and included in the table.

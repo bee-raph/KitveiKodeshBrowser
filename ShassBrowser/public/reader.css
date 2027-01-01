@@ -93,8 +93,8 @@ button:disabled{opacity:.3;cursor:default}
   main{height:calc(100dvh - 104px)}
 }
 main.collapsed{grid-template-columns:100%;grid-template-rows:100%}
-#panelToggle{display:grid;place-items:center;border-right:1px solid var(--line)}
-#panelToggle[aria-expanded=false] svg path{transform-origin:15.5px 12px;transform:scaleX(-1)}
+#panelToggle{display:grid;place-items:center;flex:none;width:38px;height:38px;border:1px solid var(--line);border-radius:10px}
+#panelToggle[aria-expanded=true]{background:#e9f0eb}
 #sheet .line b{font-weight:700}
 #sheet .line:not(.g) b{-webkit-text-stroke:.024em currentColor}
 #sheet .opening{
@@ -250,4 +250,3 @@ body{background:var(--desk)}
   .readingArea{grid-area:1/2}
   main.collapsed .readingArea{grid-column:1}
 }
-#panelToggle svg{transform:scaleX(-1)}

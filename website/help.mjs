@@ -129,11 +129,11 @@ export const topics = [
   ['spread','settings',[
     'Adjust the page and Hebrew text',
     'In הגדרות, כל המפרשים בכפולה אחת fits the openings of multiple works together. Read more with the arrows next to each heading, or focus its text and press Page Up or Page Down. Turn this option off for independent scrolling on each side.',
-    'Choose paper, fonts and highlighting colors. Set commentary vowels and Rashi vowels independently. Scripture keeps its vowels and cantillation in supported fonts. Try Romm for accents, סת״ם ספרדי for unpointed script or שלמה סת״ם for pointed scroll lettering. The font preview shows the result. You can also turn off page motion or paper sound.'
+    'Choose paper, fonts and highlighting colors. Set commentary vowels and Rashi vowels independently. Scripture keeps its vowels and cantillation in supported fonts. Try Romm for accents, סת״ם ספרדי for unpointed script or שלמה סת״ם for pointed scroll lettering. The font preview shows the result. You can also turn off page motion.'
   ],[
     'התאמת הכפולה והכתב',
     'בהגדרות הפעילו כל המפרשים בכפולה אחת כדי לראות את פתיחות החיבורים יחד. להמשך הקריאה לחצו על החצים לצד הכותרת או מקדו את הטקסט והשתמשו במקשי Page Up ו־Page Down. בטלו אפשרות זו לגלילה עצמאית בכל צד.',
-    'בחרו מראה דף, גופנים וצבעי סימון. בחרו ניקוד למפרשים וניקוד לרש״י בנפרד. המקרא נשאר מנוקד ומוטעם בגופנים התומכים בכך. נסו גופן ראם לטעמים, סת״ם ספרדי לכתב ללא ניקוד או שלמה סת״ם לכתב מנוקד. בדקו את התוצאה בדוגמת הגופן. אפשר גם לכבות את ההנפשה ואת צליל הדפדוף.'
+    'בחרו מראה דף, גופנים וצבעי סימון. בחרו ניקוד למפרשים וניקוד לרש״י בנפרד. המקרא נשאר מנוקד ומוטעם בגופנים התומכים בכך. נסו גופן ראם לטעמים, סת״ם ספרדי לכתב ללא ניקוד או שלמה סת״ם לכתב מנוקד. בדקו את התוצאה בדוגמת הגופן. אפשר גם לכבות את ההנפשה.'
   ]],
   ['vilna','pesachim-2a',[
     'Read a Vilna page',
@@ -173,11 +173,11 @@ export const topics = [
   ]],
   ['display','styles',[
     'Customize Shass and zoom in either reader',
-    'Hide the study panel with the split-panel button for more space. In the panel toggle highlighting, vowels, keyboard navigation, page turns and sound. Choose original paper, sepia, antique, newsprint or monochrome. Open גופנים וצבעים for separate Gemara, Rashi and Tosafot fonts and colors. איפוס הגדרות restores the style defaults.',
+    'Hide the study panel with the settings gear at the top right for more space. In the panel toggle highlighting, vowels, keyboard navigation and page animation. Choose original paper, sepia, antique, newsprint or monochrome. Open גופנים וצבעים for separate Gemara, Rashi and Tosafot fonts and colors. איפוס הגדרות restores the style defaults.',
     'In either reader use + and − for zoom or the percentage button to reset. Double-click a passage to magnify it, then scroll to pan. Double-click again to return. Escape closes the current menu, restores zoom or clears the selection.'
   ],[
     'התאמת הש״ס והגדלה בשני היישומים',
-    'לחצו על סמל החלונית כדי לפנות מקום לדף. בחלונית אפשר לשנות הדגשות, ניקוד, ניווט במקלדת, הנפשה וצליל. בחרו דף רגיל, ספיה, ספר עתיק, נייר עיתון או שחור לבן. בגופנים וצבעים התאימו בנפרד את הגמרא, רש״י ותוספות. איפוס הגדרות מחזיר את סגנונות ברירת המחדל.',
+    'לחצו על גלגל השיניים בצד ימין למעלה כדי לפנות מקום לדף. בחלונית אפשר לשנות הדגשות, ניקוד, ניווט במקלדת והנפשה. בחרו דף רגיל, ספיה, ספר עתיק, נייר עיתון או שחור לבן. בגופנים וצבעים התאימו בנפרד את הגמרא, רש״י ותוספות. איפוס הגדרות מחזיר את סגנונות ברירת המחדל.',
     'בשני היישומים הגדילו והקטינו בעזרת + ו־− או לחצו על האחוזים לאיפוס. לחצו פעמיים על קטע להגדלה וגללו כדי לנוע בדף. לחצו שוב פעמיים לחזרה. מקש Escape סוגר תפריט, מחזיר את ההגדלה או מנקה את הבחירה.'
   ]],
   ['notes','berakhot-notes',[

@@ -68,7 +68,7 @@ let idleWorker
 async function matchLayout(page,columns,neighbor,signal){
   signal.throwIfAborted()
   if(location.protocol==='file:'||!window.Worker)return VilnaLayout.align(page,columns,neighbor)
-  const worker=idleWorker??new Worker('layout-worker.js')
+  const worker=idleWorker??new Worker('layout-worker.js?v=2')
   idleWorker=null
   let abort
   try{

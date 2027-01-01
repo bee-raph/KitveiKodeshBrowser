@@ -68,7 +68,6 @@ async function audit(){
       while(paper.hidden&&!message.querySelector('button'))await new Promise(r=>setTimeout(r,20))
       if(paper.hidden)throw Error(message.textContent)
       await window.previewDone
-      sound.checked=false
       if(${process.env.AUDIT_MARGINS==='0'})for(const field of document.querySelectorAll('#margins input'))if(field.checked)field.click()
       history.pushState=()=>{}
       window.inspectPage=${inspectPage.toString()}
@@ -80,7 +79,6 @@ async function audit(){
           const assert=(condition,msg)=>{if(!condition)throw Error(msg)}
           const arrow=key=>document.body.dispatchEvent(new KeyboardEvent('keydown',{key,bubbles:true,cancelable:true}))
           const passages=entries.filter(e=>!e.k&&e.elements.length)
-          assert(!sound.checked&&!audioContext,'silent audit')
           assert(keyboard.checked&&pageMotion.checked,'defaults')
           arrow('ArrowLeft')
           assert(selected===passages[0]&&selected.elements[0].classList.contains('active'),'first highlight')
@@ -102,7 +100,6 @@ async function audit(){
           assert(!paper.getAnimations().length,'motion off')
           pageMotion.click()
           await window.previewDone
-          assert(!audioContext&&!rustle,'sound stayed off')
           return 'ok'
         }catch(e){return String(e)}
       })()`)

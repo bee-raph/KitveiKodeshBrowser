@@ -379,6 +379,7 @@ function printedCount(el){
   return el.children.length-(el.joined||0)
 }
 // Fit the entire physical line as one unit. Each segment remains clickable.
+const mainGuard=.025,sideGuard=.085
 function fitRows(scale,x,y,w,sizes){
   const rows=new Map()
   for(const entry of entries)for(const el of entry.elements){
@@ -412,6 +413,10 @@ function fitRows(scale,x,y,w,sizes){
   // Mekorot Vilna uses 15 units of type per 17 units of line height.
   // Leave more white space around Rashi letters without moving baselines.
   const mainSize=sizes?.mainSize??mainPitch*15/17
+  // A taller alternative face used to push every following baseline down,
+  // leaving a gap where the commentary widens below the Gemara. Allow for
+  // the clearance on both sides of a row, including subpixel rounding.
+  const mainLimit=mainPitch ? mainPitch*.99/(1+2*mainGuard) : Infinity
   const sideSize=sizes?.sideSize??sidePitch*.72
   for(const row of rows.values())for(const el of row){
     const {type,k}=el.entry
@@ -419,7 +424,7 @@ function fitRows(scale,x,y,w,sizes){
     const font=prefs[type].font
     const factor={Vilna:1,Romm:1.04,Rashi:.95,LegacyRashi:.95,Frank:1,Arial:.92}[font]
     const size=k ? Math.min(sideSize || fs*.72,fs*.74)*factor/.95
-                 : font==='Vilna' && mainSize ? mainSize : fs*factor
+                 : font==='Vilna' && mainSize ? mainSize : Math.min(fs*factor,mainLimit)
     el.style.cssText='display:flex;width:max-content;transform:none;top:'+((top-y)*scale)+'px;font-size:'+size*scale+'px'
   }
   // Read sizes before writing positions to avoid repeated browser layouts.
@@ -501,8 +506,24 @@ function positionCatchwords(scale,x,y,w){
     const [left,top,width]=cue.box
     const line=sheet.querySelector('.line.'+cue.dataset.type+':not(.opening)')
     if(!line)continue
+    let size=parseFloat(line.style.fontSize)*.9
+    // A Gemara catchword can share the last narrow commentary baseline.
+    // Fit the cue between its neighbours before moving a full-width row.
+    if(cue.dataset.type==='g'){
+      const preferred=size
+      let below=false,available=preferred
+      for(const el of sheet.querySelectorAll('.line')){
+        const [l,cy,span]=el.chunk
+        if(l>=left+width||l+span<=left)continue
+        if(cy>top)below=true
+        const half=parseFloat(el.style.fontSize)*(.5+(el.entry.k ? sideGuard : mainGuard))
+        const room=Math.abs(cy-top)*scale-half
+        available=Math.min(available,room/(.5+sideGuard))
+      }
+      if(below)size=Math.max(preferred*.75,available)
+    }
     cue.style.cssText='right:'+((x+w-left-width)*scale)+'px;top:'+((top-y)*scale)+
-      'px;font-size:'+parseFloat(line.style.fontSize)*.9+'px'
+      'px;font-size:'+size+'px'
     const fit=width*scale/cue.getBoundingClientRect().width
     cue.style.transform='translateY(-50%) scaleX('+Math.min(1,fit)+')'
   }
@@ -568,7 +589,7 @@ function separateBaselines(scale,origin){
     row.right=Math.max(row.right,b.right)
     row.h=Math.max(row.h,b.height)
     // Rashi descenders can paint beyond a line-height of one em.
-    row.guard=el.classList.contains('diagram')?0:el.entry?.k===0 ? .025 : .085
+    row.guard=el.classList.contains('diagram')?0:el.entry?.k===0 ? mainGuard : sideGuard
     row.els.push(el)
   }
   const rows=[...groups.values()].sort((a,b)=>a.y-b.y)
@@ -913,7 +934,7 @@ for(const field of [keyboard,pageMotion]){
   }
 }
 $('#keyboardHint').hidden=!keyboard.checked
-const sound=$('#sound'),theme=$('#theme')
+const theme=$('#theme')
 function preference(field,value){
   const key='shass-'+field.id
   try{
@@ -984,11 +1005,6 @@ highlight.onchange=()=>{
   paintMode()
 }
 paintMode()
-sound.checked=preference(sound)!=='0'
-sound.onchange=()=>{
-  if(!sound.checked)rustle?.stop()
-  preference(sound,Number(sound.checked))
-}
 theme.value=preference(theme)||'classic'
 if(theme.selectedIndex<0)theme.value='classic'
 theme.onchange=()=>{
@@ -997,49 +1013,12 @@ theme.onchange=()=>{
 }
 theme.onchange()
 
-// A filtered burst of paper noise with a softer second pulse at the landing.
-let audioContext,rustle
-function unlockAudio(){
-  if(!sound.checked||!pageMotion.checked||!window.AudioContext)return
-  try{
-    audioContext??=new AudioContext()
-    if(audioContext.state==='suspended')audioContext.resume().catch(()=>{})
-  }catch{}
-}
-document.addEventListener('pointerdown',unlockAudio,{passive:true})
-document.addEventListener('keydown',unlockAudio)
-function swish(){
-  const ctx=audioContext
-  if(!sound.checked||ctx?.state!=='running')return
-  rustle?.stop()
-  const t=ctx.currentTime
-  const clip=ctx.createBuffer(1,Math.floor(ctx.sampleRate*.52),ctx.sampleRate)
-  const samples=clip.getChannelData(0)
-  for(let i=0;i<samples.length;i++){
-    const time=i/ctx.sampleRate
-    samples[i]=(Math.random()*2-1)*(.8+.2*Math.sin(180*time+9*Math.sin(50*time)))
-  }
-  rustle=ctx.createBufferSource()
-  rustle.buffer=clip
-  const filter=ctx.createBiquadFilter(),volume=ctx.createGain()
-  filter.type='bandpass'
-  filter.Q.value=.65
-  filter.frequency.setValueAtTime(650,t)
-  filter.frequency.linearRampToValueAtTime(2700,t+.15)
-  filter.frequency.exponentialRampToValueAtTime(380,t+.46)
-  volume.gain.setValueAtTime(0,t)
-  for(const [time,gain] of [[.06,.024],[.17,.065],[.34,.008],[.4,.04],[.51,0]])
-    volume.gain.linearRampToValueAtTime(gain,t+time)
-  rustle.connect(filter).connect(volume).connect(ctx.destination)
-  rustle.start()
-}
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 let turning,zoomMotion,focusView
 function stopTurn(){
   pageTurn?.cancel()
   turning?.remove()
   turning=null
-  rustle?.stop()
 }
 function liftPage(name){
   if(!printedPage||printedPage===name||!pageMotion.checked||reduced.matches||paper.hidden)return
@@ -1077,7 +1056,6 @@ function animatePage(name,mask){
   ],{duration:510,easing:'cubic-bezier(.3,.05,.2,1)',fill:'forwards'})
   pageTurn.onfinish=pageTurn.oncancel=()=>mask.remove()
   pageTurn.finished.then(()=>{if(turning===mask)turning=null},()=>{})
-  swish()
 }
 
 function zoomTo(target,restore=false){
@@ -1259,7 +1237,7 @@ document.onkeydown=e=>{
 window.onresize=size
 function showPanel(open){
   const toggle=$('#panelToggle')
-  const title=open?ReaderUI.t('הסתרת חלונית הפירושים'):ReaderUI.t('הצגת חלונית הפירושים')
+  const title=ReaderUI.t('הגדרות')+' · '+ReaderUI.t(open?'הסתרת חלונית הפירושים':'הצגת חלונית הפירושים')
   const previous=sheet.clientWidth
   const position=view.scrollTop
   $('#studyPanel').hidden=!open

@@ -89,6 +89,14 @@ a {
   padding: 7px 11px;
   font-weight: 550;
 }
+#settings {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+header nav:has(#settings) {
+  direction: rtl;
+}
 nav > * + * {
   border-inline-start: 1px solid var(--line);
 }

@@ -31,11 +31,10 @@ See the [unified release guide](../README.md#publishing-a-release). Both readers
 
 Open **הערות** and drag the horizontal grip at the top of the panel up or down. With the grip focused, use Up and Down for small adjustments, Shift for larger steps, or Home and End for the smallest and largest sizes. The reader remembers this size across pages and launches.
 
-Keyboard navigation, page turns and sound start enabled.
+Keyboard navigation and page turns start enabled.
 
 * **ניווט באמצעות מקשי החצים** moves the yellow selection forward with Left and backward with Right. Escape restores a double-click zoom before clearing the selection. Select menus keep their native keyboard behavior.
-* **הנפשה במעבר עמוד** turns the previous leaf around the binding in the reading direction. With macOS Reduce Motion enabled both turn and sound are skipped.
-* **רשרוש דפדוף** mutes or enables the filtered noise that accompanies a turn. It can be muted independently of the animation.
+* **הנפשה במעבר עמוד** turns the previous leaf around the binding in the reading direction. With macOS Reduce Motion enabled the animation is skipped.
 * **מראה הדף** selects the paper style. The PDF button captures the fitted amud with the current paper and highlights. The sandboxed preload provides PDF export and per-amud note storage. The main process prints to PDF, opens the native save dialog and writes to the user-selected location.
 
 Electron stores the three switches and the paper style in its local loopback cookie jar for up to a year so they survive port changes. The browser version uses local storage. Font and color preferences are local to the current origin and can reset when the port changes.

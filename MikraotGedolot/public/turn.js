@@ -127,7 +127,7 @@ function frames(width, height, back, originX, originY) {
   }
   return { front, reverse, shade, light };
 }
-export function turnPage(back, render, playSound) {
+export function turnPage(back, render) {
   cancelTurn();
   const root = document.documentElement;
   const left = document.getElementById("left").getBoundingClientRect();
@@ -187,7 +187,6 @@ export function turnPage(back, render, playSound) {
         animate("::view-transition-new(incoming)", reverse);
         animate("::view-transition-image-pair(incoming)", shade);
       }
-      playSound();
     },
     () => {},
   );
